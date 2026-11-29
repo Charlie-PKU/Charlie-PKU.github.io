@@ -41,6 +41,8 @@ owner:
 # Links to include in top navigation
 # For external links add external: true
 links:
+  - title: Workspace
+    url: /workspace/
   - title: About Me
     url: /
   - title: Research
