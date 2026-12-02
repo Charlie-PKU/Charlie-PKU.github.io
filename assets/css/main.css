@@ -646,6 +646,3 @@ html:not([data-private-view="enabled"]) .top-navigation{position:fixed;top:0;lef
 html:not([data-private-view="enabled"]) .public-nav ul{justify-content:center;}
 .public-nav li a,.public-nav li a:visited{font-size:0.98rem;}
 @media only screen and (max-width:37.49em){.public-nav ul{gap:0.75rem;}.public-nav li a,.public-nav li a:visited{padding:0.3rem 0.4rem;}}
-
-/* Harvard journal entry */
-.academic-journal a,.harvard-journal-entry a{font-weight:600;text-underline-offset:3px}.harvard-journal-entry{font-size:0.96rem;line-height:1.7;margin:0 0 1.3rem} @media only screen and (max-width:37.49em){.public-nav ul{gap:0.3rem;flex-wrap:wrap}.public-nav li a,.public-nav li a:visited{font-size:0.76rem;padding:0.28rem 0.32rem}}
