@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Workspace
+permalink: /workspace/
 ---
 
 <div class="private-portal">
