@@ -1,0 +1,748 @@
+# Source transcript
+
+Machine transcription; names, equations and numerical details may contain errors. Pre-seminar conversation omitted.
+
+主持人  01:46
+
+ That this is the moment that you get it for me. Hello everyone, welcome to the fly style workshop today we are delighted to have Bai Yu's present work. Bai Yu is a Phd student in business economics and habits. How such interest include behavioral economics, macroeconomics and social methods to focus on machine learning. With that, please join me in welcoming Bai Yu to present the work.
+
+
+
+主讲人Bai Yu  02:30
+
+ This project is just purely a cognitive extension to the standard and has nothing to do with machine learning. So the project I'm presenting to you today is called various estimation with many, many regressors and clustered data, and this is joined with Anna Mikasheva at Mit.
+
+
+
+主讲人Bai Yu  02:48
+
+ So I first want to start with a couple of empirical questions that motivates the setting of regressions with many regressors and cluster data. So here I've written out three pretty common questions that we will encounter in empirical analysis. The first is how this industrial subsidies affect revenue and typically, when we analyze a question of this, we will be working with panel data and that tracks many firms over different years, and each entry of our data set would be a firm observed as a year. So a link between the firm and the year. Similarly, we could be studying the question of how does access to a new Ai tool affect productivity, and there we could be working with a panel of jobs and each job observation would be a link between the worker and firm, maybe over time.
+
+
+
+主讲人Bai Yu  03:36
+
+ And then similarly, we could be studying the question of how does class size affect student performance, and then we could be working with student record data and each observation would be a student record, which has the dimension of a student and a teacher and a course and a year and so on and so forth. So in all of these questions.
+
+
+
+主讲人Bai Yu  03:54
+
+ Typically a pretty standard starting place is for us to write down a regression where we regress the outcome of interest on the treatment of interest, probably controlling for some control variables, most likely fixed effects along the panel dimensions because we would think that the for example, student permanent heterogeneity and the teacher heterogeneity is going to contribute to the outcome.
+
+
+
+主讲人Bai Yu  04:16
+
+ So we want to control for those things. And then even after controlling for these control variables, we may still think that there is some residual dependence in our data set of observations within the student or observations within the teacher, So we want to do some clustering.
+
+
+
+主讲人Bai Yu  04:32
+
+ So these would be the empirical questions that motivates the setting of regressions with many control variables, many regressors and clustering, maybe of one way clustering, two way clustering or complex clustering structures in the data. So I'd like to formalize the previous settings as a simple linear model where I'm going to use L to denote my observations and my simple model would be outcome. Y is x Times beta the treatment plus some control variables w l plus some errors and this errors is mean zero conditional on all of my regressors.
+
+
+
+主讲人Bai Yu  05:13
+
+ So the classic standard strong, exogenous space and I would like to use M to denote my partialing out Matrix and by classic Fisher Low. We know that running this regression to estimate beta is the same thing as running a univariate partial, that regression, using partial, that y and partial that x to account to allow for generic dependence. In my data, I'm going to use the Script T to denote the dependence set that contains pairs of observations where I believe there could be some correlation between them, which means that any pair of observation outside of the dependence set I am imposing covariance equals zero assumption.
+
+
+
+主讲人Bai Yu  05:57
+
+ So for example, in the previous example of teacher students in a in a student record panel, we would think that any observation that that shares the same student or any pair of observation that shares the same teacher could be correlated, and two observations where the students are different and the teachers are different, they're probably uncorrelated.
+
+
+
+主讲人Bai Yu  06:18
+
+ So that would be like a two way dependence set. The object of interest in this problem is to estimate and do inference on beta and then to estimate beta. We would typically use the standard Ols regression, and then here I've written it out in a partial that matrix form, and then our problem is to estimate the variance of this Ols beta so that we can do inference and construct intervals for this.
+
+
+
+主讲人Bai Yu  06:44
+
+ And here I impose a null hypothesis of beta, subtracting it from the Ols estimator to get the residual score equation, right? So once we subtract the null beta like under the true model, right? So the residual of the Ols estimator is given by the sum of these true regression partial, that regression weights multiplied by the errors, and this is the object that we're going to be studying in this paper. Okay, so we want to estimate the variance of the Ols estimator and I have written out here what the variance is under the null. The variance simply is summing over the product of true regression weights, multiplied by the true error covariances on the dependence set.
+
+
+
+主讲人Bai Yu  07:30
+
+ Now this is the object that we're trying to estimate in this project, and then, once we can estimate this variance well, we can conduct a T test under the null and also we can construct a confidence sets for inference of data. Okay, so the plan of this project is going to take these five steps Now first, we're going to construct an unbiased variance estimator for this true variance, and we're going to call this the minimum norm projected, unbiased estimation.
+
+
+
+主讲人Bai Yu  08:02
+
+ We didn't come up with this name. This name goes back to a paper in the seventies, so by construction, this estimator for the variance is going to be unbiased, but it's not always going to be consistent, right? So in order to conduct this detest, we need the estimator to be unbiased and consistent. So then most of our first set of results is going to be dedicated to analysis of when this variance estimator is going to be consistent.
+
+
+
+主讲人Bai Yu  08:30
+
+ And then separately, we're going to discuss when this Ols estimator for beta is going to be well behaved and asymptotically Gaussian. Now, the reason why we need to discuss this is because we're allowing for a lot of dependence in our data, right? So, and if you allow too much dependence in the data, actually, this Ols beta estimator is not going to be concentrated very well. So we need to kind of discuss some conditions under which this Ols estimator is Gaussian, such that once we know the variance, we can do the standard T T test critical values and do the standard inference procedure.
+
+
+
+主讲人Bai Yu  09:07
+
+ So for the purpose of this talk, I'm going to abstract away from this step and just take as granted that the Ols estimator is going to be Gaussian. So we're going to focus on the variance estimation problem. So now once we have Gaussian Ols, a consistent estimator for variance, we're ready to do inference. So the next set of results is going to be devoted to understanding sort of more low level intuitive conditions for when and why this main estimator is consistent, right? So here, we're going to give a result on consistency.
+
+
+
+主讲人Bai Yu  09:44
+
+ But that's going to assume a type of higher level conditions, more abstract conditions, and then we're going to specialize to the special case of two way fixed effects in the controls and different dependence sets we see in in the empirical literature and ask what are more concrete, sufficient conditions for consistency in these special cases. And then finally, I will show you some simulations and an quick example to show that. In fact, the the cases where our procedure provides like the most advantage or the most correction to conventional methods is when you have relatively sparse panels, very unbalanced panels.
+
+
+
+主讲人Bai Yu  10:25
+
+ For example, if you have student records, you may only track each student, maybe only observe each student over time, like, for two or three times. And if that's the case, we would think that you have many fixed effects, and they're very hard to estimate the errors and the tendency structure so our estimator provides not achieve nominal size in these more difficult cases. Okay, Maybe this is a question about so why investor is variance of sorry, this is just I wanted to denote. I wanted to think. Well, I wanted to denote the variance as a function of beta, so just V of Beta, so so.
+
+
+
+主讲人Bai Yu  11:06
+
+ The variance itself is the variance of the score. Yeah, please.
+
+
+
+参会者  11:13
+
+ So if you care about the standard errors for the beta, like a design based justification would be like whatever the treatment assignment mechanism is, that would be the source of uncertainty. So if it's like even at a particular cluster level, then you just cluster at that level. So I guess I'm trying to understand the motivation. For like other types of dependency maps, it's not a viable, it's it's still exogenous, right?
+
+
+
+主讲人Bai Yu  11:48
+
+ Right, right? So I'd like to say that I think here, we're working more on under a traditional sort of framework of model based inference. So I agree, like if we know like if we're working on design based inference, then actually the dependence structure in the Epsilon don't matter at all, right?
+
+
+
+主讲人Bai Yu  12:07
+
+ So so. So I want to say here the assumption is that x is just exogenous, and then we don't know exactly how x is assigned. So that's one reason why we want to do this. Second reason is we can imagine there is like a heterogeneous treatment effects, and then we would model that as a random effect model.
+
+
+
+主讲人Bai Yu  12:28
+
+ And then if we are estimating a common slope in the random effect model, the random parts of the random effects are going to get absorbed in the Epsilon, and typically that is kind of the the dependence in the Epsilon is going to be multiplied by the treatment.
+
+
+
+主讲人Bai Yu  12:44
+
+ So that is also going to require some type of clustering even when we know the x to be fully randomly assigned. So so so those are the two main motivations. I would say more generally, I think in econ. A lot of the like, I mean, in the economic specifications, which we see like a lot of the empirical settings are very hard to describe as design based, so the type of uncertainty or the something experiment in the researchers minds are more like you have super population and then you want to do kind of model based inference to talk to that.
+
+
+
+参会者  13:20
+
+ 你还没定信息？ You odd? No, I mean, it's you, don't. You don't have to know. And usually you know where the treatment assignment, you know what level of treatment assignment is given, so whether it's a policy at the state level or the whatever program at the county level, we know the level at which the treatment is assigned right. So it's it's in that sense, like from a design based point of view like that's the uncertainty that the level of uncertainty you want to account for.
+
+
+
+主讲人Bai Yu  13:55
+
+ So Iso.
+
+
+
+参会者  13:57
+
+ I don't think that it all depends on the energy of the tuning, it's it's a general result.
+
+
+
+主讲人Bai Yu  14:05
+
+ Right Ii agree with that, so that also requires reaching the the assignment level right, and I think sometimes.
+
+
+
+参会者  14:13
+
+ Yeah, they're usually like you don't even know what level it's like it's forces at the state level or like what will be the example where we don't even know. I want a level that the changes are something like I can't emotion.
+
+
+
+主讲人Bai Yu  14:29
+
+ Okay. So, maybe when Iso there will be like a toy example of empirical setting in a couple of slides? And maybe we can revisit this question and see whether that random effect model requires clustering in your, in your setting? Okay? Okay, so I want to briefly mention that we most closely relate to two kinds of the literature.
+
+
+
+主讲人Bai Yu  14:51
+
+ One is analysis of these fixed effect regressions, and here here in fact, so I think the literature mostly have considered fixed effect regressions with independent errors or one way cluster errors. And in fact, our estimator is going to reduce back to the Pamo estimator in these special cases and also the estimator in the one way cluster case, but we provide additional sort of lower level results, lower level conditions for consistency results.
+
+
+
+主讲人Bai Yu  15:25
+
+ And then, also we consider the two way clustering case. And then for the two way clustering. I think most of the literature that focuses on model based inference for two way clustering has commonly relied on a exchangeability assumption, which asks that in the two way panel that we're thinking.
+
+
+
+主讲人Bai Yu  15:43
+
+ For example, teachers and teachers and students, these units are going to be exchangeable and because we are considering fixed effect regressions, actually, one observation we make is that, in a fixed effect, regression, which is typically what empirical researchers use, you do not need to rely on exchangeability to do inference for these cases.
+
+
+
+主讲人Bai Yu  16:02
+
+ And then there are also some papers on two way clustering, but it doesn't exactly fit the empirical settings that we consider and also in the simulations we consider these methods tend to over reject as well. Also, I want to say that this main estimation was first proposed by a statistics paper in 1971.
+
+
+
+主讲人Bai Yu  16:29
+
+ Okay, so before I say what the main estimate purposes should do, I want to review briefly what may go wrong with the conventional approach to clustering. So here I'm using an example of two way clustering. Where units where observations that share a same unit or same time period is considered to be possibly correlated, and then here I've written out the formula of the Cgm estimator, which is the classic cluster robust estimator implemented in Stata or R. And what is the idea of this estimation of this estimator? Well, it says that if we believe the data to be two way clustered, then let us first estimate the cluster variance along one dimension, the unit dimension, and then we'll do the period dimension.
+
+
+
+主讲人Bai Yu  17:21
+
+ And then because we have, we have kind of counted the contribution of each error toys. We're going to subtract the Heteroscedasticity robust standard error. And if you telescope this formula out, you'll find that this is exactly using the product of true regression weights, which is the right thing to use, multiplied by the product of the residuals, the plug in residuals of the Ols on the dependence set and here the Epsilon hats are written these poisson binomial purposes as the plug in residual with the null imposed. And this is say what this is basically saying that take the partial dot y and the partial dot x plug in the true null that we believe.
+
+
+
+主持人  18:02
+
+ 嗯嗯！
+
+
+
+主讲人Bai Yu  18:07
+
+ We have and take the raw residuals that we get from the regression, that this is basically the same as saying that this is beta hat here, but for positional purposes. I don't say beta hat that this is the partial out matrix multiplied by the true errors.
+
+
+
+主讲人Bai Yu  18:24
+
+ So this is a very reasonable estimator to use because if you recall the true variance that we were trying to estimate is the same product of regression weights and the two error covariances over here on the diagonal, so what might go wrong here?
+
+
+
+主讲人Bai Yu  18:41
+
+ Well, if M is the identity matrix then obviously this is great. But when controls are many, typically this Epsilon hat is going to differ from Epsilon. So here we're going to use Omega to denote the regression weights, the true weights that we're going to use on the dependent set, and Sigma to be the true covariance matrix of the true errors.
+
+
+
+主讲人Bai Yu  19:03
+
+ Now we can write the Cgm estimator in Matrix form taking the taking the M out of the estimated residuals and then we'll find that this is a quadratic form in the true errors with this M Omega M in the middle. So the expectation of this estimator is the trace of this Matrix product where again this M Omega M is the effective weight we are putting on the true error covariances and the true variance that we were trying to estimate is over here, right? So, and this is the equivalent to the trace of Omega Times Sigma, so if M is the identity Matrix then these two things are the same, but generically when we have many control variables, this M is not going to be the same as Identity Matrix and it's going to mix together the different terms and these two are going to be different.
+
+
+
+主讲人Bai Yu  20:01
+
+ Okay, so here is a kind of a toy example of what might happen in reality, so let me consider my question of how to estimate the productivity effect of Ai assistance. So the the Dgp here is I have observations of records of radiologist I looking at patient case T and so what I see is the performance or the accuracy of the radiologist on this particular case, and it is affected by whether an Ai tool was distributed for this record, the skill of the radiologist, the difficulty of the case, some alignment between the radiologist specialty and the case.
+
+
+
+主讲人Bai Yu  20:42
+
+ The case is features some complementarity between whether the case, it's easy to use Ai to help diagnose the case and some idiosyncratic noise. Now my regression model could very much be mispecified. I'm starting from a regression model that simply regresses Y on the treatment right? So then everything else gets absorbed into the error terms.
+
+
+
+主讲人Bai Yu  21:10
+
+ And then probably we will want to start putting in fixed effects into this regression, because we would think that the skill of the radiologist and the difficulty of the case is going to affect the outcome, so this is what would happen if we start putting fixed effects into the regression with two way fixed effects over here.
+
+
+
+主讲人Bai Yu  21:28
+
+ So if we just have the intercept, then the expectation of the toast robust variance estimator is the same as the true variance. Now, if we start putting in more and more fixed effects, right? So here is all the radiologist fixed effects, then the variance estimator is going to start to underestimate. Now, if we do the two way fixed effect, then the variance estimator on average is only going to recover 60% of the true variance. And analogously, if we're using this variance estimator, this is also going to cause us to over reject the null.
+
+
+
+主讲人Bai Yu  22:08
+
+ Okay. So so this is sort of part of the motivation of why we would want to do clustering in this case. Now, of course, if the treatment is if the treatment is absolutely balanced, then there's no reason to consider for fixed effects, right?
+
+
+
+主讲人Bai Yu  22:25
+
+ So then we don't need to control for fixed effects. And then we don't need to do anything but in general, like if the treatment is not perfectly balanced and we're still controlling for fixed effects, then this component, the non exchangeability component in the residuals, is going to provide a need for clustering. Basically, okay, so later I will show that the Mle estimator by construction is going to be unbiased for this setting. Well, it's going to be generally unbiased, but it's also going to be consistent for this setting, allowing us to achieve nominal size. Okay, so now I will talk through the construction and the process of the main estimation procedure, so recall my notation for the Epsilon hats, right?
+
+
+
+主讲人Bai Yu  23:14
+
+ So the Epsilon hats. We can think of these as just the residuals we get from the Ols regression, except here I'm imposing No. The problem with the Cvm estimator was that we were using the correct regression weights, but the Epsilon hats are not the same with the true errors, So this sort of causes a problem for the effective weight matrix we're putting on the error covariances. So what we're going to do is we're going to consider estimators of the same form, same quadratic form, except that we're going to consider a different weight matrix in the middle. So formally, the minimum norm, quadratic estimation, unbiased estimation problem considers the following type of weight matrices.
+
+
+
+主讲人Bai Yu  23:57
+
+ We're going to consider two linear constraints on the weight matrices, the first we call it the partialing out property, which says that we consider Omega such that multiplying by the partialing out matrix on the left and on the right is invariant. So it gives us back Omega and this is a linear constraint in the Omega Matrix. And the second condition we consider is the correctly centered condition where we're saying that on the pairs of entries of Independence set, we require the Omega Matrix to be exactly the same as the partial regression weights.
+
+
+
+主讲人Bai Yu  24:33
+
+ So these are the entries that are going to contribute to the true variance that we're trying to estimate. So by restricting this, we're going to say that for those entries that contribute to the variance, we want to weight them properly, and then these two constraints characterizes a linear class of weight matrix.
+
+
+
+主讲人Bai Yu  24:52
+
+ A linear class of of estimators and then we're going to pick the minimum frobenius norm one within them. So so from this, we can see that like using the pop condition we're going to, we're going to find that plugging in the plugging residuals into the estimator is going to be exactly the same as if we're observing the true errors because the N matrices are going to be absorbed by the Omega weights that we're choosing.
+
+
+
+主讲人Bai Yu  25:23
+
+ And then once we have that if we take the expectation, right, so then exactly the the error covariances that are on the dependent set is going to contribute at the right proportion to the true variance. So, these two conditions jointly is going to guarantee the unbiasedness property of our estimator.
+
+
+
+主讲人Bai Yu  25:45
+
+ So why do we take the minimum norm one? Well, it is because that this class of estimators is always going to be unbiased and it's always going to exist, but it's not necessarily going to be consistent. So the so the way to see this is that we can always take a very bad weight matrix that satisfies both Pk and Cc condition, which is simply take the true regression weights in like square matrix form.
+
+
+
+主讲人Bai Yu  26:14
+
+ And so this is Omega Omega Prime. This is an N by N Matrix. And because Omega is already in the partial that weights, obviously the new in the following space of M, so it satisfies the invariance property and also it by definition satisfies the correct centric property.
+
+
+
+主讲人Bai Yu  26:31
+
+ So it is unbiased. But it is as if we're saying that let's simply take Omega Prime Epsilon squared as our estimator for the variance of the Ols estimator. So this is saying that let's just square the Ols estimator now, of course this is unbiased, but this is one draw of uncertainty and it's not going to concentrate.
+
+
+
+主讲人Bai Yu  26:54
+
+ So the later for consistency will show that actually the variance of the Min estimator is going to be controlled by the frobenius norm of the weight matrix that we choose. And in fact, because of the correct center condition, already fixes the weight entries in the on dependence set pairs here. What we're effectively minimizing is the frobenius norm of the entries of the dependence pairs, so in some sense the off dependence pairs are going to give us a way to construct this unbiased property with some sacrifice to the variance of the estimator. And there is a bias variance tradeoff. Okay, so so.
+
+
+
+主讲人Bai Yu  27:36
+
+ Now I will like next, I will briefly go over the the proof of the consistency result. And first, I want to clarify that because the V we're trying to estimate is also going to go to zero because it is the variance of the Ols estimator. So what we need here is asymptotic convergence, which is the variance of the main estimator normalized by the true variance.
+
+
+
+主讲人Bai Yu  28:02
+
+ The target is going to zero, and we previewed that The key thing we're going to control is the probability norm of the weight matrix, and I want to introduce one auxiliary object, which is the Oracle estimator. And here, what I want to say is what if we knew the true Epsilon, if we knew the true Epsilon, then it's a very straightforward problem of writing down this estimator as what we want, because here exactly the error covariances, it's obviously unbiased.
+
+
+
+主讲人Bai Yu  28:33
+
+ And it's also obviously minimum covariance norm, right? So because the off dependence entries are zero. So so if we compare the main estimator to the Oracle estimator, we'll find that actually on the dependent set, the main estimator is the same as the Oracle rather by our correct center property.
+
+
+
+主讲人Bai Yu  28:53
+
+ So really, what we're introducing here is some additional noise that makes use of the products that are actually uncorrelated by our assumption, but somehow contributes to solving the problem of not observing the real errors. So so the way that we think about consistency of the main estimator is tied to the structure of the weight matrix. So next I will, I will talk through this three steps. First, we're going to think about the analytical form of the main estimator and the optimal weight matrix, and then we're going to briefly, in fact, like so I'm going to abstract away from the consistency of the oracle in this talk.
+
+
+
+主讲人Bai Yu  29:38
+
+ But to a previous comment on the Gaussianity of the Ols estimator, it is not. It is not always true that the variance is consistent, the estimator in this case because we're allowing for very general sorts of dependence. So, but we're here, we're going to take as granted that the oracle is consistent, and then we'll show a consistency transfer theorem, which says that under certain conditions, the main estimator is consistent and could be used for inference if and only if the Oracle estimator is consistent. Okay, so this slide is going to be slightly heavy on annotation. But basically the overall idea here is that we want to rewrite everything in vector form so that we transition this.
+
+
+
+主讲人Bai Yu  30:29
+
+ So we transform this matrix optimization problem into kind of a standard vector least square projection problem that is going to give us a lot of insight on what is the actual structure of the optimal weight matrix and the M estimator. And then, from that, we're going to kind of see directly, geometrically when it's going to be consistent, why it's going to be unbiased, and so on.
+
+
+
+主讲人Bai Yu  30:51
+
+ Okay, so here I'm going to introduce the vectorization notation which transforms between the Omega, which is an N by N Matrix and V, which is the vectorized form living in the N squared vector space, it's basically the same thing and let s be a selection matrix with entries one or zero that select the entries of pairs in the Dependence set. So this basically maps any weight matrix which lives in N Square onto a vector which is still a weight, basically living on the kernelity of T, so for example, this V vector selects the entries of the true Regression weight products restricted to the Dependence set, so this is the selection matrix.
+
+
+
+主讲人Bai Yu  31:39
+
+ Now over here I have written down our original Min Matrix Optimization problem, Minimize Covariance, Storm subject to Pp and Cc conditions, and I would first like to vectorize this problem, so I'm minimizing the norm of this vector subject to the vectorized form of Pop and Cc. Well, it was vectorized form here. This is a tensor product which is directly coming out of the pop from the Matrix form, and here is a linear constraint on V which says that selecting the on Dependence pairs on Dependence set entries of V gives us back the original regression weights, so this is by definition of the V over here, which is the original.
+
+
+
+主讲人Bai Yu  32:28
+
+ So next, I'd like to. I'd like to put pop into Cc, so I obtain a superset of the linear constraints in the form of A Times V. Equals B and A and B are both known matrices and vectors, and so we're computing the minimum norm vector of this problem. So this is a standard least square projection problem, and then we can write down the solution to this problem, which Isv star is this object standard least square projection. And here we're going to call that A is prime a gram matrix, and this matrix is going to be crucial to our column analysis.
+
+
+
+主讲人Bai Yu  33:09
+
+ Okay, so if we do the linear algebra, what we're going to see is that actually in for taking this optimal weight matrix and vector form and plugging it back into the estimator form? We're going to find that the M estimator actually only place weights on the residual products on the dependent set. So we started by saying that this Omega could be anything subject to these constraints, and actually we find that the minimum norm solution to our problem place weights only on the residual products on the dependent set with these weights, right? So recall B is the true partial regression weights, and this G is a gram matrix and this is a G inverse times B, right?
+
+
+
+主讲人Bai Yu  33:59
+
+ So in each entry is the weight we put on the on the residual product, so compared to the Cgm estimator, which also uses the Epsilon hats and the true regression weights directly, right? So then here it's the same thing except the weights we place are different, right? So here is the regression weights B and its entries directly. So what is this G Matrix doing in these two different in this two different vectors? So so let us consider any estimator of this form where it's a weighted average of the residual products on the dependent set, so both Cgm and the make estimator take this form. So if we take the expectation of this estimator, we'll find that actually this G Matrix maps, the weights we place on the residual products to the effective weights we place on the error covariances once we take the expectation, so remember that we want the the V, the variance that we're trying to estimate Atv over here in this way.
+
+
+
+主讲人Bai Yu  35:12
+
+ So what we really want is G. Times q is equal to V and Cgm takes the Vs as the initial weights. So in general they're not going to land Atv after being mapped through G, whereas the mink takes the preimage of the B vector through G. So it's always going to land exactly on B. And here's a little illustration I've drawn for this two so so geometrically.
+
+
+
+主讲人Bai Yu  35:39
+
+ What's going on here is that G is the composition of two projections want to focus on this panel first, and here. What I'm drawing out kind of illustratively, is the N by N weight space or the N vector space, and we're considering two orthogonal projections of this space.
+
+
+
+主讲人Bai Yu  35:58
+
+ One is on the pop space and it's orthogonal orthogonal component. So the pop space basically characterizes the subspace of weights that are invariant to partialing out, and here the orthogonal of that is the weight space that can be exactly linearly can be thought of as linear combinations of the control variables, in this case, the fixed effects, right? So here is one decomposition of the space. Another decomposition of the space is the black and the vertical line, which is decomposition by coordinates, right? So it's an in square space, and some of this is on dependent set.
+
+
+
+主讲人Bai Yu  36:39
+
+ Some of this is off dependent set. So what we're doing is that we're taking any weight, which put all of the weights on the dependent set. For example, over here and then by plotting in the estimated residuals instead of using the two errors, we are doing a projection onto the P P space. So make we go here is the Gm. We go over here and by taking the expectation once again we're projecting back to the dependent set coordinates.
+
+
+
+参会者  37:07
+
+ 这个。
+
+
+
+主讲人Bai Yu  37:08
+
+ I like this the three time, like the composition of these projections. Okay, so obviously, like if you want to land here, you have to start over here in order to guarantee unbiasedness. Now this illustration also aims at showing a little bit of the the intuition for consistency, right? So because if you consider the difference between this point, which lives on pop space, which sort of makes use of not only the error products of the dependent set, but also the error products of the off dependent set, and compared to this which projects back onto the dependent set the difference, the vertical difference over here kind of characterizes how much weight you place on the error products that do not contribute to the variance you're trying to estimate, but introduces more noise to your estimator.
+
+
+
+主讲人Bai Yu  38:00
+
+ So from this we see that like if this data is well behaved right, so these subspaces are not fully overlapping with the lab subspaces, then this part is going to be at most constantly proportional to the horizontal part which characterizes the variance of the true Oracle estimator.
+
+
+
+主讲人Bai Yu  38:22
+
+ So if you start rotating the space and make the orthogonal to the P space closer and closer to the coordinate, like on dependence coordinate subspace, then this make estimator's vertical component is going to become unbounded relative to the horizontal component, and that is when consistency is going to break now, this data. Like I said, this data kind of is very closely related to the two projections.
+
+
+
+主讲人Bai Yu  38:50
+
+ And in fact, we're going to characterize this data is going to be related to the minimum positive eigenvalue of this G as a matrix. And the conditions for consistency that we're going to need is actually that this minimum positive eigenvalue of the G matrix is uniformly bounded away from zero.
+
+
+
+主讲人Bai Yu  39:12
+
+ Okay. So this is the first result of the paper we're saying that under three conditions, we have mate being consistent. If and only if the oracle is consistent, the three conditions are following. The first is spread out treatment. If the treatment is somehow randomized, that's fine if the treatment is not randomized and we don't know what the treatment is, so long as we have cluster negligibility, we're fine. So what this treatment assumption prevents is for us to have a rank one treatment or very low rank treatment.
+
+
+
+主讲人Bai Yu  39:45
+
+ For example, if you have like a macro shock and kind of exposure across different units, then the treatment is going to be rank one matrix basically, and then that's going to be the condition so so long as you have like more randomness in your treatment, this is satisfied. The second assumption is, like I said, the Eigenvalue gap of G Here. We're saying that the range of G is uniformly separated from the kernel of G and that is going to guarantee the relative proportions of the variance of the Oracle estimator and the nested estimator.
+
+
+
+主讲人Bai Yu  40:22
+
+ And finally, we have some moment conditions on the errors to allow for concentration. So in the interest of time, I'm going to skip this slide, and it basically puts together the previous pieces that I've talked through okay. So the next set of results that we're going to think of is going to specialize to the case of having two way fixed effects in our control variables and different dependent sets.
+
+
+
+主讲人Bai Yu  40:51
+
+ Now, the reason why we're interested in this case is because in the empirical literature in economics, this is a very common empirical specification. And usually people would start by thinking that controlling for two way fixed effects addresses the first order dependence they have in the data, right? So for example, if I believe in student or teacher, permanent heterogeneity, fixed effect is going to absorb that I still think that there is some residual dependence in my data even after controlling for fixed effects, right?
+
+
+
+主讲人Bai Yu  41:20
+
+ So for example, I would think that maybe my my data is clustered by student at the student level, even controlling for two way fixed effects. So here what we want to do is to provide kind of more intuitive assumptions on what is going into this G matrix, right? So this G Matrix is kind of like an abstract object and the assumption is in terms of its eigenvalues. And then the question is how do I know whether the Eigenvalues are uniformly bounded from zero or not, like can I have some lower level verifiable conditions that will guarantee such bound?
+
+
+
+主讲人Bai Yu  41:58
+
+ So here I want to make the observation that this G matrix is fully determined by the control variables, the partially at Matrix M, the dependent set assumption and the shape of the panel. When I say the shape of the panel, I mean things like how many observations per student do I observe how many observations share the same student or the same teacher, so on and so forth, right?
+
+
+
+主讲人Bai Yu  42:21
+
+ So the way we're thinking about this is we start by a super balanced like a fully balanced panel and then the realized panel that we observe may not be this fully balanced panel, right? So maybe we only observe like small stripes within this, observed this fully balanced panel. So the results that we have on this look like the following.
+
+
+
+主讲人Bai Yu  42:44
+
+ So the first row says, if I'm controlling for two way fixed effect, my regression. And I believe that the errors are independent. Once I control for two way fixed effects, then in order to guarantee the item value condition in the previous slide, all I need is that the panel, every observation in the panel, sits in a three by three sub panel. So this means that for every observation I can find some other observations that make up this sub panel, and if that's the case then I'm fine this is a local and local connectivity condition.
+
+
+
+主讲人Bai Yu  43:22
+
+ If I my panel is locally connected like this then I can. I can guarantee that the eigenvalues of Gs uniform is bounded now for one, sorry for for one way clustering, what I require is that every pair of observation within unit because unit is my clustering unit sits in a three by two sub panel.
+
+
+
+主讲人Bai Yu  43:49
+
+ And then for two way, what we require is every pair of observations in a unit or in a period sits by four, by two, sub panel or two by four sub panel and also for every unit and every period. We observe more than four observations. So that's all we need for the estimator to be consistent like other from the like moment the generic moment conditions of yes.
+
+
+
+主讲人Bai Yu  44:12
+
+ Could you clarify what it means to sit in the sub panel? Yes, okay, so this administration is for you. So so. Here is a panel that I've drawn, and the gray indicates the data I see, and the white indicates the data I don't see and then here, like the red, the red blocks indicate the observations that fail the sub panel connectivity conditions.
+
+
+
+主讲人Bai Yu  44:39
+
+ So here you'll you'll recognize that for this. For this observation there, I cannot find other observations that form a nine, a three by three sub panel that is like fully populated, but for this, for this observation, it is fully populated for the ladder. Now, of course, the sub panel doesn't need to be like truly adjacent, right? So as long as you can find units and periods to form this sub panel, we're fine, okay, so for this one, so here we need three by two sub panels.
+
+
+
+主讲人Bai Yu  45:17
+
+ Okay, so this pair actually has a three by two sub panel because there's two, there's two. So like this pair sits in a three by two sub panel. That's fine. But recall, we need every pair within a unit to satisfy this, so in fact, this and this pair we cannot find a three by two sub panel to surround it, right? So because in fact, like here, it's observed it's not observed, so in fact, there is no three units and two periods that form a three by two sub panel, that's yes.
+
+
+
+参会者  45:51
+
+ So this is missing missing observations, several. Or.
+
+
+
+主讲人Bai Yu  45:55
+
+ So so So.
+
+
+
+参会者  45:57
+
+ 别在无处去搜索。
+
+
+
+主讲人Bai Yu  45:58
+
+ Okay, so so. The white, the white entries are like, not data. The white entries are data that I don't observe, right?
+
+
+
+参会者  46:04
+
+ I see so so so. These are conditions where some observations are missing in the final data, but your results still hold as long as you satisfy.
+
+
+
+主讲人Bai Yu  46:16
+
+ Yes, so. So why do we care about this? Well, so again, we think about the the task size problem, right? So I'm following students.
+
+
+
+主持人  46:25
+
+ 你 9月 24号？
+
+
+
+主讲人Bai Yu  46:26
+
+ Over their course of their schooling, but each student may only have like two or three teachers. So the full panel that I have maybe have you know, million students and million teachers. However, like only a small part of this panel is actually observable to me. Yes, so, but I'm abstracting away from like selection issues and like.
+
+
+
+参会者  46:49
+
+ Yeah, do you keep on searching?
+
+
+
+主讲人Bai Yu  46:51
+
+ So so I'm I'm not straight away from that. Yeah, yeah. So so really, the the setting I want to think about is the student one where you know, like there, you can't think about selection, but it's not clear what that means, right? So so what I care about is the data that I observe the realized data. And if there is selection then then I just won't be able to speak to the super population.
+
+
+
+主讲人Bai Yu  47:12
+
+ That's all like my. It's still internally consistent on the kind of data observed.
+
+
+
+参会者  47:16
+
+ To take a structure in.
+
+
+
+主讲人Bai Yu  47:20
+
+ Something like that? Yeah, yeah, so so. And then here, like these red units, are observations that break the local connectivity panel conditions. So similar thing for this way? So, but I'm I'm saying here that, of course, of course, the assumptions that we are deriving is like a uniform boundedness, right?
+
+
+
+主讲人Bai Yu  47:45
+
+ So it's very strong and then. And then, in fact, like in all of the empirical simulations and empirical examples we try, even if you have some observations that break the assumptions you can, estimator is still fine in the simulations. But but but for theoretical guarantees, we do need the local connectivity assumptions. Okay, so here are a few examples where the panel is very unbalanced, but still the local connectivity assumptions are fine.
+
+
+
+主讲人Bai Yu  48:23
+
+ I'm going to skip the proof. Okay, so here I want to show a calibrated simulation. Yes, sorry, I still have a hard time. Like you know why local connectivity appears, because I you know, I feel like I still don't understand the connection between the previous conditions, like you know why local connectivity suddenly appears, so I think I understand what the connectivity means, but I can try to explain that it's a connection between the previous right?
+
+
+
+主讲人Bai Yu  48:50
+
+ So the connection between local connectivity and the eigenvalue gaps, yes, okay, so that I will go through the proof a little bit because this slide is kind of aimed at that. So so. What we're saying here is that if you have local connectivity, the Eigenvalue gap is uniformly bounded away from zero, right?
+
+
+
+主讲人Bai Yu  49:08
+
+ And I'm going to use the one way clustering case as an example for how this works. Basically so so. Let me not go into the details of that, but just focus on the illustration over here. So the gap condition says that if you take any vector, any weight vector in the range of the G Matrix. It is well separated from any vector in the kernel of the G Matrix and recall what the G Matrix is right so the G Matrix is projection onto the pop space and back onto the coordinate space.
+
+
+
+主讲人Bai Yu  49:50
+
+ So by the structure of the G Matrix, any vector that lives in the range is going to look like this here. I've drawn it in like an N by N space, so you should think about this like whole graph as the weight matrix, as the weight vector and because we're considering one weight cluster is that by that structure, we're going to see that this must be block diagonal in the range.
+
+
+
+主讲人Bai Yu  50:13
+
+ It must be block diagonal, so only within the unit pairs it's going to have non zero entries and everywhere else is going to be zero. So in order to show that it's kind of bounded away from the kernel, what we're going to do is we're going to take this weight matrix and think of it slice by slice and by slice. I mean that I'm going to fix one observation on one end and think about like this size n vector like of this weights formed by the pairs of this one observation and all the other N observations, right? So this is one slice of this weight vector in the range. So if we look at that, then kind of separation is efficient, like is equivalent to the separation of partialing out this one slice and leaving enough residuals right, so leaving residuals in some sense is sort of like being away from the kernel of this matrix.
+
+
+
+主讲人Bai Yu  51:13
+
+ Yeah, okay, so why is this true in the local connected panel so here I've drawn for you like this slice back in the panel space, okay this is an N vector and I've drawn this back in the my panel space where this is units time periods and the the gray, the gray observations are the observations I observe and the white ones are structurally missing. Okay, so this is let's say that this is N this is N numbers by the structure of this weight matrix. This is only non zero here on Unit I because I let's say this is my observation that I've picked over here so this is non zero and everything else like all of the other gray ones are zero.
+
+
+
+主讲人Bai Yu  52:02
+
+ Okay, now I want to use M Wto partial out W and still have a big residual. Now what is M like M is the residual of W after controlling for fixed effects, we're additive fixed effects. That is the special case we're considering, so the additive fixed effects are going to take the form of Alpha I plus Gamma T, and if we're trying to fit the variation on Unit I alpha, I is not going to help us because it has to be constant on unit I right, so to do the best fit version, we're going to have to use Gamma T variation now.
+
+
+
+主讲人Bai Yu  52:43
+
+ However, because of local connectivity, let's say we have this three by two panel for this P, right? So let's say we want to use Gamma S here and Gamma T over here to fit this blue entries, if you you know, like fit anything over here, you're going to impose errors on these red entries. Yeah, so so that means like whatever you fit, the best fit version is still going to be larger than the minimum of W minus Gamma Square.
+
+
+
+主讲人Bai Yu  53:09
+
+ Plus the two times the errors and this is going to give you a bound on the norm so that I say so that that's the previous result only for kind of kind of fixed, like one way, two way. So kind of you know, these fixed effects cannot be transposed to like another.
+
+
+
+主讲人Bai Yu  53:24
+
+ For example, if you have like a kind of yeah, it cannot be kind of like it's kind of nitrily presented because you think about coordinate, yeah, it's it's so we try to generalize this to continuous control variables, right? So that's what you have in mind. It's much more difficult, I have to say, but but then, but then I want to say that one way we want to think about this is how many continuous covariates do you have, right?
+
+
+
+主讲人Bai Yu  53:48
+
+ So if you think that the continuous covariates you have is a fixed number, for example, that doesn't grow with your panel dimensions, then you can absorb them into the x variable. So so that's how we're dealing with it for now in the theory. So yes, so so this. The third result is just for two, two way fixed effects as the control variable.
+
+
+
+主讲人Bai Yu  54:09
+
+ So so. The same thing works for like the two way gap, but it's like much more complicated because then you cannot just sort of say here over here because these are going to be used by the other directions, but but recently it's the same strategy.
+
+
+
+主讲人Bai Yu  54:27
+
+ Okay, so I'll briefly talk through the the simulations in the interval example. So here this is a real data that is a pretty large scale experiment ran by a group at Mit and they they basically study the the question of how does Ai assistance help radiologists diagnose?
+
+
+
+主讲人Bai Yu  54:50
+
+ So this is the toy example that was using in the previous motivation part. And then we calibrate the Ggp Two, a data where we allow for heterogeneity in effects in the errors. So this component over here is relatively small, actually, right? So here is like 4.2 This is 18 relative to the individual. error is like 240, so it's a relatively small clustering in the errors. So most of this is it is heterogeneous errors. And then we're going to simulate this model on first bars panels, their data is absolutely pretty dense, so in their data, you don't care about any of this. But in practice, if you have observational data, it could be pretty pretty sparse.
+
+
+
+主讲人Bai Yu  55:37
+
+ So what we're going to do is consider K by N panels where on average K observations are observed per case and N per radiologist. So for the two by three, we're going to see two observations on average per case and three per radiologist, so this is pretty sparse.
+
+
+
+主讲人Bai Yu  55:56
+
+ And here are the results. So, as theory predicts, right, so the M estimator is always going to be unbiased and it's going to achieve approximately nominal size, whereas the standard estimators implemented in conventional methods are going to severely overreject in a very sparse case and work roughly well in the very dense case.
+
+
+
+主讲人Bai Yu  56:28
+
+ Okay, so one empirical example we're going to consider is a policy evaluation example where there is a path education program that teaches social emotional skills to second graders in zurich. And then this is a paper published last year. And then the sample they consider is 56 schools divided into four strata and each strata.
+
+
+
+主讲人Bai Yu  56:53
+
+ There are four schools, two are randomized into treatment and two are randomized into control, and then they consider three long run outcomes. The regression they run is a Holland, which is at the student level, so each student has three outcomes. And then they estimate the treatment effect where the treatment is allocated at the school level, controlling for student level covariates and strata fixed effects. So there's a 74 controls in total of roughly a thousand observations.
+
+
+
+主讲人Bai Yu  57:27
+
+ So following their original model, we're going to let the dependence set be clustered by school so students within a school is considered to be correlated. So here is the original results reported in the paper. So they estimate the treatment effects all pretty significant. They report the standard cluster plus variance estimator, standard error, and then because they're worried that the standard error probably underestimates because they only have four schools per strata.
+
+
+
+主讲人Bai Yu  57:58
+
+ They also report the P values they get from randomization inference. And then we can see that the randomization inference do produce larger P values than the T test using the estimated standard error, suggesting that there may be some underestimation. So we if we run M and the T test with non post make variance estimator, then we also obtain P values, and our P values are sort of like much closer to the randomization inference values they report, suggesting that there probably is some underestimation using the conventional methods in this case.
+
+
+
+主讲人Bai Yu  58:35
+
+ And in fact, that if you think through the setting, you'll find that the the standard method at least underestimates a quarter of the of the true variance. Because you only have four strata per stratum. Okay. So now we'll conclude in this paper, we consider the main estimation procedure for regressions with multi way clustering and many regressors, and our estimator is unbiased by construction. And then, we mostly analyze its consistency conditions, and then, we also characterize the special cases of two way fixed effects to a clustering among like other clustering dependence. And then we also want to say this is empirically most useful when the panel is pretty unbalanced, very sparse and also the errors exchange nine exchangeability in their dependence.
+
+
+
+主讲人Bai Yu  59:24
+
+ Thank you very much.
+
+
+
