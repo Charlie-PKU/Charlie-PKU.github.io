@@ -33,7 +33,7 @@ jobs:
           destination: ./_site
       - name: Preserve standalone applications as static files
         run: |
-          cp -a harvard library photos notes _site/
+          sudo cp -a harvard library photos notes _site/
           test -f _site/library/index.html
           test -f _site/harvard/index.html
           test -f _site/photos/data/today.json
