@@ -1,0 +1,947 @@
+# Seminar Note #003
+
+## Basic Information
+
+**Date:** September 21, 2026  
+**Time:** 3:00–4:15 PM  
+**Location:** Boylston Hall 110, Harvard University  
+**Institution:** Harvard University / MIT  
+**Seminar Series:** Harvard–MIT Economic Development Seminar  
+**Speaker:** Martina Björkman Nyqvist  
+**Title:** *Scaling Care, Saving Lives: Evidence from an Iterative Trial in Uganda*  
+
+**Research Areas:**  
+Development Economics; Health Economics; Randomized Controlled Trials; Scaling; Program Implementation; Community Health Workers; Organizational Adaptation; Policy Evaluation
+
+---
+
+## One-Sentence Takeaway
+
+My main takeaway was that scaling a successful RCT is not simply a matter of reproducing the original intervention on a larger population: implementation organizations must learn, adapt, and allocate scarce organizational resources, and those choices can generate very different outcomes even when organizations begin with the same program design and evidence.
+
+---
+
+# 1. The Big Research Question
+
+The seminar addresses a fundamental issue in development economics:
+
+> What happens when a successful small-scale randomized controlled trial is scaled up?
+
+A large number of development interventions perform well in pilot settings.
+
+However, a successful pilot does not automatically imply that:
+
+- the intervention will remain effective at scale;
+- local governments or NGOs can implement it with the same quality;
+- implementation costs will remain manageable;
+- or the institutional environment will support the same program design.
+
+This is particularly important because one longstanding criticism of randomized controlled trials is that they often establish whether an intervention works in a relatively small and carefully managed setting, while policymakers ultimately care about a different question:
+
+> Can the same intervention work for a much larger population under real-world implementation constraints?
+
+This paper therefore focuses not only on whether an intervention can be scaled, but also on **what happens during the process of scaling**.
+
+---
+
+# 2. The Uganda Community Health Worker Program
+
+The empirical setting is a community health worker program in Uganda.
+
+The central actors are **Community Health Workers (CHWs)**.
+
+The CHWs regularly visit households with young children and provide several types of support.
+
+As I understood from the presentation, their activities include:
+
+- visiting households with children under five;
+- providing or selling basic medicines and preventive health products;
+- sharing health information;
+- promoting preventive healthcare behaviors;
+- and helping families develop better health practices.
+
+The broader objective is to improve child health and reduce child mortality.
+
+The program therefore relies on local community workers as an intermediary between formal healthcare provision and households.
+
+---
+
+# 3. A Long Research and Implementation Journey
+
+One thing that impressed me was how long the research and implementation process has been.
+
+My understanding from the presentation is that the original pilot began around **2011**.
+
+The intervention was successful enough that the researchers, NGOs, and local stakeholders subsequently attempted to expand it.
+
+The later scale-up occurred through multiple phases over several years.
+
+I did not record the precise dates of every stage, but the key point is that this was not a short research project.
+
+It represents a long sequence:
+
+**Pilot → Scale-up Phase I → Learning → Program Adaptation → Scale-up Phase II**
+
+This made me reflect on how major development-economics projects can evolve over a very long period.
+
+---
+
+# 4. A Broader Career Lesson: Building a Research Pipeline
+
+Before the seminar, I looked at the presenter's broader research agenda.
+
+What struck me was the consistency of the research pipeline.
+
+She has worked extensively on questions related to:
+
+- Uganda;
+- public health;
+- education;
+- development interventions;
+- and program implementation.
+
+This was personally inspiring.
+
+As a young researcher, it is tempting to think of research projects as independent papers.
+
+But an alternative model is to build a long-term research agenda in which one project generates the questions and infrastructure for the next.
+
+In this case, a possible progression is:
+
+**Does the intervention work?**
+
+→ **Why does it work?**
+
+→ **Can it be scaled?**
+
+→ **What changes when it is implemented at scale?**
+
+→ **How should implementing organizations adapt?**
+
+I think developing this kind of coherent long-term research pipeline is something I should consider more seriously in my own academic development.
+
+---
+
+# 5. The Two Implementing NGOs
+
+The scale-up involved two implementing organizations, which I will refer to as:
+
+- **NGO A**
+- **NGO B**
+
+The villages participating in the program were divided between the two organizations.
+
+My recollection is that the study involved approximately **500 villages**, with roughly half allocated to each NGO, although I need to verify the exact numbers once the working paper becomes publicly available.
+
+Both organizations were experienced in implementing the community health worker intervention.
+
+During the first scale-up phase, their programs were relatively similar because both largely followed the intervention design developed during the original pilot.
+
+As a result, their outcomes in Phase I were also relatively similar.
+
+This is what makes the later divergence especially interesting.
+
+---
+
+# 6. Phase I: Scaling the Original Design
+
+In the first phase of scaling, both organizations largely reproduced the program design learned from the pilot.
+
+This represents one relatively conventional model of scaling:
+
+> identify a successful intervention and reproduce it across a larger population.
+
+At this stage, NGO A and NGO B implemented broadly similar versions of the program.
+
+They also generated substantial implementation data.
+
+The NGOs and the research team could therefore observe:
+
+- health outcomes;
+- implementation performance;
+- community health worker behavior;
+- and other indicators generated during Phase I.
+
+This information created an opportunity to learn from the first round of scaling.
+
+---
+
+# 7. The Critical Transition: Learning after Phase I
+
+The most important part of the paper, in my understanding, happens between Phase I and Phase II.
+
+After observing the first phase, the two NGOs responded very differently.
+
+### NGO A
+
+NGO A made substantial adjustments to the program.
+
+These included changes to areas such as:
+
+- incentives for community health workers;
+- remuneration;
+- program implementation;
+- and other elements of program design.
+
+### NGO B
+
+NGO B made relatively limited changes and largely maintained the Phase I design.
+
+As a result, by Phase II the two organizations were no longer implementing effectively identical programs.
+
+This creates the central empirical and organizational puzzle of the paper:
+
+> Why did two experienced organizations, exposed to broadly similar initial evidence, respond so differently?
+
+---
+
+# 8. An Iterative Model of Scaling
+
+The idea I found particularly interesting is that scaling can be **iterative**.
+
+Instead of thinking about scaling as:
+
+**successful pilot → copy intervention everywhere**
+
+the process may look more like:
+
+**Pilot**
+
+→ **Scale**
+
+→ **Collect data**
+
+→ **Evaluate**
+
+→ **Learn**
+
+→ **Adapt**
+
+→ **Scale again**
+
+This means that implementation itself produces information.
+
+Organizations can use this information to improve the intervention over time.
+
+Therefore, scaling is not simply replication.
+
+It can be a process of **learning during implementation**.
+
+This was one of the most important conceptual insights I took from the seminar.
+
+---
+
+# 9. Phase II: Diverging Outcomes
+
+The different organizational choices after Phase I were followed by very different Phase II outcomes.
+
+My understanding is that:
+
+### NGO A
+
+The substantially adapted program generated:
+
+- a large reduction in child mortality;
+- improvements in health-related outcomes;
+- improvements in household health behavior and knowledge;
+- and better outcomes among community health workers themselves, including measures related to confidence, satisfaction, or healthcare knowledge.
+
+### NGO B
+
+The organization that made relatively limited adjustments experienced substantially smaller effects, with some important outcomes becoming statistically weak or insignificant.
+
+The contrast is therefore striking:
+
+> two organizations started from broadly similar interventions but eventually generated very different outcomes.
+
+The obvious question is why.
+
+---
+
+# 10. The Most Interesting Question: Why Did the NGOs Adapt Differently?
+
+For me, this was the most intellectually interesting part of the seminar.
+
+It would be easy to tell a simple story:
+
+> NGO A learned from the data and improved the program, whereas NGO B failed to learn.
+
+But the paper appears to offer a more economic interpretation.
+
+Organizations face constraints.
+
+Even if an organization recognizes that an intervention could be improved, making those changes is not free.
+
+This is where the paper introduces the idea of **opportunity cost**.
+
+---
+
+# 11. A Simple Organizational Model: Marginal Benefit versus Opportunity Cost
+
+My understanding of the conceptual framework is that an NGO compares two things when deciding whether to modify a program.
+
+### Marginal benefit
+
+What additional health benefit can the NGO obtain by changing the program?
+
+For this intervention, potential benefits include improvements in:
+
+- child mortality;
+- health behavior;
+- health knowledge;
+- community health worker performance;
+- and other healthcare outcomes.
+
+### Marginal opportunity cost
+
+What must the NGO give up in order to devote more organizational resources to improving this particular program?
+
+NGOs typically operate many projects simultaneously.
+
+Their resources are limited:
+
+- funding;
+- management capacity;
+- staff attention;
+- organizational time;
+- fundraising effort;
+- and implementation capacity.
+
+Therefore, investing more heavily in one program may reduce the resources available for others.
+
+The decision can be thought of conceptually as:
+
+> Adapt the program when the expected marginal benefit from adaptation exceeds the relevant marginal organizational cost.
+
+---
+
+# 12. Why NGO A and NGO B Behaved Differently
+
+The two NGOs differed in the number and scale of other programs they were operating.
+
+My understanding from the presentation is that NGO B had a substantially larger portfolio of competing programs.
+
+This implies a higher opportunity cost of devoting additional resources and management attention to redesigning this particular community health worker intervention.
+
+In contrast, NGO A faced fewer competing demands.
+
+Its opportunity cost of adaptation was therefore lower.
+
+This can explain why:
+
+- NGO A undertook substantial program redesign;
+- NGO B maintained something closer to the existing design.
+
+Importantly, this interpretation does not require us to classify one organization as a "good implementer" and the other as a "bad implementer."
+
+Both organizations may be making rational decisions given their respective constraints.
+
+That makes the story much more interesting economically.
+
+---
+
+# 13. Scaling Is an Organizational Economics Problem
+
+This part of the seminar changed how I thought about the broader RCT scaling debate.
+
+A common framing is:
+
+> Does the treatment effect survive when the intervention becomes larger?
+
+But this paper suggests another important dimension:
+
+> How do implementing organizations behave when an intervention is scaled?
+
+The effectiveness of a development intervention may therefore depend on:
+
+- organizational incentives;
+- opportunity costs;
+- management capacity;
+- competing programs;
+- fundraising pressures;
+- learning systems;
+- and willingness to redesign implementation.
+
+Scaling a program is therefore not only a treatment-effect problem.
+
+It is also an **organizational economics and implementation problem**.
+
+---
+
+# 14. Why Fundraising Matters
+
+The discussion of NGOs also reminded me that development organizations operate under real financial constraints.
+
+Fundraising is central to NGO operations.
+
+An NGO may simultaneously manage many projects funded by:
+
+- governments;
+- foundations;
+- international organizations;
+- multilateral development banks;
+- bilateral donors;
+- and other development partners.
+
+This creates a portfolio allocation problem.
+
+Resources devoted to improving one program may have an opportunity cost elsewhere.
+
+This is particularly relevant in international development, where funding environments can be uncertain and implementing organizations frequently manage multiple donor relationships simultaneously.
+
+Therefore, program effectiveness cannot always be understood solely from the characteristics of the intervention itself.
+
+The organizational environment also matters.
+
+---
+
+# 15. A Broader Lesson for RCTs
+
+One criticism of randomized controlled trials is that a successful treatment effect in a pilot may have limited external validity.
+
+This seminar showed me a more nuanced way to think about this issue.
+
+Scaling failure does not necessarily mean:
+
+> the original RCT was wrong.
+
+Instead, several things may change during scaling:
+
+- the implementing organization;
+- worker incentives;
+- managerial attention;
+- implementation quality;
+- population coverage;
+- resource constraints;
+- monitoring;
+- organizational learning;
+- and adaptation.
+
+Therefore, the relevant policy question is not simply:
+
+> "Does the RCT scale?"
+
+A better question may be:
+
+> "Under what organizational and institutional conditions can the intervention be successfully scaled?"
+
+---
+
+# 16. An Important Research-Design Question: How Were Villages Allocated?
+
+One issue raised during the seminar concerned the allocation of villages between NGO A and NGO B.
+
+Because the paper ultimately compares outcomes across the two organizations, the allocation mechanism is extremely important.
+
+My recollection is that approximately 500 villages were divided between the two implementing NGOs.
+
+However, I did not fully follow the details of the randomization and allocation mechanism.
+
+This is something I want to revisit once the working paper becomes available.
+
+Questions include:
+
+- Were villages randomly assigned to NGOs?
+- At what geographic level was randomization conducted?
+- Was randomization stratified?
+- Were the two groups balanced before implementation?
+- Could geographic differences influence NGO performance?
+
+These details are essential for understanding the comparison between NGO A and NGO B.
+
+---
+
+# 17. Another Important Issue: Spillover Effects
+
+An audience member raised the possibility of spillovers.
+
+This is a classic issue in randomized evaluations.
+
+If villages assigned to NGO A are geographically or socially connected to villages assigned to NGO B, then behaviors or information may cross treatment boundaries.
+
+Possible spillovers could occur through:
+
+- households;
+- community health workers;
+- local healthcare systems;
+- social networks;
+- information diffusion;
+- or organizational learning.
+
+If NGO A substantially improved its program, some of those benefits might indirectly influence NGO B areas.
+
+This would violate a simple assumption that each treatment unit is completely independent.
+
+I did not fully follow how the researchers addressed this issue, so this is another question to revisit when the paper becomes public.
+
+---
+
+# 18. Alternative Explanations for the NGO Divergence
+
+A substantial part of the seminar discussion concerned alternative explanations for why NGO A and NGO B behaved differently.
+
+I was unable to follow every argument, but several possibilities were discussed.
+
+These appear to include issues related to:
+
+- organizational capacity;
+- intrinsic organizational motivation;
+- program portfolio size;
+- managerial constraints;
+- organizational incentives;
+- and other differences between the NGOs.
+
+The authors appear to conduct several exercises intended to rule out alternative explanations and support the opportunity-cost mechanism.
+
+However, I did not capture these tests in sufficient detail to document them confidently.
+
+Therefore, I prefer to leave this section as an open question rather than reconstruct arguments I may have misunderstood.
+
+---
+
+# 19. Questions to Revisit When the Working Paper Becomes Available
+
+Because the working paper is not currently accessible to me, several important details should be revisited later.
+
+### Research design
+
+- What exactly was the village-level allocation mechanism?
+- What was randomized?
+- At what level was randomization implemented?
+- How was balance between NGO A and NGO B established?
+
+### Timeline
+
+- What were the exact dates of the pilot, Phase I, and Phase II?
+- How long did each implementation phase last?
+
+### Spillovers
+
+- Were there spillovers across NGO areas?
+- How were geographic or social spillovers tested?
+
+### Program adaptation
+
+- What precisely did NGO A change?
+- Which changes were most important?
+- How much did remuneration change?
+- Were incentives, supervision, training, or monitoring also redesigned?
+
+### Organizational mechanism
+
+- How exactly is opportunity cost measured?
+- How does the conceptual model formalize NGO decision-making?
+- What evidence distinguishes the opportunity-cost explanation from organizational capacity or intrinsic motivation?
+
+### Outcomes
+
+- Which outcomes improved significantly under NGO A?
+- What were the magnitudes of the mortality effects?
+- Which household and CHW outcomes changed?
+
+These are questions I would like to return to once the paper becomes publicly available.
+
+---
+
+# 20. What I Learned from the Seminar Discussion
+
+I was somewhat tired during this seminar and did not follow every audience question.
+
+The discussion moved quickly, and several alternative explanations were raised.
+
+However, this itself was useful.
+
+It reminded me that the central empirical result is often only the beginning of a seminar discussion.
+
+Once an interesting divergence appears—in this case between NGO A and NGO B—the audience immediately begins asking:
+
+> What else could explain this result?
+
+This is exactly the kind of critical thinking I want to improve during my year at Harvard and MIT.
+
+The relevant questions are not only:
+
+- Is the coefficient statistically significant?
+- Did the program work?
+
+but also:
+
+- Why did the organizations behave differently?
+- What alternative mechanisms could produce the same pattern?
+- What institutional features are driving implementation?
+- Can the preferred mechanism actually be distinguished from competing explanations?
+
+---
+
+# 21. A Personal Research Lesson: Think Beyond the Treatment Effect
+
+One particularly valuable lesson for me is that policy evaluation should not stop at estimating an average treatment effect.
+
+A simple RCT framework might be:
+
+**Intervention → Outcome**
+
+But implementation at scale can require a richer framework:
+
+**Intervention**
+
+→ **Implementing organization**
+
+→ **Organizational incentives and constraints**
+
+→ **Adaptation**
+
+→ **Implementation quality**
+
+→ **Outcome**
+
+The implementing organization is not simply a passive delivery mechanism.
+
+It is an economic actor making choices.
+
+This perspective may be highly important for research in:
+
+- development economics;
+- international organizations;
+- humanitarian programs;
+- public-service delivery;
+- education;
+- health;
+- and other policy interventions.
+
+---
+
+# 22. Relevance to My Own Professional Interests
+
+This aspect of the paper is particularly relevant to my interest in international organizations.
+
+Organizations such as:
+
+- the World Bank;
+- UN agencies;
+- multilateral development banks;
+- NGOs;
+- and national governments
+
+do not merely design policies.
+
+They rely on complex implementation chains.
+
+A program that appears highly effective in research may produce very different results depending on:
+
+- who implements it;
+- what incentives they face;
+- what competing responsibilities they have;
+- how they respond to evidence;
+- and whether they have the capacity and incentives to adapt.
+
+Understanding these implementation mechanisms is therefore essential for translating research into policy.
+
+This is directly relevant to the type of evidence-to-policy work I hope to pursue in the future.
+
+---
+
+# 23. Broader Reflection: Research as a Long-Term Agenda
+
+Another important takeaway came not from a particular regression, but from the presenter's career trajectory.
+
+The project appears to build on many years of research and field engagement in Uganda.
+
+This showed me that strong research agendas can grow cumulatively.
+
+One project creates:
+
+- data;
+- partnerships;
+- institutional knowledge;
+- implementation experience;
+- and new questions.
+
+Those assets then make subsequent research possible.
+
+This is different from treating each paper as an isolated exercise.
+
+For my own research development, I should think more seriously about:
+
+> What questions do I want to keep working on for many years?
+
+rather than only:
+
+> What paper should I write next?
+
+---
+
+# 24. Comparison with My Previous Seminars
+
+This was my third major research event during my Harvard/MIT visiting year.
+
+The three experiences have emphasized different dimensions of applied research.
+
+### Seminar #001 — Noise Pollution and Infant Health
+
+I learned about:
+
+**novel measurement → causal identification → valuation → policy trade-off → public data product**
+
+### Seminar #002 — MIT SUL Internal Research Meeting
+
+I learned about:
+
+**descriptive urban evidence → critical evaluation → correlation versus causality → work-in-progress research**
+
+### Seminar #003 — Scaling Care, Saving Lives
+
+I learned about:
+
+**RCT evidence → scale-up → organizational learning → adaptation → implementation heterogeneity**
+
+Together, these seminars are gradually expanding how I think about what happens between an empirical result and actual policy implementation.
+
+---
+
+# 25. My Main Takeaways
+
+### 1. A successful pilot does not guarantee successful scale-up.
+
+Implementation conditions change when programs become larger.
+
+### 2. Scaling is not necessarily replication.
+
+Effective scaling may require repeated learning and adaptation.
+
+### 3. Implementing organizations are economic actors.
+
+They respond to incentives, constraints, funding pressures, and opportunity costs.
+
+### 4. The same evidence can lead different organizations to make different decisions.
+
+Organizational context matters.
+
+### 5. Opportunity cost may explain why organizations adapt differently.
+
+A larger portfolio of competing programs can make redesigning one intervention more costly.
+
+### 6. External validity is partly an implementation problem.
+
+The relevant question is not only whether a treatment effect generalizes, but whether institutions can reproduce and adapt the intervention effectively.
+
+### 7. Alternative explanations matter.
+
+Organizational capacity, intrinsic motivation, spillovers, allocation, and other mechanisms must be considered.
+
+### 8. Long-term research pipelines can be more powerful than isolated papers.
+
+The Uganda project illustrates how field relationships, data, and previous research can accumulate into a much larger research agenda.
+
+### 9. Development economics becomes especially interesting when research meets implementation.
+
+The policy challenge begins after we learn that an intervention works.
+
+---
+
+# 26. Ideas Triggered by the Seminar
+
+- How much variation in development-program effectiveness is explained by the implementing organization rather than the intervention itself?
+- Could NGO portfolio size be treated as a measurable determinant of implementation quality?
+- How should donors account for organizational opportunity costs when funding development programs?
+- Should RCTs explicitly randomize implementation models as well as treatments?
+- Can organizational adaptation itself become a treatment?
+- How can researchers distinguish productive adaptation from implementation drift?
+- What happens when governments rather than NGOs scale successful pilot interventions?
+- Are implementation organizations selected into projects in ways that affect external validity?
+- How can international organizations design feedback systems that allow implementers to learn during scale-up?
+- Could similar mechanisms help explain heterogeneity in humanitarian or refugee programs?
+
+---
+
+# 27. Personal Reflection
+
+I did not understand every technical detail of the seminar.
+
+I was somewhat tired, and the Q&A moved quickly.
+
+In particular, I did not completely follow:
+
+- the precise village-allocation mechanism;
+- all spillover tests;
+- all alternative explanations for the NGO divergence;
+- or every detail of the conceptual model.
+
+But I understood the central storyline clearly enough to take away something important.
+
+Before this seminar, I tended to think about scaling primarily as an external-validity question:
+
+> Does the effect found in the pilot remain when the intervention becomes larger?
+
+After this seminar, I see scaling more as an organizational process:
+
+> Who implements the program, how do they learn, what constraints do they face, and how do they adapt as the program grows?
+
+That is a much richer way to think about the problem.
+
+---
+
+## Personal Rating
+
+**Overall interest:** High  
+**Relevance to development economics:** Very high  
+**Methodological value:** High  
+**Relevance to policy implementation:** Very high  
+**Direct overlap with my current research:** Moderate  
+**Relevance to my international-organization career interests:** Very high  
+**How completely I followed the seminar:** Moderate  
+
+**Would I recommend this seminar to others interested in development policy?** Yes.
+
+---
+
+## Short Version for Homepage
+
+**Martina Björkman Nyqvist — *Scaling Care, Saving Lives: Evidence from an Iterative Trial in Uganda***  
+Harvard–MIT Economic Development Seminar · September 21, 2026
+
+A long-running development-economics project examining how a successful community-health-worker intervention changes when scaled across Uganda. Two experienced NGOs began with similar program designs but adapted very differently after the first scale-up phase, producing sharply different later outcomes. My main takeaway was that scaling is not simply replication: implementing organizations learn, face different opportunity costs, and make endogenous decisions about adaptation. This makes external validity partly an organizational and implementation problem—not only a treatment-effect problem.
+
+---
+
+# Post-seminar supplement (original text)
+
+# 16. Connection to John List's "Voltage Effect" and the Scaling Literature
+
+After the seminar, I realized that this paper is closely connected to a broader literature that John A. List has recently emphasized on the economics of scaling.
+
+List uses the term **"voltage effect"** to describe what happens when an intervention that performs well in a small experiment is expanded to a much larger population.
+
+A common outcome is a **voltage drop**:
+
+> The treatment effect, cost-effectiveness, or overall social return becomes smaller when the intervention is implemented at scale.
+
+This is exactly the fundamental problem motivating today's paper.
+
+The Uganda community-health-worker program performed very well in the original pilot.
+
+However, when the intervention was initially expanded in Phase I, the gains became substantially weaker.
+
+Seen through List's framework, this can be interpreted as a classic **voltage drop**:
+
+**Successful pilot  
+→ expansion  
+→ attenuation of treatment effects**
+
+What makes this paper particularly interesting is that it does not stop there.
+
+The paper shows that a voltage drop does not necessarily have to be permanent.
+
+After Phase I, the implementing organizations received evidence about program performance.
+
+The two NGOs then reacted differently.
+
+NGO A substantially redesigned the intervention, while NGO B introduced relatively limited adjustments.
+
+The subsequent outcomes also diverged sharply.
+
+NGO A was able to recover large mortality reductions, approaching the effectiveness observed in the original pilot, whereas NGO B experienced considerably smaller improvements.
+
+Therefore, the full process can be interpreted as:
+
+**Pilot success**
+
+→ **Scale-up**
+
+→ **Voltage drop**
+
+→ **Performance feedback**
+
+→ **Organizational learning and adaptation**
+
+→ **Potential voltage recovery / voltage gain**
+
+This creates a direct connection between the paper and the modern economics of scaling.
+
+---
+
+## Why This Paper Goes Beyond the Standard "Voltage Drop" Question
+
+John List's scaling framework asks why successful ideas frequently lose effectiveness when they become larger.
+
+Today's paper adds another layer that I found especially interesting:
+
+> What happens after the voltage drop is detected?
+
+The answer depends partly on the implementing organization.
+
+Different organizations may receive similar evidence but respond differently because they face different:
+
+- opportunity costs;
+- program portfolios;
+- managerial constraints;
+- funding pressures;
+- implementation capacity;
+- and competing uses of scarce organizational resources.
+
+Therefore, the scaling problem is not simply:
+
+> "Will the original treatment effect survive?"
+
+It is also:
+
+> "How will the organization responsible for implementation respond when the original effect does not survive?"
+
+This turns the economics of scaling into an organizational-economics problem.
+
+---
+
+## A Particularly Useful Interpretation
+
+The Uganda case helped me understand the Voltage Effect framework more concretely.
+
+A simple way to think about the relationship is:
+
+### John List's general question
+
+> Why do good ideas often lose their effectiveness when scaled?
+
+### This paper's empirical question
+
+> When a successful community-health intervention loses effectiveness during scale-up, can structured learning and organizational adaptation restore the impact?
+
+### This paper's additional contribution
+
+> Why do different implementing organizations respond differently to exactly this scaling problem?
+
+The answer proposed in the seminar emphasizes **organizational opportunity cost**.
+
+This is important because it suggests that "scalability" is not an intrinsic characteristic of the intervention alone.
+
+It depends jointly on:
+
+**Intervention design × Population × Context × Implementing organization**
+
+---
+
+# 17. Connection to John List's Recent Work
+
+This connection was particularly salient to me because John List has recently emphasized the scaling problem in both academic research and public discussion.
+
+His broader work argues that researchers and policymakers should not assume that evidence generated in a carefully controlled pilot will automatically generalize to real-world implementation at scale.
+
+The key research problem is therefore not simply to generate a credible treatment effect.
+
+Researchers should also ask:
+
+- Will the effect survive in a larger and more heterogeneous population?
+- Will implementation quality change?
+- Will costs rise?
+- Will spillovers emerge?
+- Will the people or organizations delivering the intervention behave differently?
+- Can the program be adapted when early scale-up evidence reveals problems?
+
+This perspective is very closely related to today's seminar.
+
+Earlier this year, John List also gave a lecture at Peking University's Guanghua School of Management on the **Voltage Effect** and the science of scaling good ideas.
+
+Thinking about today's Uganda paper through that framework helped me see it not simply as another health RCT, but as part of a much larger research agenda:
+
+> **How do we turn evidence that works in an experiment into policy that works in the real world?**
+
+For someone interested in policy research and international organizations, I think this question is fundamental.

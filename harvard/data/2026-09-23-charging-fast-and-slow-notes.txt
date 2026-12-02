@@ -1,0 +1,1236 @@
+# Seminar Note #005
+
+## Basic Information
+
+**Date:** September 23, 2026  
+**Time:** 3:00–4:15 PM  
+**Location:** Pierce Hall 100F, Harvard University  
+**Institution:** Harvard University  
+**Organizer:** Harvard China Project on Energy, Economy, and Environment  
+**Speaker:** Christian Kaps  
+**Affiliation:** Harvard Business School  
+**Title:** *Charging Fast and Slow: Quantifying the Real-Life Value of EV Charging for Users, OEMs, and the Grid*
+
+**Research Areas / Tags:**  
+Energy Economics; Electricity Markets; Electric Vehicles; Managed Charging; Demand Response; Utilities; OEMs; Empirical IO; Energy Policy; Grid Management; Market Design
+
+---
+
+## One-Sentence Takeaway
+
+The central economic problem of managed EV charging is not whether charging can be shifted technically, but whether the incentives of EV owners, utilities, OEMs, and the grid can be aligned: a charging schedule that saves money for the driver may raise system costs, while a schedule that benefits the grid may not provide enough private benefit to induce participation.
+
+---
+
+# 1. Why This Seminar Interested Me
+
+This was the first seminar hosted by the Harvard China Project this semester.
+
+The topic was especially relevant to me because part of my own research is related to:
+
+- electricity markets;
+- power transmission;
+- renewable integration;
+- and general-equilibrium effects in the electricity system.
+
+I still find electricity markets difficult to understand because they involve many interacting actors and institutions.
+
+This seminar provided a very useful applied example of how:
+
+**technology + consumer behavior + market design + electricity pricing + firm strategy**
+
+interact in one policy problem.
+
+---
+
+# 2. The Broader Motivation: Electrification and Renewable Intermittency
+
+The presentation began from the broader energy-transition context.
+
+Renewable electricity, particularly solar, has become dramatically cheaper and expanded rapidly around the world.
+
+But high renewable penetration creates a fundamental challenge:
+
+> electricity supply becomes increasingly intermittent.
+
+Solar generation is abundant during some hours and unavailable during others.
+
+Wind is similarly variable.
+
+Therefore, the energy transition is not simply about installing more renewables.
+
+It is also about:
+
+> how to shift electricity consumption toward the times when clean electricity is abundant.
+
+This is where electric vehicles become particularly interesting.
+
+---
+
+# 3. Why EVs Are Attractive for Grid Management
+
+EVs are potentially ideal flexible loads for three reasons.
+
+### First, they consume a large amount of electricity.
+
+Electrifying transportation adds substantial demand to the power system.
+
+### Second, EVs contain large batteries.
+
+A modern EV battery may hold tens of kilowatt-hours of energy.
+
+### Third, cars are parked most of the time.
+
+A vehicle might arrive home at 5 PM and not leave again until 8 AM.
+
+That creates a long window during which the grid can decide:
+
+> When exactly should this battery charge?
+
+The driver primarily cares that the vehicle has enough energy by departure time.
+
+The exact charging minute may be flexible.
+
+That flexibility creates economic value.
+
+---
+
+# 4. The Scaling Puzzle
+
+Despite this apparent potential, managed charging remains surprisingly limited.
+
+The presentation noted that only around **24% of EVs in the United States participate in managed charging**, and the share may be in the single digits if Tesla is excluded.
+
+This creates the paper's motivating puzzle:
+
+> If EV charging is so flexible and potentially valuable to the grid, why has managed charging not scaled?
+
+The rest of the paper tries to answer this question.
+
+---
+
+# 5. The Data: BMW Vehicle-Level Charging Records
+
+The paper uses an unusually rich proprietary dataset from BMW.
+
+The 2023 data include approximately:
+
+- **21,000 fully electric BMW vehicles**
+- **30 million drives**
+- **1.5 million inferred charging events**
+
+The researchers observe detailed information such as:
+
+- vehicle identity;
+- trip start and end time;
+- vehicle location;
+- battery state of charge;
+- driving distance;
+- and charging windows.
+
+A charging event can therefore be inferred from a sequence such as:
+
+**5 PM:** vehicle stops with 65% battery
+
+**8 AM next morning:** vehicle begins moving with 100% battery
+
+This gives the researchers both:
+
+- the amount of energy that had to be charged;
+- and the time window during which charging could occur.
+
+---
+
+# 6. Matching EV Behavior with Electricity Markets
+
+The researchers then match the vehicle data with electricity-price information.
+
+The analysis covers roughly **35 major U.S. utility markets**, concentrated in densely populated regions.
+
+For each market, they combine:
+
+- residential electricity tariffs;
+- EV-specific tariffs where available;
+- time-of-use tariffs;
+- wholesale electricity prices.
+
+This allows the same charging event to be evaluated from different perspectives.
+
+---
+
+# 7. Three Charging Regimes
+
+The paper compares three broad charging strategies.
+
+### 1. Unmanaged charging
+
+The EV begins charging as soon as it is plugged in.
+
+### 2. V1G managed charging
+
+Charging remains one-directional:
+
+**grid → vehicle**
+
+but the charging speed and timing can be shifted in response to prices.
+
+### 3. Demand Response (DR)
+
+During rare periods of severe grid stress, EV charging can be reduced or temporarily stopped.
+
+These three regimes correspond to increasingly sophisticated forms of load management.
+
+---
+
+# 8. Unmanaged Charging as the Benchmark
+
+Unmanaged charging is simple.
+
+The owner comes home, plugs in the vehicle, and charging begins immediately.
+
+From the driver's perspective, this is convenient.
+
+From the grid's perspective, however, it can be problematic.
+
+Many people arrive home at similar times in the early evening.
+
+That is often exactly when:
+
+- solar generation is declining;
+- residential electricity demand is increasing;
+- wholesale prices are rising.
+
+So unmanaged EV charging can amplify the evening peak.
+
+---
+
+# 9. V1G: Shifting Charging Across Time
+
+V1G allows the EV to delay or throttle charging.
+
+For example:
+
+**Arrival:** 5 PM  
+**Departure:** 8 AM  
+**Battery:** 65% → must reach 100%
+
+The car does not need to charge immediately.
+
+It can distribute the charging load across the entire overnight window.
+
+From an optimization perspective, the basic problem is:
+
+> achieve the required final battery level while minimizing some objective function.
+
+But the answer depends entirely on:
+
+> whose objective function?
+
+That is the key economic issue.
+
+---
+
+# 10. EV Owner Optimization
+
+An EV owner generally faces a retail tariff.
+
+Often this is a **Time-of-Use (TOU)** tariff.
+
+A simple tariff may have:
+
+- peak;
+- shoulder;
+- off-peak
+
+prices.
+
+Therefore, a rational EV owner who wants to minimize the household bill will charge during the cheapest retail period.
+
+For example:
+
+> Wait until 9 PM or midnight, when the off-peak tariff begins.
+
+This is privately optimal.
+
+But it may not be optimal for the electricity system.
+
+---
+
+# 11. Grid Optimization
+
+The grid does not care directly about the household TOU tariff.
+
+The relevant underlying system cost is closer to the **wholesale electricity price**.
+
+Wholesale prices are much more dynamic.
+
+They can change:
+
+- hour by hour;
+- every 15 minutes;
+- or even more frequently.
+
+They respond to:
+
+- electricity demand;
+- renewable generation;
+- congestion;
+- generator availability;
+- transmission constraints.
+
+Therefore, the grid-optimal charging schedule can look very different from the household-optimal schedule.
+
+---
+
+# 12. The Core Result: Misalignment
+
+This was the most important result of the paper for me.
+
+If the EV owner optimizes charging according to the retail TOU tariff:
+
+> the owner can save money.
+
+Depending on the market, the annual savings range from roughly:
+
+**$8 to more than $300 per vehicle.**
+
+However, the same behavior can actually **increase wholesale generation costs**.
+
+In other words:
+
+> what is privately optimal for the EV owner can be costly for the grid.
+
+---
+
+# 13. The Reverse Optimization
+
+Now suppose the charging schedule is optimized for the wholesale market.
+
+The grid can save roughly:
+
+**$20–$60 per vehicle per year**
+
+in generation costs in some markets.
+
+However, the EV owner's private savings fall substantially.
+
+So:
+
+### Owner-optimal charging
+
+High savings for the household  
+Potentially higher grid cost
+
+### Grid-optimal charging
+
+Lower grid cost  
+Much smaller private savings
+
+This is the central **incentive misalignment**.
+
+---
+
+# 14. Why Simple Transfers Do Not Necessarily Solve the Problem
+
+A natural solution would be:
+
+> Let the grid choose the efficient charging schedule and compensate the EV owner.
+
+Suppose the owner could save $80 under their own preferred TOU optimization.
+
+Under the grid-optimal schedule, they save only $10.
+
+The utility therefore needs to pay roughly:
+
+**$70**
+
+to make the owner indifferent.
+
+But if the grid itself only saves:
+
+**$50**
+
+then:
+
+> the required transfer is larger than the system benefit.
+
+The program does not pay for itself.
+
+This is what the paper calls **market misalignment**.
+
+---
+
+# 15. Why Misalignment Matters
+
+This is much more than a technical charging problem.
+
+It explains why many managed-charging pilots can look promising but fail to scale.
+
+A pilot can always offer generous enrollment incentives.
+
+But at scale:
+
+> Who pays?
+
+If:
+
+**consumer compensation > grid savings**
+
+then the business model is fundamentally difficult.
+
+This was probably the strongest economics insight in the seminar.
+
+---
+
+# 16. Why TOU Tariffs Are Part of the Problem
+
+A major reason for the misalignment is that retail tariffs are too coarse.
+
+Wholesale electricity prices can vary continuously.
+
+But household tariffs may contain only:
+
+- two;
+- three;
+- perhaps four
+
+price levels per day.
+
+Therefore, the TOU tariff is only a rough approximation of actual system costs.
+
+Historically, this was less important because households had relatively little flexible load.
+
+EVs change that.
+
+A single EV charger can represent a large and highly schedulable electricity load.
+
+So poorly designed tariffs can now generate much larger distortions.
+
+---
+
+# 17. Why Not Simply Use Real-Time Pricing?
+
+The obvious economics solution would be:
+
+> expose households directly to dynamic wholesale prices.
+
+But households generally dislike highly volatile electricity bills.
+
+Extreme events illustrate the problem.
+
+During severe grid stress, wholesale electricity prices can rise enormously.
+
+If households were fully exposed to these prices, bills could become politically and socially unacceptable.
+
+Therefore:
+
+> theoretically efficient pricing may not be practically acceptable.
+
+This creates a classic market-design trade-off between:
+
+**efficiency and risk protection.**
+
+---
+
+# 18. A Possible Solution: Separate EV Tariffs
+
+One proposal discussed in the seminar was to separate EV charging from ordinary household electricity use.
+
+Ordinary household consumption could remain on a stable tariff.
+
+But highly flexible loads such as EVs could face:
+
+- more dynamic prices;
+- more granular incentives;
+- or automated charging rules.
+
+This could preserve household price stability while allowing flexible loads to respond more efficiently to system conditions.
+
+---
+
+# 19. Another Possible Solution: Hybrid Optimization
+
+An audience member raised a point that I found particularly interesting.
+
+Instead of optimizing exclusively for:
+
+- the EV owner;
+- or the grid,
+
+why not solve a hybrid optimization problem?
+
+For example:
+
+> first preserve most of the consumer benefit, then among charging schedules that leave the consumer approximately indifferent, choose the one that minimizes grid cost.
+
+The presenter thought this was a promising idea.
+
+It may not completely eliminate the misalignment, but it could reduce it.
+
+This is one potential extension of the paper.
+
+---
+
+# 20. Demand Response: A Different Source of Value
+
+The second major business model is **Demand Response (DR)**.
+
+Demand response is not primarily about shaving a few cents from ordinary electricity costs.
+
+It is about rare moments when the grid approaches its physical capacity.
+
+Examples include:
+
+- extremely hot summer days;
+- extremely cold winter days;
+- large air-conditioning demand;
+- heating demand;
+- data-center demand.
+
+During these events, reducing electricity load can become extraordinarily valuable.
+
+---
+
+# 21. Why Peak Capacity Is Expensive
+
+Electric grids need enough capacity to satisfy peak demand.
+
+But some extreme peaks may occur only:
+
+- a few afternoons per year;
+- or a few hours per year.
+
+Building an entire power plant just to serve those rare hours is extremely costly.
+
+Therefore, utilities are willing to pay large amounts to customers who can reduce electricity demand during these periods.
+
+This is the economic rationale for demand response.
+
+---
+
+# 22. EVs as Demand-Response Resources
+
+EVs are attractive because many cars are:
+
+- plugged in;
+- charging;
+- but do not need to finish charging immediately.
+
+During a grid emergency, the system can temporarily reduce or stop charging.
+
+The vehicle then resumes charging afterward.
+
+Importantly:
+
+> the driver's mobility does not have to change.
+
+The car can still be fully charged by departure time.
+
+---
+
+# 23. Simulating Demand-Response Events
+
+Actual critical grid events are rare and stochastic.
+
+Therefore, the authors simulate **500 demand-response events** in each market.
+
+They focus on periods when wholesale electricity prices are in approximately the top 5%.
+
+These are moments when the electricity system is most stressed.
+
+The researchers then ask:
+
+> How much EV charging could realistically be reduced during those periods?
+
+---
+
+# 24. Large Physical Flexibility
+
+The answer is substantial.
+
+Across markets, demand response can reduce EV charging load by roughly:
+
+**two-thirds to three-quarters**
+
+during critical periods.
+
+This result is achieved without requiring changes to driving behavior.
+
+The flexibility comes entirely from shifting charging across time.
+
+This is a powerful result.
+
+---
+
+# 25. The Geographic Heterogeneity of Demand Response
+
+Demand-response value differs across electricity markets.
+
+For example:
+
+### Winter-peaking markets
+
+Peak stress may occur during cold months because of heating demand.
+
+### Summer-peaking markets
+
+Peak stress may occur during hot summer afternoons because of air-conditioning demand.
+
+Drivers may behave similarly across regions.
+
+But the grid needs flexibility at very different times.
+
+Therefore:
+
+> the value of the same EV charging behavior depends strongly on the local electricity market.
+
+---
+
+# 26. How Much EV Scale Is Needed?
+
+The paper provides a useful back-of-the-envelope number.
+
+Roughly:
+
+> **2 million EVs ≈ 1 GW of flexible load**
+
+under reasonable assumptions.
+
+That is substantial.
+
+But it also highlights a scaling problem.
+
+In the United States, an individual OEM may not have enough EVs within a single electricity market to reach this scale.
+
+In China, however, the scale may be much easier to achieve.
+
+This was one of the points that made me think immediately about the China context.
+
+---
+
+# 27. Why Demand-Response Programs Still Do Not Scale
+
+The physical flexibility is large.
+
+So why are DR programs still uncommon?
+
+The paper argues that the problem is largely economic and organizational.
+
+Not every EV owner provides the same value.
+
+There is enormous heterogeneity across customers.
+
+---
+
+# 28. A Small Share of Customers Creates Most of the Value
+
+Some customers:
+
+- charge frequently;
+- plug in during peak periods;
+- remain connected for long periods;
+- and have large amounts of flexible energy.
+
+These customers are extremely valuable for demand response.
+
+Others may:
+
+- charge during low-demand periods;
+- plug in infrequently;
+- or have very little flexible load.
+
+These customers provide almost no grid value.
+
+This creates a highly skewed distribution.
+
+---
+
+# 29. The 9.4% Result
+
+Under one illustrative cost assumption:
+
+> roughly **90.6% of customers lose money for the program operator.**
+
+Only about:
+
+> **9.4% of customers are profitable.**
+
+The precise threshold depends on assumptions about:
+
+- customer acquisition cost;
+- retention cost;
+- DR compensation;
+- market value of flexibility.
+
+But the qualitative result is robust:
+
+> a small fraction of customers provides most of the economic value.
+
+---
+
+# 30. Customer Acquisition Cost Matters
+
+An OEM or aggregator cannot simply count the gross value of flexibility.
+
+It must also pay for:
+
+- customer acquisition;
+- enrollment incentives;
+- software;
+- retention;
+- administration;
+- customer service.
+
+Even $50–$150 per customer per year can be large relative to the grid value created by the average EV.
+
+This helps explain why pilot programs can fail to become profitable businesses.
+
+---
+
+# 31. The Business Model Requires Targeting
+
+The obvious implication is:
+
+> Do not enroll everyone.
+
+Instead, OEMs should identify customers who are likely to provide high demand-response value.
+
+BMW already possesses much of the relevant behavioral data.
+
+In principle, the firm can predict:
+
+- charging frequency;
+- connection duration;
+- driving behavior;
+- timing of charging;
+- geographic location.
+
+This allows a much more targeted business model.
+
+---
+
+# 32. From One-Size-Fits-All to Personalized Energy Products
+
+This was one of the paper's strongest business implications.
+
+Different customers should receive different products.
+
+For some customers:
+
+> offer V1G only.
+
+For others:
+
+> offer DR only.
+
+For some:
+
+> offer both.
+
+And for many:
+
+> perhaps offer neither.
+
+This represents a shift from:
+
+**one-size-fits-all managed charging**
+
+toward:
+
+**personalized electricity services.**
+
+---
+
+# 33. OEMs as New Electricity-Market Intermediaries
+
+The paper takes the perspective of OEMs partly because the data come from BMW.
+
+But this raises a much broader question:
+
+> Who will ultimately control flexible residential electricity demand?
+
+Potential actors include:
+
+- automakers;
+- utilities;
+- EV-charging companies;
+- home-battery companies;
+- aggregators;
+- virtual power plants.
+
+Modern EVs are software-connected devices.
+
+This means automakers can potentially become important intermediaries between:
+
+**consumers and electricity markets.**
+
+---
+
+# 34. Why OEMs May Struggle
+
+However, traditional automakers were not designed to operate electricity-market businesses.
+
+Historically, their relationship with consumers was something like:
+
+> sell a car → provide maintenance → sell the next car.
+
+Managed charging requires something very different:
+
+- real-time software;
+- individual behavioral data;
+- electricity-market knowledge;
+- dynamic customer targeting;
+- utility partnerships;
+- continuous optimization.
+
+This is a new organizational capability.
+
+The paper therefore contains an important organizational-economics dimension.
+
+---
+
+# 35. V1G and Demand Response Are Not Additive
+
+Another result I had forgotten during our initial discussion is **cannibalization**.
+
+At first glance, one might think:
+
+> V1G value + DR value = total managed-charging value.
+
+But this is not correct.
+
+If V1G already shifts charging away from expensive periods, then there is less remaining load available to reduce during a DR event.
+
+Therefore, the two business models partially cannibalize each other.
+
+---
+
+# 36. The Cannibalization Effect
+
+The paper estimates that combining the two programs can reduce DR value by roughly:
+
+**18–47%.**
+
+This is economically important.
+
+It means firms cannot evaluate each program independently and simply add the revenues.
+
+The value of one program depends on whether the customer is already participating in another.
+
+This creates another reason for customer-level optimization.
+
+---
+
+# 37. A Portfolio Problem for OEMs
+
+The OEM's problem therefore becomes:
+
+> Which product should be offered to which customer in which electricity market?
+
+The answer depends on:
+
+- charging behavior;
+- local wholesale prices;
+- TOU tariffs;
+- DR compensation;
+- seasonal peak structure;
+- customer acquisition costs;
+- cannibalization.
+
+This transforms EV charging into a sophisticated product-design and segmentation problem.
+
+---
+
+# 38. Strategic Behavior in Demand Response
+
+Another subtle issue is that poorly designed DR incentives may create strategic behavior.
+
+Demand response often compensates customers based on:
+
+> how much they reduce demand relative to a baseline.
+
+If compensation is sufficiently high, a participant may have an incentive to artificially increase baseline charging during high-value periods and then appear to “reduce” load during the event.
+
+This is a classic mechanism-design problem.
+
+It raises questions about:
+
+- baseline measurement;
+- auditing;
+- contracting;
+- penalties;
+- and gaming.
+
+---
+
+# 39. The Duck Curve
+
+The broader background is closely related to the famous **duck curve**.
+
+Formally, the duck curve refers to:
+
+> net electricity load over the day.
+
+Net load is roughly:
+
+**electricity demand − renewable generation**
+
+High solar generation can push net load very low in the middle of the day.
+
+Then, when solar generation falls in the evening while demand remains high, net load rises sharply.
+
+That produces the characteristic duck shape.
+
+---
+
+# 40. Duck-Curve-Related Price Effects
+
+I initially associated the duck curve directly with electricity prices.
+
+The precise distinction is:
+
+> the duck curve itself describes net load.
+
+But the same underlying renewable pattern produces strong price effects.
+
+During periods of abundant solar:
+
+- wholesale prices can become extremely low;
+- and sometimes negative.
+
+During the evening ramp:
+
+- prices can rise sharply.
+
+Therefore, EV charging can potentially help absorb electricity during periods when renewable generation is abundant.
+
+---
+
+# 41. Renewable Integration and Flexible Demand
+
+This is why EVs matter for renewable integration.
+
+Traditional power systems largely adjusted:
+
+> supply to demand.
+
+A future system with large amounts of wind and solar increasingly also needs to adjust:
+
+> demand to supply.
+
+EVs provide exactly this type of flexible demand.
+
+But the seminar demonstrated that:
+
+> technical flexibility alone is not enough.
+
+The market needs incentives that make people and firms actually use that flexibility efficiently.
+
+---
+
+# 42. Connection to My Own Research on UHV Transmission
+
+The seminar also connected naturally with my own research on ultra-high-voltage transmission in China.
+
+I realized that electricity-system flexibility can be understood along two important dimensions.
+
+### Spatial flexibility
+
+Move electricity across regions.
+
+Example:
+
+**UHV transmission**
+
+### Temporal flexibility
+
+Move electricity consumption across time.
+
+Example:
+
+**managed EV charging**
+
+Both become increasingly valuable as renewable penetration rises.
+
+---
+
+# 43. A Spatial–Temporal Framework
+
+This gives me a useful way to connect different energy topics:
+
+**Renewable generation**
+
+requires
+
+**spatial flexibility + temporal flexibility**
+
+which can be provided through:
+
+- transmission;
+- storage;
+- flexible demand;
+- electricity-market design.
+
+This framework may be useful for thinking about my own research as well.
+
+---
+
+# 44. U.S. versus China
+
+The comparison between the United States and China is also interesting.
+
+The U.S. electricity system is:
+
+- highly fragmented;
+- regionally heterogeneous;
+- institutionally complex.
+
+China has:
+
+- very large integrated grid operators;
+- extensive long-distance transmission;
+- rapidly increasing renewable capacity;
+- rapidly increasing EV adoption.
+
+Therefore, the managed-charging business model may operate very differently in the two countries.
+
+---
+
+# 45. Why China Could Be Particularly Important
+
+China may have several advantages for EV-grid interaction:
+
+- enormous EV scale;
+- large centralized grid operators;
+- rapid digitalization;
+- strong policy coordination;
+- large renewable generation.
+
+For example, reaching the equivalent of 1 GW of flexible EV load may be much easier in China than within one U.S. utility market.
+
+However, China's electricity pricing and market institutions are very different.
+
+This creates an interesting research agenda.
+
+---
+
+# 46. An Empirical IO Perspective
+
+The paper also looks very much like an empirical-IO problem.
+
+There are multiple economic actors:
+
+- consumers;
+- OEMs;
+- utilities;
+- grid operators;
+- aggregators;
+- regulators.
+
+Each faces:
+
+- different prices;
+- different information;
+- different incentives;
+- different constraints.
+
+The equilibrium outcome depends on how contracts and tariffs connect these actors.
+
+This is why the paper interested me beyond energy economics.
+
+---
+
+# 47. Proprietary Data: Strength and Limitation
+
+The BMW data are a major strength.
+
+They allow researchers to observe behavior with a level of precision that would be impossible in a survey.
+
+But proprietary data also create an external-validity concern.
+
+BMW owners may systematically differ from average EV owners.
+
+They may be:
+
+- wealthier;
+- more likely to own private chargers;
+- more geographically concentrated;
+- behaviorally different.
+
+Therefore, there is a trade-off between:
+
+**measurement quality and representativeness.**
+
+---
+
+# 48. The Most Important Economic Lesson
+
+My biggest takeaway is now very clear:
+
+> **Managed EV charging is fundamentally an incentive-alignment problem.**
+
+The technical capability already exists.
+
+Cars can automatically shift charging.
+
+The difficult part is designing:
+
+- tariffs;
+- transfers;
+- contracts;
+- customer targeting;
+- business models
+
+so that:
+
+**what is privately attractive**
+
+also becomes
+
+**valuable for the electricity system.**
+
+That is a much more interesting economics problem than simply asking whether EV charging is technically flexible.
+
+---
+
+# 49. Questions I Still Have
+
+### Tariff design
+
+- How granular should EV electricity prices become?
+- Can real-time pricing work without exposing households to excessive risk?
+
+### Demand response
+
+- How should baselines be defined?
+- How can strategic manipulation be prevented?
+- How should DR capacity be verified?
+
+### Business models
+
+- Should OEMs, utilities, or aggregators control the charging relationship?
+- How should customers be targeted?
+- Who captures the economic surplus?
+
+### China
+
+- Would China's larger EV fleets make DR substantially more scalable?
+- How should managed charging interact with China's power-market reforms?
+- Could EV flexibility complement UHV transmission?
+
+### Research
+
+- How representative are BMW users?
+- How would results differ for Tesla, BYD, or lower-income EV owners?
+
+---
+
+# 50. Broader Reflection
+
+This seminar increased my interest in electricity markets.
+
+I used to find electricity markets difficult mainly because of their institutional complexity.
+
+But I increasingly realize that this complexity is precisely what makes them economically interesting.
+
+Electricity markets sit at the intersection of:
+
+- engineering constraints;
+- pricing;
+- consumer behavior;
+- firm strategy;
+- regulation;
+- market design.
+
+The energy transition will make these interactions even more important.
+
+---
+
+# 51. My Main Takeaways
+
+### 1. Managed charging remains far below its technical potential.
+
+Only a minority of U.S. EVs currently participate.
+
+### 2. EVs are valuable because they provide flexible electricity demand.
+
+The timing of charging can often be shifted without affecting mobility.
+
+### 3. EV owners and the grid face different objective functions.
+
+Retail TOU prices and wholesale electricity prices are not well aligned.
+
+### 4. Misalignment is the central economic problem.
+
+Compensating customers for grid-optimal behavior can cost more than the grid saves.
+
+### 5. TOU tariffs may be too coarse for large flexible loads.
+
+More dynamic EV-specific tariffs may eventually be needed.
+
+### 6. Demand response can provide substantial physical flexibility.
+
+EV charging can be reduced by roughly two-thirds to three-quarters during critical periods.
+
+### 7. But most customers are not economically valuable for DR.
+
+A small minority generates most of the value.
+
+### 8. Customer acquisition and retention costs matter.
+
+Technical flexibility does not automatically imply a profitable business model.
+
+### 9. OEMs need customer segmentation.
+
+Different drivers should receive different charging products.
+
+### 10. V1G and DR cannibalize each other.
+
+Their values cannot simply be added together.
+
+### 11. Market design matters as much as technology.
+
+Private incentives must be aligned with system value.
+
+### 12. EVs create temporal flexibility, while transmission creates spatial flexibility.
+
+Both are critical for renewable integration.
+
+---
+
+# 52. Ideas Triggered by the Seminar
+
+- Could China use EV fleets as a large-scale virtual power plant?
+- How should Chinese EV tariffs be designed to reflect system costs?
+- Could UHV transmission and managed charging be modeled jointly?
+- Which Chinese regions would benefit most from demand-response EV programs?
+- Could machine learning identify high-value DR customers?
+- Should OEMs become electricity aggregators?
+- What is the optimal division of surplus among drivers, OEMs, utilities, and grid operators?
+- How should regulators design baselines to prevent strategic DR behavior?
+- How much cannibalization exists among different distributed-energy business models?
+- Can EV-specific dynamic tariffs solve the owner-grid misalignment without creating unacceptable household risk?
+
+---
+
+## Personal Rating
+
+**Overall interest:** Very high  
+**Relevance to energy economics:** Very high  
+**Relevance to empirical IO:** High  
+**Relevance to my own research:** High  
+**Data quality:** Very high  
+**Technical difficulty:** High  
+**Policy relevance:** Very high  
+**Value for understanding electricity markets:** Very high  
+
+**Would I attend another seminar on electricity markets or EV-grid interaction?** Definitely yes.
+
+---
+
+## Short Version for Homepage
+
+**Christian Kaps — *Charging Fast and Slow: Quantifying the Real-Life Value of EV Charging for Users, OEMs, and the Grid***  
+Harvard China Project on Energy, Economy, and Environment · September 23, 2026
+
+Using high-resolution BMW vehicle data matched with retail tariffs and wholesale electricity prices, this paper asks why managed EV charging remains limited despite its substantial technical flexibility. The key result is an **incentive misalignment**: EV owners can save money by optimizing against retail time-of-use tariffs, but those same charging patterns may increase wholesale generation costs; conversely, grid-optimal charging reduces system costs but erodes private savings, and the compensation required to change drivers' behavior can exceed the grid benefit. Demand response offers large physical flexibility—charging load can fall by roughly two-thirds to three-quarters during critical periods—but most customers are not profitable to enroll, and V1G and DR partially cannibalize one another. My main takeaway was that EV-grid integration is fundamentally a market-design and business-model problem, not merely a technical one.

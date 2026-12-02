@@ -1,0 +1,748 @@
+# Harvard Economic History Workshop & Seminar Note
+## Great Depression, Education, and the Financial Geography of U.S. Life Insurance
+
+**Date:** October 9, 2026  
+**Venue:** Littauer 301, Harvard Department of Economics  
+**Format:** Graduate Student Workshop + Economic History Seminar  
+**Broad field:** Economic History / Labor / Education / Financial History / Historical Political Economy
+
+---
+
+## 1. Overall impression
+
+Today was my first relatively concentrated exposure to Harvard’s economic history community.
+
+The experience was valuable for two reasons.
+
+First, I could see that modern economic history is methodologically very close to applied microeconomics. The questions are historical, but the research still revolves around:
+
+- causal inference;
+- institutional variation;
+- data construction;
+- measurement;
+- long-run outcomes.
+
+Second, the room itself was impressive. Several senior economic historians were actively participating, including Claudia Goldin, who asked questions and commented on both the graduate-student presentations and the main seminar.
+
+This made the workshop feel very different from simply reading economic-history papers. It showed how historical questions are debated in real time.
+
+---
+
+## 2. What I learned about economic history as a field
+
+Before today, I tended to think of economic history as mainly using historical data to describe the past.
+
+The seminar made it much clearer that modern economic history often asks very standard economics questions:
+
+\[
+X \rightarrow Y
+\]
+
+but in historically important settings.
+
+Examples today included:
+
+\[
+Great\ Depression
+\rightarrow
+Educational\ Attainment
+\]
+
+and:
+
+\[
+Financial\ Market\ Integration
+\rightarrow
+Geographic\ Distribution\ of\ Financial\ Control
+\]
+
+The historical setting is not just background.
+
+It often provides:
+
+- large shocks;
+- institutional changes;
+- policy discontinuities;
+- long-run variation;
+- unusual historical data.
+
+So economic history is really a combination of:
+
+> **historical institutions + economic mechanisms + modern empirical methods**
+
+---
+
+# Part I. Graduate Workshop
+
+## 3. Jason Dunn — “Depressed in School: The Great Depression, Educational Attainment, and Long Run Growth”
+
+The first presentation I followed was by Jason Dunn from Boston University.
+
+The basic research question is:
+
+> What was the causal effect of the Great Depression on educational attainment?
+
+This is a classic economic-history question because both sides of the relationship are central topics in economics.
+
+### X
+The Great Depression
+
+### Y
+Educational attainment / schooling outcomes
+
+This connects naturally to:
+
+- labor economics;
+- human capital;
+- public economics;
+- long-run growth.
+
+---
+
+## 4. Why the question is interesting
+
+The Great Depression created several opposing forces.
+
+One possible mechanism is:
+
+\[
+Economic\ hardship
+\rightarrow
+Less\ household\ income
+\rightarrow
+Lower\ schooling
+\]
+
+Families may need children to work or may be unable to finance schooling.
+
+But another mechanism works in the opposite direction:
+
+\[
+Weak\ labor\ market
+\rightarrow
+Lower\ opportunity\ cost\ of\ school
+\rightarrow
+More\ schooling
+\]
+
+If jobs disappear, staying in school becomes relatively more attractive.
+
+So the theoretical sign is not obvious.
+
+That makes the question economically meaningful rather than purely descriptive.
+
+---
+
+## 5. My reaction to this paper
+
+I found this presentation much easier to follow than the later insurance seminar because:
+
+- the treatment is familiar;
+- the outcome is familiar;
+- the mechanism is intuitive;
+- the institutional background is easier to understand.
+
+It also reminded me why economics repeatedly returns to “classic” questions.
+
+Even very well-studied historical episodes such as the Great Depression can still generate new research if:
+
+- new data become available;
+- the identification strategy improves;
+- a new outcome is studied;
+- the long-run consequences are linked more carefully.
+
+That is one of the things I find distinctive about economics.
+
+---
+
+## 6. Second graduate presentation
+
+There was also another PhD presentation during the workshop.
+
+I do not currently have enough detailed notes or the paper title to reconstruct that presentation accurately, so I should not fill in the content from memory.
+
+If I later find the title or slides, I can append it to this note.
+
+---
+
+# Part II. Main Economic History Seminar
+
+## 7. Pawel Janas — “Integration Without Decentralization: The Financial Geography of U.S. Life Insurance, 1880–1940”
+
+The main seminar studied the geography of the American life-insurance industry before Social Security.
+
+The central question is:
+
+> As life insurance became a national market, did financial control also become geographically decentralized?
+
+The answer is largely:
+
+> **No.**
+
+That is the meaning of the title:
+
+> **Integration Without Decentralization**
+
+The market became national, but financial control remained concentrated.
+
+---
+
+## 8. Why life insurance mattered historically
+
+One reason the seminar was difficult for me is that I initially thought of life insurance mainly as:
+
+> a product that pays money when someone dies.
+
+But historically, U.S. life insurance was also a major savings institution.
+
+Before Social Security, households used life-insurance contracts to:
+
+- protect dependents;
+- accumulate savings;
+- borrow against cash value;
+- transfer wealth;
+- finance retirement-related needs.
+
+Life insurers then invested these premiums in long-term financial assets.
+
+So insurers acted as important financial intermediaries between household saving and capital markets.
+
+That institutional fact is crucial for understanding the paper.
+
+---
+
+## 9. The paper’s central distinction: two geographies
+
+The most important conceptual distinction is between:
+
+### Geography of business
+Where insurers collect premiums and pay claims.
+
+### Geography of control
+Where the insurance firms are domiciled and where underwriting, investment, and expansion decisions are made.
+
+The paper defines control using the insurer’s state of domicile.
+
+This immediately gives the core question:
+
+> Did the places where Americans bought insurance also become the places where insurance firms were controlled?
+
+Not necessarily.
+
+---
+
+## 10. A simple example
+
+Imagine households in Texas buy a large amount of life insurance.
+
+But most of the policies are sold by firms headquartered in New York.
+
+Then:
+
+\[
+Texas
+=
+place\ of\ premium\ collection
+\]
+
+while:
+
+\[
+New\ York
+=
+place\ of\ financial\ control
+\]
+
+So the market can be geographically integrated without financial authority being decentralized.
+
+That is the central idea of the paper.
+
+---
+
+## 11. Data contribution
+
+A major contribution is a newly digitized annual panel of life insurers.
+
+The paper follows almost the entire legal-reserve life-insurance industry across states from the late nineteenth century to 1940 and distinguishes:
+
+- where premiums were collected;
+- where firms were domiciled;
+- firm size;
+- losses;
+- household participation.
+
+The dataset contains roughly:
+
+\[
+150,000
+\]
+
+firm-state-line-year observations.
+
+This is a classic economic-history contribution:
+
+> build a historical dataset that did not previously exist, then use it to answer a structural historical question.
+
+---
+
+## 12. Main fact 1: many new firms entered
+
+The number of insurers rose dramatically.
+
+Roughly:
+
+\[
+56\ firms\ in\ 1890
+\rightarrow
+359\ firms\ in\ 1940
+\]
+
+Incorporation also spread geographically.
+
+After the early 1900s, many firms appeared in:
+
+- the Midwest;
+- the South.
+
+So at first glance, this looks like decentralization.
+
+But that is only true if we count firms.
+
+---
+
+## 13. Main fact 2: control remained highly concentrated
+
+The premium-weighted geography changed much less.
+
+Even though the Midwest and South eventually contained many more incorporated firms, the Northeast still collected more than three-quarters of national premiums near the end of the sample.
+
+The five largest firms collected roughly:
+
+\[
+54\%
+\]
+
+of national premium in 1890 and still around:
+
+\[
+53\%
+\]
+
+in 1940.
+
+So the identity of firms changed somewhat, but concentration at the top barely changed.
+
+This is the empirical meaning of:
+
+> **entry dispersed charters much more than it dispersed financial control.**
+
+---
+
+## 14. Why did new firms stay small?
+
+The paper emphasizes two important advantages of established national insurers.
+
+### 1. Agency networks
+
+Large firms had extensive sales networks.
+
+Building such a network was costly.
+
+New entrants had to spend heavily to establish agents and distribution channels.
+
+### 2. Reputation
+
+Life insurance is a very long-term promise.
+
+A household buying a policy must believe that the insurer will still exist decades later.
+
+Established firms therefore had an important reputational advantage.
+
+So:
+
+\[
+New\ entry
+\neq
+Equal\ market\ power
+\]
+
+---
+
+## 15. Competition did increase locally
+
+An important nuance is that the paper does not say the industry simply stayed unchanged.
+
+Within individual states, insurance markets became substantially more competitive.
+
+The median within-state Herfindahl index fell substantially over the period.
+
+So there really was:
+
+> **market integration and more local competition**
+
+without:
+
+> **a comparable decentralization of control.**
+
+This distinction is one of the paper’s strongest conceptual points.
+
+---
+
+## 16. Local retention
+
+The paper also studies the share of premiums collected in a state by firms domiciled in that same state.
+
+This can be written conceptually as:
+
+\[
+Local\ Retention
+=
+\frac{Premiums\ collected\ by\ domestic\ insurers}
+{Total\ premiums\ collected\ in\ state}
+\]
+
+The national average did not rise dramatically.
+
+Despite enormous firm entry, most premiums continued to flow to out-of-state insurers.
+
+So:
+
+\[
+More\ local\ firms
+\]
+
+did not automatically imply:
+
+\[
+More\ local\ financial\ control
+\]
+
+---
+
+## 17. First domestic insurer matters most
+
+One interesting result is that the biggest gain in local retention comes when a state gets its **first domestic insurer**.
+
+Additional firms help, but with diminishing importance.
+
+This suggests:
+
+> creating some local financial capacity matters,
+
+but:
+
+> simply creating many small local firms does not overturn the dominance of large national insurers.
+
+---
+
+# 18. Texas and the Robertson Law
+
+The clearest policy experiment in the paper is Texas.
+
+The **Robertson Law of 1907** required out-of-state insurers to invest most of the reserves generated by Texas business inside Texas.
+
+This was essentially a local-investment requirement.
+
+Before the law, Texas looked similar to other Southern states.
+
+After the law, the share of premiums collected by Texas-domiciled insurers jumped dramatically.
+
+Roughly:
+
+\[
+7\%
+\rightarrow
+60\%
+\]
+
+within several years.
+
+This is a very large shift.
+
+---
+
+## 19. But the Texas result has an important trade-off
+
+The rise in local control did not occur only because Texas firms suddenly grew enormously.
+
+A large part came because outside insurers reduced their Texas business.
+
+Out-of-state premium per capita fell sharply, and total premium per capita in Texas also declined relative to other Southern states.
+
+So the lesson is not simply:
+
+> localization policy worked.
+
+It is:
+
+> localization policy successfully shifted control locally, but apparently at the cost of lower insurance participation.
+
+This is a classic economics trade-off.
+
+---
+
+## 20. Integration versus decentralization
+
+The paper therefore distinguishes two concepts that sound similar but are not.
+
+### Integration
+
+Markets become increasingly connected across geography.
+
+Consumers in many states gain access to national insurance companies.
+
+### Decentralization
+
+Financial decision-making shifts toward local states.
+
+The U.S. life-insurance industry experienced the first much more than the second.
+
+Hence:
+
+\[
+\boxed{Integration\ without\ Decentralization}
+\]
+
+---
+
+## 21. Household participation
+
+The paper also asks whether households across states converged in their use of life insurance.
+
+Before 1920, states with initially low life-insurance participation caught up rapidly.
+
+After 1920, the pattern became weaker and eventually moved toward divergence.
+
+This makes the story more interesting:
+
+> the geography of household participation and the geography of financial control do not move in exactly the same way.
+
+---
+
+## 22. Fraternal insurance
+
+One explanation for early convergence is the decline of **fraternal insurance**.
+
+These were mutual-benefit or fraternal organizations that provided insurance-like products and acted as an important substitute for commercial legal-reserve life insurance.
+
+Fraternal insurance was very important in the late nineteenth century but declined sharply by 1920.
+
+As this substitute weakened, commercial life-insurance participation expanded, especially in places that had previously relied more heavily on fraternal arrangements.
+
+This institutional background was one of the harder parts for me to understand during the talk.
+
+---
+
+## 23. Why I found this seminar difficult
+
+Compared with the Great Depression education paper, this presentation required much more institutional knowledge.
+
+To follow it properly, I needed to understand:
+
+- nineteenth-century life insurance;
+- legal-reserve insurers;
+- fraternal insurance;
+- insurance agency networks;
+- state insurance regulation;
+- domestic versus out-of-state insurers;
+- household savings products;
+- Progressive Era regulation;
+- the Robertson Law;
+- financial geography.
+
+Without that background, even relatively simple figures felt abstract.
+
+So the difficulty was not necessarily that the econometrics were extraordinarily complicated.
+
+It was mainly:
+
+> **institutional unfamiliarity + many historical categories + technical English**
+
+---
+
+## 24. A simpler way I should have organized the seminar in my head
+
+If I had reduced the entire talk to four questions, it would have been easier:
+
+### Question 1
+Did Americans across the country increasingly buy life insurance?
+
+**Yes.**
+
+### Question 2
+Did more insurance companies appear outside the Northeast?
+
+**Yes.**
+
+### Question 3
+Did financial control therefore become geographically decentralized?
+
+**Not very much.**
+
+### Question 4
+Could policy force decentralization?
+
+**Yes, as Texas shows — but with a cost in overall participation.**
+
+That is basically the whole story.
+
+---
+
+## 25. Economic-history lesson: institutions before regressions
+
+One important lesson for me is that in economic-history seminars, I should spend more effort understanding the institution before trying to follow every regression.
+
+For this paper, the crucial institutional facts are:
+
+1. life insurance was also a household savings vehicle;
+2. insurers could sell across state lines;
+3. insurance regulation remained state-based;
+4. large Northeastern firms had major network and reputation advantages;
+5. some states wanted to keep local savings under local control.
+
+Once these five things are clear, most of the empirical results become much easier to understand.
+
+---
+
+## 26. Economic-history lesson: data construction is often the contribution
+
+Like several other seminars I attended recently, this paper reminded me that a large share of empirical contribution may lie in the dataset itself.
+
+The author digitizes decades of:
+
+- firm-level records;
+- state-level premium data;
+- losses;
+- incorporation;
+- accounting information.
+
+This allows the paper to distinguish something previous aggregate data could not:
+
+\[
+Where\ money\ was\ collected
+\]
+
+versus:
+
+\[
+Where\ financial\ control\ was\ located
+\]
+
+That distinction creates the paper.
+
+---
+
+## 27. Economic-history lesson: classic questions can remain open
+
+Today also reinforced something I noticed in the first presentation.
+
+Economic history repeatedly studies very famous episodes:
+
+- the Great Depression;
+- industrialization;
+- migration;
+- financial integration;
+- education expansion.
+
+But a famous historical episode does not imply every economically important question has already been answered.
+
+The research contribution may come from:
+
+- a new dataset;
+- a new margin;
+- a new institutional comparison;
+- a better identification strategy;
+- a different long-run outcome.
+
+---
+
+## 28. Comparison of the two papers
+
+The workshop paper and seminar paper felt very different to me.
+
+### Great Depression × Education
+
+Easy to understand because:
+
+- X is familiar;
+- Y is familiar;
+- mechanism is intuitive;
+- directly connected to labor/public economics.
+
+### Life Insurance × Financial Geography
+
+Harder because:
+
+- unfamiliar product;
+- unfamiliar institutions;
+- long historical period;
+- multiple geographic concepts;
+- many regulatory changes.
+
+But the underlying economics is actually quite intuitive:
+
+> **Does national market integration decentralize economic power?**
+
+That is a broad question far beyond life insurance.
+
+---
+
+## 29. Broader interpretation of the Janas paper
+
+One possible broader reading is:
+
+> Greater market access does not necessarily mean greater geographic decentralization of economic power.
+
+A market can become:
+
+- larger;
+- more integrated;
+- more competitive locally;
+
+while control remains concentrated in a small number of established centers.
+
+That idea may apply beyond historical life insurance to:
+
+- banking;
+- digital platforms;
+- financial services;
+- energy markets;
+- national retail markets;
+- technology firms.
+
+So the historical case speaks to a more general economics question.
+
+---
+
+## 30. Four-sentence explanation of the insurance paper
+
+If I need to explain this paper to another economist:
+
+> Pawel Janas studies the geographic expansion of U.S. life insurance from 1880 to 1940 using newly digitized firm-by-state data. Although hundreds of new insurers appeared in the Midwest and South and state markets became much more competitive, most premiums continued to be controlled by large Northeastern firms. The paper therefore characterizes the period as one of “integration without decentralization.” Texas’s 1907 Robertson Law shows that policy could force local control, but largely by driving out-of-state business away, apparently reducing overall insurance participation.
+
+---
+
+## 31. Very simple explanation to a non-economist
+
+> Americans all over the country increasingly bought life insurance, and many new local insurance companies were created. But the biggest companies in places like New York still controlled most of the money. Texas tried to force more insurance money to stay in Texas, and it worked, but fewer people ended up buying insurance. So a national market became more connected without financial power becoming equally spread across the country.
+
+---
+
+## 32. Personal takeaway
+
+Today gave me a much clearer understanding of what economic history is.
+
+The most important lesson is not a specific fact about the Great Depression or life insurance.
+
+It is that economic history uses historical settings to answer general economic questions about:
+
+- human capital;
+- institutions;
+- market integration;
+- regulation;
+- geographic inequality;
+- concentration of economic power.
+
+And personally, I should remember:
+
+> **When an economic-history seminar feels difficult, first reconstruct the institution and the timeline. Only then worry about the regressions.**

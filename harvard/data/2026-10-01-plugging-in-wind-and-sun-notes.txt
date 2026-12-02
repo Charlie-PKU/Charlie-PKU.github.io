@@ -1,0 +1,1322 @@
+# Seminar Note #009
+
+## Basic Information
+
+**Date:** October 1, 2026  
+**Location:** Harvard Kennedy School / Harvard–MIT Environmental and Energy Economics Seminar  
+**Speaker:** Ashley Langer  
+**Coauthors:** Gautam Gowrisankaran and Nicholas Ryan  
+**Title:** *Plugging in the Wind and Sun: Grid Integration with Cost Externalities and Uncertainty*
+
+**Research Areas / Tags:**  
+Energy Economics; Empirical IO; Electricity Markets; Renewable Energy; Transmission; Interconnection Queues; Dynamic Games; Mechanism Design; Market Design; Grid Regulation
+
+---
+
+## One-Sentence Takeaway
+
+My main takeaway was that renewable interconnection queues are not simply administrative waiting lists: they are dynamic strategic environments in which projects enter partly to learn, remain because of option value, and create cost-sharing or congestion externalities for one another, making queue reform a difficult mechanism-design problem rather than a simple matter of charging higher fees or speeding up approvals.
+
+---
+
+# 1. Why This Seminar Was Challenging but Valuable
+
+This was one of the most technically difficult seminars I have attended so far at Harvard.
+
+The paper combines:
+
+- electricity-market institutions;
+- transmission engineering;
+- renewable project development;
+- empirical IO;
+- dynamic games;
+- structural estimation;
+- mechanism design.
+
+I found parts of the model difficult to follow in real time, especially because I am not primarily trained in empirical IO.
+
+I even lost concentration during part of the technical section.
+
+But I still found the seminar extremely valuable.
+
+Professor Mu Tian Shi has encouraged me to attend more empirical IO seminars, and this paper is a very good example of how structural IO can be applied to an important energy-policy problem.
+
+The paper is also closely related to my own PhD research on transmission infrastructure.
+
+---
+
+# 2. The Core Motivation
+
+Ashley began with a broad idea:
+
+> **Allocating public resources with externalities is hard.**
+
+This is the central economic motivation of the paper.
+
+Many resources are not allocated through simple competitive markets.
+
+Examples include:
+
+- roads;
+- healthcare access;
+- spectrum;
+- grid access.
+
+Renewable interconnection is another example.
+
+A renewable project cannot simply build a solar farm and start injecting electricity into the grid.
+
+It needs approval from the relevant grid operator and may require substantial infrastructure upgrades.
+
+This creates a difficult allocation problem because different projects interact with one another through:
+
+- congestion;
+- shared infrastructure;
+- cost allocation;
+- network effects.
+
+The paper studies this problem in California using CAISO data. :contentReference[oaicite:0]{index=0}
+
+---
+
+# 3. Why Renewable Energy Makes the Problem More Important
+
+The economics of renewable energy has changed dramatically.
+
+Over the last 15 years:
+
+- solar costs have fallen;
+- wind costs have fallen;
+- battery costs have fallen.
+
+But renewable generation is geographically constrained.
+
+Solar is built where sunlight is abundant.
+
+Wind is built where wind resources are strong.
+
+These places are not necessarily where the electricity grid is already prepared to absorb large new quantities of generation.
+
+Therefore:
+
+> falling generation costs do not eliminate the need for transmission and interconnection infrastructure.
+
+Public grid infrastructure becomes increasingly important for integrating renewable energy. :contentReference[oaicite:1]{index=1}
+
+---
+
+# 4. What Is an Interconnection Queue?
+
+Suppose a developer wants to build a solar farm.
+
+Before the project can connect to the grid, it must enter the **interconnection queue**.
+
+The queue is the process through which the grid operator evaluates:
+
+- whether the project can safely connect;
+- what infrastructure upgrades are needed;
+- how much those upgrades will cost;
+- how those costs should be allocated.
+
+Projects enter the queue before they know their final interconnection cost.
+
+This is crucial.
+
+A project must:
+
+> **enter in order to learn.**
+
+After receiving cost information, it can decide whether to:
+
+- exit;
+- continue waiting;
+- eventually sign an interconnection agreement and connect.
+
+The grid operator periodically reassesses costs as projects enter and leave. :contentReference[oaicite:2]{index=2}
+
+---
+
+# 5. Two Main Cost Components
+
+The seminar helped me clarify that interconnection costs have two major components.
+
+## 5.1 Point of Interconnection (POI) Cost
+
+This is basically the cost of physically connecting the individual project to the nearby grid.
+
+For example:
+
+> solar farm → local substation / local transmission system.
+
+This is the relatively local component.
+
+## 5.2 Network Cost
+
+This is the cost of broader grid upgrades triggered by the project.
+
+Examples can include:
+
+- upgrades to transmission lines;
+- strengthening parts of the network;
+- increasing capacity elsewhere in the system.
+
+This component is especially relevant to my own research on transmission infrastructure.
+
+The CAISO studies update both POI and network costs over time. :contentReference[oaicite:3]{index=3}
+
+---
+
+# 6. Why Projects Are Interdependent
+
+The most important institutional feature is that projects do not face independent costs.
+
+Imagine two nearby solar projects:
+
+**Project A**  
+**Project B**
+
+Both may require the same transmission upgrade.
+
+If both ultimately build, they may share the cost.
+
+But suppose Project B exits.
+
+Then Project A may suddenly become responsible for a much larger share of the upgrade.
+
+Alternatively, once B exits, the upgrade may no longer be necessary, which could reduce A's cost.
+
+Therefore:
+
+> one project's decision changes another project's cost.
+
+This is the central source of interdependence. :contentReference[oaicite:4]{index=4}
+
+---
+
+# 7. The Mojave Example
+
+Ashley used an intuitive example involving two solar projects in the Mojave Desert.
+
+Suppose both projects initially need a new transmission line.
+
+CAISO may tell them:
+
+> share the cost.
+
+But one project later learns that its project is not profitable enough and exits.
+
+Now the remaining project may face:
+
+- the full cost of the line;
+- a much larger share of the cost;
+- or possibly a much lower cost if the upgrade is no longer required.
+
+This simple example explains why the queue is fundamentally strategic.
+
+The cost facing Project A depends not only on:
+
+- Project A's technology;
+- Project A's location;
+
+but also on:
+
+- whether Project B stays;
+- whether Project B exits;
+- what other projects enter nearby.
+
+---
+
+# 8. The Key Feedback Loop
+
+This was probably the clearest conceptual part of the entire seminar.
+
+There are three interacting forces:
+
+### 1. Uncertainty
+
+Projects do not know their interconnection cost before entering.
+
+### 2. Option Value
+
+Once inside the queue, a project may prefer to wait rather than immediately contract or exit.
+
+Why?
+
+Because future costs might improve.
+
+### 3. Externalities
+
+One project's decision affects other projects' costs through:
+
+- cost sharing;
+- congestion;
+- network upgrades.
+
+These forces create a feedback loop:
+
+**uncertainty**
+
+→ projects enter to learn
+
+→ projects remain because of option value
+
+→ projects exit or stay
+
+→ others' costs change
+
+→ externalities create more uncertainty
+
+→ more incentive to wait.
+
+This feedback loop is the heart of the paper. :contentReference[oaicite:5]{index=5}
+
+---
+
+# 9. “Enter to Learn”
+
+One empirical pattern strongly supports this mechanism.
+
+Many projects exit soon after receiving their first serious cost information.
+
+This suggests that projects enter the queue partly because:
+
+> they cannot learn the relevant interconnection costs before entering.
+
+The queue therefore has informational value.
+
+It is not simply a line of fully committed projects waiting for construction approval.
+
+It is also a discovery mechanism.
+
+This matters enormously for policy design.
+
+If entering the queue provides valuable private information, then policies designed merely to discourage entry may also suppress socially useful learning.
+
+---
+
+# 10. The Queue Backlog
+
+The scale of the queue problem is striking.
+
+By 2022, the capacity waiting in the California queue was roughly:
+
+> more than twice the total installed electricity-generation capacity.
+
+Yet actual renewable investment was growing much more slowly.
+
+So there is a large gap between:
+
+**projects expressing interest**
+
+and
+
+**projects actually reaching construction / interconnection.**
+
+This pattern is not unique to California.
+
+It reflects a broader U.S. interconnection problem. :contentReference[oaicite:6]{index=6}
+
+---
+
+# 11. Only a Minority of Projects Ultimately Contract
+
+The administrative data show that only about:
+
+> **18% of entering projects eventually contract.**
+
+Many projects:
+
+- exit;
+- remain in the queue for years;
+- never reach actual construction.
+
+This makes the queue fundamentally different from a conventional pipeline in which almost all projects eventually proceed.
+
+It is closer to a dynamic selection process. :contentReference[oaicite:7]{index=7}
+
+---
+
+# 12. CAISO's Cluster-Based Approach
+
+Historically, interconnection studies could be conducted sequentially.
+
+Projects would be examined one by one.
+
+This creates obvious problems because infrastructure costs are jointly determined.
+
+CAISO became a leader in using **cluster-based analysis**.
+
+Projects entering within the same window are studied together.
+
+This makes sense because several projects may:
+
+- use the same network;
+- share the same upgrade;
+- jointly create congestion.
+
+FERC later recommended broader use of cluster-based approaches.
+
+An important clarification from the recording is that CAISO did not simply “stop cluster analysis in 2023.”
+
+Rather, in 2023 the process became overwhelmed by the very large quantity of capacity in the queue, forcing CAISO to suspend the intake/process temporarily.
+
+So my initial recollection needed that correction. :contentReference[oaicite:8]{index=8}
+
+---
+
+# 13. Cluster Does Not Mean Geographic Cluster
+
+An interesting seminar clarification was that “cluster” here does not mean what an economist might normally mean by a spatial cluster.
+
+The projects in a CAISO cluster are primarily grouped by:
+
+> timing of queue entry.
+
+They can still be geographically dispersed.
+
+This terminology caused some confusion during the discussion.
+
+It was a useful reminder that institutional terminology sometimes differs from economics terminology.
+
+---
+
+# 14. Transmission Plan Deliverability (TPD)
+
+Another important institutional feature is **Transmission Plan Deliverability**, or **TPD**.
+
+CAISO separately undertakes long-run transmission planning.
+
+This creates additional transmission capacity.
+
+Some projects are granted TPD status, which effectively gives them access to valuable planned capacity.
+
+Ashley described this as resembling:
+
+> “spare capacity for free.”
+
+Projects are allocated TPD using a scoring rule rather than a market price.
+
+The project does not directly pay for this valuable capacity allocation. :contentReference[oaicite:9]{index=9} :contentReference[oaicite:10]{index=10}
+
+---
+
+# 15. Why TPD Matters
+
+TPD turns out to be economically valuable.
+
+Projects receiving TPD are much more likely to eventually contract.
+
+The structural estimates suggest that TPD can be worth a substantial amount per MW.
+
+This motivates one of the policy counterfactuals:
+
+> instead of allocating this scarce capacity for free, why not auction it?
+
+This is a very natural mechanism-design question.
+
+---
+
+# 16. Cost “Insurance”
+
+Another unusual feature is what Ashley informally called **insurance**.
+
+This is not a commercial insurance contract.
+
+Instead, the project's cost responsibility is often based on the **lowest previously assessed cost**.
+
+Therefore, if a later engineering study says the upgrade is much more expensive, the project may not be required to bear the entire increase.
+
+Who pays the difference?
+
+Ultimately, ratepayers may bear it.
+
+So the current rule partially insulates projects from upward cost revisions.
+
+This reduces downside risk and increases the value of remaining in the queue. :contentReference[oaicite:11]{index=11}
+
+---
+
+# 17. Bonds and Deposits
+
+Projects are not completely free to remain in the queue.
+
+They must post bonds / deposits at various stages.
+
+The recording described examples such as:
+
+- around 15% at one stage;
+- around 30% later.
+
+These can represent millions of dollars.
+
+However, much of the bond is refundable if the project exits.
+
+Therefore, these deposits impose:
+
+- opportunity costs;
+- capital costs;
+
+but do not necessarily eliminate the incentive to wait.
+
+This helps explain why projects can remain in the queue for many years. :contentReference[oaicite:12]{index=12}
+
+---
+
+# 18. The Data
+
+One of the paper's major strengths is the richness of the administrative data.
+
+CAISO provided project-level records covering roughly **14 entry clusters**.
+
+The researchers observe:
+
+- project characteristics;
+- entry;
+- first and second cost studies;
+- POI cost estimates;
+- network cost estimates;
+- TPD allocation;
+- withdrawal dates;
+- contracting dates.
+
+This creates a nearly complete history of project progression through the queue. :contentReference[oaicite:13]{index=13}
+
+---
+
+# 19. Additional Data Sources
+
+The CAISO data are combined with outside data including:
+
+- NREL renewable-resource and cost information;
+- IRENA renewable cost data;
+- vacant land prices;
+- other project profitability shifters.
+
+These variables help explain differences in:
+
+- project profitability;
+- project entry;
+- continuation;
+- exit;
+- contracting.
+
+---
+
+# 20. Cost Uncertainty Is Large
+
+The first and second cost studies can differ dramatically.
+
+Some projects receive:
+
+- a very high first estimate;
+- a much lower second estimate.
+
+Other projects experience the reverse.
+
+The scatter plots comparing cost studies show substantial dispersion.
+
+This is direct evidence that:
+
+> projects face meaningful uncertainty even after entering the queue.
+
+So the uncertainty is not limited to the pre-entry stage. :contentReference[oaicite:14]{index=14}
+
+---
+
+# 21. Congestion versus Cost Sharing
+
+The empirical evidence also reveals two opposing forces.
+
+When more projects are present nearby:
+
+### Congestion effect
+
+More projects can increase initial interconnection costs.
+
+### Cost-sharing effect
+
+Conditional on an existing network upgrade, more projects may allow costs to be shared.
+
+The data suggest that these two forces coexist.
+
+This is important because it explains why a simple policy like “reduce the number of projects in the queue” may not always improve outcomes.
+
+Fewer projects means:
+
+- less congestion;
+
+but also:
+
+- fewer partners with whom to share infrastructure costs.
+
+---
+
+# 22. Network Costs Matter More for Project Decisions
+
+Another interesting descriptive finding is that high **network costs** appear to strongly reduce the probability that a project remains in the queue.
+
+POI cost variation matters less.
+
+This reinforces the importance of transmission infrastructure.
+
+For project developers, the broader network upgrade burden can be a decisive factor in whether a project remains viable. :contentReference[oaicite:15]{index=15}
+
+---
+
+# 23. A Simple Three-Stage Conceptual Model
+
+Before presenting the full dynamic model, Ashley introduced a simplified three-stage framework.
+
+### Stage 1: Queue entry
+
+The project decides whether to enter.
+
+### Stage 2: Cost study
+
+The project learns:
+
+- POI cost;
+- network cost;
+- private profitability information.
+
+### Stage 3: Contract or exit
+
+The project decides whether to build / sign the interconnection agreement.
+
+This simple framework helps explain why sequential cost allocation can be inefficient.
+
+---
+
+# 24. Why Sequential Queues Can Fail
+
+Suppose two projects would jointly justify a new line.
+
+If projects are analyzed one at a time:
+
+Project A may be assigned the entire line cost and exit.
+
+Then Project B may also face the full line cost and exit.
+
+But if the two projects had been evaluated jointly:
+
+> they could have shared the infrastructure and both potentially entered.
+
+The reverse can also happen.
+
+The first project may use spare capacity cheaply.
+
+The second then becomes responsible for the entire incremental upgrade.
+
+So sequential allocation can generate inefficient project selection.
+
+This is why cluster analysis initially looked attractive. :contentReference[oaicite:16]{index=16}
+
+---
+
+# 25. But Cluster Analysis Does Not Solve Everything
+
+Cluster analysis solves some problems, but not the strategic issue.
+
+Even after CAISO calculates a joint allocation:
+
+- projects receive information;
+- some projects exit;
+- the infrastructure-cost allocation changes.
+
+So the underlying game remains.
+
+The problem is not simply that the engineering model is wrong.
+
+It is that:
+
+> projects make strategic decisions after receiving the engineering results.
+
+That changes the system being modeled.
+
+---
+
+# 26. The Full Dynamic Game
+
+The paper therefore estimates a dynamic game of interconnection decisions.
+
+Projects choose among actions such as:
+
+- enter;
+- continue;
+- exit;
+- contract.
+
+Their payoffs depend on:
+
+- project characteristics;
+- interconnection costs;
+- TPD status;
+- private profitability;
+- expectations about other projects.
+
+This is where the paper becomes technically demanding.
+
+---
+
+# 27. Persistent Private Information
+
+Each project has a persistent private profitability component, usually represented by something like:
+
+\[
+\omega_i
+\]
+
+This could capture information known to the developer but not to CAISO.
+
+For example:
+
+- better financing;
+- a better power purchase agreement;
+- unusually good project economics;
+- local zoning prospects.
+
+This information affects the willingness of the project to remain in the queue and eventually contract.
+
+---
+
+# 28. Perfect Bayesian Equilibrium
+
+In the full game, projects have incomplete information about other projects.
+
+The natural theoretical benchmark is therefore a:
+
+> **Perfect Bayesian Equilibrium (PBE).**
+
+Projects observe public information, form beliefs about competitors' private profitability, and make sequential decisions.
+
+But solving the exact game would require tracking an enormous state space.
+
+Every project would need to keep track of every other project's:
+
+- location;
+- capacity;
+- cost;
+- status;
+- private-information beliefs.
+
+This quickly becomes computationally impossible.
+
+---
+
+# 29. Moment-Based Markov Equilibrium
+
+To make the problem tractable, the researchers use a **moment-based Markov equilibrium** idea.
+
+Instead of tracking every other individual project, firms respond to an aggregate state.
+
+A key aggregate state is something like:
+
+> total project capacity in the local area.
+
+This summarizes how many other projects may:
+
+- share infrastructure;
+- create congestion;
+- affect future costs.
+
+This dramatically reduces the state space. :contentReference[oaicite:17]{index=17}
+
+---
+
+# 30. Approximate Belief Equilibrium
+
+The paper also uses the concept of an **approximate belief equilibrium**.
+
+The basic intuition is:
+
+> firms do not need to know every detail of the full high-dimensional system.
+
+Instead, they form beliefs using a tractable summary of the relevant market state.
+
+The important strategic feature remains:
+
+> each project understands that its own decision can affect the evolution of that aggregate state.
+
+If a large project exits:
+
+- aggregate queued capacity falls;
+- other projects' future costs may change.
+
+So strategic interaction remains even under the approximation.
+
+---
+
+# 31. Estimation
+
+The structural estimation is technically heavy.
+
+The paper uses:
+
+- project continuation decisions;
+- project exit decisions;
+- contracting decisions;
+- entry decisions;
+
+to identify the relevant payoff parameters.
+
+The continuation game is solved using a **nested fixed point** approach.
+
+A quasi-maximum-likelihood procedure is then used to estimate entry behavior.
+
+Ashley compared the approach conceptually to classic dynamic discrete-choice estimation, but with a game-theoretic component layered on top.
+
+---
+
+# 32. Why the Model Is Necessary
+
+The structural model matters because many interesting policy reforms have never existed historically.
+
+For example:
+
+- auctioning TPD;
+- removing the cost insurance rule;
+- imposing new queue waiting fees.
+
+Reduced-form historical variation alone cannot tell us what equilibrium would emerge under these policies.
+
+The structural model allows the researchers to simulate:
+
+> how firms would change entry, exit, continuation, and contracting decisions under new rules.
+
+---
+
+# 33. Counterfactual I: Remove Cost Insurance
+
+The first major policy counterfactual removes the implicit cost insurance.
+
+Projects would pay their true realized interconnection costs rather than being protected by the historical minimum.
+
+The result is intuitive but important.
+
+Removing insurance improves selection:
+
+> projects that ultimately connect tend to have lower interconnection costs.
+
+However:
+
+> total capacity contracting falls.
+
+Projects now bear more downside risk and therefore more projects leave after learning their cost.
+
+So this policy generates a trade-off:
+
+**better selection**
+
+versus
+
+**less renewable capacity connecting.**
+
+The AI summary captures the same result. :contentReference[oaicite:18]{index=18}
+
+---
+
+# 34. The Climate Externality Complication
+
+An audience member asked whether making projects pay their true costs should be unambiguously good.
+
+Ashley pointed out an important qualification.
+
+These are renewable-energy projects.
+
+If a solar project avoids future fossil generation, then it creates a positive climate externality.
+
+So even if the interconnection-cost allocation is distorted:
+
+> some subsidy to renewable interconnection could still be socially desirable.
+
+This makes the welfare calculation more complicated.
+
+It is not simply:
+
+> “true private cost = efficient outcome.”
+
+---
+
+# 35. Counterfactual II: Auction TPD
+
+The second counterfactual auctions scarce TPD capacity.
+
+The proposed design resembles a **Vickrey auction**.
+
+A Vickrey auction is a:
+
+> sealed-bid, second-price auction.
+
+The highest bidder wins but pays the second-highest bid.
+
+The classic advantage is that truthful bidding can be incentive compatible under standard assumptions.
+
+Here, the idea is:
+
+> if TPD is valuable and scarce, perhaps it should be allocated to the projects that value it most rather than being assigned for free through a scoring rule.
+
+---
+
+# 36. What the TPD Auction Does
+
+The auction successfully selects more profitable projects.
+
+Average post-contract profitability rises.
+
+But:
+
+> it does not necessarily select projects with low interconnection costs.
+
+The most profitable renewable project is not necessarily the project that is cheapest for the grid to connect.
+
+As a result:
+
+- project profitability improves;
+- interconnection cost per GW can actually rise;
+- total connected capacity can fall.
+
+So the auction improves one margin but not necessarily the overall system outcome. :contentReference[oaicite:19]{index=19}
+
+---
+
+# 37. Counterfactual III: Queue Waiting Fee
+
+A widely discussed reform is:
+
+> charge projects for remaining in the queue without making a final decision.
+
+The paper simulates a substantial non-refundable annual fee after the early stages of the queue.
+
+The idea is straightforward:
+
+**waiting becomes expensive**
+
+→ projects decide faster
+
+→ queue becomes shorter.
+
+And this does work partially.
+
+The model suggests roughly:
+
+> about one year shorter queue duration.
+
+---
+
+# 38. Why Faster Is Not Automatically Better
+
+But this counterfactual produces a surprising result.
+
+Removing waiting projects means:
+
+> fewer projects remain available to share network upgrade costs.
+
+So speeding up the queue can reduce congestion but also reduce cost sharing.
+
+The result is only a modest improvement in interconnection costs.
+
+Connected capacity also falls.
+
+Therefore:
+
+> “just make the queue faster” is not necessarily a panacea.
+
+This was one of the strongest results of the paper. :contentReference[oaicite:20]{index=20}
+
+---
+
+# 39. Why the Counterfactual Results Are So Interesting
+
+All three policy reforms sound attractive in isolation.
+
+### Remove insurance
+
+Projects face true costs.
+
+### Auction TPD
+
+Use market prices to allocate a scarce resource.
+
+### Charge waiting fees
+
+Reduce queue congestion.
+
+But none solves everything.
+
+This is because the three core forces remain intertwined:
+
+- uncertainty;
+- option value;
+- externalities.
+
+Changing one incentive changes firms' behavior, which changes the externalities faced by everyone else.
+
+This is why mechanism design is difficult.
+
+---
+
+# 40. The Social Planner Question
+
+One audience member asked an obvious but deep question:
+
+> What would the social planner do?
+
+What is the optimal mechanism?
+
+Ashley was very transparent:
+
+> the paper does not solve the full optimal mechanism-design problem.
+
+The paper evaluates several realistic reforms currently discussed by policymakers.
+
+But the fully optimal allocation would require solving an even more complicated problem involving:
+
+- truthful revelation;
+- contingent infrastructure costs;
+- private profitability;
+- externalities;
+- dynamic decisions.
+
+Ashley repeatedly emphasized:
+
+> **mechanism design is hard.**
+
+This honesty was useful. :contentReference[oaicite:21]{index=21}
+
+---
+
+# 41. Information Is Central
+
+One thing I learned from the talk is that the queue problem is fundamentally also an **information problem**.
+
+Projects do not know:
+
+- their exact grid connection costs;
+- what other projects will do.
+
+CAISO does not know:
+
+- which projects are truly profitable;
+- which projects are serious;
+- which will later withdraw.
+
+The queue gradually reveals information to both sides.
+
+Therefore, policy reform cannot simply ask:
+
+> how do we eliminate waiting?
+
+It should also ask:
+
+> **what information is being generated by waiting, and can that information be produced earlier or more cheaply?**
+
+This is one of the paper's most promising future-research directions.
+
+---
+
+# 42. Could Information Be Produced Earlier?
+
+Several audience members raised this possibility.
+
+Could CAISO provide:
+
+- faster approximate engineering studies;
+- lower-cost preliminary assessments;
+- AI-assisted screening;
+- simpler information before full queue entry?
+
+If projects could learn more before formally entering:
+
+> some low-value projects might never enter.
+
+That could reduce congestion without destroying useful information.
+
+Ashley seemed to view this as an interesting direction for future work.
+
+---
+
+# 43. Connection to My PhD Research
+
+This paper is especially relevant to my work because transmission cost is not a side issue.
+
+It is one of the central economic objects in the model.
+
+A renewable project creates value only if the grid can physically deliver its electricity.
+
+Therefore:
+
+**generation investment**
+
+and
+
+**transmission investment**
+
+are complements.
+
+This is closely related to my UHV research.
+
+---
+
+# 44. Transmission Is Not Just a Physical Network
+
+One thing this paper makes particularly clear is that transmission infrastructure also creates:
+
+- property rights;
+- cost-sharing rules;
+- queue incentives;
+- strategic interaction.
+
+In other words:
+
+> transmission is not merely engineering.
+
+It is also an institutional and market-design problem.
+
+This perspective may be useful for how I frame my own work.
+
+---
+
+# 45. Connection to the Data Center Seminar
+
+This paper also connects nicely with the previous Harvard Economics seminar I attended on data centers.
+
+The data-center paper asked:
+
+> Where does new electricity demand locate, and how does the grid respond?
+
+This paper asks:
+
+> Which new electricity-generation projects get access to the grid, and how does the allocation mechanism affect investment?
+
+Together:
+
+### Data centers
+
+Spatial allocation of large electricity demand.
+
+### Renewable queue
+
+Allocation of new electricity supply access.
+
+### My UHV work
+
+Spatial expansion of transmission capacity.
+
+These are three different parts of the same electricity-system allocation problem.
+
+---
+
+# 46. Connection to the EV Charging Seminar
+
+The EV managed-charging paper focused on:
+
+> temporal allocation of demand.
+
+This paper focuses on:
+
+> dynamic allocation of grid access.
+
+So across the seminars I have attended, I can now see several dimensions of electricity-system flexibility:
+
+### Temporal demand flexibility
+
+EV charging / demand response.
+
+### Spatial demand flexibility
+
+Data-center location.
+
+### Spatial transmission flexibility
+
+UHV and transmission investment.
+
+### Grid-access allocation
+
+Renewable interconnection queues.
+
+This is becoming a useful conceptual map for me.
+
+---
+
+# 47. What I Learned About Empirical IO
+
+This seminar was also useful as an empirical-IO lesson.
+
+The logic was:
+
+### Institutional setting
+
+Understand the real queue rules.
+
+### Descriptive evidence
+
+Show uncertainty, exit, cost sharing, TPD value.
+
+### Economic mechanism
+
+Uncertainty + option value + externalities.
+
+### Structural model
+
+Build a dynamic game.
+
+### Estimate behavior
+
+Recover payoff parameters.
+
+### Counterfactuals
+
+Evaluate policies not observed historically.
+
+This is a very different style from a simple reduced-form paper.
+
+The strength is that the model can answer counterfactual policy questions.
+
+The cost is substantial complexity.
+
+---
+
+# 48. A Presentation Lesson
+
+I also noticed that the seminar discussion repeatedly returned to institutional detail.
+
+Professors asked:
+
+- Who actually performs the engineering study?
+- Is it CAISO or transmission owners?
+- How long does the study take?
+- How are bonds refunded?
+- Why do projects wait?
+- Why not auction earlier?
+- Why not batch projects differently?
+
+This reminded me again of the lesson from yesterday's data-center seminar:
+
+> a structural model is only as convincing as the institutional understanding behind it.
+
+When presenting my own work, I need to know not just the regression or model, but the real-world process in detail.
+
+---
+
+# 49. What I Still Do Not Fully Understand
+
+There are several technical areas I would like to revisit.
+
+### Equilibrium
+
+- Perfect Bayesian Equilibrium;
+- moment-based Markov equilibrium;
+- approximate belief equilibrium.
+
+### Estimation
+
+- nested fixed point;
+- quasi-maximum likelihood;
+- identification of persistent versus transitory shocks.
+
+### State reduction
+
+- why aggregate local queued capacity is sufficient enough as a state variable;
+- what information is lost by this approximation.
+
+### TPD
+
+- exactly how the scoring rule works;
+- how TPD interacts with capacity-market revenue.
+
+### Welfare
+
+- how to construct a complete social-welfare benchmark;
+- how climate benefits should interact with interconnection subsidies.
+
+---
+
+# 50. Questions Triggered for My Own Research
+
+- How should transmission costs be allocated among multiple beneficiaries?
+- Could transmission cost-sharing create strategic entry incentives in China?
+- How does uncertainty about future network expansion affect generation investment?
+- Could a similar dynamic game exist among firms seeking access to UHV corridors?
+- How should a planner internalize cross-project transmission externalities?
+- Can projects be screened earlier using approximate grid information?
+- What is the welfare trade-off between faster queue clearing and lost cost sharing?
+- How do Chinese grid institutions handle similar interconnection externalities?
+- Could transmission planning and generation entry be modeled jointly in my own work?
+
+---
+
+# 51. Main Takeaways
+
+### 1. Interconnection queues are not just waiting lists.
+
+They are dynamic strategic environments.
+
+### 2. Projects enter partly to learn.
+
+Cost information is produced through the queue itself.
+
+### 3. Waiting has option value.
+
+Projects may remain because future costs can improve.
+
+### 4. Projects create externalities for one another.
+
+Their entry and exit affect congestion and cost sharing.
+
+### 5. Transmission network costs are central to project viability.
+
+They matter more than purely local connection costs for many projects.
+
+### 6. Cluster analysis helps but does not eliminate strategic interaction.
+
+Projects can still exit after learning.
+
+### 7. TPD is a valuable scarce resource currently allocated without a market price.
+
+This motivates auction-based reforms.
+
+### 8. Removing cost insurance improves project selection but reduces connected capacity.
+
+Efficiency has multiple margins.
+
+### 9. Auctions select high-value projects but not necessarily low-cost projects.
+
+Profitability and grid cost are different objects.
+
+### 10. Queue fees shorten waiting but can reduce cost sharing.
+
+Faster queues are not automatically more efficient.
+
+### 11. Information design may be as important as pricing design.
+
+Providing better information earlier could reduce inefficient entry.
+
+### 12. There is no simple optimal mechanism.
+
+Uncertainty, externalities, and strategic behavior interact in complicated ways.
+
+---
+
+## Personal Rating
+
+**Overall interest:** Very high  
+**Technical difficulty:** Extremely high  
+**Relevance to empirical IO:** Extremely high  
+**Relevance to my dissertation:** Very high  
+**Transmission relevance:** Extremely high  
+**Electricity-market relevance:** Extremely high  
+**Policy relevance:** Extremely high  
+**Institutional complexity:** Extremely high  
+**Immediate comprehension:** Moderate  
+**Value for long-run learning:** Extremely high  
+
+**Would I attend another seminar like this?** Yes — even if I cannot fully follow the model in real time.
+
+---
+
+## Short Version for Homepage
+
+**Ashley Langer — *Plugging in the Wind and Sun: Grid Integration with Cost Externalities and Uncertainty***  
+Harvard–MIT Environmental and Energy Economics Seminar · October 1, 2026
+
+This technically demanding empirical-IO paper studies California's renewable-energy interconnection queue using rich CAISO project-level data. The key insight is that the queue is not simply a waiting list: projects must enter to learn their interconnection costs, they may remain because waiting has option value, and their entry or exit changes the network costs faced by other projects through congestion and cost sharing. The paper models this as a dynamic game and evaluates several proposed reforms, including removing implicit interconnection-cost insurance, auctioning scarce Transmission Plan Deliverability (TPD), and charging projects for remaining in the queue. None is a simple fix: better project selection can reduce total connected capacity, auctions select profitable rather than necessarily low-cost projects, and queue fees can shorten waiting while reducing opportunities for infrastructure cost sharing. The seminar was difficult for me technically, but it was especially relevant to my own research on transmission because it showed that grid expansion is not only an engineering problem—it is also a problem of information, strategic behavior, cost allocation, and market design.

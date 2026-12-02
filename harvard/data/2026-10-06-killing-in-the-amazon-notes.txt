@@ -1,0 +1,903 @@
+# Ash Center Seminar Note
+## Killing in the Amazon: Local Political Power and Violence Over Land and the Environment in Brazil
+
+**Date:** October 6, 2026  
+**Venue:** Ash Center for Democratic Governance and Innovation, Harvard Kennedy School  
+**Format:** Luncheon seminar  
+**Broad fields:** Political Economy / Development / Environmental Governance / Land Conflict / Applied Micro  
+**My main interest:** The paper is highly relevant to my own work on forest and land governance in Northeast China, especially because it links local political power, extractive interests, property rights, violence, and forest-related outcomes.
+
+---
+
+# 1. Overall impression
+
+This was not a traditional economics seminar in the narrow sense. It was closer to political science / political economy, but the empirical methodology was very similar to modern applied economics:
+
+- regression discontinuity;
+- causal identification;
+- balance and sorting tests;
+- heterogeneous treatment effects;
+- mechanism exploration;
+- household survey evidence;
+- multiple administrative data sources.
+
+I found the seminar very useful because the topic connects directly to my own interests in forest governance and land institutions.
+
+The most important takeaway was:
+
+> **When local political power becomes closely connected to extractive economic interests, violence over land can increase.**
+
+The paper studies this in the Brazilian Amazon.
+
+---
+
+# 2. Core research question
+
+The paper asks:
+
+> What happens to land-related violence when a mayor with ties to agriculture, livestock, or other extractive interests narrowly wins a local election?
+
+The broader causal chain is:
+
+\[
+Local\ Political\ Power
+\rightarrow
+Extractive\ Interests
+\rightarrow
+Land\ Conflict / Violence
+\]
+
+The paper is especially interested in whether political connections make it easier for extractive actors to:
+
+- occupy land;
+- weaken enforcement;
+- redirect local resources;
+- tolerate or facilitate violence;
+- undermine local property-right claims.
+
+---
+
+# 3. Why the Amazon setting matters
+
+The Brazilian Amazon is a classic setting for studying:
+
+- land conflict;
+- agricultural expansion;
+- cattle ranching;
+- resource extraction;
+- deforestation;
+- weak or contested property rights;
+- violence against rural communities;
+- political capture of local institutions.
+
+The paper frames agriculture, livestock, mining, and related activities as part of an **extractive frontier**.
+
+The key idea is that land becomes economically valuable for extraction or conversion, which creates conflict between:
+
+- local farmers;
+- land claimants;
+- rural communities;
+- Indigenous or marginalized groups;
+- agricultural producers;
+- ranchers;
+- firms;
+- local political elites.
+
+---
+
+# 4. Extractive frontier
+
+The term **extractive frontier** refers to a geographic area where economic expansion is driven by resource extraction or land conversion.
+
+Examples include:
+
+- mining;
+- logging;
+- cattle ranching;
+- agricultural expansion;
+- other land-intensive activities.
+
+The firms or actors involved can be thought of as **extractive enterprises** or extractive-sector interests.
+
+In this paper, the most important political-economic connections appear to involve:
+
+- agriculture;
+- livestock production;
+- related land-intensive sectors.
+
+---
+
+# 5. Identification strategy: close-election RD
+
+The core empirical strategy is a **regression discontinuity design based on close mayoral elections**.
+
+The logic is:
+
+> In very close elections, whether an extractive-connected candidate barely wins or barely loses is approximately as-good-as random.
+
+Let:
+
+\[
+Margin_i
+=
+Vote\ share\ margin\ of\ extractive-connected\ candidate
+\]
+
+Then:
+
+- just below 0 = candidate narrowly loses;
+- just above 0 = candidate narrowly wins.
+
+The RD compares municipalities immediately on the two sides of the cutoff.
+
+The key treatment is therefore:
+
+\[
+Treatment_i
+=
+1(\text{extractive-connected mayor barely wins})
+\]
+
+The main outcome is local violence / conflict over land and the environment.
+
+---
+
+# 6. Why close elections help
+
+A candidate can try very hard to win an election.
+
+But in an extremely close race, the exact distinction between:
+
+- losing by a tiny amount;
+- winning by a tiny amount
+
+is plausibly difficult to manipulate precisely.
+
+Therefore, municipalities just above and below the cutoff should be similar in expectation.
+
+This allows the researcher to interpret the discontinuity at zero as a causal effect of electing an extractive-connected mayor.
+
+---
+
+# 7. Sorting in RD
+
+One methodological issue raised was **sorting**.
+
+The key RD assumption is that units cannot precisely manipulate which side of the cutoff they fall on.
+
+If candidates or local elites could systematically turn razor-thin losses into razor-thin wins, then the treated and control municipalities near the cutoff would no longer be comparable.
+
+So the researcher needs to show:
+
+> no evidence of manipulation around the cutoff.
+
+---
+
+# 8. Sorting vs bunching
+
+These are related but not identical.
+
+### Sorting
+The general conceptual problem:
+
+> actors manipulate assignment around the cutoff.
+
+### Bunching / heaping
+An observable empirical symptom:
+
+> unusually many observations appear just above or below the threshold.
+
+So:
+
+\[
+Sorting = conceptual\ threat
+\]
+
+while:
+
+\[
+Bunching = possible\ empirical\ symptom
+\]
+
+The paper checks whether the running variable looks smooth around the cutoff.
+
+---
+
+# 9. How to test for sorting
+
+Several standard approaches are relevant.
+
+## Density test
+
+Check whether there is a discontinuity in the density of the running variable around zero.
+
+A suspicious jump in the number of observations just above the cutoff would raise concerns.
+
+---
+
+## Covariate balance
+
+Pre-treatment variables should evolve smoothly around the cutoff.
+
+Examples could include:
+
+- prior violence;
+- prior land conflict;
+- municipality characteristics;
+- economic structure;
+- previous political outcomes.
+
+If many predetermined covariates jump at the cutoff, the RD design becomes less credible.
+
+---
+
+# 10. Other standard RD details
+
+The paper uses standard modern RD tools.
+
+### Triangular kernel
+
+A triangular kernel gives more weight to observations closer to the cutoff.
+
+The intuition is:
+
+> observations nearest the threshold are most informative for the local causal effect.
+
+This is not itself a robustness test.
+
+---
+
+### MSE-optimal bandwidth
+
+The researcher uses an MSE-optimal bandwidth.
+
+This balances:
+
+- bias from using observations too far from the cutoff;
+- variance from using too few observations.
+
+The paper also varies bandwidths as a robustness exercise.
+
+---
+
+# 11. Main result
+
+The key result is:
+
+> when an agriculture- or livestock-connected mayor narrowly wins, local violence over land and the environment becomes more frequent.
+
+This is the central causal finding.
+
+The paper therefore interprets local political control as an important channel through which extractive interests can affect land conflict.
+
+---
+
+# 12. What kinds of violence?
+
+The paper discusses both quantitative evidence and anecdotal / qualitative mechanisms.
+
+Violence may include:
+
+- land occupation;
+- intimidation;
+- coercion;
+- attacks;
+- threats;
+- killings;
+- conflicts over land ownership or possession;
+- violence against local farmers or rural communities.
+
+The exact definitions depend on the NGO datasets used in the paper.
+
+---
+
+# 13. Direct political involvement
+
+One mechanism discussed is direct political involvement.
+
+A mayor may:
+
+- hire or support gunmen;
+- directly assist land occupation;
+- mobilize people to seize disputed land;
+- financially support perpetrators.
+
+This is the most direct form of political involvement in violence.
+
+---
+
+# 14. Indirect facilitation
+
+A second mechanism is indirect facilitation.
+
+For example, a mayor may not directly order violence but can make it easier by:
+
+- influencing local police;
+- directing resources;
+- providing fuel, food, or logistical support;
+- tolerating illegal occupations;
+- refusing to act on complaints;
+- weakening enforcement.
+
+This creates a distinction between:
+
+\[
+Direct\ participation
+\]
+
+and
+
+\[
+Political\ facilitation
+\]
+
+---
+
+# 15. Signaling tolerance
+
+Another mechanism is **tolerance**.
+
+If local actors believe that:
+
+> the mayor will not punish violence against farmers or land claimants,
+
+then the expected cost of committing violence falls.
+
+Thus political support can operate even without explicit instructions.
+
+The mayor’s election may signal:
+
+> “local authorities will look the other way.”
+
+This can encourage violence.
+
+---
+
+# 16. Campaign finance and political connections
+
+The paper uses several data sources to identify whether a candidate / mayor is connected to extractive-sector interests.
+
+Possible indicators include:
+
+- occupation;
+- firm ownership;
+- shareholder relationships;
+- tax ID links;
+- campaign contributions;
+- links to agricultural or livestock firms.
+
+The paper appears to combine political, financial, occupational, and regulatory records.
+
+This is one of the strongest data-construction aspects of the project.
+
+---
+
+# 17. Data construction
+
+The paper draws from multiple sources.
+
+Two important NGO sources mentioned in the seminar were:
+
+- **CIMI**
+- **CPT**
+
+These organizations collect information on land conflict, violence, and rural / Indigenous disputes.
+
+The researchers link these data with:
+
+- mayoral election records;
+- candidate occupations;
+- tax IDs;
+- firm / shareholder information;
+- campaign contributions;
+- regulatory records;
+- municipality-level characteristics;
+- federal priority municipality designations.
+
+The data-linking workload appears substantial.
+
+---
+
+# 18. Occupational gradient
+
+The paper studies heterogeneity in the strength of the mayor’s connection to extractive interests.
+
+One dimension is an **occupational gradient**.
+
+Intuition:
+
+> not all mayors are equally connected to agriculture or livestock.
+
+Some may:
+
+- directly work in these sectors;
+- own firms;
+- have stronger occupational links;
+- have weaker indirect ties.
+
+If the violence effect grows with the strength of connection, that strengthens the interpretation that extractive interests matter.
+
+So:
+
+\[
+Stronger\ extractive\ connection
+\rightarrow
+Larger\ violence\ effect
+\]
+
+---
+
+# 19. Regulatory gradient
+
+The paper also discusses a **regulatory gradient**.
+
+I did not fully understand this part during the seminar.
+
+My recollection is that it relates to variation in how strongly municipalities or extractive activities are exposed to federal environmental scrutiny / enforcement.
+
+The basic hypothesis seems to be:
+
+> the effect of an extractive-connected mayor may differ depending on the strength of federal regulatory pressure.
+
+This should be checked against the working paper before using it formally.
+
+---
+
+# 20. Federal scrutiny
+
+One possible outcome / mechanism examined is whether electing an extractive-connected mayor changes federal scrutiny.
+
+The researcher did not find strong detectable evidence that federal scrutiny itself changes sharply after such mayors are elected.
+
+This suggests that the main violence effect may operate more through local institutions than through changes in federal enforcement.
+
+---
+
+# 21. Deforestation puzzle
+
+One of the most discussed findings was:
+
+> there is no clear detectable effect on deforestation.
+
+This is surprising because one might expect:
+
+\[
+Extractive-connected\ mayor
+\rightarrow
+more\ land conflict
+\rightarrow
+more\ agricultural expansion
+\rightarrow
+more\ deforestation
+\]
+
+But the paper finds violence effects without a strong corresponding deforestation effect.
+
+This generated substantial discussion.
+
+---
+
+# 22. Possible explanations for no deforestation effect
+
+Several explanations were raised.
+
+## Timing
+
+Violence may respond quickly.
+
+Land-cover change may take longer.
+
+So the short-run causal window may detect violence before deforestation appears.
+
+---
+
+## Federal environmental enforcement
+
+Federal scrutiny or environmental regulation may limit the conversion of forest even if local violence rises.
+
+---
+
+## Conservation programs
+
+The Amazon has many forest-conservation initiatives.
+
+These programs may generate countervailing forces:
+
+\[
+Local\ extractive\ pressure
+\]
+
+versus
+
+\[
+Conservation\ / regulatory\ pressure
+\]
+
+So violence can rise without producing a large average forest-loss effect.
+
+---
+
+## Measurement
+
+Deforestation may be too coarse an outcome.
+
+Other land-cover changes might better capture:
+
+- pasture expansion;
+- degradation;
+- small-scale clearing;
+- land occupation;
+- forest conversion not immediately visible in the standard deforestation measure.
+
+The researcher mentioned using land-cover change as a potentially more informative outcome.
+
+---
+
+# 23. Victim-level data
+
+An audience member asked whether the researchers could track victims.
+
+This could be very useful.
+
+Victim-level characteristics might reveal:
+
+- who is targeted;
+- whether victims are farmers;
+- Indigenous residents;
+- land claimants;
+- activists;
+- poor rural households.
+
+That would help identify the mechanism more clearly.
+
+For example:
+
+\[
+Political\ capture
+\rightarrow
+violence\ against\ specific\ landholders
+\]
+
+would be more informative than just a municipality-level violence count.
+
+---
+
+# 24. Municipal spending as mechanism
+
+Another audience suggestion was to analyze municipal spending.
+
+Potential categories include:
+
+- agriculture;
+- security;
+- health;
+- local policing;
+- infrastructure.
+
+If extractive-connected mayors systematically redirect public resources, this could reveal how local government facilitates private extractive interests.
+
+Possible mechanism:
+
+\[
+Political\ capture
+\rightarrow
+Budget\ reallocation
+\rightarrow
+weaker\ protection / stronger\ extractive\ support
+\rightarrow
+violence
+\]
+
+---
+
+# 25. Spillovers
+
+Another important question is whether there are spillovers to neighboring municipalities.
+
+Possible channels:
+
+- displaced violence;
+- migration;
+- land grabbing shifting across borders;
+- mobile perpetrators;
+- firms operating across municipal boundaries.
+
+A standard municipality-level RD may miss such spatial externalities.
+
+This is particularly relevant in land and environmental settings.
+
+---
+
+# 26. Election-year behavior
+
+An audience member asked whether mayors / candidates change behavior just before elections.
+
+For example:
+
+> an incumbent may reduce visible conflict or alter enforcement before an election in order to influence voters.
+
+The researcher said this had not yet been fully analyzed.
+
+A dynamic or staggered event-style RD design might help examine:
+
+- pre-election behavior;
+- post-election effects;
+- treatment timing.
+
+This is an interesting extension.
+
+---
+
+# 27. Party ideology
+
+Another question was whether the results are simply driven by party ideology.
+
+For example:
+
+- conservative parties;
+- pro-business parties;
+- agricultural-interest parties.
+
+The researcher reported that controlling for party ideology does not eliminate the main result.
+
+This supports the interpretation that the relevant channel is not merely partisan ideology.
+
+---
+
+# 28. Household survey
+
+The paper also includes household survey evidence.
+
+This part is **correlational rather than causal**.
+
+The survey focuses on remote / marginalized communities in an Amazon district / region.
+
+The purpose is mainly to provide exploratory evidence about mechanisms.
+
+---
+
+# 29. Household perceptions
+
+Households exposed to municipalities with extractive-connected political leadership report feeling more:
+
+> **insecure**
+
+about their land tenure.
+
+Important vocabulary:
+
+- **insecure** = uncertain / threatened / unsafe
+- not “unsecure” in this context.
+
+So:
+
+\[
+Extractive-connected\ political\ leadership
+\rightarrow
+greater\ perceived\ land\ insecurity
+\]
+
+---
+
+# 30. Household responses
+
+Farmers respond by strengthening their land claims.
+
+The survey suggests they may:
+
+- formalize claims;
+- document ownership;
+- fortify boundaries;
+- take defensive actions.
+
+This supports a mechanism in which local political change affects expectations about future property-right security.
+
+---
+
+# 31. Why the survey is useful despite being correlational
+
+The RD identifies:
+
+> whether the mayor causes more violence.
+
+But it does not automatically explain how local households perceive and respond to that political change.
+
+The survey adds qualitative and behavioral context.
+
+So the two empirical components play different roles:
+
+### RD
+Causal effect.
+
+### Household survey
+Mechanism / interpretation.
+
+This is a good example of combining causal identification with exploratory evidence.
+
+---
+
+# 32. What I liked about the paper
+
+Several things were particularly strong.
+
+### 1. Very clean empirical question
+
+The treatment is easy to understand:
+
+> an extractive-connected candidate barely wins.
+
+The outcome is also substantively important:
+
+> land-related violence.
+
+---
+
+### 2. Strong quasi-experimental design
+
+Close-election RD is intuitive and credible if manipulation is ruled out.
+
+---
+
+### 3. Rich administrative data
+
+The data-linking work is impressive.
+
+The paper combines:
+
+- elections;
+- occupations;
+- firms;
+- tax IDs;
+- donors;
+- NGO violence records;
+- federal regulatory data.
+
+---
+
+### 4. Highly policy-relevant setting
+
+The paper speaks directly to:
+
+- forest governance;
+- political capture;
+- environmental protection;
+- rural violence;
+- land rights.
+
+---
+
+# 33. What could be improved
+
+My impression is that the paper still has room to improve on mechanisms.
+
+The main causal result is clear.
+
+But there are still open questions about:
+
+- exactly which local institutions are captured;
+- who the victims are;
+- how spending changes;
+- how police behavior changes;
+- whether land occupation is the key mechanism;
+- why deforestation does not move;
+- whether effects spill over spatially.
+
+More mechanism evidence would make the story even stronger.
+
+---
+
+# 34. Property-right institutions are crucial
+
+One part that I think would help the audience is a clearer explanation of Amazonian land-property institutions.
+
+To fully understand the violence mechanism, an audience needs to know:
+
+- who legally owns land;
+- what informal claims look like;
+- how squatters acquire claims;
+- how titles are formalized;
+- what role municipalities play;
+- what role states and the federal government play;
+- how rural policing works.
+
+Without this institutional context, some mechanisms remain abstract.
+
+This is particularly relevant for an international audience unfamiliar with Brazil.
+
+---
+
+# 35. Connection to my own Northeast China forest research
+
+This paper is especially relevant to my own work because it highlights that forest outcomes cannot be understood only through ecological or economic incentives.
+
+Institutions matter.
+
+A useful transferable framework is:
+
+\[
+Economic\ Interests
++
+Local\ Political\ Power
++
+Property\ Rights
++
+Enforcement
+\rightarrow
+Land\ Use / Conflict / Forest\ Outcomes
+\]
+
+For my own forest-management work, possible analogous questions include:
+
+- Who controls local forest decisions?
+- How secure are land / forest tenure rights?
+- Are local governments aligned with timber, agricultural, or development interests?
+- How does enforcement vary locally?
+- Does political turnover change forest exploitation?
+- Are there local conflicts hidden behind aggregate forest-cover outcomes?
+- Do administrative boundaries create spillovers?
+
+This seminar therefore gave me useful conceptual ideas beyond the Brazilian case.
+
+---
+
+# 36. Methodological takeaway: RD refresher
+
+This seminar was also useful as a refresher on regression discontinuity.
+
+The key things I should remember:
+
+### Assumption
+
+Units near the cutoff are comparable.
+
+### Main threat
+
+Precise manipulation / sorting.
+
+### Diagnostics
+
+- density test;
+- no bunching near cutoff;
+- covariate balance;
+- placebo outcomes.
+
+### Estimation choices
+
+- local linear regression;
+- triangular kernel;
+- MSE-optimal bandwidth.
+
+### Robustness
+
+- alternative bandwidths;
+- alternative polynomial specifications;
+- placebo cutoffs;
+- covariate controls.
+
+---
+
+# 37. Four-sentence summary
+
+If I need to explain the paper quickly:
+
+> The paper studies whether local political capture by extractive interests increases violence over land in the Brazilian Amazon. Using close mayoral elections, it compares municipalities where agriculture- or livestock-connected candidates barely win versus barely lose. Electing an extractive-connected mayor increases local land and environmental violence, while household survey evidence suggests that farmers feel less secure about land tenure and respond by strengthening their claims. The paper highlights how local political institutions can mediate the relationship between resource extraction, property rights, and violence.
+
+---
+
+# 38. Personal takeaway
+
+This was one of the most directly relevant seminars I have attended so far for my own forest-related research.
+
+The most useful conceptual insight is:
+
+> **Environmental outcomes are often political outcomes.**
+
+Forest loss, land conflict, extraction, and conservation depend not only on prices and technologies, but also on:
+
+- who controls local government;
+- whose interests politicians represent;
+- whether land rights are secure;
+- how enforcement works;
+- whether violence is tolerated.
+
+That political-economy perspective is something I can potentially carry into my own research.

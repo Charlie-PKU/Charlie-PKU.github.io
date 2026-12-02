@@ -1,0 +1,315 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>央行 Econ 101 · Central Banking 101</title><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/course.css"><style>.lesson p{font-size:18px;line-height:1.85}.lesson h2{scroll-margin-top:20px}strong{color:#275947}td,th{font-size:17px}a{overflow-wrap:anywhere}@media print{header,.course-toc,.resource-links{display:none}.lesson{border:0;padding:0;break-inside:auto}body{background:white}p,td,th{font-size:11pt!important}}</style></head><body><header><div class="wrap"><a href="../seminars/2026-11-24-tucker-central-banking.html">← Paul Tucker · Seminar notes</a><div class="eyebrow">📘 双语基础讲义 · Bilingual primer</div><h1>央行 Econ 101</h1><p class="intro">Central Banking 101 · 从银行账本到政策沟通</p><nav class="resource-links"><a href="../data/central-banking-101.txt" download>下载 Markdown</a><button type="button" onclick="window.print()">打印 / 另存 PDF</button></nav></div></header><main class="wrap"><nav class="course-toc" aria-label="Contents"><a href="#1-the-map">1. 先看地图：这场报告到底在问什么？ / The map</a><a href="#2-a-bank-balance-sheet">2. 银行的资产负债表 / A bank balance sheet</a><a href="#3-illiquidity-versus-insolvency">3. 缺现金和资不抵债 / Illiquidity versus insolvency</a><a href="#4-one-asset-purchase-four-purposes">4. 同样买国债，可能是在做四件事 / One asset purchase, four purposes</a><a href="#5-collateral-haircuts-and-pre-positioning">5. 抵押品、折扣与预先安排 / Collateral, haircuts, and pre-positioning</a><a href="#6-how-are-short-term-rates-controlled">6. 利率如何被控制？ / How are short-term rates controlled?</a><a href="#7-inflation-versus-the-price-level">7. 通胀下降为什么物价还很高？ / Inflation versus the price level</a><a href="#8-dual-mandate-and-fiscal-interaction">8. 双重使命与财政互动 / Dual mandate and fiscal interaction</a><a href="#9-a-forecast-is-not-a-promise">9. 预测不是承诺 / A forecast is not a promise</a><a href="#10-uhv-bridges-to-uhv-and-electricity-research">10. 和 UHV、电力市场的连接 / Bridges to UHV and electricity research</a><a href="#11-listening-guide">11. 回听路线 / Listening guide</a><a href="#12-english-glossary">12. 英语速查 / English glossary</a><a href="#13-five-checks">13. 五题自测 / Five checks</a><a href="#sources-and-scope">来源与边界 / Sources and scope</a></nav><article><h1 id="econ-101-central-banking-101">央行 Econ 101 / Central Banking 101</h1>
+<p>Paul Tucker 讲座配套中英双语讲义 · 24 November 2026</p>
+<p>这是一份课后教学补充，不是演讲逐字稿，也不是讲者审阅过的材料。数字例子均为教学假设。录音从中途开始；正式报告标题未记录。</p>
+<p>This bilingual primer is an editorial teaching supplement, not an approved transcript. All numerical examples are hypothetical. The recording begins mid-talk; the formal lecture title was not recorded.</p>
+<section class="lesson"><h2 id="1-the-map">1. 先看地图：这场报告到底在问什么？ / The map</h2>
+<p><strong>主线不是“下一次降息多少”，而是“央行的权力应该怎样组织、约束和解释”。</strong></p>
+<p><strong>The question is how central-bank powers should be organized, constrained, and explained—not a prediction of the next rate decision.</strong></p>
+<p>三个层次：①资产负债表：央行买什么、借给谁？②名义制度：承诺稳定什么？③沟通：怎样解释经济前景和政策反应？Tucker 的主张贯穿三者：先明确目的、规则与责任，再选择工具。</p>
+<p>Three layers: (1) the balance sheet—what to buy and whom to lend to; (2) the nominal regime—what to stabilize; (3) communication—how to explain the outlook and policy response. Tucker repeatedly asks for clear purposes, rules, and accountability.</p>
+</section><section class="lesson"><h2 id="2-a-bank-balance-sheet">2. 银行的资产负债表 / A bank balance sheet</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>项目 / Item</th>
+<th style="text-align: right;">假设金额 / Amount</th>
+<th>含义 / Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>央行准备金 / Reserves</td>
+<td style="text-align: right;">10</td>
+<td>银行存在央行、用于结算的余额 / Settlement balances at the central bank</td>
+</tr>
+<tr>
+<td>贷款与证券 / Loans and securities</td>
+<td style="text-align: right;">90</td>
+<td>别人欠银行的钱、银行持有的资产 / Claims owned by the bank</td>
+</tr>
+<tr>
+<td>存款等债务 / Deposits and other debt</td>
+<td style="text-align: right;">90</td>
+<td>银行欠别人的钱 / What the bank owes</td>
+</tr>
+<tr>
+<td>权益资本 / Equity capital</td>
+<td style="text-align: right;">10</td>
+<td>吸收损失的剩余权益 / The residual loss-absorbing claim</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>资产 100 = 负债 90 + 权益 10。准备金是资产，资本是权益，不能混为一谈。</strong></p>
+<p><strong>Assets 100 = liabilities 90 + equity 10. Reserves are an asset; capital is equity.</strong></p>
+<p>存款人同时要取走 20，银行只有 10 的准备金：即使贷款最终能足额收回，也可能一时支付不了。相反，如果贷款价值永久损失 15，总资产变成 85、债务仍是 90，权益就是 −5；这不是单纯缺现金。</p>
+<p>If depositors demand 20 while reserves are only 10, a bank may struggle to pay even when its loans will ultimately be repaid. If loans instead permanently lose 15 in value, assets become 85 against debt of 90: equity is −5. That is a different problem.</p>
+</section><section class="lesson"><h2 id="3-illiquidity-versus-insolvency">3. 缺现金和资不抵债 / Illiquidity versus insolvency</h2>
+<p><strong>Illiquid：现在付不了；insolvent：资产价值不足以覆盖债务。</strong></p>
+<p><strong>Illiquidity is a payment-timing problem; insolvency is a balance-sheet-value problem.</strong></p>
+<p>最后贷款人（lender of last resort）通过有抵押贷款缓解流动性压力。若上述银行借入 10，准备金和对央行的债务同时加 10，权益不变。给资不抵债银行多借 10，也不会自动消除原来的 −5 权益；注资、减记债务或处置才涉及损失分担。</p>
+<p>A lender of last resort can provide collateralized liquidity. Borrowing 10 adds both 10 of reserves and 10 of debt; it does not directly add equity. Recapitalization, debt write-downs, or resolution address loss allocation.</p>
+<p>现场的关键质疑：资产值不是天上掉下来的。恐慌抛售会压低价格，市场支持可能改变银行看起来是否有偿付能力。所以两个概念必须区分，现实判断却常常纠缠。</p>
+<p>The audience's important objection: asset values are endogenous. Fire sales depress prices, and market support can change measured solvency. The concepts differ even when diagnosis is intertwined.</p>
+</section><section class="lesson"><h2 id="4-one-asset-purchase-four-purposes">4. 同样买国债，可能是在做四件事 / One asset purchase, four purposes</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>操作 / Operation</th>
+<th>目的 / Purpose</th>
+<th>应追问 / What to ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>量化宽松 / Quantitative easing (QE)</td>
+<td>宽松金融条件、支持总需求 / Ease financial conditions and support demand</td>
+<td>为什么需要刺激？ / Why stimulus?</td>
+</tr>
+<tr>
+<td>最后做市商 / Market maker of last resort</td>
+<td>缓解交易失灵 / Restore market functioning</td>
+<td>什么才算市场失灵？何时退出？ / What dysfunction, and when to exit?</td>
+</tr>
+<tr>
+<td>政府融资支持 / Government financing support</td>
+<td>帮财政融资 / Support fiscal funding</td>
+<td>谁授权、财政与货币边界在哪？ / Who authorizes it?</td>
+</tr>
+<tr>
+<td>高于合理价值买入 / Above-fair-value purchase</td>
+<td>转移资源给卖方 / Transfer resources to the seller</td>
+<td>谁承担损失？ / Who bears the loss?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>看见“央行买债”还不足以判断政策。必须问目的、价格、风险承担和退出规则。</strong></p>
+<p><strong>The transaction alone does not identify the policy. Ask about purpose, price, risk allocation, and exit rules.</strong></p>
+<p>简化例子：央行从银行买 20 国债，银行的证券 −20、准备金 +20；央行证券资产 +20、准备金负债 +20。把政府与央行合并看，是改变公众持有的公共负债结构和期限风险，并非凭空创造社会真实资源。QE 的传导和分配效应仍可能很重要。</p>
+<p>In a simplified purchase of 20 in government bonds from a bank, the bank swaps securities for reserves. The central bank gains securities and issues reserve liabilities. Consolidating treasury and central bank reveals a change in the composition and duration risk of public liabilities, not free real resources. Transmission and distributional effects can still matter.</p>
+</section><section class="lesson"><h2 id="5-collateral-haircuts-and-pre-positioning">5. 抵押品、折扣与预先安排 / Collateral, haircuts, and pre-positioning</h2>
+<p>抵押品（collateral）是借款违约时可用于保障债权的资产。Haircut 不是“理发”，是估值折扣：合格资产估值 100、折扣 20%，可支持的借款上限是 80，而不是 100。</p>
+<p>Collateral secures a loan. A haircut reduces the value credited for lending: collateral valued at 100 with a 20% haircut supports at most 80 of borrowing.</p>
+<p>Tucker 主张危机前就完成抵押品资格、估值和操作安排，并讨论足以覆盖短期负债的折后抵押品。这是他的制度建议，<strong>不是美国银行目前一律适用的 100% 规定</strong>。预先安排抵押品不等于已借款，也不等于央行已买下该资产；可否再用于其他融资取决于具体安排。</p>
+<p>Tucker advocates assessing eligibility, valuation, and operational readiness before a crisis, discussing haircut-adjusted collateral sufficient for short-term liabilities. This is <strong>a proposed regime, not a universal current US requirement</strong>. Pre-positioning is not itself borrowing or an outright sale; reuse depends on the arrangement.</p>
+<p>为什么重要？平时说“不救”，危机时却发现银行无法使用常规工具，只能破例，规则就失去可信度。这连接到道德风险：预期一定被救，可能改变事前承担风险的激励。</p>
+<p>Why it matters: a refusal is less credible if operational unpreparedness forces exceptions during a crisis. Expectations of rescue can also weaken incentives to manage risk—moral hazard.</p>
+</section><section class="lesson"><h2 id="6-how-are-short-term-rates-controlled">6. 利率如何被控制？ / How are short-term rates controlled?</h2>
+<p>走廊（corridor）的直觉：若合格银行能以较低利率把钱存入央行，以较高利率借钱，市场隔夜利率通常受两者约束。现实中的准入、抵押品和借款污名使边界不完全机械。</p>
+<p>In an idealized corridor, a deposit facility provides a lower outside option and a lending facility an upper one. Access restrictions, collateral constraints, and stigma complicate the bounds in practice.</p>
+<p>充裕准备金体系（ample-reserves system）：准备金足够充裕时，央行主要通过设定管理利率影响短端利率，而不必每天精确微调准备金数量。美联储的重要工具是准备金余额利率 IORB。<a href="https://www.federalreserve.gov/econres/notes/feds-notes/implementing-monetary-policy-in-an-ample-reserves-regime-the-basics-note-1-of-3-20200701.html">官方入门</a></p>
+<p>With ample reserves, administered rates anchor short-term rates without fine daily adjustments to reserve supply. IORB means interest on reserve balances. Tucker's corridor discussion is an institutional alternative, not a description of every feature of current Fed practice.</p>
+<p><strong>利率政策的立场、准备金数量、危机流动性支持是相互关联但不完全相同的维度。</strong></p>
+<p><strong>The policy stance, reserve quantity, and emergency liquidity support are related but distinct dimensions.</strong></p>
+</section><section class="lesson"><h2 id="7-inflation-versus-the-price-level">7. 通胀下降为什么物价还很高？ / Inflation versus the price level</h2>
+<p>物价指数从 100 涨到 110，是 10% 通胀；第二年涨到 112.2，是 2% 通胀。通胀回到 2% 不意味着价格回到 100。通胀下降叫 disinflation；物价总水平下降才叫 deflation。</p>
+<p>A price index rising from 100 to 110 means 10% inflation. Rising next to 112.2 means 2% inflation. Disinflation means slower price increases; deflation means a falling overall price level.</p>
+<p>通胀目标通常不要求完全补回过去的价格偏离。价格水平目标要求回到既定价格路径；如果路径按每年 2% 增长，第二年目标是 104.04，而非 100。平均通胀目标是否补偿过去、补偿多久，要看规则，不能只看名称。</p>
+<p>Inflation targeting generally does not require fully reversing past price-level misses. Price-level targeting aims to return to a specified path: with 2% annual growth, the year-two target is 104.04, not 100. Average inflation targeting requires an explicit understanding of the averaging and makeup rules.</p>
+<p>Tucker 偏好公众容易理解的明确通胀目标，并担心模糊的平均窗口。<strong>这是他的评价；美联储的 2% 目标衡量指标是总体 PCE 价格指数，不是 CPI，也不是仅核心 PCE。</strong> Core inflation 剔除食品和能源，有助诊断持续压力，但不等于能源价格对福利无关。<a href="https://www.federalreserve.gov/faqs/economy_14400.htm">Fed 目标说明</a></p>
+<p>Tucker favors a clear, intelligible inflation target. The Fed's 2% objective is measured using headline PCE inflation, not CPI or core PCE alone. Core measures help diagnose persistent pressures; they do not make energy costs irrelevant to welfare.</p>
+</section><section class="lesson"><h2 id="8-dual-mandate-and-fiscal-interaction">8. 双重使命与财政互动 / Dual mandate and fiscal interaction</h2>
+<p>双重使命（dual mandate）是最大就业与物价稳定。短期需求扩张可能推高就业，也可能增加通胀压力；央行无法仅靠永久低利率，随意选定任何长期失业率。长期就业还受生产率、制度和人口影响。滞后效应（hysteresis）提醒我们，严重衰退也可能留下长期疤痕。</p>
+<p>The dual mandate concerns maximum employment and price stability. Demand stimulus can support employment but may raise inflation pressure. Permanently low rates do not permit any chosen long-run unemployment rate. Productivity, institutions, and demographics matter; hysteresis means downturns can also leave lasting scars.</p>
+<p>Tucker 提出一个政治经济学问题：如果财政当局预期央行总会补位，是否反而减少必要的财政刺激？现场有人反驳，政治激励也可能造成过度刺激。<strong>这是有争论的战略互动，不是“财政总是刺激不足”的定律。</strong></p>
+<p>Tucker asks whether expected monetary accommodation can weaken fiscal incentives to act. An audience member counters that political incentives may instead encourage excessive fiscal stimulus. This is a contested strategic interaction, not a universal theorem.</p>
+</section><section class="lesson"><h2 id="9-a-forecast-is-not-a-promise">9. 预测不是承诺 / A forecast is not a promise</h2>
+<p>前瞻指引（forward guidance）涉及未来政策路径，但可能是有条件预测，也可能带有承诺成分。反应函数（reaction function）解释：如果通胀、就业和风险发生变化，政策如何调整。</p>
+<p>Forward guidance concerns future policy but can contain either conditional projections or commitments. A reaction function explains how policy responds to inflation, activity, and risks.</p>
+<p>“如果通胀下降，我们预计降息” ≠ “无论通胀怎样都一定降息”。情况变了而政策改变，不自动证明央行失信。要检查原来陈述的条件。</p>
+<p>“If inflation falls, we expect to cut rates” differs from “We will cut regardless of inflation.” A changed decision is not automatically a broken promise; check the original conditions.</p>
+<p>SEP 是经济预测摘要（Summary of Economic Projections）。点阵图（dot plot）展示参与者各自对适当利率的判断，<strong>不是一次集体投票通过的未来承诺，也不能把各变量中位数组成必然自洽的一份预测</strong>。<a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250917.htm">官方预测说明示例</a></p>
+<p>The SEP contains participants' projections under their individual assessments of appropriate policy. Its dots are not a voted collective promise. Combining medians across variables need not produce a single internally consistent forecast.</p>
+<p>Tucker 认为沟通应围绕经济前景、风险与反应函数，而不只告诉市场下一步动作。观众反驳：点阵图的偏离可能本来就反映对经济意外的合理反应；他承认这种证据值得认真考虑。</p>
+<p>Tucker wants communication centered on the outlook, risks, and responses rather than the next move alone. An audience member argues that deviations from dots can already reflect sensible responses to surprises. Tucker acknowledges that this evidence matters.</p>
+<p>Second moment 指方差或不确定性；third moment 涉及偏度。两个预测均值相同，风险可能完全不同。比如“两种情景各半：1% 或 3%”与“几乎确定 2%”，平均都是 2%，但决策者面对的风险不同。</p>
+<p>Second moments concern variance; third moments concern skewness. Equal means need not imply equal risks: a 50–50 chance of 1% or 3% inflation differs from near-certainty of 2%.</p>
+</section><section class="lesson"><h2 id="10-uhv-bridges-to-uhv-and-electricity-research">10. 和 UHV、电力市场的连接 / Bridges to UHV and electricity research</h2>
+<p>以下是课后研究联想，不是讲者给出的电力市场结论。</p>
+<p>The following are editorial research connections, not electricity-market findings from the lecture.</p>
+<p><strong>① 同一工具、多种目标。</strong> 一条 UHV 线路可能用于消纳新能源、缓解拥塞、保供或地区再分配。像“央行买债”一样，观察到建设本身还不能识别政策目的或福利机制。实证与结构反事实需要说明目标、替代政策及费用由谁承担。</p>
+<p><strong>One instrument, multiple objectives.</strong> A UHV line can support renewable integration, relieve congestion, improve reliability, or redistribute surplus. Observing construction alone does not identify its purpose or welfare mechanism. Specify the objective, alternative, and incidence of costs.</p>
+<p><strong>② 实物能力不等于制度可用性。</strong> 电网已经连通，不代表跨省交易、调度权和结算机制允许充分使用；类似有资产却没完成可操作的抵押安排。这是类比，不是说电网等同于银行。</p>
+<p><strong>Physical capacity is not institutional usability.</strong> Interconnection does not guarantee that trading rights, dispatch rules, and settlement permit full use. Model operational access alongside physical capacity.</p>
+<p><strong>③ 事后救助预期改变事前投资。</strong> 若发电商预期拥塞损失最终由电网扩建或补偿兜底，选址激励可能变化。研究可以比较有承诺的规则与临时处置；需要数据检验，不能预设道德风险一定存在。</p>
+<p><strong>Expected intervention changes investment incentives.</strong> Anticipated grid expansion or compensation may affect siting. Compare committed rules with discretionary intervention, rather than assuming moral hazard without evidence.</p>
+<p><strong>④ 预测、承诺和反应规则分开。</strong> 电力需求预测不是保底利用小时承诺；可再生能源出力偏离预测，也不自动意味着规划失败。评估应使用事前可得信息、预测分布和调度反应规则。</p>
+<p><strong>Separate forecasts, commitments, and response rules.</strong> A demand forecast is not a utilization guarantee. Evaluate planning with ex-ante information, uncertainty, and dispatch responses, not realized outcomes alone.</p>
+</section><section class="lesson"><h2 id="11-listening-guide">11. 回听路线 / Listening guide</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>录音位置 / Approximate time</th>
+<th>带着什么问题听 / Listening question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00–08:35</td>
+<td>谁在决策？制度为什么要能向公众解释？ / Who decides, and why must the regime be explainable?</td>
+</tr>
+<tr>
+<td>08:35–18:00</td>
+<td>同样扩表，为什么政策意义不同？ / Why can balance-sheet expansion serve different policies?</td>
+</tr>
+<tr>
+<td>18:00–26:00</td>
+<td>流动性与偿付能力为何难划界？ / Why is the liquidity–solvency boundary difficult?</td>
+</tr>
+<tr>
+<td>26:00–35:00</td>
+<td>通胀制度与财政激励怎样互动？ / How do nominal regimes and fiscal incentives interact?</td>
+</tr>
+<tr>
+<td>35:00–48:30</td>
+<td>央行应解释下一步，还是解释如何判断？ / Should communication explain the next move or the decision rule?</td>
+</tr>
+</tbody>
+</table></div>
+<p>时间为机器转写的近似定位，不能代替完整上下文。MPC 可能误转为 NPC，SEP 可能误转为 set；不要把机器词形当成新术语。</p>
+<p>Timestamps are approximate. The transcript sometimes renders MPC as NPC and SEP as “set.” These are transcription issues, not new concepts.</p>
+</section><section class="lesson"><h2 id="12-english-glossary">12. 英语速查 / English glossary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>中文与直觉 / Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balance sheet</td>
+<td>资产负债表：谁拥有什么、欠什么 / Assets, liabilities, equity</td>
+</tr>
+<tr>
+<td>reserves / capital</td>
+<td>准备金 / 资本；结算资产 / 损失缓冲</td>
+</tr>
+<tr>
+<td>liquidity / solvency</td>
+<td>流动性 / 偿付能力</td>
+</tr>
+<tr>
+<td>collateral / haircut</td>
+<td>抵押品 / 估值折扣</td>
+</tr>
+<tr>
+<td>pre-position</td>
+<td>预先安排好、备好 / Arrange in advance</td>
+</tr>
+<tr>
+<td>encumbered asset</td>
+<td>使用权受抵押等约束的资产 / An asset pledged or otherwise restricted</td>
+</tr>
+<tr>
+<td>repo</td>
+<td>回购交易，经济上常类似有抵押融资 / Sale with agreement to repurchase</td>
+</tr>
+<tr>
+<td>lender of last resort</td>
+<td>最后贷款人，借钱支持流动性</td>
+</tr>
+<tr>
+<td>market maker of last resort</td>
+<td>最后做市商，支持市场交易功能</td>
+</tr>
+<tr>
+<td>moral hazard</td>
+<td>道德风险：保障改变事前激励</td>
+</tr>
+<tr>
+<td>resolution</td>
+<td>金融机构处置：安排损失与持续关键功能</td>
+</tr>
+<tr>
+<td>sterilization</td>
+<td>冲销：抵消操作对准备金等的影响；方式依框架而异</td>
+</tr>
+<tr>
+<td>corridor / floor</td>
+<td>利率走廊 / 地板体系</td>
+</tr>
+<tr>
+<td>administered rate</td>
+<td>央行直接设定的管理利率</td>
+</tr>
+<tr>
+<td>nominal anchor</td>
+<td>名义锚：稳定价格等名义预期的制度基准</td>
+</tr>
+<tr>
+<td>dual mandate</td>
+<td>双重使命：就业与物价稳定</td>
+</tr>
+<tr>
+<td>hysteresis</td>
+<td>滞后效应、长期疤痕</td>
+</tr>
+<tr>
+<td>outlook</td>
+<td>经济前景，不只是下一次政策动作</td>
+</tr>
+<tr>
+<td>reaction function</td>
+<td>反应函数：情况变了如何调整</td>
+</tr>
+<tr>
+<td>forward guidance</td>
+<td>前瞻指引</td>
+</tr>
+<tr>
+<td>dot plot / SEP</td>
+<td>点阵图 / 经济预测摘要</td>
+</tr>
+<tr>
+<td>basis point (bp)</td>
+<td>基点；25 bp = 0.25 个百分点，不是 25%</td>
+</tr>
+<tr>
+<td>gradualism</td>
+<td>渐进调整</td>
+</tr>
+<tr>
+<td>pre-cooked</td>
+<td>事先商定、预先安排好；此处不是烹饪</td>
+</tr>
+<tr>
+<td>sit on one's hands</td>
+<td>按兵不动</td>
+</tr>
+<tr>
+<td>renege on a promise</td>
+<td>违背承诺</td>
+</tr>
+<tr>
+<td>spoon-feed the market</td>
+<td>把下一步直接喂给市场；讲者带批评意味的表达</td>
+</tr>
+<tr>
+<td>where the rubber hits the road</td>
+<td>理论进入实际操作的关键处；转写可能不完整</td>
+</tr>
+<tr>
+<td>positive / normative</td>
+<td>实证或描述性判断 / 规范性判断；不是积极 / 消极</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="lesson"><h2 id="13-five-checks">13. 五题自测 / Five checks</h2>
+<ol>
+<li>银行借入准备金 10，资本是否自动增加 10？ / Does borrowing reserves create equity?</li>
+<li>通胀从 10% 降到 2%，物价是否回到原点？ / Does disinflation reverse the price level?</li>
+<li>抵押品 100、haircut 20%，最多支持多少借款？ / How much borrowing is supported?</li>
+<li>点阵图是否是未来利率的集体承诺？ / Are the dots a collective promise?</li>
+<li>同样买国债，为什么需要不同规则？ / Why might identical bond purchases need different regimes?</li>
+</ol>
+<p><strong>答案 / Answers：</strong> ①否，同时增加资产和债务 / No: both assets and debt rise. ②否，通常仍在涨 / No: prices are still rising. ③80。④否，是个人有条件判断 / No: individual conditional assessments. ⑤目的、定价、风险分担和退出条件不同 / Purposes, pricing, risk allocation, and exit conditions differ.</p>
+</section><section class="lesson"><h2 id="sources-and-scope">来源与边界 / Sources and scope</h2>
+<ul>
+<li><a href="https://www.economics.harvard.edu/seminars-macroeconomics-policy">Harvard official seminar schedule</a>：确认日期、讲者、系列及常规时间地点；未给出正式标题。</li>
+<li><a href="https://www.hks.harvard.edu/about/paul-tucker">Paul Tucker · Harvard Kennedy School</a>：身份与经历。</li>
+<li><a href="https://www.federalreserve.gov/econres/notes/feds-notes/implementing-monetary-policy-in-an-ample-reserves-regime-the-basics-note-1-of-3-20200701.html">Fed · Ample-reserves primer</a>：操作框架基础。</li>
+<li><a href="https://www.federalreserve.gov/faqs/economy_14400.htm">Fed · Inflation objective</a>：PCE 与 2% 目标。</li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250917.htm">Fed · SEP explanatory example</a>：个人预测与各自政策假设；链接用于解释结构，不作为今天利率数据。</li>
+<li>讲座论点与讨论来自用户提供的约 49 分钟转写。历史事件动机、个别机构评价及改革建议不作为已经证实的因果结论。未找到可确认与本场对应的公开论文，未附无关论文。</li>
+</ul>
+<p>Lecture arguments come from the supplied recording transcript. Institutional criticisms and reform proposals are attributed views, not settled causal findings. No public paper was confirmed for this specific talk.</p></section></article></main></body></html>

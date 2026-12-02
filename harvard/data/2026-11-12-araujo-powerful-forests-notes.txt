@@ -1,0 +1,612 @@
+论文作者  00:00
+ The players to be here so representing this paper powerful forests correctly. I saw some. Is a student, my guy and this paper is about. Valuing tropical forests for the energy markets, in particular the value of the Amazon forest for the energy markets in Brazil. So this is a picture of the Amazon and it captures the three main elements of the paper. You have the forest, you have the river and you have the coal. This picture of stayen by Sebastian, which is maybe one of the most celebrated for, and these three elements.
+
+论文作者  00:48
+ They are connected in the Amazon. It rains a lot every single day, and that's because of the connection of the around 400 billion trees that are in the Amazon in its connection with rainfall. So the idea of this paper is to take this connection of the trees and rainfall and put this together with a model of supply and demand for energy markets in Brazil.
+
+论文作者  01:15
+ So in order to do that, we need to model and measure the water cycle okay, and so to do that, I'm going to take a couple of slides to take you all back to high school for us to discuss the water cycle, a really complex, but a very important one.
+
+论文作者  01:33
+ So the water cycle starts in the ocean. You have the energy of the sun is going to evaporate the ocean water, increasing atmospheric humidity. And then because of atmospheric circulation, this humidity is going to be transported to continental land, creating rainfall. Then this rainfall goes to the river and eventually back to the ocean clothes in the ocean.
+
+论文作者  01:57
+ However, in the presence of tropical forests such as the Amazon. The Congo and Southeast Asia, this cycle is much more complex and much more beautiful. Because what happens is that in order to survive these billions of trees, they are constantly capturing water from the soil, absorbing water from the soil, and then by transpiration and evaporation, they deliver back a portion of this rainwater to the atmosphere so the trees, they are effectively recharging the atmosphere.
+
+论文作者  02:33
+ So in the presence of tropical forests, not only you are increasing the total level of rainfall, but you are also prolonging the reach of rainfall further into continental, and then why do we care? We care because we build stuff with that. So it's important for the agricultural sector, it's important for the energy sector.
+
+论文作者  02:56
+ So if we have too much deforestation, we are going to have less rainfall. How weaker river flow hydropower plants are going to generate less energy price, energy is going to increase, welfare is going to change, profits are going to change and producer surplus is going to be. So what we want to do is to measure the value of these trees here. For the energy sector in this is what we're frankly doing this. This mechanism of this transportation of moisture. It has a pretty cool name in Natural Sciences which is the Amazon Flying Rivers. I don't know if we have this like a name so cool in and this is what it looks like in real life, okay so this is the transport of moisture from the ocean through the Amazon.
+
+论文作者  03:50
+ What happens is it comes from the ocean, it goes through the Amazon, it gets recharged, then it hits the Andes, the Andes. It bends and washes the rest of South America. So what is interesting in this picture here is that you can see that the presence of the Amazon is not only going to affect rainfall within the Amazon, but it's also going to affect rainfall in other parts of South.
+
+论文作者  04:18
+ And this matters because this is the location of hydropower plants in Brazil, so hydropower plants in Brazil comes for around 60%,, 64% of the electricity generation in Brazil. So it's a pretty big part of the energy source and these are their locations. So you can see in Green here the hydropower plants in the Amazon basin, but also in blue. This is the Taihu hydropower plant, the largest one. They are located in the Paranapanema River Basin and they are affected by the Amazon flooding. So this is what this is, why it matters.
+
+论文作者  04:57
+ So what we want to do in this paper is we're going to take three steps. So first, we're going to map the forest station on energy supply. This is going to act as a shift in the supply of energy in Brazil, then we are going to have a market equilibrium.
+
+论文作者  05:14
+ The counterfactual that I'm bringing here today is a counterfactual of reforestation, so we're going to have a positive shock in the supply for energy in Brazil is going to affect the market. Equilibrium is going to change welfare in this market, and this is going to allow us to put a price tag in the forest through energy markets.
+
+论文作者  05:34
+ So we're not going to talk about carbon stocks and all of that. So each part of these three steps here are going to speak to a different literature. So the first part of deforestation on energy supply, a big part of this, This first box here is measuring the impact of deforestation on rainfall. This is something that comes from the natural sciences, so the seminal paper is from 1979, so it's a very long standing literature.
+
+论文作者  06:03
+ This is one of the most beautiful papers I've ever read, and the idea is to bring this these two economics because then we can discuss identification and we can discuss so things that we care about in the economics. And then of course, this this idea of looking at forests affecting climate beyond carbon emissions is pretty new to economics.
+
+论文作者  06:27
+ I have a paper of that and these two papers here, it's about agricultural. So the idea here is to talk about energy and not, of course, there is a huge literature on energy markets. Our contribution here is that we see forests as an input for energy markets that's what is different.
+
+论文作者  06:47
+ And then, on the value of the forest, there is also a huge literature on the value of ecosystem services, but usually in economics, we just focus on the forest as a carbon stock, and I think this has very important implications for for the policy and can talk more about that at the end of the Okay. So we're going to start on the first step here. And in order to do that, we're going to break it down to three further steps of bottle steps. The first one, we're going to map deforestation on rainfall and deforestation on river flow, because it's river flow that's going to be converted to to energy generation.
+
+论文作者  07:31
+ All of that just to measure the shift in the supply of energy then we have supply and demand.
+
+发言人2  07:38
+ In Chinese, so I just wanted to talk about the mechanism a little bit because there's conservation of water, so the water that this mechanism is moving water further downwind, so it's going to end up in the Parana River Basin instead of the Amazon River Basin, but the total amount of water going down the rivers is the same, right?
+
+论文作者  08:04
+ No, it's not the same we can measure that actually.
+
+发言人2  08:06
+ No, it's got to be the same. This total amount of water coming from the ocean is the same and it's got to end the each droplet of water. It's got to end up in one river basin and the other, so it seems like this is, you know.
+
+论文作者  08:19
+ No, because it depends on like it depends on the.
+
+发言人2  08:21
+ The rainfall isn't the same, but but ultimately each drop of water from the ocean, the rainfall is different. I totally agree with that it goes up and down, up and down, and but the the total amount of water in a in rivers in Brazil has got to be unaffected. It's just being re rearranged. Just I want to make is that.
+
+论文作者  08:39
+ 都玩。 So I think it depends on the the time frame that we're thinking because you have rainfall that goes to the soil right and then it stays there. If you don't have a forest to capture that water and throw it back to the to the atmosphere, it's not like all of the rainfall is going to be.
+
+发言人2  08:57
+ I see, so there's an there's an additional variable of like alpha for reproduction.
+
+论文作者  09:03
+ Not only this, but like the rainfall, can stay on the soil, like if you don't have a forest to capture the water from the soil, it can stay on the soil. It's not going to go underground some places for a fires. It's when you stay on the soil for a very long time, a very long time for a dozen. For geology, for example, it's not. It's not that all of the it's not like deforestation is not going to change the total amount of water that is going to affect the.
+
+发言人2  09:35
+ I'm not sure about it. It may matter. It may matter for equal if you're in okay.
+
+发言人3  09:40
+ You're thinking like behavior is moving the power plants.
+
+发言人2  09:44
+ Yeah. Like like like you're gonna find like there's a decline in power plants and like the one river is gonna dry up and the upstream, the downstream river is gonna dry up, but the upstream river is gonna get more water, and so that would be a reallocation of hydropower from one to the other with another caveat that it kind of depends on how uphill or downhill the rainfall is.
+
+发言人2  10:05
+ So if this mechanism moves the rainfall further uphill, that's going to lead to more power. So yeah, it's basically you're reallocating kind of where the water enters the rivers, and that's what's going to matter. I don't think I think we're wrong.
+
+论文作者  10:17
+ Yeah, but then we're going to measure that. And what we see is that first station is going to decrease reform. So even if there is this more complicated story, at least empirically, this is not what's happening. And so if, as I go through this step series is something that is not connected with what we're thinking we can, we can discuss this.
+
+发言人2  10:35
+ Okay. Great.
+
+发言人3  10:41
+ Is this is the incoming water from the ocean dependent on the vigor of this cycle to begin with? I mean, that's it's the or is that just a result of, you know, normal.
+
+论文作者  10:56
+ Okay. So that's that's.
+
+发言人3  10:56
+ South Southern trade.
+
+论文作者  10:58
+ Okay, so that's a very good question. Can I hold it until I show the the regressions? Because then when I talk about identification, I will talk exactly about this. Okay, so we are going to measure the line rivers, and this comes a lot from my other paper, that on exportation, rainfall and and agriculture. But here we have a totally different geographical scope. And then what I think it's nice about what Jenny was saying is that, in principle, this could be a very complicated one. And then we have the location of the rivers and the hydropower plants.
+
+论文作者  11:38
+ So what we're going to do here is we're trying to build simple expressions that we can put it all together and have a close form solution. So in this first part, here is that we're trying to bring this literature from natural sciences to economics.
+
+论文作者  11:54
+ So we are going to have an econometric approach for our plan. So this is an illustration of the Amazon. Have the ocean, the forest, deforestation, and then suppose I want to understand how this deforestation configuration is is going to affect the right wall on this white pixel.
+
+论文作者  12:15
+ So ideally, what I would like to do is to follow a cloud from the ocean as it moves across continental land. Until it precipitates and along this trajectory, I would like to count the number of trees that this cloud has been exposed. This is what I would like to do.
+
+论文作者  12:34
+ So what I do is I build this trajectory of a transportation. So it's a general circulation model that is just tracking this cloud as it moves across the plain. And then I just count the number of forest pixels along the way, the higher the exposure to the forest, the higher the the moisture or the humidity that it has to the river.
+
+论文作者  13:00
+ So in this scenario a A. For example, I have what I'm going to call this den forest, which is a count of 14 pixels of in scenario bi, could have a different back trajectory. Then I would have a different count of open wind force pixels for ten.
+
+论文作者  13:18
+ So what I would expect is that in scenario B, I'm going to have less rainfall on the white pixel than in scenario. Then, of course, you can think that this pixel may be more important than this pixel for the white pixel because of distance.
+
+论文作者  13:35
+ And then to account for that, we're just going to have this parameter theta here between zero and one. And then each step that I take, I'm going to discount the Count of Forest by Theta. So in the end, oak wood forest is just a sum of the weighted forest pixel. I'm going to call this the oak wood forest and this is a very important variable in this model. So again, this could be much more complicated because you have circulation and interaction with the forest, but the idea here is that we reduce all of this complication to a one dimensional object is oak wood forest, and then we just model rainfall as a function of this cooling fault.
+
+论文作者  14:23
+ How can we do this in the data? So this is going to be Rl? Yes, great question on the previous slide just to make sure I'm understanding if the batch trajectories are being affected by the deforestation. Is that a problem or that's not a problem? This is going to be a problem and it's the same question, although I'm going to talking, fusing, fusing. Okay, so how can we measure that? So this is going to be our sample. So it's the Amazon Basin River and the Parana River Basin, so the the selection criteria here for for our sample is that the sample is affected by the Amazon fly rivers and it affects the river flow for hydropower plants in.
+
+论文作者  15:09
+ So for example, this part here it has hydropower plants, but it's not affected by the Amazon fly, so for this part here of the climate model, it's not going to be our sample. Then we build this this general circulation model effectively. We just take era five data, It's monthly data, then for each coordinate so longitude and level, it gives me the direction and velocity of the winds.
+
+论文作者  15:36
+ And I can just integrate this to build this trajectory. It's a general circulation model. We're going to build the opening forest at the local level. And then we aggregate that at the animal level, so that we can say that we are underestimating the value of the forest. And now I'm going to talk more about why that's the case. To. And then, we have to overlap these trajectories with land use data, So which pixel is a forest and which pixel has been a forest.
+
+论文作者  16:10
+ And for that, we're going to use map data. And then for the discount parameter, this Theta parameter, it's going to be this.9 eight, two. And that's because it matches exactly a very important empirical statistics in natural sciences, which is how much of the rainfall in the Amazon is there because of the Amazon and this is around 36%.
+
+论文作者  16:36
+ So this with this parameter and the regression regression that I'm going to show in 1min, I can match this statistic. Okay, so and this is not like this is not mechanical like in principle it could. It could go really wrong if maybe there is no parameter between zero and one that's going to match these statistics, but this is not what what happens. So yeah, that shouldn't that parameter be dependent on? So if you have a mouth usually much more coming down, the data is slower. And.
+
+论文作者  17:08
+ 看这个。 Yeah, I think what a nice way to see that would be importantly is that we estimate. So we're going to just make a model for the entire sample, but you can break that sample any way that you would like, and the estimate is pretty bor to each other.
+
+论文作者  17:30
+ So all of this.
+
+发言人2  17:30
+ Is that because there are sort of major ramparts in this area, it's not kind of exactly.
+
+论文作者  17:34
+ Yes, yes, yes, if you have the on this here and then this part here is pretty much flat. But there are changes in topography. But then the point is, is it empirically important? It doesn't seem? Okay. So with the data with the model, this is going to be our empirical specification. We have here the upwind forest and here we have rainfall fixed effects, trends, controls specifically about controls, and then two questions here.
+
+论文作者  18:09
+ So specifically about the controls we are controlling for the total length of the vector trajectory on continental land, it's a way of controlling for some characteristic of these vector trajectories. It doesn't make any difference for for the estimates. But then let's look at Column one, for example, here. So here we have just the two way fixed effects, fixed effect and year fixed effect. The estimate is positive, which makes sense from the literature you have a higher level of exposure to the forest. You're going to have more rainfall.
+
+发言人2  18:46
+ Can you control for the distance, the ocean on the trajectory of the direction, or is that coming there?
+
+论文作者  18:51
+ Here I'm, I'm controlling for it.
+
+发言人2  18:53
+ If you're controlling.
+
+论文作者  18:54
+ In all of the specifications, I'm controlling for the length of the Internet. So in column three here, what I have is this linear trend, so each pixel is going to have a specific linear trend, and then we see that the estimate is going to go higher.
+
+论文作者  19:10
+ So this is trying to capture this idea of climate change, and it has heterogeneous trends on rainfall, for example, and then we are going to have an instrumental, variable approach. So one problem with this specification here is that we have deforestation affecting rainfall, but we also could have rainfall affecting deforestation because rainfall is not affected because it's affect the decision to deforest. And so the idea here is that on the upwind forest variable, we are mixing two variations, one is deforestation and the other one is the certification.
+
+论文作者  19:53
+ So the instrument is fixed for station in 1985, which is the first year that we have data for the first station and only allow for variation in atmospheric pressure. So this is kind of a potential wind force. So we're going to use that as an instrument for the opening force, and we see these problems, 204.
+
+论文作者  20:14
+ So you see that doesn't make much difference, but that's that's that's good. And then two, then the two questions here, I think the two questions are about the identification of it with this instrument. So as long as the first station is not affecting atmospheric pressure, then the instrument here is valid, Okay, so can the first station affect this?
+
+论文作者  20:40
+ This this global factor of atmospheric circulation? So the consensus and the textbook answer that nobody can, So these trajectories are going to be determined by the difference between the temperature on the equator and on the Poles and the fact that we are on this huge piece of rock that's moving across the sun at 100000km/h and it's rotating around itself, creating the Coriolis effect.
+
+论文作者  21:11
+ It's these small changes on this planetary system that is going to affect the climate. That said, there is a very important difference. That is not the consensus in this literature, which is called the they created. This theory called the biotic bulb theory. It says that deforestation on a very large scale in Amazon could affect global patterns of ocean transport, and the problem is that there is not an empirical way to test this model.
+
+论文作者  21:44
+ So so. It's really hard to get an empirical test for whether this theory makes sense or not, and in simulated models you need to have some parameters that needs to be calibrated on a very, very far from the from what we would see as reasonable parameters in order to generate this kind of. But that's that's a very important aspect.
+
+论文作者  22:11
+ And if there is some very ambitious student out there, I think this could be a really nice. What happens if there is a small chance that this theory is true, because then the value of the forest is to explode? One thing is for you to affect carbon stock carbon emissions, and we kind of understand what is going to to to impact the global temperature, but it's a totally different thing to to change this.
+
+论文作者  22:40
+ This global patterns of this could be really complex, so even if there is a very small percentage chance that this theory is is true, that would be really interesting to have. That said, I'm not going to do that. You can also talk about inference, and here it's just like, in my experience, if you have one clustering strategy in the paper, they always ask for another one. If you have three, they always ask for another one. So here we just have one at the pixel level.
+
+论文作者  23:19
+ So just accounts for the temporal correlation in the error term, but that's because we're pretty confident on the inference here. You can cluster at like low level basin and the geography of the the river basins, for example, you can run only standard errors until the threshold is a thousand kilometers and these standard deviations here are not going to move Okay, so this is physics and the data. The data, the data is good, and it's especially the first state here. It's strong even if you are offer only standard errors.
+
+论文作者  23:57
+ And by strong, I don't mean, like I start above ten. I mean, I start above above how is above 200. So we're not very concerned with with interests here, and I don't know if I answered your questions and your questions. I'm I'm curious, like because here you are shown that.
+
+论文作者  24:18
+ But like some work has shown, that the Google station in Amazon can actually increase the rainfall during the wet season because it's caused some local circulation. Something like that. I just curious whether the results going to be different if you will that yeah, yes. So when I saw this paper, the first thing that I did was to run this model for using the multiple variations and I don't see it different. If you run this for each month separately, what you see is that it is yes, so I don't know like why in this paper they see that I'd like for them just to like just put a fix of like like like at least a year fix effect just to control for a minimal of stocks because I think that's what is going on so with this specification.
+
+发言人4  25:27
+ Yes, on on the El Nino, and your fixed effect are you so Is is each year the atmospheric river shifting with oceanic patterns that you're you're modeling each each each year's trajectory?
+
+论文作者  25:42
+ Yeah, yeah, so like it's a combination of the preservation and a transfer project, and we are building a transfer trajectories from reputation from 1985 to 2024. So for each year we are building different, perfect and there is variation. Otherwise we wouldn't be able to estimate this like trends or fixed effects. And there is very.
+
+发言人4  26:05
+ Which is kind of mostly El Nino. And and you know, she driven, I'd imagine is kind of I mean, can you do? Is that the underlying variation that you're ultimately using is is something related to like an El Nino like process.
+
+论文作者  26:19
+ Now, because like you can, you can drop the given about a minute and the estimate. But then, like the influence of the ocean, it could happen. But then I don't know actually control and that yeah, like most of the trajectories, like the pattern of ocean circulation is determined mostly by what's happening on the ocean, because that's what's driving the thermohaline circulation and the gradients of temperature between the equator and the poles. But then, like you know, the barrier is that and you think of some type of but El Nino is not like. It is not what surprised me.
+
+论文作者  27:11
+ So we have this beta 0.1 but what does that mean? I think one way to see that is just to run another factor. So this is the footprint of deforestation in the Amazon biome. This is the Amazon biome. You can see that it follows some important roads.
+
+论文作者  27:32
+ You can see that there is this huge gap here, which is the indigenous territory of the kin, which is very part of part of the agricultural sector, and it's going to be important for the energy markets as well. And then what we do here is we want to understand the impact of this deforestation on rainfall.
+
+论文作者  27:50
+ The counterfactual here is going to be actually a reforestation of this deforested area here. So it's just the same thing with the opposite sign and then, if we, the the impact of this deforestation, is given by this, this figure here. So it's a total deforestation of 840000km, which is around 17% of the Amazon.
+
+论文作者  28:15
+ So 17% of the Amazon is and this is the loss of rainfall caused by this deforestation. So in some regions it's bigger than 12% of the historical average, and it rains a lot here, so it's a lot of water. You can see that we Brazilians are not very good friends with Bolivia because most of deforestation is in Brazil, and it affects Bolivia a lot pretty bad.
+
+论文作者  28:45
+ This region here is the Pantanal, which is the largest wetland in Brazil in the world, and you can see that there are some effects on the the Pantanal River. And then if we were to reforest all of that, then the effect is this, but with the opposite side, Okay, so it's a lot of water you're losing or a lot of water that we're getting if we were to to reforest those. Okay, so all of that it's the climate model mapping deforestation to rainfall. Now we went to map rainfall to River flow, so rainfall to river flow we think we were lucky on that one.
+
+论文作者  29:31
+ Here we tried a lot of different engineering stuff so models that would take account of rainfall to the runoff of rainfall and then the river flow. But then we decided to try a simple predictive model and the nice part of this predictive model is that it works and I'm going to try to convince you that it works.
+
+论文作者  29:53
+ If you are not convinced, please say so that maybe we can improve that. But the rainfall data is going to be the same as before. But the river flow data we only have starting in 2000 and then we have data on the catchment areas for each of the hydropower plants. So this is the Taihu hydropower plant and then we have its catchment area. So the rainfall here eventually goes to the rivers in this basin and all of these rivers in the catchment area eventually goes to this one single point.
+
+论文作者  30:26
+ That's the definition of the catchment area. So the specification here is going to be the total rainfall in this xm area. Here, the log of it on the log of the river flow okay and this the log log specification is really nice because then this is an elasticity and we can use this directly for fact. Okay, so if we just estimate that we get this coefficient here so.94. So if you increase rainfall by 1%,, you increase river flow by.1%, which makes sense. But then in order to try to convince that this is the model we should be using. So the idea is that we're not saying that this is how real life works.
+
+论文作者  31:16
+ We're just trying to approximate a very complicated model that would take into account the runoff of poverty. And so what we do is that we run this cross validation exercise. We estimate the model using some hydro models, and then we test the performance of the model out of sample for other hydro models. If we do that, we get an R square of 85%, which for this.
+
+发言人2  31:43
+ I'm like, why are you just finding that as regression, like the usual things that I saw?
+
+论文作者  31:47
+ Sorry. Sorry.
+
+发言人2  31:48
+ I'm a little confused. Sorry.
+
+论文作者  31:49
+ You want to fit the bats.
+
+发言人2  31:50
+ But why? I don't understand why you're doing this cross validation thing? Why are you not just like? Why is this not just like a power plant level progression? But you know?
+
+论文作者  32:01
+ Okay, so do you. Do you power plant level in the sense that this is the river flow for a hydropower plant in our sample? Okay, and then we are not using like you can throw here like at least two affects effect. It's the same thing, but then we didn't try to control.
+
+论文作者  32:20
+ So you have any one in mind. I can control in mind, we can do that. But the idea here is that you could think that there is a perfect model for that in the neural model that will capture all of the variation that we could use and like to be really precise because we really don't care about the causal effect of rainfall on river flow, right?
+
+论文作者  32:43
+ We just want to to predict this. This is what is is going to be important for the consumption. So we just want to say that rainfall explains a lot of the variation for river flow. Okay, and this is 85%, which for this literature is really good.
+
+论文作者  33:00
+ And this is not because we found some magical model, it's just because we are modeling a very specific sample, which is a sample of hydropower plants. So it's big rivers with big catchment areas, so that's that's why it works. It's part of the high square explained by the fact that the catchment area is very different, the some that are very, very large and some that are small. So you're going to get a great fit because it rains a lot in some and little in the other.
+
+发言人2  33:24
+ That's kind of why are the fixed.
+
+论文作者  33:24
+ Yes, but then the fixed effect, the power plant like the if we have a fixed effect for a power plant or if we just run this like.
+
+发言人2  33:33
+ If you do have fixed effects in power plants, that was my question.
+
+论文作者  33:35
+ Yes, yes, I don't think that was no, no, not not for this one, but we've done that. It's not in the paper, but it doesn't affect it, just if you just take the the average here and you the next day average, which is the fixed effect essentially. All of the cash flows because the hydro projects are located in these countries.
+
+发言人2  34:00
+ Yeah, but it's more effective.
+
+论文作者  34:06
+ Okay, And then the last step is river flow on energy generation and this is a production function. We want to convert water into electricity right And then, instead of going to to the climate science, we're just going to go back to high school again, to to physics.
+
+论文作者  34:25
+ We're going to use the the gravitational potential energy equation. So this object here it has energy potential. It depends on the mass of the object and the height of the object in relation to to the ground. And this is how hydropower plants work right? You have to the height of the hydropower and the mass is the water.
+
+论文作者  34:47
+ So we have the potential energy that depends on mass acceleration due to gravity and then the height. And then the only difference that for hydropower plants, the mass is the water, which is the river flow, and then each hydropower plant is going to convert a share of this potential, which depends on the number of turbines that. So energy generation is going to be a function of river flow and a bunch of constants.
+
+论文作者  35:19
+ Okay, if you take the log, you'll see that the log of the energy generation equals a bunch of constants and the log of the river flow. This comes from physics, so there is nothing to be estimated here.
+
+发言人3  35:33
+ So this might be like a completely useless point, but I would have thought that River Flow also affects the head height. And if you think about Lake Mead right now, so there's two issues with Lake Mead, they're getting less flow. But because they've over exploited the reservoir, it is down quite a bit, So sort of the flow enters both of those, or at least historic flow enters the height.
+
+论文作者  35:57
+ Yeah, so. But but the point here is that the the change in the height of the water because of the use of the water itself is pretty small compared to the height of the the hydropower plants.
+
+发言人3  36:09
+ 是不是？
+
+论文作者  36:09
+是吗？
+
+发言人3  36:09
+ Variation.
+
+论文作者  36:10
+ So yeah, it's numerically. I don't know if there is a way for us to bound that.
+
+发言人3  36:14
+ Yeah, I, well, I think about like me where it's not, I'm not sure that you know where you're at.
+
+论文作者  36:18
+ Yeah, I think maybe I could just give you a number that would be good to have just a number of how much of the variation on the height because of the river flow, like as a proportion of the the height of the metro, I think that this is a way to actually it's 2% or something like that and make us.
+
+发言人2  36:41
+ If they were optimally managing it, they could keep the high difference.
+
+发言人3  36:43
+ This is all right. Well, that's why I made laying. There is a good example.
+
+论文作者  36:49
+ Yeah, like most of the hydropower plants in Brazil are run of the river hydropower plants, so they don't even manage the amount of water interesting. And then there are some big big ones like Belmonte and Taipu that then can manage manage how much water they they save.
+
+论文作者  37:07
+ But it's only for three or four weeks or something. It's not like you can hold water for six months. Okay, so we are saying that you don't need to estimate this model, but we can estimate this model and test if this is efficiently. So this is what we do here.
+
+论文作者  37:30
+ We don't get one, which is pretty sad, but we cannot reject the null hypothesis that it's one, and that's just because we are using the calendar year here and then in December, you have a lot of refall. So then some hyperpartners can hold this for two more weeks. And then the idea here is that we are just instead of aggregating these at the annual level, we use two years or three, three years, four years and so on. So you can see that often we we don't reject the assumption that this coefficient is two.
+
+发言人4  38:06
+ Is this where, then I should be worried about doing this annually and not by month, given that the the height variation of of rivers is going to vary more within a year, probably than kind of across the the year mean and that deforestation and the the kind of water flows affect the seasonal distribution of where and when water goes?
+
+论文作者  38:27
+ Yeah, I think that there are a lot of important reasons to care about this, the fact that we use animal data, but then this is this is not about the height because the difference. The changing the height is very small for you to make meaningful effect.
+
+论文作者  38:44
+ But then what I'm going to show more at the end of the presentation is that you just use more exaggerated data and not change. Okay. So then we have river flow on energy and we know that river flow depends on rainfall so we can just write rainfall on on energy and it's still log log and we can be able to.
+
+论文作者  39:14
+ And this is what we want to do. We want to measure the forestation on energy supply. All of those steps here is just steps that we didn't want to do, but we have to so, and then the nice part is that the model is very simple, we can just put them all together and this could be very complicated. We have conservation and then have rainfall and then have follow the river and then have a production function for the energy system.
+
+论文作者  39:44
+ But the counterfactual fits his life. Have that a change. This supply shift in energy depends on we are summing across all of the hydropower depends on a baseline times the percent of change. This percent of change here is going to depend on the proportional change on rainfall.
+
+论文作者  40:09
+ The proportional change on rainfall is going to depend on the proportional change of the upwind forest, so we can just use a first order approximation to write this shift in the supply as a function of this change here in the upwind forest, and then we have to choose a baseline for rainfall. As I told you, the counterfactual we are running is one of reforestation. So what we would like to do is to hold deforestation fixed and observe the rainfall for a lot of years, but we cannot do that. So we are just taking the temporal average. As deforestation is going to decrease rainfall, we are overestimating the baseline of rainfall, we are underestimating the baseline of open forest, we are underestimating the impact of rainfall, we are underestimating the impact of energy generation and then one additional stack.
+
+论文作者  41:07
+ We don't care about the forest, we care about deforestation or reforestation, but then we can just write down this as this. So you give me a deforestation scenario for Pixel J and I'll give you the shift in the supply for the energy markets in Brazil. That's what is nice about. This is the simple one. If you still care about inference, you can just do inference here, just use the data.
+
+发言人2  41:44
+ I'm sorry I'm gonna ask my question before again, I'm still stuck. So like I still don't understand why like where in the model it's breaking down that there's only so many drops of water coming in from the ocean and they're gonna fall somewhere they're gonna end up in some river.
+
+发言人2  42:04
+ Or maybe I guess you're saying they end up on some land, but like basically, it feels like this forest thing is reallocating the like final disposition of the rain of the water. Not, I agree, it changes rainfall, it changes how many times it rains, but it seems like it's gonna be.
+
+发言人2  42:23
+ I mean, unless you think these aquifers are sort of ground, storage is a big deal, it's gonna. Maybe it is. It feels like it's just reallocating it from one to the other, and I don't see in this model where that would if that's impossible or unless you think I'm wrong on the science. I may be wrong on the science, but like.
+
+论文作者  42:39
+ Yeah, but the real allocation, but I'm a lot.
+
+发言人5  42:42
+ I think when when there's large scale deforestation like evapotranspiration causes pressure systems to change, and when there's a low pressure system, it carries water from the ocean and that's like more.
+
+发言人2  42:53
+ No, but that was Jim's comment. I think that more than.
+
+发言人5  42:55
+ And but then and then, if you change deforestation, then the like incoming rainfall from the ocean blocks should also change.
+
+发言人2  43:00
+ But that's a totally different issue.
+
+发言人5  43:02
+ Yeah, yeah, but I think that.
+
+发言人2  43:03
+ So that that that's the that's that's a different set of issues. So that's true. That was the issue that was the issue we were talking about before that. Basically like the the overall like.
+
+论文作者  43:07
+ That's liber.
+
+发言人5  43:09
+ Oh嗯 yeah。
+
+发言人2  43:11
+ You were saying that the overall strength of the climate system was exhausted was not effective, so yeah, that's a different. That's A.
+
+发言人5  43:19
+ But to your point, I would I like from what I've seen.
+
+发言人2  43:21
+ So you think that war rainfall is coming in? But?
+
+发言人5  43:24
+ What at least what I've seen? If there is a change in deforestation, it's not like just a change in reoccupation of rainfall, but actually like the amount of incoming rainfall from the ocean will change too because of the change in the pressure system above.
+
+论文作者  43:36
+ Yeah, so this that's the biological problem. That's the biological problem. If you're gonna find a way to prove that, Yeah, no, that's that would be a science that would be a science paper you do.
+
+发言人5  43:44
+ I I don't know. I don't know if it's like large scale like I don't know if it's like even I think it's more local than what Maybe the biotic pump is describing like it's just that above the forest you're gonna have a low pressure system and that carries water into like.
+
+发言人5  43:58
+ I don't know how. I don't know about the larger scale sense too, but.
+
+论文作者  44:03
+ Yeah, but I think the best part is simpler and my answer is just that where the rainfall falls. It matters right because if you have less deforestation then this rainfall is going to.
+
+发言人5  44:16
+ I don't know, be here on the soil for five to ten years.
+
+论文作者  44:20
+ And maybe if it goes to this river here, it's flowing to a region that there is no hydropower plant.
+
+发言人2  44:27
+ But I guess I'm saying it's a big thing. Like if that's actually a true mechanism, you're assuming, I think you're just assuming that, like the rainfall directly affects the that there's no other alternative where sort of like there could be some positive impacts on river flow from, for example, not having the forest near you because you don't get the additional reinforcement and the water just drains.
+
+发言人3  44:49
+ It's it's all living inside of the thetis, so you're just saying like I think that you trick it down to your slide where you've got the sum of all the I J. That's that's just all the it's all living in there.
+
+发言人4  45:01
+ 这个要那个？
+
+发言人3  45:02
+ So if it's you know, it depends on where the yeah it's right, You know it depends you want. I'm not interpreting what you're saying. You see you want to endogenize that nose and then have a plan or be some rational citing of of of power plants, and then that's going to endogenize the theta is that's going to change with the J. That's going to change with the with the J.
+
+发言人2  45:25
+ Yeah, or like is there like, I guess right now I don't see any possibility that you know. Imagine, for example, that what I really want is for all the water to fall at the top of the hill, right? That would be a perfectly reasonable thing if I could, if I could.
+
+发言人2  45:39
+ Somehow, for all I'm doing is maximizing hydropower. I want all the water to end up at the top of the river, and then I can, like, you know, get the maximum downward flow. It seems that I would want to like have a bunch of forests kind of until I get to the top of the river, the top, and then I have no forest there so that all the river would fall there and drop into the river and get back and transported again. That's maybe I'm. Maybe I'm maybe this is too crazy, but I'll stop and go on the.
+
+论文作者  46:04
+ Here here, I think we can talk more about it later because I think it's simpler than that. But. Okay, Okay, so let me do that. So then the market equilibrium and then again for the annual data, I'm going to talk more about why we are doing this. But this is how the supply curve for energy markets in Brazil they look like. So we have a huge part comes from renewables around 60%, which operates at marginal cost that is really close to zero. So we're just assuming it's zero, and then when the supply of renewables cannot match the demand, which is always in Brazil, then we start to dispatch thermal power plants and then thermal power plants, they have increasing marginal cost.
+
+论文作者  47:00
+ It creates this positive slope for for the supply okay. And then here we are just taking baseline measures of production of the renewables, assuming this marginal cost, and then we have the thermal operating costs, but only for these four years, and then the energy market in Brazil is very different from from the Us.
+
+论文作者  47:23
+ We have a centralized dispatch system and each thermal operator needs to disclose its marginal cost, and then the centralized dispatcher is just going to line them up from the the least marginal cost to the highest one and dispatch following a merit order.
+
+论文作者  47:42
+ So what we observe in the data is indeed the supply function, so we can just reconstruct the supply function, we can reconstruct the merit order and then we are going to have this supply. Okay, so this is the counterfactual. But with the opposite sign, we are going to use more. And then we are going to see this impact on rainfall and all of that and we arrive at this huge reforestation exercise would increase energy generation by 13 terahawatts hour. It's 3% of hydropower generation. I'm going to put more is number more into the outlets. So the first lesson here is that if you want to write a paper because you are saying that reforestation is catastrophic for the energy sector in Brazil, don't believe that because this is not what we are seeing here.
+
+发言人5  48:39
+ 那那他他他他他。
+
+论文作者  48:41
+ It's 3%. It's going to be important. I'm going to try to try to convince you of that, but it's not like it's destroying the energy markets. And then here we see the power plants that are going to generate more energy because of this rainfall. So you can see that Bela, which is located here so it's located the wings of the Forest Station.
+
+论文作者  49:07
+ Okay, but it's going to be affected because rainfall here flows through the rivers to Bela, so it's going to be affected. The Taipu, which is the largest one, is not going to be as affected as the power plants in the Amazon because it's far from the.
+
+论文作者  49:27
+ And then this is what the supply and demand looks like. So it doesn't look like an elastic demand, but it is here. We have tera watt hour here. We have us dollars by megawatt hour. The best result is visualization I could create and then so this is the shift in the supply caused by this reforestation exercise, and we can use that to estimate the change in the surplus, the profits and total welfare.
+
+论文作者  50:03
+ And then this is this is the result. So consumer surplus is going to increase by 900 million dollars per year. What is interesting here is that for hydropower plants located in the Amazon, their profits are going to increase by half a billion dollars per year, but the hydropower plants located in the Parana River Basin, the profits are going to decrease, and that's because the the effect on price more than compensates the increase in.
+
+论文作者  50:34
+ And then we have other hydropower plants which are located in places that are not affected by the Amazon Flying River and they are always going to lose because they don't have. So one interesting part of this is that it's not that the energy sector will be always in favor of reforestation or something like that. It depends on the location.
+
+论文作者  51:00
+ And then here we are basically that you know it's not perfect, but we're just trying to capture the fact that so you are dispatching less thermal power plants and there is some externality associated with that here. We are taking a very low social cost of carbon to account for it. We would like to account for pollution as well, and we are trying to to do that.
+
+论文作者  51:21
+ But it's not very important part of the paper. And then we presume all of that we get to a cost of 1 billion dollars per year. So if you use a 5% discount rate, which for Brazil is nothing, it's like 22 billion dollars net present value. And then okay, then you can be a little bit disappointed because it took me all of this time to tell you that this huge reforestation exercise is going to generate a changing welfare of 1 billion dollars per year. And maybe 1 billion is is nothing right, It seems, is small. And then it depends. So we're talking about the reforestation of 800000 spark. Each spark that is deforested has around 50000 tons of co, two of emissions associated with this deforestation.
+
+论文作者  52:18
+ And then you can take your favorite social cost of carbon. There is a flavor here for everyone here and taking a very high estimation. And then the cost here is 53 million dollars huge. So how can we compare this our humble 22 billion dollars to this 50 billion dollars?
+
+论文作者  52:39
+ And then I think that's that's that comes from my experience trying to talk about the Amazon with policymakers in Brazil. It's really hard to sell to Brazilians that they should protect the Amazon because of global damage and because of biodiversity, and that matters because Brazilians are the ones voting for Bolsonaro or for Lula, and that has this really interesting pattern showing the cycles of the quotation in Brazil. It's it's it's good, it's it's really bad. But even if you take the whole political spectrum in Brazil, from Lula to Bolsonaro, you see that there is this idea that protecting the Amazon because of global damage it's really hard to sell.
+
+论文作者  53:25
+ So for example, Lula saying that the wealthy countries are very large, holding big speeches on the nature of deforestation. But they deforested everything. And then the same thing, for we preserve more forest than anyone. No country has the moral right to talk about the Amazon. So this is. It's hard for me to explain Brazil, because that's that's the mindset of Brazil, like why should we protect them? So the idea here is that 50, 300 dollars is not on the table for Brazil. But this 1 billion dollars per year, it is on the table. And that's something that I see when I talk to policymakers.
+
+论文作者  54:02
+ If I start saying about social cost of carbon and all of that, they I don't know zoom. They are just going to sleep. But when I show this, this is something that okay now now I can talk to people in the energy sector or in the other public sector.
+
+论文作者  54:18
+ And then is it enough, like 1 billion dollars per year, could this stop deforestation in the Amazon? And the answer is no. So two recently published papers trying to get this number of how much money do we need to stop deforestation and start a real business of reforestation in the Amazon? So the number I have in my mind is this 15 billion dollars per year. So this 1 billion is not going to be enough, but it's 115th of the top. And so if we keep going this direction of and some people are trying to fix carbon markets, I think this is very great.
+
+发言人3  54:57
+ 是。
+
+论文作者  54:59
+ Really, I admire them because this could change the Brazilian Amazon economy.
+
+发言人2  54:59
+ 嗯！
+
+论文作者  55:05
+ But the idea here is that I think we need different layers. So there is 1 billion from the energy sector and then there is 5 billion from the agricultural sector. And then maybe there are bird watchers that really care about biodiversity, and so there is no super bullet.
+
+论文作者  55:19
+ Maybe carbon markets could be super bullet, but so far it's not there. So it's 115th of the so I don't think 1 billion is is is very label in this market. Okay, so then why annual data so you can think about a more disaggregated model, a dynamic model in which supply and demand is changing every second? When would this more dynamic model give me a higher gain in welfare from this reforestation exercise?
+
+论文作者  55:54
+ If this reforestation exercise is creating more energy when people value the most, when people value the most, it's when the the difference between the demand and the baseline kind of our generation is the highest, right? So, this?
+
+发言人2  56:10
+ I'm sorry. Before you want, I want to go back to your numbers. So your billion a year that was from like the complete Reforestation, I would say, yeah, so that seems like too high, right? So it seems like you want to get a number like for every addition for, well, there's two points.
+
+发言人2  56:29
+ The first is you want to get a number for every addition for the marginal hectare to forest it right? And you want to sort of say, the within Brazil hydro cost of foresting 1ha is whatever relative to the benefits of the that for the land so that you can say that billion is like, what's that is that, per? I guess we we actually divided by all the heck errors, whatever.
+
+发言人2  57:02
+ But the the next thing I'm going to ask is is their heterogeneity again, I'm sort of pushing on like which which forest matters more, and you know, if there is, there could be both heterogeneity in which of these pixels is really important for downstream hydropower and which are not, and also which of these pixels have higher or lower agricultural value. And so it would be interesting to know if there are some pixels which have, like, you know, really high valuation for their marginal rainfall contribution, marginal rainfall and really lower agricultural value, that would be like a slightly more directed policy of sort of saying guys, these ones over here like this.
+
+发言人2  57:48
+ This belt is enough. This belt over here is an area where you should think about, you know, higher regulation because it has kind of low social value, and really high kind of externalities.
+
+论文作者  57:58
+ Yeah, so what we do like with the video expression that we we have, we can run this counterfactual for each pixel and then see the value of each pixel. And then what we did in this figure here is we are breaking the Amazon into five different parts and each part has the same value for the energy sector.
+
+论文作者  58:20
+ So this part alone here it has a value of 23 billion dollars net present value and this all of this part here has the same value for the intersection. So what you can see here is that if I were to line up the pixels from the highest value to the lowest value, this is a very concave function. And this is as exactly where a lot of the deforestation is.
+
+发言人2  58:45
+ So it's like exactly it's not good. This is not good news, right?
+
+论文作者  58:49
+ This is not good news for the intersector and.
+
+发言人2  58:51
+ I guess, except except we say there's good news in the area, kind of near the Bolivian border over there, right on the kind of northern part of Bolivian border where it's those are areas where there's tons of deforestation. No, sorry it didn't mind. We also need like the value for the I'm trying to figure is there like heterogeneity in value of the of the stuff. That's really high high value for.
+
+论文作者  59:16
+ Yes, a lot for our farmer crops, a lot. So if you like to think about the carbon arcs.
+
+发言人2  59:21
+ So where the question is, where is it like very high? Where is the intersection of the very dark green, high value for rainfall, but low for low value for agriculture?
+
+论文作者  59:31
+ So this part here is very valuable for our culture. This part here not so much, and this part here is not valuable for agriculture nor the energy sector, but it's really, really valuable for our carbon stock, which is where carbon stock is really plants.
+
+发言人2  59:47
+ So the answer is that area kind of in the southern eastern portion or whatever of the Amazon basin is the area where you would say, look, this is not that. It's kind of marginal for for agriculture, but has really high external local externalities.
+
+发言人2  1:00:00
+ So this is an area.
+
+论文作者  1:00:01
+ Exactly. I was gonna say like a related question or like building up of Ben's point. Like if there were, it would be useful to calculate whether there are areas where like at least based on expected agricultural returns and hydropower, it would be worthwhile for the plants to like basically pay for their own protection or reforestation based on their own producer surplus gains, and if they sort of know about this like are they thinking about this?
+
+发言人2  1:00:27
+ Another question is any particular plant? Maybe not. But maybe like some, Yeah, what would it use to bulk like if it's any particular plant versus a combination of plants or the plants and the consumer surplus all of those things?
+
+论文作者  1:00:39
+ So yeah, so you can also like for you, give me a hydropower plant and show you the regions in the Amazon that are important for the hydropower plant. So this is the hydropower plant on the grid, and you can see that a lot of what's happening in Bolivia is important for this hydropower plant.
+
+论文作者  1:00:58
+ So when I talk to people like like operators of these hydropower plants, initially they were like pretty excited about this idea with the idea that we can pressure the hydropower plant to be. But then I also think that they realize that maybe the pressure can go all the way around.
+
+论文作者  1:01:18
+ You should be the one gaining for the protection of that. It's scary for them, so it was hard to move on with the conversation. The conversation now is more to the to the so for example, the centralized this type of system, the operator of that system trying to make them take into account the station in their models. But like for the hydropower sector, it's been pretty hard. 让老百姓。
+
+发言人5  1:01:55
+ Have you have you tried making the relationship between rainfall and like forced nonlinear?
+
+论文作者  1:02:04
+ Rainfall and forest? Yeah.
+
+发言人5  1:02:05
+ Like like reforesting, the first Hector might not have the same effect as like worker skills.
+
+论文作者  1:02:11
+ Yeah, well for for the specification, I just like use an exponential function or something like that. But what I see is that with this, this non linear specification, then it's much harder for you to choose that data in a way that it matches this 36% of the that comes from the out so you have.
+
+论文作者  1:02:32
+ This is not like a formal model selection criteria, but when we try to use this non linear models that that part was really hard. And with the linear model, it's pretty simple, so that's why we decided to go with. It's a related point and also depends some point about the marginal effects.
+
+论文作者  1:02:54
+ Like all of these, value of the forest is talking about that you reforest everything right like it'd be really interesting to see these maps. But what if we only reforested this pixel like what would happen right? Because I was discussion on the map before I was unclear how much of that was like.
+
+论文作者  1:03:11
+ There's actually way more reforestation happening in the dark green area. Is the benefit of this sort of large amount of reforestation, or is it the benefit of the interaction with, you know the rainfall and everything else? Yeah, the problem is the the marginal is it's a positive slope and it's complex. So the baseline in which you're going to run the map is for this computation. So I don't know how to solve this problem because computationally, you could in principle run all of the possible combinations and see what is the best combination for a specific hyperparameter.
+
+论文作者  1:03:50
+ But then my computer is not going to run that, so we need to like. This is the best you could think of, but yes, there's definitely more.
+
+发言人4  1:04:05
+ I feel I mean this this paper is is is self contained. But I feel like you're underselling your contribution of how important this process is to Brazilian energy. I mean, given that you know hydropower is one half of the electric side, but then obviously sugar cane, and then is is this all liquid fuel side, which you've also shown in your work that this affects agricultural yields and sugar cane productivity?
+
+发言人4  1:04:31
+ But also like the gas, is a big fuel for for for electricity as well. Just like in terms of how big that billion dollar number is in terms of deforestation, on Brazilian energy, you're you're only kind of looking at half of it. The electric power have through hydro.
+
+论文作者  1:04:47
+ It makes sense, sense, not good ways to sell them. Paper is all.
+
+发言人3  1:04:57
+ And presumably, if you add in those thetas, they're actually rather different, the ones that are affecting picture to get a different map of the value of the which pixel.
+
+论文作者  1:05:08
+ No, yes, yes, depending on the region that is being affected, you get a different tag for the priority areas in Yang. One regularity that I see is the the Shingu indigenous sector. It's important for the agriculture sector, it's important for carbon, it's important for the energy. And you can see from the satellite image you can see the infation around the shing in Brazil. We always get news of encroachment from the cultural sector, so what this paper is telling us and the other on the cultural sector is that maybe it's not very smart for us to the force, the shing area, the shing area.
+
+论文作者  1:05:54
+ It's a region that during the dictatorship they brought a lot of different tribes to live there together. Ironically, the dictator, the the guy that had this idea was general smart, not very smart of this. So this for me to get back to your point on the like if we disaggregate the data when try to go fast here. So let's take everything that we did, but split a sample for the dry season and the wet season.
+
+论文作者  1:06:28
+ This is the changing welfare, and if you just add these with these, you get a pretty close number to the aggregate data. So it doesn't seem like if we have dry season and wet season or if we have a more complicated dynamic model, this would make a big difference.
+
+论文作者  1:06:45
+ And you can see that numerically we are underestimating the value of these two, which is part of what we're trying to to convince people in the paper but that like it, doesn't change the total welfare. Okay, and then this is what I think. It's the thing that is nice that I'm trying to basically call synergies and then just for the the conclusion and locate okay, and then for just for the conclusion, like what I like personally about this is just that the cost value is going to be on Okay, so we are not saying that when I talk to the servants at the state of Paran, it's really hard to make them care about the scope of the project.
+
+论文作者  1:07:37
+ That's also the story of maybe I think, that the addition of a higher. There's hundreds of people saying that it's but this is something that is much useful to sell in. Brazilian products are, and I think that's where there is. The the economics of production should be happening in the future. So that's the most interesting.
+

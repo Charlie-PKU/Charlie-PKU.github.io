@@ -1,0 +1,384 @@
+主持人Joe  00:00
+ And colleagues joining us on zoom, we're really excited today to host Bella Tokoy for her talk today Climate finance in an overshoot world. Bella is senior director for Global programs at Climate Policy Initiative, an analysis and advisory organization that works to accelerate climate investment around the world.
+
+发言人2  00:18
+ I think so.
+
+主持人Joe  00:19
+ She served as a senior advisor in the climate hub at the Us Treasury Department during the Biden administration, during the Obama administration. She served in the Treasury Department's Office of Environment and Energy and Epa's Climate Economics branch.
+
+主持人Joe  00:33
+ I think we started to work together back when we were both younger. Bella has spent time here in Cambridge at a little technical school down the road, while in my team she earned a degree in the school of management. She also holds degrees from Imperial College London and Uc Berkeley.
+
+主持人Joe  00:51
+ Hello, welcome to the Energy Policy Center.
+
+主讲嘉宾Bella  00:54
+ Thank you so much. Thank you all. It's really a pleasure to be here today with all of you. So as Joe mentioned, I work in an organization called Climate Policy Initiative. We really focus on climate finance and policy, working in analysis, advisory solution development, convening and what I'm going to talk to you today about is climate finance first, and what it means in an overshoot world. So you know what the question I'm really asking right now is how should or first should the climate finance agenda evolve in that overshoot in this period of overshoot in which we find ourselves? And if so, how so I want all of you to imagine that you are a policymaker or a philanthropist, somebody who's controlling resources and thinking about how to allocate those resources and you want to address climate change, and you also have many other.
+
+主讲嘉宾Bella  01:59
+ So I want you to think in that from that perspective, how do you achieve the most bang for your buck to address climate change? And what I'm going to argue is not only that question, and I'm very much welcome your challenges to my argument and I'm really looking forward to the discussion.
+
+主讲嘉宾Bella  02:22
+ So in September of this year, the Un released a report that confirmed that we will overshoot 1.5 cof warming and we're unlikely to stay well below two C, and those were the twin goals of the Paris Agreement. So what I'm going to do today is explain to you what climate finance is where we are today, how it was built over the last 15 years, and then attempt to convince you that this new agenda is needed and what that looks like.
+
+主讲嘉宾Bella  02:52
+ So I'll start first with climate finance drivers and trends. So what is climate finance? First of all, it's how much investment is flowing on an annual basis into projects that reduce emissions and or reduce the physical impacts of climate change, better known as mitigation and adaptation. So climate finance can measure anything from how much is being invested in a utility scale solar project in Texas or South Africa, down to how much investment is flowing to smallholder farmers in India for drought, resilience and climate finance can be a couple things which I think confuses people a lot of times and confuses a lot of the arguments around climate.
+
+主讲嘉宾Bella  03:41
+ So it can be both a driver of climate action we need finance to mitigate or address. And then it's also a lagging indicator of action. It's a lagging indicator of how well policies are working or how what is going on with technology costs.
+
+主讲嘉宾Bella  03:59
+ And and what we do is we track as Cpi, We track the investment after it happens. And so those decisions again, they're they are a result of technology, they're a result of macroeconomics, and the cost of capital plays a really important role, especially in renewable energy. They're the impact of geopolitics and energy.
+
+主讲嘉宾Bella  04:22
+ Things like energy and food security, supply chains and trade. Climate finance is influenced by policy, obviously, both at the domestic and international levels and it can be an economic policy, sectoral policy, institutional policy, trade policy, and then climate investment is also impacted by the climate itself. So as we're seeing more and more climate impacts. We're seeing more and more attention on how do we make sure to invest more and figuring out how to invest more. So that's what climate finance is, where are we today? In terms of it, so climate finance stands at just over 2 trillion dollars globally.
+
+主讲嘉宾Bella  05:05
+ This is a sand key that Cpi produces every year that looks from the left side on the sources of climate finance with blue as public finance. Orange is private finance through to the instruments that are used, grants equity debt or grants debt, equity actually, then to the the markets where it's going between emerging markets, China, and advanced economies to whether it goes to mitigation or adaptation, and then finally, to the sectors.
+
+主讲嘉宾Bella  05:41
+ So I'm just going to highlight three key concentrations in this. So, and they are related to the the last three, so the markets, the uses and the sectors. So first, one of the key concentrations is around where the finance is going. So the vast majority of finance, about 78% goes to China and advanced economies. That's about 1.5, a little more than 1.5 trillion dollars a year, and you have about a little over 400 billion going to the other emerging markets and a tiny share going to least developed countries. So so in particular with emerging markets, these are the markets that will produce the lion's share of future emissions.
+
+主讲嘉宾Bella  06:29
+ And so they're undergoing rapid urbanization, industrial growth energy needs. We have estimates from Dnf win for new energy finance that shows that if you're going to hit a net zero pathway, that finance for emerging markets needs to be closer to 2.2 trillion dollars a year.
+
+主讲嘉宾Bella  06:48
+ And these are emerging markets outside China and even to get to 2.7 C by 2050, you need to be closer to a trillion dollars a year. And so we're very far from that. The second concentration I want to talk about is this mitigation and adaptation.
+
+主讲嘉宾Bella  07:07
+ I think it kind of speaks for itself. So you have mitigation at about 95% of global investment in climate and adaptation at three or 5% single digits, give or take. Now, we know, and we admit very readily that adaptation, the amount that we track for adaptation is absolutely an underestimate.
+
+主讲嘉宾Bella  07:30
+ There are many, many limitations in tracking adaptation findings we can't track. For example, corporate investment decisions in adaptation, that a corporate, for example, a company that makes a decision to change the routing of its supply chain or to improve its own resilience in its corporate facilities, There's no way we can figure out what that is. We can estimate it, but we're really, really focused on numbers that we have a really solid grasp of that said.
+
+主讲嘉宾Bella  08:03
+ We know that adaptation finance is far too little. The third concentration I want to mention is on sectors, and you can see here that about 70% of sectoral investment is to energy and transport. That's largely utility scale, solar and and battery electric vehicles.
+
+主讲嘉宾Bella  08:26
+ So most so most of the investment is going into those sectors with comparatively little going into buildings and then very little going into the other climate relevant sectors like waste, agriculture, forests, industry far, far less investment and attention going there.
+
+主讲嘉宾Bella  08:46
+ So that's the big picture of climate finance. I do want to say that we've seen really good in climate finance before 2020, which this chart starts in 2020. But from 2014 to 2020, we had a tripling of climate finance. We started off at about 300 billion in 2014. By 2020 we were at a trillion globally, and in 2024 we doubled that and hit 2 trillion dollars globally. But there are a few really crucial challenges that need to be addressed. So first is the sectoral and geographic concentration I mentioned second is, as you can see from the line in this chart, is that the growth rate of new investment is slowing substantially and slowing every year and then 4th.
+
+主讲嘉宾Bella  09:41
+ And then thirdly, sorry is that even as flows have increased substantially to these record heights, they are still far from the investment that we need on a net zero by 2050 Pathway. So if we had continued on with the Cagr, the 15% Cagr that we were on in 2023 or actually it was the average of 2019 to 2023, then we would hit with the bottom of the estimates of where we need to be for investment needs in the 2030 S. At the much slower growth rate that we're on now, we won't hit that until until the 2040 Sso we're, you know, we're far from where we need to be So and it's very clear that mobilizing more finance across economies really remains essential to addressing all the gaps and challenges that I mentioned.
+
+主讲嘉宾Bella  10:41
+ And to support that we have seen the global Climate Finance Policy agenda evolve substantially alongside the increases in investment over time And since it really came into being in early 2900. So what I'm going to do now is lay off the numbers for a little bit and talk to you about how that policy.
+
+主讲嘉宾Bella  11:04
+ That climate finance policy agenda has evolved to address all of the gaps that I mentioned and where it succeeded and where it has struggled to mobilize investment at the scale required. So I'll do that, and then I'll go to this point about overshoot and how I think that things should change or one opportunity for how things should change going forward. So I summarize the evolution of the global climate finance agenda in three overlap what I would call three overlapping stages.
+
+主讲嘉宾Bella  11:45
+ So the first really concentrated on mobilizing international finance. So this was the period starting 2900 with the Copenhagen Accord, where when you, if you talked about climate finance, what people heard was how much is being transferred from developed countries to developing countries. And at that time, in the Copenhagen Accord, a goal was set and agreed to for developed countries to mobilize a hundred billion dollars annually of investment in developing countries. By 2020, in 2010 you had the Green Climate Fund established and created and we also had carbon markets being introduced in Europe, attempted in the Us.
+
+主讲嘉宾Bella  12:28
+ And if you looked at the analyses and we did some of the analyses around how to keep those carbon or how to keep those cost effective. And really, a big role of a big part of that was transfers to developing countries where you could get far lower cost emissions reductions. So that was really what we thought of when we thought of climate finance at the beginning. So the next stage was started more around the Paris agreement.
+
+主讲嘉宾Bella  12:58
+ So it really widened the focus of climate finance in the Paris agreement, which was agreed in 2015. There was an article in there still in there, the Article 2.1 C, which called for the alignment of financial flows with the mitigation and adaptation goals of the agreement. So the what it really opened or broadened the aperture of what climate finance was from a topic of developed to developing country transfers to something that affected everybody and affected the full financial system.
+
+主讲嘉宾Bella  13:32
+ So at that time and over the ensuing eight or nine years, we really saw we really brought in and many brought in the financial sector into climate. We had financial sector initiatives like the Net zero Asset Owners Alliance was launched, that the Net zero Asset Owners Alliance has a very explicit goal, that the that the members portfolio should be aligned with a net zero by 2051 point five C, no overshoot pathway. We had the Glasgow Financial Alliance for Net zero was launched then that was launched by Mark Carney. I think you probably know who that is at this point now, and and we had the central banks launch their own system called the Network for Greening the financial System, and we had many development banks around the world signing up to climate finance targets and developing their own Paris alignment protocols.
+
+主讲嘉宾Bella  14:33
+ So this period really brought in a broader set of institutions into the climate finance agenda. And now, where we are today, we're in this what I call the third stage, which puts more emphasis on delivering investment within countries. So we've moved kind of from big picture, we're going to make big commitments, big targets at the global level to now going country by country, How do we actually implement the climate agenda in those countries? And how do we finance that? So what we're seeing now is countries setting up country platforms? These are coordinating devices to coordinate the various lines of finance coming both internationally and domestically with a lot of focus on greening national financing institutions.
+
+主讲嘉宾Bella  15:23
+ So many countries, especially in the developing world, have national development banks actually most countries, I would say, outside the Us have national development banks, which are really making publicly driven investments in their own countries.
+
+主讲嘉宾Bella  15:38
+ And so there's a lot of focus on how to green those and how to green their investment flows, and a lot of focus on translating the commitments of national of that countries have made under the Paris agreement in their nationally determined contributions to translate those political commitments into investable pipelines. And we also see in this period a lot of focus on something called the international financial architecture, which is the system of rules and incentives around finance mobilization, in particular for developing countries. This is what does the Imf do?
+
+主讲嘉宾Bella  16:17
+ How do you how does financial regulation impact impact investment in countries so these agendas overlap and remain unfinished? And I would just say, and the reason I wanted to go through all this is, we've really seen the agenda for climate finance expand alongside climate investment, but we still see these really major investment gaps persisting, and these investment gaps are becoming more and more important as we face increasing fiscal scarcity, competition for resources, and as the climate itself gets much worse. So what we need to think about, then, is what is the next stage? What is the next step in this global climate finance agenda that then helps us to get to that next level and to address those persistent investment gaps that we're seeing?
+
+主讲嘉宾Bella  17:23
+ So what I'll talk about for the rest of my time is then what does an agenda look like in an overshoot? And what is an agenda this combination of incentives, institutions, commitments? How does that translate how all that translates into investment and what happens when we organize all of those levers that I talked about into an around overshoot? And what I would say is, I think the lever what we need to really focus on in this next period is that the levers themselves need to be far more targeted, and I'll explain what I mean by that. So let me just first clarify what for anybody who might not know in the audience what actually we mean by overshoot, what is overshoot.
+
+主讲嘉宾Bella  18:14
+ So this diagram is it's a conceptual diagram of of several illustrative temperature pathways and overshoot, very simply in is the time spent above one point, five Cso in one of the temperature pathways, it's that red the red shaded area. The other thing about overshoot, well, there are a few things about overshoot. One is that we don't. The the peak of overshoot and the duration of overshoot is highly uncertain and it's really dependent on policy decisions that we make today over the coming few years.
+
+主讲嘉宾Bella  18:55
+ And then regardless, now that we're in overshoot to get back to a place of to go back to 1.5 C, we actually have to overperform in later years in order to stabilize the climate because of the because of how long Co Two remains in our atmosphere.
+
+主讲嘉宾Bella  19:14
+ So what does that then mean for the goals of climate policy and the goals of the goals of global climate finance? So what I would say and I'm taking this a bit from a paper that my former colleagues in the Us climate diplomacy core, Nigel Purvis and Rick Duk. They published a paper in Foreign Policy earlier this fall where they argued that we could summarize the climate strategy of the last few years as everything everywhere, all at once.
+
+主讲嘉宾Bella  19:50
+ I don't know if you saw that movie a few years ago, but it is crazy and this is what this. This was, the agenda it was. We will do to keep 1.5 C alive. We basically need to do everything everywhere, all at once, and that was the only path to one point, five C. But if we think about an overshoot framing, we need to think about how to reprioritize a bit.
+
+主讲嘉宾Bella  20:17
+ We need to be more targeted with the agenda and so what they they propose A bit of this, and I've kind of built on what their proposal is in foreign policy, but there's three parts to it. So the first is to limit the peak and duration of overshoot, so you will hear you'll also hear this referred to as pulling the emergency brake on climate. And what you do if you're trying to pull the emergency brake on climate is first, you cut super pollutants like methane, black carbon, nitrous oxides. These are a group of atmospheric pollutants that warm the planet down more intensely than co two. They're actually collectively responsible for roughly half of today's warming, so hugely important and you almost don't hear about them in global climate conversations and certainly not in finance rooms.
+
+主讲嘉宾Bella  21:18
+ So that's one thing. The second, under limiting the peak, is addressing deforestation. So if you avoid forest loss, especially in three tropical forest countries. So Brazil, Indonesia and the Democratic Republic of Congo, these three countries are responsible for 50% of land use emissions, which are in turn 10% of global greenhouse gas emissions so similar to the emissions proportion of the United States. So again, not something.
+
+主讲嘉宾Bella  21:52
+ It is something that is talked about in in global climate policy and finance. And my colleagues were just involved in the release of a Cop 30 roadmap on halting deforestation and the finance parts of that. But it's not something that really gets a lot of priority, and discussions in particular in this everything everywhere, all at Once agenda. So that's the first thing you need to do.
+
+主讲嘉宾Bella  22:20
+ The second is you put more focus on reducing harm adaptation, so we need to be able to as climate impacts get worse. We need to be able to protect the people and the systems that are most vulnerable, and especially those who have limited capacity to pay for that resilience. A few weeks ago, my colleagues at Cpi, Paula V. Sharic and Morgan Richmond released a paper that talks about what that looks like, what how adaptation finance needs to evolve and overshoot, so encourage you to take a look at that.
+
+主讲嘉宾Bella  22:56
+ But they what they argue is that volumetric analysis. So just tracking volumes of adaptation, finance has a lot of shortcomings and that we need to start tracking additional metrics that really help us better target adaptation, finance, and really show through the metrics that we choose, what are the best pathways, and the routes through which you can actually substantially increase the investment into adaptation. And then the third, it's it's a difficult one because it's actually everything else.
+
+主讲嘉宾Bella  23:31
+ So it's keeping the return pathway credible. So you still need to if you're going to minimize the peak and duration of overshoot. If you're going to reduce harm, you still need to get to net zero. Eventually, you may not get there by 2050, and I think that's what the the Un report really made clear.
+
+主讲嘉宾Bella  23:48
+ It said something out loud that I think a lot of people in the climate community were hesitant to say, but you do need to keep a return path incredible. You need to transition the energy sector. You need to mainstream climate within, within many other economic sectors, within agriculture, within waste management, within water, and the way that we we produce water within industry.
+
+主讲嘉宾Bella  24:19
+ But the way you prioritize it will likely need to shift, and the way we think about it will likely need to shift, especially in this time again, of competing priorities of fiscal scarcity and increasing climate impacts. So I'm just going to give you a couple examples of what I mean by why this is actually like why? What I'm proposing isn't just common sense.
+
+主讲嘉宾Bella  24:46
+ Maybe you don't think it is common sense, but why? It's just why it represents such a shift in climate and climate finance. So we just released a paper in our paper that looked at finance for people. This is actually the first time we've tracked super pollutant abatement, the first time anybody's asked us to track it. So again, just to my previous point of like nobody's really, it's very new on the agenda. We've tracked so many sectors.
+
+主讲嘉宾Bella  25:20
+ This is the first time somebody asked us and it was the Climate and Clean Air Coalition Ccac that asked us to track super pollutant abatement finance and there are lots of data gaps. This isn't a perfect science. It's not a perfect number. But again, I think the ballpark is here. And what we found is that about zero Point 5% of global climate mitigation, finance goes to the abatement of super pollutants, which are in turn responsible for half of today's warming. That's what the Red Square here shows.
+
+主讲嘉宾Bella  25:56
+ So one in 200 dollars of global mitigation finance. The second is on forest finance, so you see multiple pathways for investment in forest finance. Most finance for forests is comes from public domestic government budgets, so governments invest, they make they invest in conservation of their own forests. We have about 80 billion dollars of finance going into the forest space every year, as tracked in this report, which was another Un Environment Program report, and it's in that Cop 30 presidency roadmap that I mentioned.
+
+主讲嘉宾Bella  26:38
+ So there's still a large investment gap in this space. And again, it hasn't necessarily been targeted at the most important opportunities. So the the investment needs were estimated at around 300 billion dollars in the forest space. So an example again of what would it look like to prioritize this over something else?
+
+主讲嘉宾Bella  27:01
+ So in 2021, 2022, the Us with Indonesia and Germany and a couple of other donor countries agreed a Just Energy Transition partnership. So the Us and other and other donor countries with Indonesia chose to focus on providing billions of dollars in scarce concessional resources to accelerating coal retirement in Indonesia. That's important.
+
+主讲嘉宾Bella  27:32
+ Accelerating coal retirement in Indonesia is important. But if you're thinking with an overshoot, if you're thinking about an overshoot framing, you would think about forests first, and you would focus those scarce concessional resources on on incentivizing the preservation of tropical forests in Indonesia, you would do that first. That's what I mean by changing the claim and changing the part of organization. So I'm going to do one more thing, which is just to propose a very simple framework for thinking about this allocation of scarce financial resources to each of the three priorities I outlined.
+
+主讲嘉宾Bella  28:15
+ So I would, I would call this. So I use this three part framework to establish a clearer division of labor. So in the first column, you see those are our three priorities. If we're thinking about an overshoot funding for climate finance in the second, you would put dedicated climate instruments.
+
+主讲嘉宾Bella  28:33
+ So those are climate funds, there are green banks, carbon markets, public finance, and I would put place far more emphasis with those funds on limiting the peak and duration of warming and resilience outcomes where other finance will not deliver the second column is and is far more about integrating climate into investment.
+
+主讲嘉宾Bella  28:56
+ So this is about mainstreaming investment, sectoral policy, really continuing that wider transition, so primarily continuing that transition, fully integrating climate nature, resilience into investment decision making. And this is the work that really needs to happen as a country really focused on scale scale through multilateral development banks, national financing institutions and large scale investors, mostly domestic. So one thing people that often surprises people, especially about emerging markets, is most of their climate investment is not coming from international institutional investors, is coming from their domestic financial system, from their local banks, local commercial banks, local public banks.
+
+主讲嘉宾Bella  29:46
+ So you still need So the second column is really about shifting the ship, let's say, sector by sector, country by country, towards towards more climate aligned investment, but not necessarily using climate as the organizing frame for it. And then the third are structural reforms, so these are things that are usually don't have that much to do with climate, but are often the main constraint of investment. So in developing countries, a lot of a lot of people talk about something called cost of capital, which is just how much does how much do you have to pay to to use capital for an investment? And renewable energy is very capital expenditure intensive, meaning you have to finance quite a lot of it.
+
+主讲嘉宾Bella  30:39
+ You have to put you have to pay upfront for that capital, and the cost of that debt and the equity that you're using to do that is very expensive, especially in developing countries. That is absolutely nothing to do with climate. It has to do primarily with their stage of development, their depth of the financial sector, the rules of play in that country. And so we need to work with countries to continue to support their development, and that will actually unlock far more climate investment than much of the the direct interventions that we that we will make, because it's about making things cheaper, making things faster and easier to do in developing countries.
+
+主讲嘉宾Bella  31:31
+ So. Let me just conclude here, so I just wanted just to review. So the state of where we are in terms of climate action suggests a new strategy for climate policy focused on limiting the peak and duration of overshoot, ramping up resilience and keeping a long term pathway credible. How climate finance should evolve in this context has not been addressed. It's not being addressed yet, so I propose a more narrow dual focus for climate specific instruments, really focusing on limiting the peak and resilience and then longer term transitions implemented at the sectoral and country level through integration of climate and broader economic and financial decision making and structural reform.
+
+主讲嘉宾Bella  32:25
+ This is this is something that I'm thinking a lot about. It's not something I've written. This is the first time I've written about it or talked about it. I'm really curious to hear what you all think about this framework where you see the gaps, what you think. I did not argue well what that you completely disagree with. It's very much open to to your challenges and your thoughts on this, but very much appreciate your.
+
+主持人Joe  33:02
+ Thank you, Bella. I will start with the first question. And then we'll go to the audience and the mic for our friends on zoom when we started working on climate finance a lot more seriously, and I would say that was a sort of a run up and at Copenhagen and then going from Copenhagen to beyond, we really started for the first time to see quantitative goals on the volume of money.
+
+主持人Joe  33:26
+ We are measuring a key input to how we would affect the wellbeing of those to be receiving these funds. There's a lot of back and forth and a lot of debate about how we actually measure climate finance, measuring this input when we sort of think about your vision going forward along these sort of three major categories for your sort of overshoot climate finance strategy. How do you think about measuring the impact, how do you think about sort of evaluating how effective climate finance is, given this new kind of reorganization?
+
+主持人Joe  33:59
+ And I say this in part because Cpi has been on the forefront of really sort of measuring and assessing climate finance to date. And how do you think about how if we're going to implement this kind of new vision, what may be the kind of measurement and evaluation that would help us really understand the impact of this strategy?
+
+主讲嘉宾Bella  34:16
+ Yeah, that's a fantastic question, and it's something a lot of institutions struggle with both on the micro level and also the macro level. So the World Bank had climate finance targets for many years. They got rid of it this year. I think no secret that there's a lot of pressure for them to do that. But the way that they explained it was that they said well, volumetric inputs and the inputs of climate of climate finance, the the investments that we're making, that's not a good measure.
+
+主讲嘉宾Bella  34:52
+ That's not useful. What we actually need to be measuring are the outcomes and the outputs. True, I think you need a bit of both, right, Like you don't want to throw the baby out with the bathwater and you need to be. The targets are really helpful.
+
+主讲嘉宾Bella  35:10
+ They really focus minds. I've been in the government, even in government. You know, having a in this last administration, having this target to reach the hundred billion dollars and to increase us climate finance, I think it was 11 billion dollars was the goal. It drove a lot of activity there.
+
+主讲嘉宾Bella  35:34
+ It is really important to have those targets. But what you need alongside these volumetric measures is measures of outcomes. And I think you know, we we show some of that in that same key diagram where you kind of see okay, there's not enough investment going to emerging markets.
+
+主讲嘉宾Bella  35:53
+ There's not enough investment going to adaptation, but we don't break down methane, We don't really break down, we don't break it down by the climate outcomes that we're searching for. So I think I guess what I'm suggesting is more evolution of how we track climate finance and then more attention focused on the outcomes that we're trying to achieve with that climate finance.
+
+主持人Joe  36:20
+ Maybe some people got some of our students to help you figure out how to evaluate some of those outcomes going online. Let me turn to the audience now to see where we may have some questions for Bella.
+
+主持人Joe  36:46
+ Thank you for your presentation. I think it's a really fascinating way that you've set up the thing. I'm just curious.
+
+主持人Joe  36:54
+ I know that there was a considerable chill to the climate initiatives associated with G bands and wondered how you could see A.
+
+主讲嘉宾Bella  37:06
+ Maybe another role for those going forward, particularly with the asset owners and their long term investment horizon and their concerns about the fiduciary duty and the materiality, the financial materiality of these natural disasters and how that's actually impacting potentially their performance and their ability to deliver for their, you know, for their constituents.
+
+主讲嘉宾Bella  37:34
+ And so I'm just curious if you know how how could that play into this this framework that you have? There's somebody behind it. If you all need it, why don't you go ahead? Go ahead first one by one. Okay, yeah, great question. So it's interesting with G fans, the Glasgow finance lines for Net zero, so when they started, they were focused on financial institution transition.
+
+主讲嘉宾Bella  37:58
+ They were really an umbrella of all of these different alliances, there was the asset owners, there's asset managers, net zero banking. I think there were a couple more. I think the only one that's still around is the asset owners and G fans itself, shifted from its focus on financial institution transition to mobilizing capital in emerging markets and developing economies.
+
+主讲嘉宾Bella  38:25
+ You can argue why, you know, one of the reasons being the overall chill on esg in this country and the concern about legal action and another is, you know, I think they would probably say more positively that they really felt like they could influence change in the international financial system and and mobilize more investment in developing economies.
+
+主讲嘉宾Bella  38:53
+ I think the Asset Owners Alliance is the one that has stayed active, Probably more European asset owners in there. And they are, you know. I don't actually know whether they've kept their net zero by 2050 alignment portfolio alignment targets. I think that will become increasingly difficult for them to do.
+
+主讲嘉宾Bella  39:17
+ But I think you know what you hear a lot from the financial sector is we're they are takers of the market, not makers of the market that they are. They reflect what's going on in the broader market. They reflect what is happening with policy, but they're not the ones that are influencing policy.
+
+主讲嘉宾Bella  39:38
+ I think that's different for asset owners who have control over more control over the investments that they're making and they have far more that they can be doing in this. But and they can influence the dialogues. In particular, they can influence action, they can influence regulation in a in a way that the banks and asset managers have struggled more to do. But I think there I think there's been a big come down from the the heady days of Cop 26 in Glasgow when all of this was announced.
+
+主讲嘉宾Bella  40:13
+ When you know the financial system and all these financial actors were seen as the key to to making change, to mobilizing investment, to being more more reflective of the policy circumstances. So if I were thinking about a climate finance agenda, I don't know that I would start there.
+
+主讲嘉宾Bella  40:47
+ Thank you very much for your presentation. This was really interesting, especially the part of limiting the peak. It's something that I've been thinking about a lot throughout Professor All's class as well. I was wondering, is there a reason why not to include synthetic carbon removal or solar engineering into this conversation? And second, what would be the policies that would allow these financing aspects go into these carbon removal strategies? Yeah, it's a great question. It's something I didn't. I think in particular for that stabilization period, where you need significant net negative emissions, you really need to.
+
+主讲嘉宾Bella  41:25
+ You need to have removals in there and also to limit the peak and duration. I think the reason I don't talk about it much, and it's because I I can't write about the economics of it. I think maybe I should take all these spots that he can tell me. But you know, I can't figure out where the the demand for it is just how difficult carbon markets have been over the last 20 years of the demand for it and how many other opportunities there are to reduce emissions. It's hard for me to really understand where the the investment for this and honestly, where the money comes from from for it.
+
+主讲嘉宾Bella  42:11
+ I also, I think I've read recently that they're not as effective in terms of reducing emissions as have been previously thought, or at least some of the the more promising removal technologies. But that's sort of what's always stopped me from from thinking about or from really pulling that into the the full picture. But I think you have to. I just don't exactly know how that would work. Thank you so much for your presentation. I really enjoyed it. I have a question about the role of China.
+
+发言人4  42:47
+ I have. I'm taking a course this fall where I'm learning that a lot of the investment that we see on one of the earlier slides where climate finance is going into China and then into electric vehicles, so on and so forth, a lot of that was driven by national goals around energy security. And so I'm wondering, kind of number one, if we were to remove China from the data.
+
+主讲嘉宾Bella  43:15
+ Would it look like a status quo world where the rest of the world hasn't sufficiently shifted? I mean, I think we know that the rest of the world hasn't sufficiently shifted, but to what extent would that show up in the data? And then secondly, I'm asking myself is there is there enough that has been done around aligning the need for climate finance around national priorities and and just curious to hear your thoughts about that?
+
+主讲嘉宾Bella  43:45
+ Thank you, Yeah. So China, I mean, China is responsible, I think controls or is responsible for all of the almost all of the technologies needed in the clean transition. I think Bnf has some really good charts that demonstrate that. So I think when you think about China as both being a driver of domestic investment in China and having a really important transition going on, and you know, as a result of energy security concerns largely and also climate, I think they have, I think they take climate quite seriously there.
+
+主讲嘉宾Bella  44:27
+ But then also, I think the other area of importance is just how it's how China has contributed in other countries with the with the with the technology and also the underlying minerals and rare earths and all all of that and the processing for that.
+
+主讲嘉宾Bella  44:45
+ So I think if you took China out of the equation, in terms of being like a domestic market for all these, for the technologies, I think that you would, you would still see other countries like the Us moving forward? I mean, we have a substantial wind and solar market in the Us electric vehicles, not so much. But really, in terms of power generation, we've had quite a lot. I don't know what it would look like if you took China out of the supply chain for that and whether we would have gotten to where we are in the Us and Europe without that.
+
+发言人2  45:28
+ Thank you, Beta. I'm Valentina and I. I have a question regarding the trajectory you show for the overshoot because we I'm kind of wondering what is the pace that the climate financing is having? Or at? What pace is it going compared to the warming of of the climate change?
+
+发言人2  45:50
+ Because I, for the past five years, I've been working on sustainable finance as well. I was at the B and I've been working with green bonds, and I keep seeing the numbers of you know, 5 trillion 6 trillion 9 trillion to kind of, you know, go to net zero.
+
+发言人2  46:09
+ But I feel that we still we are not there. And we have not accounted yet for new variables like Ai, all the data centers. So to me, it's like we have been creating all of these products. Blended finance try to attract local investors to invest in local currency in the Amazon forest in Brazil, There is this invest.
+
+发言人2  46:31
+ We currency work with the World Bank to issue the Amazonia bonds, but I still see that gap on financing to go to net zero and I don't know if the policies are being too restrictive or the bureaucracy is being too restrictive to actually get to that. You know, closing that gap and I want to hear from your perspective what is missing to implement these climate finance policies effectively.
+
+主讲嘉宾Bella  46:59
+ Yeah, I mean, so the investment needs numbers are always. I find them very frustrating. I think you know, we we felt like we were on this treadmill of trying to reach these investment investment needs, and then the investment needs kept moving.
+
+主讲嘉宾Bella  47:15
+ So they kept increasing, and so the more that we've, you know, increased investment in climate, the more these numbers felt very like got actually got farther and farther away. And so I am a bit reluctant, and I don't always like the framing of investment needs versus versus where we are today and also, I think it's not because of that.
+
+主讲嘉宾Bella  47:42
+ It's actually frustrated people a lot and actually made them like not want to do do as much as they, well, we're never going to get there anyway, like we keep trying, we've done all these things, we're never going to get there anyway. So I think just like a little bit of nuance, I think to the investment needs numbers, as it is.
+
+主讲嘉宾Bella  48:02
+ I think in terms of like what we do actually need to do to increase investment, I mean, part of it is we need to do all the things that then lead to investment, right? And policy plays a really important role here, and national level policy in particular.
+
+主讲嘉宾Bella  48:18
+ So Brazil has been a fantastic case over the last few years, and they will have the chance to keep building on that over the next over the next few years with the continuation of their administration. But they've built a really strong platform there called Ego Invest, as he said, where they are using their national development bank and their finance ministry to really set a broad policy agenda for their country, focused on on addressing climate but also maintaining the Amazon and building an economy, that is, you know what they hope to be. Sort of an example for the rest of the world in terms of how do you develop, and how do you really seize the economic opportunity of addressing climate and addressing nature and building an economy that is far more sustainable?
+
+主讲嘉宾Bella  49:15
+ So I think they have a real opportunity over the next few years to to continue to set their country on that path. And I think that could be quite an example for for other countries as well, especially for developing countries in emerging markets, where they have they, the financial systems are, are strong, but have you know different constraints, I think the the way results doing it is is really important to look at.
+
+发言人4  49:50
+ My name is Akash. I teach finance here at the Keny school and I learn about climate finance. For people like you, I don't have the option of taking profitability course. I have to learn this through speaker, so thank you for being here. I think you, you put all the pieces on the on the table, and I I like the fact about, you know, maintaining that return pathway point that you made.
+
+发言人4  50:16
+ But keeping in mind you know both the slowdown in the growth of climate finance, but even more acutely, the fact that much of the emerging market climate finance is actually, you know, domestic rather than international. I feel like, you know when we are and as we fall short of our mitigation targets, our need for adaptation finance becomes that much more exacerbated.
+
+发言人4  50:44
+ And even within adaptation finance, there is the adaptation investments, but there is the loss and damage piece, the exposed one. Both of those challenges vulnerability, the need for adaptation, finance, the consequences of loss and damage, but also the need for less of more mitigation.
+
+发言人4  51:06
+ Investments are all in emerging markets in sort of a much more acute way than and so where do you think that the less we invest in mitigation, the more the need for adaptation investments and the immediacy of adaptation again both ex ante and ex post is going to take away more limited resources from the mitigation.
+
+发言人4  51:33
+ So it seems like, you know we we go deeper and deeper in the in the hole when we do this. So I'm just wondering, you know how do we think about it? Is there? Do we need some kind of policy interventions to make sure that we still have some attention focused on the mitigation side, and how are we going to balance?
+
+主讲嘉宾Bella  51:53
+ Yeah, that's a fair challenge. I mean, I think I mean, I think that's where, that first leg of the stool, the the limiting the peak and really focusing on those the super pollutants and forests that will limit emissions in the near term and limit warming in the near term.
+
+主讲嘉宾Bella  52:13
+ That's really crucial for that for that point, but you have to continue the transition, I think there will be drivers of the transition that have nothing to do with how much we pay attention to it, and that will really be the rollout of renewable energy and battery electric vehicles in most other countries in the world. And I think we've seen it over the last year in particular, as the energy security concerns have really grown in many developing countries we've seen and the technology costs have declined and continue to decline for Chinese technology that the energy transition is happening regardless of what we say about climate, whatever and you know, the attention we put and the concession resources that we have.
+
+主讲嘉宾Bella  53:04
+ Which are very limited in nature, so we absolutely still need that focus, but I think we just don't need to put as much money or attention into it and it can be in in very specific ways. So for example, in South Africa, where we work, we have an office in South Africa. There was a lot of attention on the jet on on on improve on, you know how they were going to mobilize billions of dollars for for this broad program.
+
+主讲嘉宾Bella  53:37
+ But what really changed the dynamic in South Africa was the policy reform that opened up their electricity markets to Ipps, to independent power producers and that has unleashed and incroved that together with the low, low declining cost of technology, has unleashed a massive shift in South Africa that's ongoing and massive increases in investment in renewable energy. So I think it's just more about focus and and and reprioritizing, how we think about climate specific attention and resources versus and also keeping the attention on some of these other areas, which I think will will continue, but they'll continue in our own sectoral transitions with different types of focus than if we think about, you know how do we address climate now and overshoot.
+
+主讲嘉宾Bella  54:41
+ So I think a lot more to talk about there. Thank you very much for your interesting presentation. I have a question about insurance in this context. What do you think about the role of insurance? And also since you're kind of taking the global perspective throughout the presentation, how do you think the role of insurance differs across countries because countries have such different ways and and organizing insurance schemes like private insurance, cancer or government insurance? So yeah, so if we could just give your views on that, yeah, insurance is really important.
+
+主讲嘉宾Bella  55:20
+ I think it's really important in particular for one for just being a way to transfer risk of climate shocks, so that's what it is. It doesn't. It's not in and of itself an adaptation mechanism, but you can transfer residual risks of climate shocks.
+
+主讲嘉宾Bella  55:40
+ And it can also be used as an incentive for climate resilience, which is something that's starting to happen a little bit more in the Us, with some changes in the way that insurance is administered in different states. But it's not. It's not fully kind of rolled out or consistent across the country.
+
+主讲嘉宾Bella  56:01
+ I think insurance is a it's it takes very different forms depending on the country that you're in. And in developing countries in particular, the penetration of insurance is like extremely low, so most people are uninsured and developing countries entirely, and insurance is really more about national level and government level insurance.
+
+主讲嘉宾Bella  56:25
+ I think a really good example of how kind of the capital stack can work for climate shocks was Jamaica last year with Hurricane Melissa. They had catastrophic climate insurance, they had a catastrophe bond in place. I'm going to get the capital stack wrong, but they had a really interesting stack of addressing climate shocks that reduce that gave them resources very quickly to address the impacts of Hurricane Melissa and also preserved their their fiscal space and fiscal headroom, so that actually they were able to preserve their sovereign credit rating. After that, shock is one of the biggest hurricanes ever in the Caribbean and hit to make a straight on that.
+
+主讲嘉宾Bella  57:15
+ They'd actually done the work at the national level of building in the insurance layers and and other shock absorbers to to withstand the force of that hurricane. Not literally, I mean, literally. The the western part of the country was completely flooded, but from a financial perspective, they were able to withstand it quite impressively. And so I think they're a really good example of how it can work for countries that are similarly very exposed and vulnerable to climate shocks and also and also quite poor.
+
+主讲嘉宾Bella  57:53
+ Thank you so much for your presentation. And my question is, I really agree with like the three points and as they talked about, but in order to achieve those, there really is a need for more international finance. And as we observed in the data you showed currently more, most of the finance are still domestic finance from commercial and policy banks and the local governments and banks might not have the same ambition or priority as as international parties. So how do you envision how to promote an increase of international finance or like how to transition from more domestic focus, emphasize finance to more of an internationally aligned?
+
+主讲嘉宾Bella  58:51
+ Yeah. That's an interesting question. I think usually, we think it's we think of it as a good thing. That domestic that most of the resources are coming domestically, and they're really showing that at the domestic that finance is implemented at the domestic level that it's available at the domestic level and it's going to be the the scope of financing will be so much more at the domestic level than it will be internationally And I think where you would use international, where you think about the overlay of international and domestic would really be on the set of incentives that are in place.
+
+主讲嘉宾Bella  59:30
+ So some of those incentives are direct and some are indirect. So like, for example, an indirect incentive would be what Imf rules a country has to play by in order to access Imf resources or it could be financial regulation. A lot of developing countries and project developers complain a lot about Basel Iii, which is a banking lending regulation requiring quite a lot of capital to be to be allocated for each for investment.
+
+主讲嘉宾Bella  1:00:09
+ And so are to be kept for investment limiting kind of capital expenditure, heavy investment. And so I think that there are these kind of indirect incentives that really play out, and then play out at the domestic level and then there would be more direct incentives. So if we think about for example, trying to address methane emissions, so that's not going to be something that a domestic financial institution would go out, they're not going to wake up and say okay. Today, I'm going to go invest in reducing methane in manure management like that's not going to happen.
+
+主讲嘉宾Bella  1:00:47
+ And so you have to have some incentive to do that. Whether that's concessional funding, whether it's a carbon market, whether it's you know, some sort of a subsidy program like you would, you can use that that is international funds in a way that can help kind of turn the tide of it in a in a country towards a set of priorities that they might not have selected on their own.
+
+主讲嘉宾Bella  1:01:30
+ Hi, thank you so much for this talk. I think one question that I have is in your prioritization framework, you had the sort of like key carbon geographies and had the Drc as one of them. And so I was wondering how do you think material economies conflict in terms of renewable energy relative to those extractive zones?
+
+主讲嘉宾Bella  1:01:58
+ So like for cobalt and lithium batteries, if that's something that we actively need to get to that next stage? How do we limit that if that's also one of the most carbon intensive areas of our current like, are we going to cut down the forests in Drc to my Cobalt? I am thankful I'm not the policymaker in charge of that decision that is a solid trade off to discuss. I I think it's just a matter of it's a prioritization. So I do think there's, you know, there's also the third path, which is technology development that isn't reliant on cobalt. That's a lot. I think the newer battery chemistries try to to reduce that reliance because of the the issues with sourcing it from a country like the Drc.
+
+主讲嘉宾Bella  1:02:56
+ But one thing I think about with respect to the Drc is, you know, we're and this came up a few years ago because the Drc came out and said, you know we have we have a consortium that wants to develop oil and gas in the Drc, and you know we would, we would have to lose a lot of the forest cover or we would lose a lot of forest cover in order to do that. I think the international climate community kind of freaked out, but nobody said what I think actually would need to happen, which is like you just pay Drc, you need to figure out how to pay Drc to keep the forest intact and how to make that more better to them than to develop the resources that they have in those areas.
+
+主讲嘉宾Bella  1:03:44
+ Brazil's tropical is Tfs or Tropical Forest Forever Chocolate Forest Fund facility. There used to be a forever in there that was the Amazonia program. Okay, so their facility actually would do that. If they can get enough money for it, There's they were targeting 125 billion dollars. I think they're at a couple billion now. Still a long way to go. But it would actually. The idea is that it would just pay countries to keep their forests intact. I think it opens up the potential for a lot of corruption in a lot of countries, but so does oil and gas development. So you know, I think you think you're poisoning that line.
+
+主持人Joe  1:04:28
+ So let me ask one closing question. Before we wrap up, you described this kind of vision for how to see the evolution of climate finance now that we're in the overshoot. We've talked about a number of different institutions that have been created over the past few decades. Work on the finance, whether it's the Green Climate Fund, whether some of the innovations occurring in the private sector, the Loss and Damage Fund, et cetera, do you have thoughts about what kind of institutional innovations would help enable progress on each of the three categories of the private finance?
+
+主讲嘉宾Bella  1:05:02
+ Yes, and no, I. I think it's something I'm trying to think about, I think, for I think it really is the patents and methane in particular. There's a global methane pledge a few years ago, we're at 4% the investment needed for the 2030 target.
+
+主讲嘉宾Bella  1:05:23
+ Under that, I haven't seen any so multilateral development. Banks don't track how much methane, how much investment they're making in methane reduction. The Green Climate Fund does not have a methane strategy as far as I know, so I think one of the institutional pillars just needs to be like these. Existing institutions need to have a strategy around this, and maybe we need a new pillar.
+
+主讲嘉宾Bella  1:05:54
+ And if my Treasury colleagues would be very upset at me for saying this, but that we may need new funds that actually focuses on this area because it's not be prioritized by us lately, anybody, so that would be that would be one. I think the 4th, the thing Tff is like Tff Tff is actually really is quite important and I really commend the Brazilians for it.
+
+主讲嘉宾Bella  1:06:23
+ I think other countries need to to be part of it and I hope one day the Us will be able to as well and then on adaptation, I think we have the institutions we need. I think the question that I've heard policymakers asking is where to put their resources. So the Uk, for example, just went through a process of figuring out how much funding they were going to give to Ida, which is the World Bank's Fund for the poorer countries, and you know they had a question. The question they asked was, should we give Ida resilience funding or should we give that to the Gcf, the Green Climate Fund, Green Climate Fund being more climate specific, but Ida kind of be more about development bigger than Gcf, and would Ida actually do a better job with that resilience funding?
+
+主讲嘉宾Bella  1:07:21
+ So I think with resilience I think we have the institutions we need. We just need to better understand and ensure that they are that they are really playing to their comparative advantages.
+
+主持人Joe  1:07:38
+ So before we wrap up, let me remind you we will meet again next Monday. Here, Rubenstein, 414, we will be hosting Mark Brownstein of Edf. He might talk some about methane.
+
+主讲嘉宾Bella  1:07:48
+ Nice.
+
+主持人Joe  1:07:48
+ So please join us.
+

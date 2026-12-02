@@ -1,0 +1,852 @@
+# Seminar Note #007
+
+## Basic Information
+
+**Date:** September 25, 2026  
+**Time:** 12:20–1:20 PM  
+**Location:** WCC 3019, Wasserstein Hall, Harvard Law School  
+**Institution:** Harvard University  
+**Organizer:** East Asian Legal Studies, Harvard Law School  
+**Speaker:** Natalie Lichtenstein, JD ’78  
+**Former Role:** Inaugural General Counsel, Asian Infrastructure Investment Bank (AIIB)  
+**Discussant:** Alastair Iain Johnston, Harvard University  
+**Title:** *Asian Infrastructure Investment Bank (AIIB) at 10: Legal Innovation in Multilateral Development Banks*
+
+**Research / Policy Areas:**  
+Multilateral Development Banks; International Organizations; International Economic Law; Global Governance; Development Finance; Institutional Design; China; AIIB; World Bank
+
+---
+
+## One-Sentence Takeaway
+
+My main takeaway was that AIIB should not be understood as an institution designed from scratch: it belongs to a long legal and institutional genealogy of multilateral development banks, borrowing heavily from the World Bank and earlier international financial institutions while introducing several distinctive governance innovations of its own.
+
+---
+
+# 1. Why I Attended
+
+This talk was especially relevant to my long-term career interests.
+
+I am interested in research and policy roles in international organizations and multilateral development banks, particularly institutions such as:
+
+- the World Bank;
+- ADB;
+- AIIB;
+- and UN agencies.
+
+Before this talk, I tended to think about MDBs primarily through:
+
+- lending;
+- economic research;
+- project evaluation;
+- development policy.
+
+Natalie Lichtenstein’s presentation gave me a very different perspective.
+
+It showed that an MDB is also a carefully designed **legal and institutional architecture** involving:
+
+- membership;
+- voting rights;
+- boards;
+- management;
+- charters;
+- governance rules;
+- delegation;
+- accountability;
+- international organizational culture.
+
+This was therefore a very useful complement to the more economics-oriented seminars I usually attend.
+
+---
+
+# 2. Natalie Lichtenstein and the Perspective of a Founding Lawyer
+
+Natalie Lichtenstein was AIIB’s inaugural General Counsel.
+
+She also had a long career involving the World Bank, China, and international financial institutions.
+
+This gave the talk a particularly valuable perspective.
+
+She was not simply analyzing AIIB from outside.
+
+She had participated directly in building the institution.
+
+Her presentation therefore combined:
+
+- legal history;
+- institutional design;
+- first-hand experience;
+- and reflections after AIIB’s first decade.
+
+I also found her English relatively easy to follow, which made the institutional details much easier to understand.
+
+---
+
+# 3. The Talk Was Based on Her Book
+
+The presentation was based on the new edition of Natalie Lichtenstein’s book:
+
+**A Comparative Guide to the Asian Infrastructure Investment Bank**
+
+The current edition is the **second edition**, published by Oxford University Press in 2025.
+
+The book examines AIIB through its:
+
+- mandate;
+- operations;
+- membership;
+- capital structure;
+- governance;
+- decision-making;
+- and institutional arrangements.
+
+This was useful context because the talk was essentially a compressed institutional history of AIIB and MDB governance.
+
+---
+
+# 4. MDBs as an Institutional Family
+
+One of the most useful ideas in the presentation was that MDBs form an institutional family.
+
+New development banks do not start from zero.
+
+Instead, they inherit and adapt earlier institutional forms.
+
+A simplified genealogy is:
+
+**early international financial institutions**
+
+→ **World Bank**
+
+→ **regional development banks**
+
+→ **newer MDBs such as NDB and AIIB**
+
+This made it easier for me to understand why different MDBs often look surprisingly similar.
+
+---
+
+# 5. Institutional and Legal Precedents
+
+Natalie discussed the historical precedents for the World Bank.
+
+Two institutions that stood out in my notes were:
+
+- the Bank for International Settlements (BIS);
+- the proposed Inter-American Bank of 1940.
+
+These were part of the institutional and legal background from which the World Bank emerged.
+
+The Inter-American Bank itself did not survive as a functioning institution in that form, but its legal ideas had an important legacy.
+
+A useful phrase I learned was:
+
+> **institutional and legal precedents**
+
+The broader point was that institutional forms can remain influential even when the institution itself does not survive.
+
+---
+
+# 6. The World Bank as the Main Template
+
+The World Bank became the most influential template for later MDBs.
+
+Later regional institutions borrowed many elements from the World Bank model, while adapting them to different regions and political contexts.
+
+Examples include:
+
+- Inter-American Development Bank (IDB);
+- African Development Bank (AfDB);
+- Asian Development Bank (ADB);
+- European Bank for Reconstruction and Development (EBRD).
+
+AIIB therefore belongs to this longer institutional lineage.
+
+It did not invent the idea of a multilateral development bank.
+
+Instead, it inherited an existing institutional architecture and modified selected elements.
+
+---
+
+# 7. A Simple MDB Timeline
+
+A useful timeline for me is:
+
+### 1940s
+World Bank
+
+### 1950s–1960s
+Regional development banks emerge:
+- IDB;
+- AfDB;
+- ADB.
+
+### 1991
+EBRD
+
+### 2010s
+A new wave:
+- New Development Bank (NDB);
+- Asian Infrastructure Investment Bank (AIIB).
+
+This helps me see the 2010s as an important new phase in the evolution of multilateral development finance.
+
+---
+
+# 8. AIIB as a Large International Organization
+
+One thing that surprised me is how large AIIB has become.
+
+The second edition of Natalie’s book notes around **110 approved members** and approximately **700 staff from more than 70 economies**.
+
+This makes AIIB much more international than I had intuitively imagined.
+
+It is headquartered in Beijing, but it is not simply a Chinese domestic institution.
+
+It is a genuinely multilateral organization with staff and members from many regions.
+
+---
+
+# 9. Governance Structure: Board of Governors and Board of Directors
+
+AIIB follows the familiar MDB structure of:
+
+- a **Board of Governors**;
+- a **Board of Directors**;
+- a President;
+- management and staff.
+
+Each member appoints a Governor.
+
+The Board of Governors retains the highest-level institutional powers.
+
+Operational oversight is delegated to the Board of Directors.
+
+This resembles the governance structure of older MDBs.
+
+---
+
+# 10. One Distinctive Feature: The Non-Resident Board
+
+One of the clearest institutional differences between AIIB and the World Bank is the design of the Board of Directors.
+
+AIIB has a:
+
+> **non-resident Board of Directors**
+
+This means the directors do not need to be permanently based at AIIB headquarters in Beijing.
+
+The Board can meet:
+
+- physically;
+- electronically;
+- through video conferences.
+
+AIIB has 12 directors representing constituencies of member countries.
+
+---
+
+# 11. Comparison with the World Bank
+
+The World Bank operates differently.
+
+Its Executive Directors are **resident** in Washington, D.C.
+
+They conduct the Bank’s day-to-day board business and are permanently based around the institution.
+
+This creates a useful contrast:
+
+### World Bank
+
+**Resident Board**
+
+### AIIB
+
+**Non-resident Board**
+
+The AIIB model was partly intended to create a leaner governance structure and reduce board-level micromanagement.
+
+---
+
+# 12. Voting Power and Effective Veto
+
+Another important governance issue is voting power.
+
+China is AIIB’s largest shareholder.
+
+Its voting share is large enough that, for some decisions requiring a 75% supermajority, China has what can be described as:
+
+> **effective veto power**
+
+This does **not** mean that China can unilaterally approve a proposal.
+
+It means that for certain supermajority decisions:
+
+> China can prevent approval if it votes against the proposal.
+
+This distinction was useful for me.
+
+**Veto power ≠ unilateral control.**
+
+---
+
+# 13. Supermajority Decisions
+
+AIIB distinguishes ordinary decisions from especially important institutional decisions.
+
+Some major institutional changes require a **supermajority**, defined in the Articles as support representing at least three-fourths of total voting power together with additional requirements concerning Governors.
+
+These include major matters such as:
+
+- changes to capital;
+- changes to Board structure;
+- election of the President;
+- amendments to the Charter.
+
+The voting system therefore matters particularly for constitutional or institutional decisions.
+
+---
+
+# 14. AIIB and the World Bank: Similar Structure, Different Design Choices
+
+This was one of the strongest themes of the talk.
+
+AIIB looks familiar because it inherited much from earlier MDBs.
+
+But it deliberately changed some design features.
+
+Examples include:
+
+- non-resident directors;
+- a relatively lean institutional structure;
+- significant delegation to management;
+- modernized governance arrangements.
+
+This is what makes AIIB interesting from an institutional-design perspective.
+
+It is simultaneously:
+
+> **traditional and innovative.**
+
+---
+
+# 15. AIIB and the Belt and Road Initiative
+
+Another important point was the relationship between AIIB and the Belt and Road Initiative (BRI).
+
+Natalie argued against treating AIIB simply as a financing arm of BRI.
+
+China was the leading proponent of AIIB.
+
+However, the Bank has:
+
+- multilateral membership;
+- its own Articles of Agreement;
+- its own governance structure;
+- and its own institutional mandate.
+
+One practical example mentioned was India.
+
+India has been an important AIIB borrower despite not being part of BRI in the conventional sense.
+
+Therefore:
+
+> AIIB should not simply be equated with BRI.
+
+This does not mean geopolitics are irrelevant.
+
+It means the institution should be analyzed on its own terms rather than reduced to a single geopolitical narrative.
+
+---
+
+# 16. Connectivity as a Core Idea
+
+A more useful way to understand AIIB’s mandate is through:
+
+> **infrastructure connectivity**
+
+Infrastructure can connect:
+
+- regions;
+- countries;
+- markets;
+- people;
+- supply chains.
+
+This makes connectivity one of the central economic ideas behind the institution.
+
+Infrastructure is not only a domestic investment.
+
+It can also create regional integration and cross-border economic links.
+
+---
+
+# 17. Resilience After Major Shocks
+
+Another theme I remember from the talk was **resilience**.
+
+After shocks such as the COVID-19 pandemic, infrastructure policy increasingly concerns not only efficiency but also:
+
+- resilience;
+- reliability;
+- capacity to absorb shocks.
+
+This creates a broader role for development banks.
+
+Infrastructure investment can help economies become more resilient to:
+
+- pandemics;
+- supply-chain disruptions;
+- climate shocks;
+- and other large disturbances.
+
+---
+
+# 18. Sustainability and Climate
+
+Natalie also emphasized AIIB’s strong focus on:
+
+- sustainability;
+- environmental issues;
+- climate change.
+
+This is an important part of AIIB’s institutional identity.
+
+I have also heard AIIB representatives emphasize climate financing in other contexts.
+
+This is particularly interesting because different MDBs may place different weight on:
+
+- climate;
+- infrastructure;
+- jobs;
+- poverty;
+- resilience;
+- private investment.
+
+The priorities of these institutions evolve over time.
+
+---
+
+# 19. A Question for Future Comparison: AIIB and the World Bank
+
+One thing I want to follow more carefully is the evolving difference between AIIB and the World Bank.
+
+AIIB continues to emphasize:
+
+- sustainable infrastructure;
+- climate;
+- connectivity.
+
+Meanwhile, World Bank leadership has increasingly emphasized:
+
+- jobs;
+- economic growth;
+- private-sector development.
+
+I do not yet have a strong conclusion about this divergence.
+
+But it is an interesting institutional comparison:
+
+> How do MDB mandates and priorities change in response to political, economic, and geopolitical conditions?
+
+---
+
+# 20. MDBs and National Security Strategy
+
+During the discussion, Alastair Iain Johnston also brought up **national security strategy**.
+
+This broadened the conversation beyond legal design.
+
+Modern national-security strategies increasingly include topics such as:
+
+- supply chains;
+- infrastructure;
+- technology;
+- economic resilience;
+- international institutions.
+
+This means institutions such as the World Bank and AIIB can have strategic consequences even if they are not military institutions.
+
+Infrastructure finance shapes:
+
+- economic relationships;
+- connectivity;
+- dependencies;
+- long-term influence.
+
+---
+
+# 21. Economic Institutions and International Order
+
+This helped me connect MDBs to the broader international order.
+
+Development banks are not simply technical lenders.
+
+Their institutional choices can influence:
+
+- which projects are financed;
+- how countries connect economically;
+- what standards are used;
+- which policy ideas spread;
+- how international cooperation is organized.
+
+Therefore, they have both:
+
+> **development functions**
+
+and
+
+> **system-level implications for global governance.**
+
+---
+
+# 22. AIIB as an International Organization Based in China
+
+One of Natalie’s most interesting concerns about the future involved institutional culture.
+
+AIIB is one of the first major global multilateral institutions headquartered in China.
+
+This creates an important question:
+
+> Can an institution based in China build and maintain a genuinely international organizational culture?
+
+The issue is not simply nationality.
+
+It concerns:
+
+- professional norms;
+- independence;
+- internal communication;
+- governance;
+- recruitment;
+- institutional identity.
+
+---
+
+# 23. The Word “Ethos”
+
+A useful word I learned from this discussion was:
+
+> **ethos**
+
+It means something like:
+
+> the guiding values, character, or spirit of a community or institution.
+
+So one question can be framed as:
+
+> What kind of institutional ethos will AIIB develop?
+
+Will staff primarily identify with:
+
+- individual member governments;
+- the host country;
+- or the international institution itself?
+
+This is a fascinating institutional question.
+
+---
+
+# 24. The International Character of Staff
+
+International organizations are supposed to have staff who act on behalf of the institution rather than individual governments.
+
+This creates a distinctive professional identity.
+
+AIIB’s staff comes from many economies.
+
+The challenge is therefore to build:
+
+> a shared international professional culture
+
+inside an institution headquartered in Beijing.
+
+This seems especially important as AIIB matures beyond its start-up phase.
+
+---
+
+# 25. How Much Influence Should the Host Country Have?
+
+A related question is:
+
+> How much should China influence AIIB?
+
+China is:
+
+- the largest shareholder;
+- the host country;
+- the institution’s original leading proponent.
+
+Some influence is therefore inevitable.
+
+But AIIB also needs credibility as a multilateral institution.
+
+This creates an important institutional balance between:
+
+**shareholder influence**
+
+and
+
+**institutional independence.**
+
+I think this will remain an important question for AIIB’s future.
+
+---
+
+# 26. Natalie’s Long Relationship with China and East Asia
+
+Another interesting personal dimension was Natalie’s long connection with East Asia.
+
+She studied and worked on China-related issues early in her career and later worked extensively with Chinese institutions through the World Bank and AIIB.
+
+This long personal relationship with the region helped explain why her presentation was much richer than a purely legal analysis.
+
+She had seen the relationship between China and multilateral institutions evolve over several decades.
+
+---
+
+# 27. Alastair Iain Johnston as Discussant
+
+The discussant was **Alastair Iain Johnston**, a Harvard professor specializing in China and international affairs.
+
+At one point he jokingly described one of his comments as somewhat “narcissistic.”
+
+Here, **narcissistic** was not a serious criticism.
+
+It was academic self-deprecating humor.
+
+He was essentially saying:
+
+> “I am going to interpret this through my own research interests.”
+
+This was also a useful little piece of academic-English culture for me.
+
+---
+
+# 28. MDBs Are Much Broader Than Economics
+
+This talk changed my understanding of MDB careers.
+
+An institution like AIIB or the World Bank requires not only:
+
+- economists;
+- finance specialists;
+- project officers.
+
+It also needs:
+
+- lawyers;
+- governance specialists;
+- environmental specialists;
+- engineers;
+- risk specialists;
+- operational staff.
+
+The legal structure of the institution shapes everything else.
+
+This made MDB work feel even more interdisciplinary.
+
+---
+
+# 29. Why Legal Design Matters
+
+Before this talk, I rarely thought about an institution’s Charter.
+
+But the Charter determines:
+
+- who can become a member;
+- who votes;
+- who appoints directors;
+- who approves projects;
+- how much authority is delegated;
+- how the President is chosen;
+- how the institution can be changed.
+
+These rules affect real development outcomes.
+
+Legal architecture is therefore not just administrative detail.
+
+It determines how power and responsibility are distributed.
+
+---
+
+# 30. Governance as an Economic Issue
+
+This also made me realize that governance design is closely connected to economics.
+
+For example:
+
+### Resident Board
+
+May provide:
+- close oversight;
+- continuous involvement.
+
+But may also create:
+- higher administrative costs;
+- micromanagement.
+
+### Non-resident Board
+
+May provide:
+- leaner governance;
+- more delegation;
+- faster management.
+
+But may also raise questions about:
+- oversight;
+- accountability.
+
+Institutional design therefore involves trade-offs.
+
+---
+
+# 31. My Personal Career Reflection
+
+This talk was especially useful because AIIB is one of the institutions I am seriously interested in for my future career.
+
+I often focus on economist positions.
+
+But today reminded me that economists inside MDBs work within a much larger institutional system.
+
+Understanding:
+
+- governance;
+- voting;
+- boards;
+- legal authority;
+- institutional culture
+
+can help me understand how research and policy advice actually become organizational decisions.
+
+---
+
+# 32. From Research to Institutional Decision-Making
+
+This is a useful complement to the kind of work I currently do.
+
+In applied research, I often think about:
+
+> What does the evidence show?
+
+Inside an MDB, another question immediately follows:
+
+> How does an institution actually act on that evidence?
+
+That depends on:
+
+- management;
+- Boards;
+- shareholders;
+- rules;
+- financing;
+- institutional priorities.
+
+This seminar helped me see that second layer more clearly.
+
+---
+
+# 33. A Broader Lesson About International Organizations
+
+International organizations are neither:
+
+> purely technocratic
+
+nor
+
+> simply extensions of their most powerful members.
+
+They are institutions with:
+
+- formal rules;
+- organizational cultures;
+- internal incentives;
+- professional staff;
+- shareholder politics.
+
+Their behavior emerges from the interaction of all these forces.
+
+This seems like a useful framework for thinking about the World Bank, AIIB, ADB, and other MDBs.
+
+---
+
+# 34. My Main Takeaways
+
+### 1. MDBs have a clear institutional genealogy.
+
+New institutions borrow heavily from older ones.
+
+### 2. The World Bank became the central institutional template.
+
+Later regional MDBs adapted its legal and governance model.
+
+### 3. AIIB combines inheritance and innovation.
+
+It looks familiar but modifies selected governance features.
+
+### 4. The non-resident Board is one of AIIB’s most distinctive features.
+
+This differs from the World Bank’s resident Board.
+
+### 5. Voting power matters most for major institutional decisions.
+
+China has effective veto power over certain supermajority decisions, but this is not the same as unilateral control.
+
+### 6. AIIB should not simply be equated with BRI.
+
+Its multilateral structure and mandate are broader.
+
+### 7. Connectivity, sustainability, and resilience are important parts of AIIB’s identity.
+
+### 8. Institutional culture may be one of AIIB’s most important long-run challenges.
+
+A truly international organization needs a shared professional ethos.
+
+### 9. MDBs also matter for the international order.
+
+Infrastructure finance has strategic as well as developmental consequences.
+
+### 10. Legal and governance design matter for economists too.
+
+Evidence only affects policy through institutions capable of making and implementing decisions.
+
+---
+
+# 35. Ideas Triggered by the Talk
+
+- How does a non-resident Board affect project approval speed?
+- Does AIIB delegate more authority to management than older MDBs?
+- How does Board structure affect accountability?
+- How independent is AIIB management from its major shareholders?
+- How do staff from many countries develop a common institutional ethos?
+- How does host-country influence differ from ordinary shareholder influence?
+- How does AIIB’s climate strategy compare with the World Bank, ADB, and NDB?
+- How do national-security strategies affect the role of MDBs?
+- How do MDBs balance development objectives and geopolitical pressures?
+- How does legal design ultimately affect development outcomes?
+- Could AIIB’s governance innovations be copied by older MDBs?
+- How important is institutional culture relative to formal legal rules?
+
+---
+
+## Personal Rating
+
+**Overall interest:** Very high  
+**Technical economics content:** Low  
+**Institutional / governance content:** Extremely high  
+**International-organization relevance:** Extremely high  
+**AIIB career relevance:** Extremely high  
+**China relevance:** Very high  
+**Value for understanding MDBs:** Extremely high  
+**English listening difficulty:** Friendly / relatively easy  
+
+**Would I attend another MDB governance / World Bank / AIIB institutional talk?** Definitely yes.
+
+---
+
+## Short Version for Homepage
+
+**Natalie Lichtenstein — *AIIB at 10: Legal Innovation in Multilateral Development Banks***  
+Harvard Law School · September 25, 2026
+
+A highly informative discussion by AIIB’s inaugural General Counsel on the legal and institutional genealogy of multilateral development banks. The talk helped me see AIIB not as an isolated Chinese initiative but as part of a much longer MDB tradition: early international financial institutions influenced the World Bank, the World Bank became the main template for later regional banks, and AIIB inherited much of this architecture while introducing innovations such as its non-resident Board of Directors. I was particularly interested in the distinction between shareholder influence and institutional independence, AIIB’s emphasis on infrastructure connectivity, sustainability and resilience, and Natalie’s question of whether a major international organization headquartered in China can develop and sustain a genuinely international professional **ethos**. For someone interested in a future career in multilateral development institutions, the talk was a useful reminder that development work depends not only on economics and evidence, but also on governance, law, institutional culture, and decision-making structures.

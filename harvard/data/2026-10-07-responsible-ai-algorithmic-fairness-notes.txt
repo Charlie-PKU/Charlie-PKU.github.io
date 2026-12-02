@@ -1,0 +1,707 @@
+# Applied Statistics Workshop / Job Talk Note
+## Madison Coots — Responsible AI, Algorithmic Fairness, and Decision-Making
+
+**Date:** October 7, 2026  
+**Venue:** Harvard IQSS / Applied Statistics Workshop (GOV 3009), CGIS  
+**Presenter:** Madison Coots  
+**Affiliation:** PhD Candidate in Public Policy, Harvard Kennedy School  
+**Current status:** 2026–2027 academic job market  
+**Broad fields:** Responsible AI / Algorithmic Fairness / Computational Social Science / Public Policy / Healthcare / Lending
+
+---
+
+# 1. Overall impression
+
+This was one of the seminars I found especially interesting because it sits at the intersection of:
+
+- statistics;
+- machine learning;
+- public policy;
+- economics;
+- management science;
+- inequality;
+- algorithmic decision-making.
+
+Although it was organized through the Applied Statistics Workshop / IQSS rather than the Economics Department, the style of research is highly relevant to applied economics and my own empirical work.
+
+The presenter, Madison Coots, is a fifth-year PhD candidate in Public Policy at Harvard Kennedy School. Her broader research agenda focuses on:
+
+> **responsible AI, inequality, and the use of computational methods to improve decision-making and policy.**
+
+Her work spans several domains:
+
+- healthcare;
+- lending;
+- criminal justice;
+- education.
+
+Before Harvard, she studied:
+
+- Computer Science (M.S.) at Stanford;
+- Management Science and Engineering (B.S.) at Stanford.
+
+She is also affiliated with the Computational Policy Lab and is a Stone PhD Scholar in Inequality and Wealth Concentration.
+
+Her job talk was therefore not simply one standalone paper. She first presented a broader intellectual agenda around how algorithmic systems should be **designed, evaluated, and audited** when they affect real policy decisions.
+
+---
+
+# 2. Her broader research framework
+
+My impression from the talk is that she organizes her research around several related questions concerning algorithmic decision systems.
+
+One major section was:
+
+> **Design**
+
+The central question is:
+
+> How should predictive algorithms be designed when protected attributes such as race or gender are both statistically informative and normatively sensitive?
+
+This creates a tension between:
+
+\[
+Predictive\ Accuracy
+\]
+
+and
+
+\[
+Fairness / Legal / Ethical\ Constraints
+\]
+
+Her healthcare research provides a very clear example.
+
+---
+
+# 3. Healthcare paper: should race be included in clinical risk algorithms?
+
+One of the papers she discussed asks:
+
+> **Should race and ethnicity be included in clinical risk prediction algorithms?**
+
+The policy debate is difficult because race can be predictive of health outcomes, but explicitly incorporating race into clinical decision models raises concerns about:
+
+- discrimination;
+- unequal treatment;
+- reinforcing historical inequalities;
+- using race as a proxy for social disadvantage or unequal access;
+- normatively treating patients differently because of a protected characteristic.
+
+So there are two competing intuitions.
+
+### Argument for excluding race
+
+Clinical decisions should not depend directly on a protected characteristic.
+
+This reflects a form of:
+
+> **race-blind decision-making**
+
+### Argument for including race
+
+If race contains predictive information, excluding it can worsen the accuracy or calibration of the model.
+
+That can also produce unequal outcomes.
+
+So:
+
+\[
+Removing\ race
+\neq
+Removing\ racial\ disparities
+\]
+
+This is a crucial conceptual point.
+
+---
+
+# 4. The comparison
+
+The paper compares two clinical risk algorithms:
+
+### Model A
+Includes race / ethnicity.
+
+### Model B
+Excludes race / ethnicity.
+
+The researcher then asks whether the two models actually produce different treatment decisions.
+
+The analysis considers several disease settings, including:
+
+- breast cancer;
+- lung cancer;
+- cardiovascular disease.
+
+The decision is approximately binary:
+
+\[
+Treat
+\quad vs. \quad
+Do\ not\ treat
+\]
+
+based on predicted risk relative to a clinical threshold.
+
+---
+
+# 5. Main result: most patients are unaffected
+
+The striking finding is that approximately:
+
+\[
+\boxed{95\%}
+\]
+
+of patients receive the **same treatment recommendation** under the race-aware and race-blind models.
+
+This is intuitive once one thinks about decision thresholds.
+
+For many patients:
+
+- predicted risk is clearly high under both models;
+- or clearly low under both models.
+
+So modest prediction differences do not change the actual treatment decision.
+
+---
+
+# 6. The important 5%
+
+The remaining approximately:
+
+\[
+\boxed{5\%}
+\]
+
+of patients lie close enough to the treatment threshold that including or excluding race changes the decision.
+
+This is the policy-relevant group.
+
+Conceptually:
+
+\[
+Prediction\ change
+\rightarrow
+Crossing\ treatment\ threshold
+\rightarrow
+Different\ treatment
+\]
+
+This is much more important than simply asking whether predictive accuracy changes.
+
+A small statistical change can matter greatly if it occurs near a decision boundary.
+
+---
+
+# 7. Why the 5% matter
+
+Five percent may sound small, but in healthcare systems this can represent a very large number of people.
+
+The key question becomes:
+
+> **Who are these marginal patients?**
+
+For example:
+
+- Which racial groups are more likely to gain treatment?
+- Which groups are more likely to lose treatment?
+- Are the patients near the threshold systematically different?
+- What are the health consequences of the changed assignments?
+
+This is where the normative fairness debate becomes concrete.
+
+It is not enough to say:
+
+> Including race improves prediction.
+
+We must ask:
+
+> Who benefits from that improvement, and who bears the cost of race-blind constraints?
+
+---
+
+# 8. Three separate questions
+
+One thing I learned from the discussion is that it is useful to separate three questions.
+
+## 1. Predictive question
+
+Does including race improve statistical prediction?
+
+\[
+Race
+\rightarrow
+Prediction\ Accuracy
+\]
+
+This is a technical/statistical question.
+
+---
+
+## 2. Decision question
+
+Does the improved prediction actually change treatment decisions?
+
+\[
+Prediction
+\rightarrow
+Treatment
+\]
+
+Because treatment occurs at a threshold, improvements in prediction may have surprisingly small effects on actual decisions.
+
+This is the central insight of the paper.
+
+---
+
+## 3. Fairness / normative question
+
+Even if including race improves treatment assignment, should race be used?
+
+This is not purely a statistical question.
+
+It involves:
+
+- fairness;
+- law;
+- ethics;
+- history;
+- political values;
+- institutional legitimacy.
+
+So:
+
+\[
+Statistical\ optimality
+\neq
+Normative\ optimality
+\]
+
+---
+
+# 9. Why simply removing race may not solve inequality
+
+A particularly important point from the discussion is that excluding race does not necessarily create a race-neutral system.
+
+Other variables may be highly correlated with race, such as:
+
+- income;
+- geography;
+- insurance;
+- health history;
+- environmental exposure;
+- access to healthcare.
+
+Therefore:
+
+\[
+Race-blind\ model
+\]
+
+does not necessarily imply:
+
+\[
+Race-neutral\ outcomes
+\]
+
+The model can still reproduce group disparities through correlated predictors.
+
+This complicates the intuitive idea that fairness means simply removing protected characteristics.
+
+---
+
+# 10. Clinical utility versus prediction accuracy
+
+The formal paper appears to emphasize a distinction between:
+
+> **statistical accuracy**
+
+and
+
+> **clinical utility**
+
+Including race and ethnicity can materially improve prediction accuracy.
+
+But those predictive gains translate into only modest improvements in actual clinical decisions because most patients are far from the treatment threshold.
+
+This is a very important lesson for machine learning in policy.
+
+A predictive model should not be evaluated only by:
+
+- AUC;
+- calibration;
+- MSE;
+- classification accuracy.
+
+Instead, researchers should ask:
+
+> Does a better prediction actually improve the downstream decision?
+
+This is especially important when algorithms are used for:
+
+- treatment;
+- lending;
+- admissions;
+- criminal justice;
+- targeting social programs.
+
+---
+
+# 11. General lesson: algorithms are part of decision systems
+
+The model itself is not the final object of interest.
+
+The relevant chain is:
+
+\[
+Data
+\rightarrow
+Prediction
+\rightarrow
+Decision\ Rule
+\rightarrow
+Action
+\rightarrow
+Outcome
+\]
+
+So algorithm evaluation should consider the entire chain.
+
+A model may be statistically “better” but have almost no practical effect if predictions do not cross decision thresholds.
+
+Conversely, a small prediction difference can be highly consequential for observations near the margin.
+
+---
+
+# 12. Connection to the lending job market paper
+
+This healthcare paper connects closely to Madison Coots’s job market paper:
+
+> **Algorithmic Bias in Lending: Evidence from a Fintech Audit**
+
+The same broader question appears again:
+
+> Should protected characteristics be excluded from algorithmic decision-making if excluding them causes systematic miscalibration?
+
+The lending setting therefore provides another example of the tension between:
+
+\[
+Fairness\ through\ blindness
+\]
+
+and
+
+\[
+Fairness\ through\ accurate\ calibration
+\]
+
+---
+
+# 13. Lending paper: basic setting
+
+The paper uses proprietary loan-level data from a major U.S. fintech platform.
+
+The sample contains approximately:
+
+\[
+80,000
+\]
+
+personal loans.
+
+The platform uses machine-learning models to assist underwriting / pricing decisions.
+
+To comply with fair-lending rules, legally protected characteristics such as:
+
+- race;
+- gender
+
+are excluded from the underwriting model.
+
+But this does not guarantee equal treatment.
+
+---
+
+# 14. Main audit finding
+
+Loans to:
+
+- men;
+- Black borrowers
+
+generated lower profits than loans to comparison groups.
+
+In the authors’ framework, lower realized profits imply that these borrowers received relatively favorable pricing or lending decisions.
+
+The researchers trace this pattern to **model miscalibration**.
+
+Specifically:
+
+- the platform **underestimates risk for Black borrowers**;
+- the platform **overestimates risk for women**.
+
+This creates group-level differences in pricing even though race and gender are excluded from the underwriting model.
+
+---
+
+# 15. Why this is conceptually important
+
+The intuitive idea behind many fairness rules is:
+
+> Do not use race or gender.
+
+But the paper shows that:
+
+\[
+Exclude\ protected\ attributes
+\]
+
+does not necessarily imply:
+
+\[
+Equal\ or\ calibrated\ decisions
+\]
+
+In fact, one possible way to correct the model's group-specific miscalibration is to **include race and gender explicitly**.
+
+That creates a genuine tension between competing concepts of fairness.
+
+---
+
+# 16. Competing notions of fairness
+
+One notion is:
+
+### Fairness through unawareness
+
+Do not explicitly use race or gender.
+
+Another is:
+
+### Calibration / outcome fairness
+
+Predicted risks should correspond accurately to realized risks across groups.
+
+These objectives can conflict.
+
+A race-blind model may satisfy the first criterion while violating the second.
+
+That is one of the most important conceptual contributions of the research agenda.
+
+---
+
+# 17. Why this is not merely a political debate
+
+At first, the debate can sound ideological:
+
+> Should algorithms be allowed to use race?
+
+But the research makes the trade-off empirically measurable.
+
+Instead of treating the issue only abstractly, one can ask:
+
+- How much predictive accuracy is lost?
+- How many decisions actually change?
+- Which groups gain?
+- Which groups lose?
+- What is the cost of miscalibration?
+- What happens to realized outcomes?
+
+This turns a normative debate into something that can at least be partially quantified.
+
+The normative decision still remains, but empirical research can clarify the trade-offs.
+
+---
+
+# 18. A useful conceptual framework
+
+A very useful way to think about the problem is:
+
+\[
+Protected\ Attribute
+\rightarrow
+Prediction
+\rightarrow
+Decision
+\rightarrow
+Group\ Outcomes
+\]
+
+Policy can constrain the first arrow:
+
+> Do not use race.
+
+But that does not guarantee fairness at the final stage.
+
+So responsible algorithm design needs to evaluate the entire system rather than one modeling choice in isolation.
+
+---
+
+# 19. Why I found her research agenda impressive
+
+The presenter’s work is not simply about applying machine learning.
+
+Instead, she asks:
+
+> How should algorithms be designed and evaluated when technical performance interacts with legal, ethical, and distributive concerns?
+
+This is what makes the work feel closer to:
+
+- public policy;
+- economics;
+- management science;
+
+rather than pure computer science.
+
+Her research combines:
+
+- statistical modeling;
+- machine learning;
+- decision theory;
+- causal / empirical analysis;
+- substantive institutional knowledge;
+- fairness and inequality.
+
+This interdisciplinary combination is particularly interesting to me.
+
+---
+
+# 20. Presentation lesson from her job talk
+
+Another thing I liked was that she did not immediately begin with the technical details of the lending paper.
+
+Instead, she first explained her broader research agenda.
+
+That helps the audience understand:
+
+> What kind of scholar is this person?
+
+rather than only:
+
+> What is this single paper about?
+
+For a job-market presentation, this is important.
+
+Her work across healthcare, lending, criminal justice, and education can all be unified around:
+
+> **How can computational methods improve high-stakes decisions while accounting for fairness and inequality?**
+
+That gives coherence to otherwise very different substantive applications.
+
+---
+
+# 21. Possible structure of her research identity
+
+A simple way I would summarize her research identity is:
+
+> **Decision-making under algorithmic constraints**
+
+with three recurring themes:
+
+1. **Design**  
+   How should algorithms be constructed?
+
+2. **Audit / Evaluation**  
+   How do we detect systematic disparities or miscalibration?
+
+3. **Policy consequences**  
+   What happens when algorithmic design choices affect real treatment, lending, or other high-stakes decisions?
+
+This is a powerful job-market framing because it creates a coherent research pipeline.
+
+---
+
+# 22. Connection to my own research
+
+The substantive settings are different from my own work, but several methodological lessons are highly transferable.
+
+For example, in refugee-return prediction or other prediction-based policy work, I should not only ask:
+
+> Is my model more accurate?
+
+I should also ask:
+
+> Does improved prediction change the policy decision?
+
+and:
+
+> Who is affected when the decision rule changes?
+
+So the relevant chain is:
+
+\[
+Prediction\ Model
+\rightarrow
+Decision\ Threshold
+\rightarrow
+Targeting / Intervention
+\rightarrow
+Distributional\ Consequences
+\]
+
+This is directly relevant whenever prediction is used for policy allocation.
+
+---
+
+# 23. Broader methodological takeaway
+
+One of the biggest lessons for me is:
+
+> **Prediction is not the final outcome.**
+
+In applied policy research, prediction matters because someone eventually acts on it.
+
+Therefore, the researcher should evaluate:
+
+- model performance;
+- calibration;
+- threshold choice;
+- treatment assignment;
+- heterogeneous consequences;
+- fairness.
+
+This moves the analysis from:
+
+> machine learning
+
+to:
+
+> decision science / policy design.
+
+---
+
+# 24. Four-sentence summary
+
+If I need to explain Madison Coots’s research quickly:
+
+> Madison Coots studies how algorithmic systems should be designed and evaluated in high-stakes policy settings. Her healthcare research shows that including race can improve disease-risk prediction, but because most patients lie far from treatment thresholds, these statistical gains produce relatively modest changes in clinical decisions. Her lending research shows that race-blind underwriting can still produce systematic group disparities because prediction models may be differently calibrated across demographic groups. Together, the papers highlight a fundamental tension between predictive accuracy, formal race-blindness, calibration, and substantive fairness.
+
+---
+
+# 25. Personal takeaway
+
+The most important thing I learned from this part of the seminar is that debates about algorithmic fairness should not stop at:
+
+> “Should race be included?”
+
+Instead, the relevant questions are:
+
+\[
+Does\ race\ improve\ prediction?
+\]
+
+\[
+Does\ that\ prediction\ change\ decisions?
+\]
+
+\[
+Who\ gains\ and\ loses?
+\]
+
+\[
+Which\ notion\ of\ fairness\ do\ we care\ about?
+\]
+
+This framework makes an otherwise ideological debate much more precise and empirically testable.

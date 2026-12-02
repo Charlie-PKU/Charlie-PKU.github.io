@@ -1,0 +1,1256 @@
+# Seminar Note #004
+
+## Basic Information
+
+**Date:** September 22, 2026  
+**Time:** 11:45 AM–12:45 PM  
+**Location:** E51-345, Tang Center, MIT  
+**Institution:** Massachusetts Institute of Technology  
+**Organizer:** MIT Stone Center on Inequality and Shaping the Future of Work  
+**Format:** Fireside Chat  
+**Guest:** Fabien Curto Millet, Chief Economist at Google  
+**Discussant:** Simon Johnson, MIT Sloan  
+**Topic:** AI, Labor Markets, Development, Innovation, and the Future of the Economy  
+
+**Research Areas / Tags:**  
+Artificial Intelligence; Labor Economics; Development Economics; Innovation; Productivity; Future of Work; Digital Public Infrastructure; Energy; Technology Policy; AI Governance
+
+---
+
+## One-Sentence Takeaway
+
+The most useful way I learned to think about AI from this conversation is not simply as a technology that “replaces jobs,” but as a general-purpose technology that changes tasks, creates new products and markets, lowers the cost of knowledge, and forces workers, firms, governments, and entire economies to manage a difficult transition whose benefits are potentially enormous but far from automatic.
+
+---
+
+# 1. Why I Attended
+
+This event was very different from the formal research seminars I attended earlier in the week.
+
+It was a **fireside chat**, with a much more informal structure:
+
+- several broad questions from the discussant;
+- long answers from Fabien Curto Millet;
+- substantial audience Q&A;
+- no single academic paper at the center of the event.
+
+I mainly wanted to understand how the Chief Economist of Google thinks about:
+
+- AI and employment;
+- productivity;
+- developing countries;
+- innovation;
+- AI infrastructure;
+- and the role of public policy.
+
+The event was also another opportunity to explore MIT.
+
+And, admittedly, the free lunch was part of the attraction.
+
+---
+
+# 2. A Personal Challenge: Following Fast, Informal English
+
+This was one of the more difficult events for me to follow in English.
+
+Fabien spoke very quickly, and because this was a fireside chat rather than a structured research presentation, his answers often moved rapidly from:
+
+economic history  
+→ current AI adoption  
+→ policy  
+→ firm strategy  
+→ another empirical example.
+
+During the event, I felt that I had missed a substantial part of the discussion.
+
+After reviewing the recording, however, I realized that I had actually captured most of the main themes.
+
+This itself was encouraging.
+
+Listening to seminars and discussions during this visiting year is therefore not only about learning economics.
+
+It is also training my ability to follow spontaneous, high-level academic and policy conversations in English.
+
+---
+
+# 3. A Simple Framework for AI and Employment
+
+One of Fabien's clearest frameworks was:
+
+> **Jobs lost — Jobs gained — Jobs changed**
+
+His view was that the third category may ultimately be the largest.
+
+AI will eliminate some activities and occupations.
+
+It will also create new ones.
+
+But a very large share of the economy may instead experience **transformation within existing jobs**.
+
+This makes the discussion more nuanced than the simple question:
+
+> “Will AI destroy jobs?”
+
+The more useful question is:
+
+> “How will the content of work change?”
+
+---
+
+# 4. Technology Has Historically Created New Jobs
+
+Fabien was relatively optimistic about long-run aggregate employment.
+
+His argument drew heavily on economic history.
+
+Technological change repeatedly eliminates particular types of work, but over sufficiently long horizons it also creates:
+
+- new occupations;
+- new sectors;
+- new products;
+- and new forms of demand.
+
+He cited the historical experience of personal computing and also referred to David Autor's work showing that a large share of current employment exists in occupations that did not exist many decades ago.
+
+Examples of relatively recent occupations include:
+
+- web designers;
+- social-media managers;
+- data scientists;
+- and new AI-related engineering roles.
+
+The important point is that economists observing the economy before these technologies arrived would have found it extremely difficult to predict many of these occupations.
+
+---
+
+# 5. The Real Problem Is the Transition
+
+However, Fabien repeatedly emphasized that confidence about the long-run equilibrium does not solve the short-run problem.
+
+Even if AI eventually creates more opportunities than it destroys, there can still be a painful period of displacement.
+
+His central policy question was essentially:
+
+> Can economies generate new opportunities at a rate commensurate with the jobs and tasks being displaced?
+
+And:
+
+> Can workers move from declining activities into emerging ones?
+
+This is the part that interested me most.
+
+The challenge is not only:
+
+**What does the equilibrium labor market eventually look like?**
+
+It is:
+
+**How do we move from today's labor market to that future labor market?**
+
+Relevant issues include:
+
+- retraining;
+- reskilling;
+- worker mobility;
+- education;
+- information;
+- firm adaptation;
+- and the creation of new products and industries.
+
+---
+
+# 6. Demographic Change Makes AI Productivity More Valuable
+
+A particularly interesting part of the discussion concerned population aging.
+
+Fabien pointed out that many advanced economies are already facing labor shortages.
+
+Healthcare and elderly care are especially obvious examples.
+
+At the same time, working-age populations in many OECD economies are beginning to contract.
+
+Therefore, AI arrives at a moment when many economies actually **need productivity growth**.
+
+From this perspective:
+
+> AI is not only a threat to workers; it may also be an important response to demographic scarcity.
+
+This argument is especially intuitive in countries such as Japan, where population aging is already highly visible.
+
+It also complicates simple narratives about automation.
+
+If an economy lacks enough workers, labor-saving technological change can have very different welfare implications from automation in a labor-surplus environment.
+
+---
+
+# 7. Why We Should Think About Tasks, Not Just Occupations
+
+Another important theme was that jobs are bundles of tasks.
+
+Exposure measures that label an occupation as “AI-exposed” can therefore be too static.
+
+Some tasks may be automated.
+
+Others may become easier.
+
+Still others may emerge precisely because AI becomes available.
+
+Human work may then shift toward:
+
+- verification;
+- judgment;
+- coordination;
+- alignment;
+- communication;
+- and newly created activities.
+
+This means that an occupation can change substantially without disappearing.
+
+The relevant process is dynamic.
+
+---
+
+# 8. The Haircut Example
+
+Fabien used a simple and memorable example: **haircuts**.
+
+Some sectors cannot easily achieve massive productivity growth.
+
+A haircut is:
+
+- physical;
+- local;
+- interpersonal;
+- and difficult to accelerate dramatically without reducing quality.
+
+Nobody necessarily wants a haircut that is twice as fast if it is worse.
+
+The same logic applies to many non-tradable services.
+
+This places limits on the idea that AI could make everything arbitrarily cheap.
+
+It also suggests that labor may eventually reallocate toward sectors where human presence remains valuable.
+
+---
+
+# 9. Care Work and Reallocation
+
+The care sector was another important example.
+
+Even if AI displaces labor in some occupations, aging societies are simultaneously creating enormous unmet demand for:
+
+- elder care;
+- healthcare;
+- and other person-intensive services.
+
+Therefore, one possible long-run adjustment is:
+
+**AI raises productivity in some sectors**
+
+→ **labor becomes available**
+
+→ **workers move toward sectors with persistent labor shortages**
+
+This is an important reminder that technological change affects the whole economy, not merely individual occupations.
+
+---
+
+# 10. AI, Developing Countries, and the Possibility of Convergence
+
+The part I found most relevant to my own interests concerned developing countries.
+
+Fabien described two competing possibilities.
+
+### Divergence story
+
+AI currently complements many knowledge-intensive activities concentrated in advanced economies:
+
+- professional services;
+- scientific work;
+- technical services;
+- finance;
+- insurance.
+
+Therefore, developed economies might benefit first and most.
+
+This could widen global inequality.
+
+### Convergence story
+
+Developing countries may also benefit enormously because they suffer from acute shortages of expertise.
+
+AI can dramatically lower the cost of accessing:
+
+- knowledge;
+- analysis;
+- professional advice;
+- educational assistance;
+- health information;
+- and market information.
+
+In this sense, AI may allow some countries to leapfrog existing development constraints, somewhat like the transition from fixed-line telephones directly to mobile phones.
+
+---
+
+# 11. Developing Countries May Be More Optimistic About AI
+
+Fabien mentioned survey evidence suggesting that people in developing countries are often **more optimistic about AI** than people in developed economies.
+
+This matters because AI is currently a technology with large returns to experimentation.
+
+If firms, governments, and individuals are more willing to experiment, this optimism itself may become an economic advantage.
+
+That was an interesting perspective.
+
+Public attitudes toward technology may influence how quickly its benefits are discovered and adopted.
+
+---
+
+# 12. AI as a Radical Reduction in the Price of Knowledge
+
+This was probably the single conceptual statement from the entire event that I found most powerful.
+
+Fabien described AI essentially as:
+
+> **a radical reduction in the price of knowledge and analysis.**
+
+This helps explain why AI is not simply a “white-collar technology.”
+
+Knowledge and analysis enter the production function of almost every sector.
+
+Agriculture needs knowledge.
+
+Healthcare needs knowledge.
+
+Education needs knowledge.
+
+Public administration needs knowledge.
+
+Small businesses need knowledge.
+
+Therefore, reducing the price of knowledge can affect sectors that appear far removed from conventional office work.
+
+---
+
+# 13. Open Network Stacks and Farmers in Developing Countries
+
+Fabien gave an example involving Google's collaboration with the World Bank around **Open Network Stacks**.
+
+The idea is to combine:
+
+- AI;
+- natural-language interaction;
+- interoperable digital infrastructure;
+- and existing information systems
+
+to make useful knowledge accessible to people with limited formal expertise.
+
+One example is agriculture.
+
+A farmer might ask questions such as:
+
+- What should I plant?
+- What will the weather look like?
+- When should I harvest?
+- What are current market prices?
+- Where should I sell my output?
+
+The user does not need to understand the underlying databases or models.
+
+AI acts as an interface between the individual and a complex information ecosystem.
+
+---
+
+# 14. Why This Matters for Development
+
+This example made the development implications very concrete.
+
+The problem in many developing economies is not necessarily that useful knowledge does not exist.
+
+The problem is that the knowledge is:
+
+- expensive;
+- fragmented;
+- difficult to access;
+- difficult to interpret;
+- or unavailable in the right language and format.
+
+AI can potentially reduce all of these transaction costs.
+
+This creates a fundamentally different development question:
+
+> Where is expertise scarce, and can AI make that expertise effectively abundant?
+
+---
+
+# 15. Connection to “Small AI”
+
+This discussion strongly reminded me of World Bank President Ajay Banga's emphasis on what I think of as **“small AI.”**
+
+Instead of focusing only on frontier models or spectacular general-purpose applications, development institutions can focus on targeted AI systems addressing specific bottlenecks.
+
+Examples include:
+
+- agricultural advice;
+- mental-health screening;
+- educational support;
+- government services;
+- translation;
+- healthcare triage;
+- and market information.
+
+These applications may not look revolutionary from Silicon Valley.
+
+But their social returns can be extremely large where the relevant expertise is scarce.
+
+---
+
+# 16. Connection to My Own Work: AI and Mental Health for Refugees
+
+This part of the conversation connected strongly with a project I have worked on involving UNHCR and the World Bank.
+
+The project explores AI-enabled approaches related to mental-health support, initially in a refugee context in Jordan.
+
+This is exactly the kind of setting where the “price of expertise” framework becomes meaningful.
+
+There may be:
+
+- too few mental-health specialists;
+- high screening costs;
+- limited access;
+- large vulnerable populations;
+- and substantial unmet demand.
+
+AI should not simply replace professional mental-health care.
+
+But targeted digital tools may potentially help with:
+
+- initial screening;
+- basic assessment;
+- identifying high-risk cases;
+- providing information;
+- directing users toward services;
+- and allowing scarce professionals to serve more people.
+
+This made Fabien's argument about AI and development personally relevant to me.
+
+---
+
+# 17. A Development-Economics Framework: Which Constraint Does AI Relax?
+
+One way I now want to think about AI applications is:
+
+> **What development constraint does this tool relax?**
+
+For example:
+
+### Agriculture
+
+**Constraint:** Scarcity of agricultural expertise.
+
+**AI:** Lower the cost of advisory information.
+
+### Mental health
+
+**Constraint:** Scarcity of trained professionals.
+
+**AI:** Expand screening and basic support capacity.
+
+### Education
+
+**Constraint:** Limited personalized instruction.
+
+**AI:** Provide scalable supplementary assistance.
+
+### Government
+
+**Constraint:** Limited administrative capacity.
+
+**AI:** Reduce information-processing and service-delivery costs.
+
+This framing feels much more useful to me than simply asking whether a country has “advanced AI.”
+
+---
+
+# 18. AI, Productivity, and Deflation
+
+An audience member asked whether very large AI-driven productivity gains could eventually create broad deflation and even a world in which paid work becomes largely unnecessary.
+
+Fabien agreed with the basic economic logic that:
+
+**higher productivity → lower costs → potentially lower prices.**
+
+However, he was skeptical of a near-utopian world of universal abundance.
+
+One reason is that many services cannot experience unlimited productivity growth.
+
+Again, haircuts and care work are examples.
+
+So while AI may create substantial downward pressure on some prices, this does not mean that every good and service becomes almost free.
+
+---
+
+# 19. AI and Energy Affordability
+
+Another audience question concerned AI's growing energy demand.
+
+This is especially important because data centers are expected to consume an increasing share of electricity.
+
+At first glance, the logic seems straightforward:
+
+**AI increases electricity demand → electricity becomes more expensive.**
+
+Fabien argued that the relationship is more complicated.
+
+Electricity systems have very large fixed costs.
+
+Additional demand can sometimes spread those fixed costs over a larger customer base.
+
+Whether AI increases household electricity prices therefore depends on:
+
+- where new demand occurs;
+- how infrastructure is financed;
+- whether additional generation and transmission are needed;
+- and who pays for that new infrastructure.
+
+This is essentially an incidence and system-design question rather than a simple demand question.
+
+---
+
+# 20. Data Centers and the “Social License to Operate”
+
+Fabien also emphasized that data-center developers should not shift infrastructure costs onto residential customers.
+
+He described Google's approach as attempting to:
+
+- pay the direct costs associated with its own demand;
+- and contribute to infrastructure needed specifically because of future data-center requirements.
+
+I found the phrase **“social license to operate”** particularly interesting.
+
+Large technology firms cannot treat local infrastructure impacts as irrelevant externalities.
+
+Their ability to expand depends partly on whether communities perceive them as responsible participants in the local economy.
+
+This creates a connection between:
+
+- energy economics;
+- infrastructure;
+- corporate strategy;
+- and regulation.
+
+---
+
+# 21. The French Wastewater-Treatment Study
+
+Fabien then mentioned a research paper I had previously encountered.
+
+The study compares wastewater-treatment plants in France that adopted AI-enabled optimization with plants that did not.
+
+The key finding discussed in the talk was roughly:
+
+- **5–6% lower electricity consumption**
+- and **5–6% lower carbon emissions**
+
+among AI-enabled plants.
+
+The intuition is straightforward.
+
+Wastewater treatment requires complex operational decisions.
+
+AI can process real-time information and continuously optimize these decisions.
+
+The AI system itself uses computing resources.
+
+But the resource savings generated elsewhere in the system can be much larger.
+
+---
+
+# 22. The Right Question Is the Net Environmental Effect
+
+This gave me a simple framework:
+
+### Gross AI footprint
+
+AI uses:
+
+- electricity;
+- data centers;
+- cooling;
+- water;
+- hardware.
+
+### AI-enabled efficiency gains
+
+AI may reduce resource use in:
+
+- electricity systems;
+- industrial production;
+- wastewater treatment;
+- buildings;
+- logistics;
+- transportation.
+
+Therefore, the correct environmental question is:
+
+> What is AI's **net system-wide effect**?
+
+This is much more meaningful than looking only at the electricity consumption of data centers.
+
+It is also an interesting research question at the intersection of:
+
+**AI + environmental economics + energy economics.**
+
+---
+
+# 23. AI as a General-Purpose Technology
+
+The innovation discussion was especially rich.
+
+Fabien compared AI with previous **general-purpose technologies**, such as:
+
+- steam power;
+- electricity;
+- personal computing.
+
+One historical example was particularly useful.
+
+Early factories replacing steam engines with electric motors initially kept essentially the same factory layout.
+
+They obtained some immediate benefits.
+
+But the largest productivity gains arrived only later, when managers realized that electricity allowed them to **completely redesign the factory**.
+
+Machines no longer had to be physically organized around a single central mechanical shaft.
+
+This enabled entirely different workflows.
+
+---
+
+# 24. The Lesson for AI: Do Not Simply Add AI to Existing Workflows
+
+The analogy is very relevant today.
+
+A firm may initially use AI simply to make an existing task somewhat faster.
+
+But this may capture only a small portion of its potential value.
+
+The deeper productivity gains may come from asking:
+
+> If AI exists, should the workflow itself be redesigned?
+
+This requires:
+
+- organizational change;
+- experimentation;
+- new management practices;
+- and sometimes a completely different division of labor between humans and machines.
+
+This is why productivity gains from general-purpose technologies can take time to appear.
+
+---
+
+# 25. The Solow Paradox and Why Productivity Takes Time
+
+Fabien referred to the famous Solow observation that:
+
+> computers seemed to be everywhere except in the productivity statistics.
+
+The lesson is that major technological inventions do not automatically generate immediate measured productivity gains.
+
+Complementary changes are required.
+
+For earlier technologies, these adjustment periods could last decades.
+
+AI adoption appears to be occurring faster, but the same underlying principle may apply.
+
+Technology must be accompanied by:
+
+- organizational redesign;
+- human capital;
+- infrastructure;
+- and new business processes.
+
+---
+
+# 26. AI as an “Invention of a Method of Invention”
+
+One of the most interesting ideas from the entire event concerned innovation itself.
+
+AI may be more than a general-purpose technology.
+
+It may also be:
+
+> **an invention of a method of invention.**
+
+In other words, AI does not merely improve production.
+
+It can also improve the process through which new ideas are discovered.
+
+That could have profound consequences for long-run growth.
+
+---
+
+# 27. “Ideas Are Getting Harder to Find”
+
+Fabien connected this argument to an important literature in growth economics.
+
+One hypothesis explaining slowing productivity growth is that:
+
+> **ideas are getting harder to find.**
+
+As the stock of human knowledge expands:
+
+- researchers must specialize more narrowly;
+- it becomes harder for one person to master multiple fields;
+- research teams become larger;
+- and additional research effort is required to maintain the same rate of innovation.
+
+AI could potentially reduce this “burden of knowledge.”
+
+---
+
+# 28. AI as a Co-Scientist
+
+AI can act as a kind of research assistant or **co-scientist**.
+
+It can:
+
+- search large bodies of literature;
+- generate hypotheses;
+- identify promising combinations;
+- synthesize knowledge across disciplines;
+- and reduce the cost of exploring large possibility spaces.
+
+Human scientists then apply:
+
+- judgment;
+- domain expertise;
+- experimental design;
+- and interpretation.
+
+This human-AI complementarity may substantially accelerate discovery.
+
+---
+
+# 29. AlphaFold and the Scientific Frontier
+
+AlphaFold is an especially powerful example.
+
+Before AI, determining the structure of an individual protein could require very large amounts of time and money.
+
+AI-based systems dramatically accelerated this process across a huge number of proteins.
+
+The broader lesson is not only about biology.
+
+It demonstrates how AI can change the **production function for knowledge itself**.
+
+That is potentially much more important for long-run economic growth than simply automating routine office tasks.
+
+---
+
+# 30. But AI Creates New Bottlenecks
+
+The scientific story is not purely optimistic.
+
+Fabien discussed evidence that scientists are already heavy users of AI and perceive meaningful time savings.
+
+However, making hypothesis generation faster creates new bottlenecks.
+
+If AI can generate promising ideas rapidly, researchers still need:
+
+- experiments;
+- empirical testing;
+- clinical validation;
+- replication;
+- physical laboratories;
+- and human judgment.
+
+Therefore:
+
+> Removing one bottleneck can reveal the next bottleneck.
+
+This is another reason why digital progress does not instantly translate into infinite real-world growth.
+
+---
+
+# 31. Google as “Customer Zero”
+
+Fabien also discussed Google's own internal AI transformation.
+
+The company views itself as something like **customer zero** for many of its AI technologies.
+
+AI is increasingly involved in internal workflows such as software development.
+
+But the larger lesson was organizational.
+
+Simply giving employees an AI tool is not enough.
+
+Firms need to rethink:
+
+- how teams work;
+- which tasks humans perform;
+- which tasks agents perform;
+- how outputs are verified;
+- and how decision-making is organized.
+
+Again, this reinforces the importance of workflow redesign.
+
+---
+
+# 32. AI and Product Markets: Where Will the New Jobs Come From?
+
+One of the most interesting labor-market arguments came late in the Q&A.
+
+Fabien argued that discussions of AI employment effects often focus too narrowly on **exposure**.
+
+But employment depends not only on productivity.
+
+It also depends on **demand**.
+
+A sector can become much more productive while still employing more people if falling costs generate enough additional demand.
+
+The automobile industry provides a historical example.
+
+Cars became dramatically cheaper and easier to produce.
+
+But mass demand expanded so much that the industry itself grew enormously.
+
+---
+
+# 33. A Better Question: Where Will the New Products Come From?
+
+Fabien reframed the standard labor-market question:
+
+Instead of asking:
+
+> “Where will all the new jobs come from?”
+
+ask:
+
+> **“Where will all the new products come from?”**
+
+I found this reframing especially useful.
+
+New products create new markets.
+
+New markets generate new labor demand.
+
+Many of those markets may currently be **latent markets**:
+
+- consumers would value a service, but supplying it is currently too expensive;
+- or producers could provide something useful, but transaction costs prevent the market from existing.
+
+Technological change can make these markets viable.
+
+Ride-sharing is a simple historical analogy:
+
+GPS + smartphones + mobile payments + digital matching
+
+created a market that was previously extremely difficult to organize.
+
+AI may similarly create markets we cannot yet clearly imagine.
+
+---
+
+# 34. Adaptation Requires Better Information
+
+If the labor market will change rapidly, policymakers need better information.
+
+Fabien emphasized the need for:
+
+- high-frequency data;
+- detailed task information;
+- and real-time evidence about AI adoption.
+
+This is one reason Google is investing in research on how AI is actually being used across occupations and activities.
+
+Policy based on old occupational classifications may be too slow for a rapidly changing technology.
+
+---
+
+# 35. Reskilling and Public–Private Cooperation
+
+Another important adaptation tool is retraining.
+
+Workers need opportunities to acquire skills that allow them to use AI rather than simply compete with it.
+
+This creates a role for collaboration among:
+
+- governments;
+- employers;
+- educational institutions;
+- and technology companies.
+
+The objective should not merely be to protect existing jobs indefinitely.
+
+It should be to help workers access the new opportunities generated by technological change.
+
+---
+
+# 36. AI Adoption May Produce New Inequalities
+
+Even if AI increases aggregate productivity, its benefits may not be evenly distributed.
+
+Potential divides include:
+
+- age;
+- gender;
+- geography;
+- education;
+- occupation;
+- sector;
+- and firm size.
+
+Some groups may adopt quickly.
+
+Others may lag far behind.
+
+Therefore, shared prosperity is not automatic.
+
+Public policy should pay attention to **who is actually adopting AI and who is being left behind**.
+
+---
+
+# 37. AI Sovereignty and Geopolitics
+
+Another Q&A topic concerned geographic restrictions on access to advanced AI.
+
+As AI becomes economically and strategically important, governments increasingly care about:
+
+- data sovereignty;
+- local control;
+- security;
+- resilience;
+- and dependence on foreign technology providers.
+
+Fabien viewed these sovereignty concerns as legitimate.
+
+Customers and governments reasonably want control over sensitive data and critical systems.
+
+---
+
+# 38. Sovereignty versus Protectionism
+
+However, sovereignty can potentially become an argument for protectionism.
+
+There is an important distinction between:
+
+> “I need meaningful control over my data and infrastructure.”
+
+and
+
+> “Only domestic firms should be allowed to provide technology.”
+
+Fabien argued that technical and organizational solutions can sometimes satisfy sovereignty requirements without shutting markets.
+
+Possible approaches include:
+
+- data localization;
+- local infrastructure;
+- joint ventures with domestic firms;
+- and regulatory certification.
+
+I found this particularly relevant given current debates about AI, geopolitics, and cross-border data flows.
+
+---
+
+# 39. Frontier AI Governance
+
+The conversation also included AI safety and regulation.
+
+Fabien distinguished frontier models from more ordinary AI applications.
+
+His argument was that frontier systems may create genuinely new categories of risk that existing regulation is not designed to handle.
+
+He therefore supported the creation of:
+
+- new standards;
+- benchmarks;
+- testing procedures;
+- and some form of independent standard-setting institution with public oversight.
+
+The important point was not simply “more regulation.”
+
+It was the need to develop **regulatory institutions appropriate to a new technological frontier**.
+
+---
+
+# 40. AI Investment and the Possibility of a Bubble
+
+An audience member also asked whether current AI investment resembles previous technology bubbles.
+
+Fabien acknowledged that investment levels are extremely high.
+
+However, he emphasized an important difference from some previous episodes:
+
+there is currently very strong demand for computing capacity.
+
+Advanced chips and data-center capacity are being utilized almost immediately.
+
+This differs from infrastructure booms in which capacity was built far ahead of realized demand.
+
+---
+
+# 41. Private Losses Can Still Produce Social Gains
+
+I found one part of this discussion especially interesting.
+
+Even if some private AI investments eventually lose money, society may still benefit from the infrastructure that gets built.
+
+Fabien compared this with:
+
+- fiber-optic investment during the dot-com era;
+- and railway investment during earlier infrastructure booms.
+
+Private investors may lose money.
+
+But society inherits:
+
+- physical infrastructure;
+- knowledge;
+- networks;
+- and productive capacity.
+
+Therefore:
+
+> A private investment bubble and a social waste are not necessarily the same thing.
+
+This is an interesting distinction between private returns and social returns.
+
+---
+
+# 42. Managers Matter
+
+Fabien concluded with a point that is especially relevant for business and organizational economics.
+
+Successful AI adoption requires organizations to change.
+
+That makes management quality extremely important.
+
+Managers need to figure out:
+
+- where AI belongs in the workflow;
+- which tasks should change;
+- how workers should be supported;
+- how AI agents and humans interact;
+- and how firms redesign themselves around the technology.
+
+This is not simply an IT problem.
+
+It is an organizational problem.
+
+---
+
+# 43. Shared Prosperity Is Not Automatic
+
+The concluding message was optimistic but conditional.
+
+AI has enormous potential to generate prosperity.
+
+But:
+
+> **technological progress does not automatically become shared prosperity.**
+
+Institutions, policy, management, education, and adaptation determine how the gains are distributed.
+
+This may be the best summary of the entire fireside chat.
+
+---
+
+# 44. My Personal Reflection
+
+Before this event, one of my biggest concerns about AI was that it might mainly benefit developed countries and highly educated workers.
+
+The conversation helped me develop a more nuanced view.
+
+The same technology that increases the productivity of a professional worker in Boston may also:
+
+- give a farmer access to agricultural knowledge;
+- help a refugee access mental-health screening;
+- support a teacher in an understaffed school;
+- or help a local government process information more effectively.
+
+Therefore, AI's development impact should not be judged only by who develops the frontier models.
+
+A potentially more important question is:
+
+> Who can use AI to solve high-value problems?
+
+This is why I found the discussion of AI in developing countries much more interesting than the generic debate over whether AI “takes jobs.”
+
+---
+
+# 45. Connection to My Research and Career Development
+
+This event was not directly connected to my dissertation.
+
+But it was highly relevant to my broader interests in:
+
+- development;
+- international organizations;
+- technology policy;
+- evidence-based policy;
+- and environmental economics.
+
+For organizations such as the World Bank or UN agencies, AI raises concrete policy questions:
+
+- Which applications have high social returns?
+- Which populations should be prioritized?
+- What infrastructure is required?
+- How should AI applications be evaluated?
+- How can governments avoid widening inequality?
+- How should workers be supported during transitions?
+- What role should international organizations play in digital public infrastructure?
+- How should the environmental costs and benefits of AI be evaluated?
+
+These are exactly the kinds of intersections between economics and policy that I hope to work on in the future.
+
+---
+
+# 46. What I Learned from the Fireside-Chat Format
+
+This event also reinforced that different types of academic events serve different purposes.
+
+### Research seminar
+
+Useful for:
+
+- identification;
+- data;
+- causal inference;
+- research design;
+- and academic presentation.
+
+### Internal research meeting
+
+Useful for:
+
+- criticizing unfinished work;
+- mechanisms;
+- alternative explanations;
+- and understanding how papers evolve.
+
+### Fireside chat
+
+Useful for:
+
+- broad frameworks;
+- current policy debates;
+- industry perspectives;
+- research agendas;
+- and understanding how senior economists think across multiple topics.
+
+I should therefore not judge this event by whether I learned one new econometric method.
+
+Its value came from broadening the set of economic questions I think about.
+
+---
+
+# 47. My Main Takeaways
+
+### 1. AI's labor-market impact is more than job destruction.
+
+The useful framework is:
+
+**jobs lost + jobs gained + jobs changed.**
+
+### 2. The hardest policy problem is the transition.
+
+Long-run net employment can be positive while short-run displacement remains costly.
+
+### 3. Jobs are bundles of tasks.
+
+AI exposure does not imply that an occupation disappears.
+
+### 4. Demand matters as much as productivity.
+
+Technological change can reduce labor requirements per unit while expanding the total market.
+
+### 5. A better employment question may be: where will the new products come from?
+
+New products and latent markets generate new labor demand.
+
+### 6. Population aging changes the interpretation of automation.
+
+AI-driven productivity may help economies facing labor shortages.
+
+### 7. AI is a radical reduction in the price of knowledge and analysis.
+
+This makes it relevant far beyond white-collar work.
+
+### 8. Targeted AI may have very high returns in developing countries.
+
+Agriculture, health, education, and public administration are particularly important examples.
+
+### 9. Digital public infrastructure matters.
+
+Open networks may determine whether AI benefits reach ordinary people.
+
+### 10. AI is both a general-purpose technology and potentially a technology for producing new ideas.
+
+It may transform innovation itself.
+
+### 11. Scientific bottlenecks will move rather than disappear.
+
+Faster hypothesis generation increases the importance of experiments, validation, and human judgment.
+
+### 12. Firms must redesign workflows to realize AI's full productivity gains.
+
+Simply adding AI to existing processes may produce only limited benefits.
+
+### 13. The environmental impact of AI should be evaluated on a net basis.
+
+AI consumes resources but can also make entire systems more efficient.
+
+### 14. Sovereignty does not necessarily require technological protectionism.
+
+Institutional and technical solutions can potentially provide local control while preserving access to global technology.
+
+### 15. AI prosperity will not automatically be shared.
+
+Policy, management, education, and institutions will shape who benefits.
+
+---
+
+# 48. Ideas Triggered by the Event
+
+- Can AI reduce international inequality in access to professional expertise?
+- Which development constraints have the highest returns to “small AI” applications?
+- How should the World Bank evaluate AI interventions in low-income countries?
+- Can AI-enabled mental-health tools meaningfully expand access for refugees?
+- What digital public infrastructure is necessary for AI-based development?
+- How should economists measure AI's net effect on electricity systems?
+- Will AI-driven data-center demand increase or decrease residential electricity prices?
+- Which industries could experience AI-induced efficiency gains larger than AI's direct resource footprint?
+- How should we empirically measure new jobs and tasks that do not yet exist?
+- Can product-market creation explain why technological progress historically generates employment?
+- How should firms redesign workflows rather than merely automate individual tasks?
+- Can AI reverse the slowdown implied by “ideas getting harder to find”?
+- What new bottlenecks will emerge when scientific hypothesis generation becomes cheaper?
+- How should international organizations think about AI sovereignty and cross-border data infrastructure?
+- Which groups are most at risk of being left behind in AI adoption?
+
+---
+
+## Personal Rating
+
+**Overall interest:** High  
+**Technical research content:** Moderate  
+**Value for broad economic thinking:** Very high  
+**Relevance to development economics:** Very high  
+**Relevance to AI / technology policy:** Very high  
+**Relevance to international-organization career interests:** Very high  
+**Relevance to environmental / energy economics:** Moderate to high  
+**Direct relevance to my dissertation:** Low  
+**Value for English listening practice:** Very high  
+**Food:** Sandwiches — successful secondary objective.
+
+---
+
+## Short Version for Homepage
+
+**Fabien Curto Millet — Fireside Chat on AI and the Economy**  
+MIT Stone Center on Inequality and Shaping the Future of Work · September 22, 2026
+
+A wide-ranging conversation with Google's Chief Economist about AI, jobs, developing countries, scientific innovation, energy, and economic policy. Three ideas stood out to me. First, the labor-market challenge is not simply job destruction but the transition among **jobs lost, jobs gained, and jobs changed**, with new products and markets ultimately shaping new employment. Second, AI can be understood as a radical reduction in the price of knowledge, giving targeted applications potentially large development value in areas such as agriculture, health, and public services—an idea closely connected to my own work on AI-enabled mental-health support for refugees. Third, AI should be evaluated systemically: its data centers consume resources, but AI can also improve efficiency elsewhere, while its deeper productivity gains may require firms to redesign entire workflows rather than simply automate existing tasks. The broader message was optimistic but conditional: AI can create enormous prosperity, but turning that potential into shared prosperity depends on policy, institutions, management, and adaptation.

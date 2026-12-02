@@ -1,0 +1,732 @@
+发言人1  00:00
+ I got 245, I got 245 and it's the hearts, Don't drink to 45.
+
+主持人  00:06
+ 所以。 So we're really excited to have anything here. It's come all the way over from Mit and I have to say I read both of these papers and was struck that one of them is all about how recessions are great for people's health, and I'm sure deals were horrible for people's health and then wanted to hear me explain and reconcile that for all of us, it's like we're about to do it.
+
+主持人  00:30
+ I don't.
+
+演讲嘉宾  00:31
+ Yeah, thank you very much for having me. Jason, kind of, you know, always stole my thunder. I was going to begin by saying I'm not actually a macroeconomist and so you might wonder what I'm doing here and the answer is, you know, Jason emailed me. We decided that our major policy you could kill people and their lives. 超越的。
+
+演讲嘉宾  01:01
+ So so that's the title of great recessions because they're great for health and and killers, because they're bad for health, and I'm going to do two things. One, I'm going to very briefly go through the empirical findings, some of which I actually presented here for a few years ago.
+
+演讲嘉宾  01:19
+ And some of that I've done since is in response to the comments I've got there. And then, of course, you know the bulk of the time explaining myself, so the key finding recessions are good for your health. You know, in particular more exposed areas for more exposed to great recessions, experience, mortality declines that's played great back in the Great Recession.
+
+演讲嘉宾  01:39
+ And then second, exposure to trade, local labor market exposure trade is bad for your health. Mortality increases in areas that are more exposed to. I'm going to try and go through this pretty quickly. I'm not going to talk about it, but they're kind of it's already in evidence. What I wanted to spend most of the time on is to ask me to do, which is to explain myself and I'm going to do three things. Although I'm happy, you know, these are sort of all additively separable so we can jump around and order to do different things if you have other things you want to explain. But the three things that I thought were most natural was, first, how can this be so I will give you an approximate answer to that?
+
+演讲嘉宾  02:19
+ Because I will show you that as you probably know, trade shocks disproportionately increased manufacturing jobs, The Great Recession was primarily concentrated in non manufacturing jobs. And I'll show you that we have the opposite mortality effects, and we can discuss why we think that is the second thing I'm going to say I'd say, which is probably, in my opinion, the most important, especially for a macro audience is like who cares?
+
+演讲嘉宾  02:45
+ Is this quantitatively important And so we've done a bunch of work sort of trying to incorporate the magnitude of the mortality estimates that we get into sort of standard macro models of the welfare analysis of the Great Recession because I think one of the things that macro is much better than micro, at least that I typically do is actually think seriously about magnitude.
+
+演讲嘉宾  03:08
+ It's not just about, is there an effect And and what is the mechanism and we're going to show you that you know these are very toy calibrated models, but they suggest that incorporating the health effects of these shocks into welfare analysis can, first, the sign of the welfare impacts based on economic impacts alone.
+
+演讲嘉宾  03:24
+ Now we're going to be taking other people's off the shelf welfare models and adding locality to them. So I view this not as like the bottom line on the welfare consequences of either of these shocks, but rather that you know, we as health economists should pay more attention to macroeconomics and maybe vice versa. You may want to think about the health consequences of macroeconomic shocks. And then the final one, which also came up when I presented earlier on the Great Recession, is wait, wait, wait. All of this is about exposure to local labor market shocks.
+
+演讲嘉宾  03:58
+ What about you know, the general equilibrium effect? And so I'll show you two pieces of evidence actually for the Great Recession, you know, Jason, you said You've read two papers, but you're behind because I presented on a third paper today that just came out last week. We've done some time series analysis and some dynamic factor model analysis, building off of stock and Watson that actually suggest, in the National Time series of the Great Recession that would be great for health. And second, in Nafta, we're going to do some calibration exercises to show you why we think the Ge economic gains from Nafta that other people have calibrated are going to be meaningless in terms of their health effects.
+
+发言人1  04:38
+ And I put a 4th time to explain yourself on your agenda.
+
+演讲嘉宾  04:40
+ 嗯，有有。
+
+发言人1  04:43
+ And it's the tension between what you're telling us in business cycle frequencies and what we all typically say about the advantages of rising incomes at long frequencies. You know you don't have to get too too many pages into Greg's textbook, and you discover that rising incomes help people to live longer and suffer fewer diseases.
+
+发言人1  05:09
+ And I can't. Greg Greg Greg has it all spelled out.
+
+主持人  05:09
+ Yeah.
+
+发言人1  05:13
+ And then you're you seem to be telling us that the sign goes the other way if you're looking at business cycle frequencies.
+
+演讲嘉宾  05:21
+ Yeah, so I totally agree. I would say, two things that I'm not going to talk about today because I don't have anything to say about, but there are very much things we're trying to work on is one exactly that and we're thinking about or we can say the Korean growth that actually look at that, the other one is, you will notice everything we're looking at is a negative economic shock to the local area.
+
+演讲嘉宾  05:43
+ At least there's we have no particular theory of why, you know, booms might have different effect than than bust, but that's also on the agenda. So I agree, that's a great question. What I will be able to tell you is if these the Nafta and the Great Recession shocks last at least 15 years, but that's in terms of their impact on health. But that's different from what is the long run effect of, for sure. Okay, so this is based on three papers. Whoops with a what's wrong with this slide today.
+
+发言人4  06:15
+ To double click.
+
+演讲嘉宾  06:16
+ Sorry.
+
+发言人4  06:18
+ Double click to go forward.
+
+演讲嘉宾  06:22
+ They don't keep as much technology. These are all papers joint with my long term collaborator, Matteo Ido, who goes by Matteo as well as a host of other collaborators, two of whom are students who are in the audience, Steven She, who is our co author on the Nafta paper and who worked with us on the Dynamic Factor analysis and taught me to the extent I understand anything about Time series.
+
+演讲嘉宾  06:50
+ Okay, so let me, just as I said briefly, go through the empirical findings just to sort of tell you what I think the facts were and evidence that provoked Jason to summon me here. Okay, the first recessions are good for health. So first of all, there's a lot of existing evidence before we you know, got started using sort of panel data on local areas, often states if it's the Us and years to show that local area unemployment is associated with lower area mortality.
+
+演讲嘉宾  07:19
+ This work goes back to like a seminal paper by Chris Room in 2000 who had the title. Are recessions good for your health? Answer? Yes, and a bunch of other work, both in the Us and follow up work in other higher income countries? So this appears to be a fairly robust fact in the data.
+
+演讲嘉宾  07:34
+ What we did is follow Danny Yagan's work exploiting spatial variation in exposure to the Great Recession. It hit, You know, more in certain areas of the country than others. And what we're what we're going to do, you can just see. I mean, this is just the basic data where we divided it into the you know, lowest quartile of commuting zones. Commuting zones are like sort of local labor markets.
+
+演讲嘉宾  07:57
+ There's about 722 of them in the continental Us. So you know, the lowest quartile unemployment went up by 2.9 percentage points between 2000, 702900. In the highest quartile, it went up by more 6.7 percentage points. And you can kind of already see in this that these areas have sort of similar mortality and similar trends before 2700. And then the you know, places that were more shocked, experience, mortality declines relative to the places that were less shocked. We can put this in a regression framework. This is a standard, and I apologize for going quickly through this.
+
+演讲嘉宾  08:32
+ I'm happy, of course, to spend more time on it. But I want to get through the explain myself. This is sort of a standard event study where we're looking at the log of age. Adjusted Mortality and an Area C and an T on area Fixed Effects year fixed effects and the shock variable, which is a measure of the exposure to the Great Recession. In that area, we use Danny Yagan's measure of the change in unemployment in that area between 2700 and 2900, and so. What we're primarily interested in is the event study coefficients on this shock variable, how mortality changed over time in areas that were more versus less exposed to the recession.
+
+演讲嘉宾  09:08
+ You know, our baseline parameterization follows Gan and work quite closely, you know. And the key identifying assumption, of course, is that there are no other shocks to health that are correlated with the Great Recession shock and with the timing of the Great Recession. So areas that are more close to the Great Recession can be different. But they shouldn't, you know, have something happen to them in terms that affects their mortality other than the Great Recession at the moment, the Great Recession hits, and we can look at whether they're sort of trending similarly prior to the Great Recession that potentially gives the plausibility of this.
+
+演讲嘉宾  09:40
+ So this is this result, which I've been presented here, maybe three, four years ago, and we talked a lot about, and I think you were all totally convinced, so that wasn't a joke. So what we find here is that, on average, a one percentage point increase in in the unemployment rate caused by the Great Recession is associated with a.5% average reduction in annual mortality. So given that, on average, nationwide between 2000, 702900, there's about a 4.6 percentage point increase in unemployment. That implies that the Great Recession caused about a 2.3% reduction in annual mortality. And as I was saying earlier to that, you know that effect exists.
+
+演讲嘉宾  10:22
+ We go out ten years for at least ten years. You know, the pre trend looks reasonably good. The effect appears pretty immediately, you a sense of magnitude. I'll do a lot more of that when I get through the welfare analysis. But like roughly for a 55 year old, this implies that one, 25 of them gained an extra year of life from treatment. There's just some other like.
+
+主持人  10:45
+ And how does it compare to like what would happen over ten years? On average? How does it relate to the variation in normal?
+
+演讲嘉宾  10:48
+ Yeah, so so that's a great question for which I have an answer. Yes, So on average, between like 1960 and the Great Recession, you should think of age adjusted mortality as declining. I think between 101 and a half percent per year pretty constantly. So you know relative to that, you know this is a big.
+
+主持人  11:14
+ You lose four months of a year.
+
+演讲嘉宾  11:16
+ Yeah, yeah, yeah.
+
+主持人  11:17
+ 我再给你给你一个给你。
+
+演讲嘉宾  11:23
+ Okay, so a couple other things, Just so you know I'm not going to go through all these work. You know, in the interest of time, but this effect appears across all major causes of death, except for cancer, which I think we think makes sense.
+
+演讲嘉宾  11:36
+ It's actually concentrated in the half of the population with less education. It's a proportional mortality decline for all age groups. But because the elderly constitute a disproportionate share of deaths, they're going to constitute a disproportionate share of the mortality reduction, the elderly kind of typically here, by which I mean 65 and older, are about three quarters of the deaths in a given year.
+
+演讲嘉宾  12:00
+ And there are about three quarters of the reduced deaths and the reason I want to emphasize this is, it suggests whatever the channel is, some large portion of that has to be not the direct consequences of labor market changes because most of people, 65 Plus, are no longer working. But some externality, and I'll discuss more about what we and others are talking about that later.
+
+发言人1  12:21
+ Can can I take you back to one more thing that just registering on me is is A is a contradiction.
+
+演讲嘉宾  12:23
+ You figure out how to go back? Yeah, yeah.
+
+发言人1  12:28
+ You were talking before about the mortality experience related to localities. Case and dean work on what they call depths of despair seems to look. Identify that with these high pockets of unemployment and thinking in upstate New Hampshire and over in Maine and so forth. And that seems to suggest that localities with lots of unemployment are bad for people dying. But what you're saying is no.
+
+发言人1  13:08
+ That's not true that the the the evidence on localities is that localities where there's lots of unemployment that's good for people not dying.
+
+演讲嘉宾  13:19
+ Well, what I'm actually gonna tell that's what I would have said four years ago, but then many people, including people in this room, said. We think all economic shocks are good for mortality, and we said we think so, but we're not sure, and that's when we started working with Stephen to look at this and actually the Nafta findings that I'm going to show you are exactly the case in Heaton's story that local labor market shocks that reduce employment are really bad for mortality.
+
+演讲嘉宾  13:44
+ They increase mortality. And I'm going to tell you a proximate explanation for how you can reconcile those, at least, is that it looks like loss of manufacturing employment is bad for mortality. Loss of non manufacturing, employment is good for mortality and the channels are different.
+
+演讲嘉宾  14:01
+ I also want to say just deaths of despair are are horrible and they're important, but they are a very small share of mortality. So you know, in the Great Recession, if you looked at deaths of despair from some evidence that they might have declined, but the way we think about it is that especially when I get to the results.
+
+演讲嘉宾  14:22
+ If you're thinking about health behaviors, there's a lot of evidence beyond just the the scare deteriorating. But yeah, this is an important point. Okay, so let's get actually defense question trade shocks. So once again, just to set the scene, you know at some level just like we shouldn't have been so surprised that the Great Recession was great for mortality because there were a lot of previous papers on that.
+
+演讲嘉宾  14:46
+ Although I was surprised there also was existing work that exposure local labor market exposure to the so called China shock, increased mortality of young men, relative young women and closer to what Ben was talking about, increased fatal drug overdoses among the working age.
+
+演讲嘉宾  15:01
+ And so we're going to just look at Nafta, and we're going to use a research design following on a number of prior papers and actually done simultaneously by another group of authors who find similar things to us where we're going to exploit spatial variation in exposure to Nafta.
+
+演讲嘉宾  15:17
+ So spatial variation in exposure to Nafta comes because first of all, tariff rates, although they were all pretty low, were higher in some industries than others. Second, you know Mexico has like different ability to be an export competitor in some industries and others.
+
+演讲嘉宾  15:34
+ And then finally, there's going to be variation across commuting zones in the Us in what industry competition they have, so places that are concentrated in industries where the tariffs came down a lot, I mean, they all came to zero, but from a higher base or where there was greater potential export competition from Nafta from Mexico.
+
+演讲嘉宾  15:55
+ Excuse me are going to be considered more exposed, so this creates a similar you know event study framework now using what's known sometimes as a ship share design. So here's you know the variation in exposure to Nafta, It's it's concentrated as you can see, particularly in the Southeast United States as well as in the circle of Rust Belt.
+
+演讲嘉宾  16:15
+ It's actually fairly uncorrelated with the China shock we were surprised to discover. But. Okay, and now here's what I think you're thinking about when you're thinking about those you know depressed manufacturing towns in Appalachia or or in New York.
+
+演讲嘉宾  16:33
+ We see that places that are more. This is now looking at the coefficients on this exposure to Nafta. Measure times here play more vulnerable places to Nafta experience gradual but steady increases in mortality, post Nafta relative to less vulnerable places.
+
+演讲嘉宾  16:47
+ And interestingly, I hadn't realized this at first, but I think it's important to note that Nafta was also pretty gradual, which means partly because the tariffs increases were phased out over about a ten to 15 year period as well. So you know, I don't want to read too much into this, but it's certainly consistent with the kind of humbling of the kind of just to give you a sense of magnitude Here, you know, relative to commuting zones at the bottom quartile of vulnerability, Those in the top quartile experience an average annual mortality increase of 1.9%. Or if you take the average mast of vulnerability across areas, that would imply an average annual mortality increase of.6 8%,, which occasionally I have to answer to your question, but for math, but not the Great Recession.
+
+演讲嘉宾  17:36
+ Hopefully, as I said, about one to one and half percent mortality decline per year. So that's racing over that 15 year period, about half the two birds of the average translate of mortality.
+
+发言人4  17:50
+ This isn't usually the seminar where we start talking about standard errors, and so I was going to raise it on the first one. But here I mean, the picture shows a lot of spatial correlation in the exposure is that in the standard errors.
+
+演讲嘉宾  18:03
+ So we've clustered the standard errors on the computing zone. We haven't dealt with spatial correlation across. We do have region by year fixed effects. So we're looking within the region. So you can think of it as within region variation and exposure, because you wouldn't want to identify just like a S.
+
+发言人1  18:21
+ 工厂实力开会的时候。
+
+演讲嘉宾  18:22
+ Right? So it's but yes, there there we have not actually dealt more with.
+
+发言人4  18:26
+ Okay, it seems like that would be an important thing to do. I think it probably applies to the earlier the Great Recession Paper too, but.
+
+演讲嘉宾  18:34
+ Yeah, we need to. I would love to talk, but we've we've thought a bit about this. I mean, yeah, it's. It's not something that usually comes up or that people do. But that doesn't mean we shouldn't love to talk more about it.
+
+发言人4  18:46
+ On the shift share literature, there are some papers that have pretty sharp ideas about what you should do.
+
+演讲嘉宾  18:52
+ Okay, let's definitely talk about that. Okay. So just to give you a sense of the overview of the findings here, once again, like just as the mortality declines from the Great Recession, where we showed up in sort of all age groups and most major causes, that's also true for mast. Although here the mortality increases are especially pronounced, they're about four to five times larger. Proportionately for working age men and working age men are also the group who disproportionately lose their jobs from Nafta and exposed areas. So that makes us think that there's probably part of this may be a direct effect of job loss related to that.
+
+演讲嘉宾  19:32
+ This gets Martin, you know what Ben was asking see in the areas that are more affected. It looks like there's deterioration in health behavior. So there's both increases in these so called deaths of despair, which is from alcohol, drug, drug use or suicide.
+
+演讲嘉宾  19:48
+ We also see there's directed increases in the but I don't want you to, you know, over this is all the direct effect of job loss because we also find large increases in mortality for for once again for the elderly, although here it's disproportionately concentrated not just in women but in non married women.
+
+演讲嘉宾  20:11
+ So this is very speculative. We have not yet been able to provide this direct, but also the proof that if you look in the health and retirement survey are the most likely to be receiving direct financial transfers from their children. So this also was suggestive of perhaps some intrafamily spillover from the from the job loss.
+
+演讲嘉宾  20:31
+ Okay, that's just what I wanted to say to to set the stage, and now I wanted to talk about these three questions and and hopefully have something to say in a couple of years. Okay, how can this be, you know? There's this, you know, finding that that Nafta exposure to Nafta increases mortality, which is, you know, consistent, As I said with the China Shock Literature. It's also consistent with a literature going back several decades that that mass layoffs from, you know, plant closings and the like tend to increase mortality. But it sits pretty awkwardly with this evidence that I just showed you and that other people have shown that recessions reduce mortality in the Us and in other countries.
+
+演讲嘉宾  21:14
+ So you know what's going on, Here's our conjecture, and then I'll show you the evidence we have for it. I sort of already answered it when answering Ben it look, we that you know mortality impacts differ from employment decline in the manufacturing industries compared to the natural resource. So you know, at the most basic level, one of the things that got us thinking about this is that you know as I'll show you and you probably know most of the Epo declines induced by trade shocks or in manufacturing most of that induced by recessions is not and then.
+
+演讲嘉宾  21:52
+ So I'm going to look at a whole bunch of different labor market shocks, and I'm going to use the Great Recession and exploit not just the spatial variation in how big of an impact the Great Recession had. But in whether that employment decline was in manufacturing or non manufacturing jobs to look directly and show you qualitatively that even within the Great Recession, although most of the employment declines are non manufacturing, larger employment declines in manufacturing show up as bad for health, whereas larger employment declines in non manufacturing show up as good for health. And then I'll show you that quantitatively, we can take those estimates and project and predict, given the you know employment composition, you know effects of, say, Nafta, what would we expect the mortality impact of Nafta to be?
+
+演讲嘉宾  22:38
+ And that lines up very closely with what we actually estimated? So I'm very well aware that you know, I think in most of our like models, manufacturing is not a deep primitive. So I realize this is only like beginning to shed light on the question, not answering it. But let me show you something and now I'll offer some speculations and preliminary evidence on what about manufacturing seems to be different, but I will give you the spoiler now, which is I don't think we fully know yet, and it's something we would like to better understand.
+
+演讲嘉宾  23:07
+ Okay. So what I'm going to do is, we're broadly speaking, interested in the relationship between epoch, the employment population ratio and some sector, and some measures of mortality, And we're going to look at the relationship between mortality and employment. And we're going to also look at the relationship between these different types of shocks and employment in different sectors, and we're going to look at four different types of shocks, which one is just what I told you this literature have been doing all along, which is panel variation across these year, And now we're going to do epoch instead of employment like you know, it's basically the same with a sign flip.
+
+演讲嘉宾  23:44
+ Another is area exposure recession and Nafta, which I showed you here, and we'll also pull in the China shock variation. But it turned out they've looked at mortality for particular groups, but not overall mortality. So it's another nice example, okay. And so basically, we're going to look at the relationship between these different shocks, these which you know parameterizes instruments or the Ols and employment in different sectors, and then the relationship between overall employment again instrumented with these different shocks and mortality. So the main, this is just showing you the relationship between these four different shocks and different types of employment.
+
+演讲嘉宾  24:22
+ And the main thing I want to take you to take away, which you probably already knew, is that you know the typical recession. This is over the period. I think 19, 86 to 2800. You know, only about a third of the job loss is in manufacturing for the Great Recession.
+
+演讲嘉宾  24:37
+ About 15% of the job loss was in manufacturing, whereas for Nafta or the China shock, we're getting 80 to 90% of the employment decline is in manufacturing. Okay, so the next thing we can do is we can just run the relationship between log age, adjusted mortality and epoch, a negative epoch either in the Ols Ols the room model or instrumenting for the epoch decline with these different sources.
+
+演讲嘉宾  25:04
+ And the main thing I want to take away is it's either when you do you know the room style recession or we use the Great Recession as an instrument they're getting that employment decreases mortality rough, you know, not that different effects, and we move again. Scale it by epoch either you know epoch declines coming either from Nafta and the China shock increase mortality by very similar amounts, and you can reject that you know these effects are the same as effect and you can't reject it the same as each other. So then we're going to do this a little more systematically, but as I said, looking within the Great Recession and now, rather than having one great recession shock variable having two, which is the employment decline in either the manufacturing of the non manufacturing sector, so the sum of those two great recession shocks add to the full great recession shock that I showed you before.
+
+演讲嘉宾  25:56
+ But this is going to allow us to estimate the impact of a decline in manufacturing, employment, holding non manufacturing employment constant and vice versa. The sort of conceptual experiment I might you have in your head is a given area could be, you know, hit with a large shock in the Great Recession and most of that might be manufacturing, whereas in another area, the same size shock, most of it could be in non manufacturing.
+
+演讲嘉宾  26:18
+ So this is just you know what I showed you before for the impact of the Great Recession places that are harder hit. Experience declines in mortality. Now I've just split this and in the same regression, you know, split that shock into the manufacturing and non manufacturing component.
+
+演讲嘉宾  26:34
+ And we found this surprising and kind of stunning, right that we're finding exactly consistent with Nafta and the China Shock Literature that where in the Great Recession, manufacturing Dehop declines, you get an increase in manufacturing in mortality, but we're non manufacturing declines. You get a decrease in mortality. Now. We've already discussed problems with the standard errors. I'll make them worse by now saying, well, is it really like manufacturing or there's lots of sectors within non manufacturing so I can split? You know up non manufacturing into a bunch of sectors and I'm just showing the standard errors because they're huge and all over the place.
+
+演讲嘉宾  27:12
+ But the one thing I just in terms of the point estimates, you know, so now we've done the same regression, but with seven shocks instead of two, We're really torturing your data here. But even still, it manages to confess. And that manufacturing is the one sector where a decline in manufacturing employment is increasing mortality and all the others it's either decreasing mortality or we can't find it.
+
+主持人  27:36
+ Amy manufacturing workers, half of them make stuff and half of them are service workers who work for a manufacturing company. Can you look at that by occupation, not by industry?
+
+演讲嘉宾  27:50
+ I don't remember, does the Cbp have occupation? Yes, and we can? Yeah, so half make stuff and half work for?
+
+主持人  27:58
+ Half or half accountants and sales and stuff like that.
+
+演讲嘉宾  28:01
+ You mean, I see what you're saying?
+
+主持人  28:01
+ They're doing a service job, They're a manufacturing company.
+
+演讲嘉宾  28:04
+ I see, yeah, we can certainly look at that. Yeah, that's interesting, cool. So then I wanted, I wanted to ask. Not just qualitatively, do we have an explanation or potential explanation for what's going on, but maybe quantitatively as well. And to show you that I'm going to, you know, take this regression from the Great Recession, where I'm getting the coefficient using the variation from the Great Recession.
+
+演讲嘉宾  28:30
+ What's the relationship between decline in manufacturing, e pop in mortality and decline in non manufacturing e pop in mortality? I'm going to take these coefficients, but then I'm going to say what would I have expected to find for for mortality, given given the changes in in employment from another from another recession?
+
+演讲嘉宾  28:55
+ 我跟你说啊！ There we go okay, so so. The key point that I wanted to try and to emphasize is what I'm doing is taking the estimated impact of employment changes from the Great Recession, but then multiplying them by the estimated employment declines from another shock like Nafta or the Great Recession, to try to scale to say what would be the difference for the mortality impact of Nafta given the employment compositional effects it had.
+
+演讲嘉宾  29:25
+ But if we use the relationship between employment and mortality from the Great Recession and again we were, you know, pretty stunned that this is the predicted effect and these are the estimated effects I showed you a couple slides earlier, and you can see that not just qualitatively, but even quantitatively.
+
+演讲嘉宾  29:43
+ What you would predict using the estimates from the Great Recession for what the impact of the actor would be on mortality or or the trend shop or this Ola last relationship in the panel between employment and mortality is very similar to what we actually estimated in the data.
+
+演讲嘉宾  29:59
+ So that's what makes us think that we have a you know, proximate explanation, and the top of our paper is actually a great quote We found from Ben that you know, I think what we've shown is that you know every contracting economy is contracting in its own way, at least manufacturing and non manufacturing economies Okay. So then of course, why? And as I said, we don't really have an answer.
+
+演讲嘉宾  30:22
+ Jason's suggestion on occupation is something interesting to look at. An initial hint I already mentioned this earlier is that not just the sign, but the nature of the mortality impacts seem to differ, so trade shocks, the mortality increases are disproportionately concentrated in the people who lose their job, but in recessions, which are primarily non manufacturing. The mortality reductions are primarily in the elderly who are not directly economically affected, and this was pointed out in our Great Recession paper and other people who've studied recessions to look at possible external effects by which recessions could improve mortality.
+
+演讲嘉宾  31:07
+ We have some evidence in our paper, as there's an earlier paper by Chen Greenstone that reduced pollution would be an important quantitative mechanism by which mortality is declining in areas that are harder hit by the Great Recession. There's also work by Kibitz and co authors that suggests that in areas that are hit by recessions, the labor market is tighter and therefore the availability and quality of direct care workers for the elderly gets better, and that may also be responsible for some of this.
+
+发言人1  31:39
+ You propose describing.
+
+演讲嘉宾  31:41
+ So the pollution is particulate matter in the air, the question of where it's coming from. We sadly, during the time period of the Great Recession, you cannot get vehicle miles traveled data at the level of the like, state or county. It starts like a couple of years after the Great Recession, but that will certainly there are other papers that have shown the variance of time for recession and that could potentially be it.
+
+主持人  32:06
+ You certainly can get like power plant emissions or stationary source emissions.
+
+演讲嘉宾  32:09
+ Yeah, so that's what we did. We looked at. We see that we can see that there's a reduction in pollution.
+
+主持人  32:10
+ Which is like, yeah, okay. Yeah.
+
+演讲嘉宾  32:15
+ And we can actually like instrument for that by being like downwind of you know where we're hit by the Great Recession, and so that's within the paper we can look at that. But I thought Greg's question was like what's driving the pollution reduction and that that we don't have a good answer for?
+
+演讲嘉宾  32:30
+ Yeah, so just one question, so manufacturing, employment and pollution, they're not very correlated. So this is this was surprising to us, but so part of the issue is and Jim will know more about this. But like at the time of the Great Recession, you have reasonably good pollution data in during Nafta, The number of like Epa like monitoring monitors are very sparse, and so we're not actually directly able to measure pollution in the in Nafta.
+
+演讲嘉宾  33:01
+ Now in the Great Recession, we don't find that the places that are harder hit by manufacturing Epo have like a different pollution effect from the places that were harder hit by non manufacturing, and whether that's a problem with our data or it's all about vehicle miles traveled, we just we just don't know. Okay.
+
+演讲嘉宾  33:21
+ So then that's like the initial hints, then what might be going on? Well. At a sort of, you know, just at a very basic level, the way we've been thinking about it is different mortality impacts in manufacturing and non manufacturing employment declines could be due to either the types of people who work in manufacturing or non manufacturing or the nature of the work in manufacturing and non manufacturing.
+
+演讲嘉宾  33:47
+ So we have some suggestive really emphasis on suggested. You know more of a couple of evidence from existing papers, as well as a little bit of what we've been able to do that suggests that factors may be playing a role, and we don't really know much more than that.
+
+演讲嘉宾  34:03
+ But let me just tell you right now, so we know that manufacturing workers are disproportionately male and disproportionately well educated. There's a bunch of existing evidence that male job loss is worse for health than female job loss. And when we really, you know, continue to torture this great recession data and split the area and define the areas, not just in terms of their employment, shocking manufacturing and their employment. Shocking non manufacturing. But within that male manufacturing, female manufacturing, male non manufacturing and female non manufacturing, we're finding the only places where there's a decline in male manufacturing Epoc that you see increase in mortality during the Great Recession.
+
+演讲嘉宾  34:45
+ Now there's very little female manufacturing Epoc, and so you know I'm not going to make too much of that. But but I think what's more relevant is that if you look at male non manufacturing Epoc decline, we don't see that that's that for mortality.
+
+主持人  34:59
+ And those female ones are probably service occupation, working for manufacturing.
+
+演讲嘉宾  35:04
+ So we can also look at look at that. The second thing is about the nature of jobs. There's a you know pre existing app. Yeah.
+
+发言人4  35:11
+ Amy on the first one. I mean the disproportionately I guess is compared to what the other sector.
+
+演讲嘉宾  35:20
+ 是不是？
+
+发言人4  35:20
+ That went down a lot in the Great Recession and construction. I think if you put, I wasn't sure where you got your manufacturing decline numbers for, but I think if you put construction manufacturing together, it's about half of the total jobs lost in the Great Recession.
+
+演讲嘉宾  35:33
+ Yes, we do yeah.
+
+发言人4  35:33
+ And and you're getting a very different response for construction, but construction is male and lower educated.
+
+演讲嘉宾  35:39
+ Yeah, that's a good point.
+
+发言人4  35:40
+ Dominant, So it just seems to cut against that being the it might be. There's some other compositional differences between who's doing manufacturing and construction and more immigrant based.
+
+演讲嘉宾  35:52
+ I think construction can be a little or a little younger.
+
+发言人4  35:56
+ Maybe age, she says.
+
+演讲嘉宾  35:57
+ Yeah, yeah, for sure, this is a good point. I mean, the more we can triangulate this based on existing evidence, that is he. That's a good point.
+
+发言人1  36:07
+ Construction is also heavily immigrant labor.
+
+演讲嘉宾  36:10
+ 然后。
+
+发言人1  36:10
+ They may have access to less healthcare.
+
+演讲嘉宾  36:15
+ Okay, so the other thing we talk about is the nature of the types of jobs, which is that manufacturing jobs have historically been, you know, higher rent jobs and therefore ones where job loss generates larger and more persistent earnings declines.
+
+演讲嘉宾  36:29
+ So what we were able to do in Nafta is split the states into those with above versus below median union coverage as a proxy, for you know where you might think that there were, you know, more rents in in the jobs that were lost, and we find that you know, consistent with that theory, the impacts of Nafta on mortality are more than twice as large in states with above median union coverage prior to Nafta.
+
+演讲嘉宾  36:58
+ However, if we do this during the Great Recession, where union strength is lower, we find no difference in sort of the mortality effects from manufacturing job loss by above versus below median union strength. Or maybe that's just because at this point, even an above median union, strong Union state is not as strong. But again, somewhat suggestive evidence.
+
+演讲嘉宾  37:20
+ We think more evidence is needed. Some of the things like where Jason suggests, but occupation, we can potentially do with existing data, otherwise we're going to need more. So that's what I wanted to say about the the first point about how can this field, though, we're hacking to talk more about that or move on to quantitative implications and missing. And as.
+
+演讲嘉宾  37:47
+ I will move on. So another thing that, as I said, I think we've tried to think a lot about is, you know, as health I don't. I won't implicate my office. As a health economist, I am interested in the drivers of mortality. But if you're interested also in understanding the consequences of these large economic shocks, it's important to know. Is this a sort of a statistical, interesting fact, or is it actually quantitatively meaningful? And so we've tried hard to think about it that. And so I want to just present a very stylized model that will then try and calibrate, Yeah.
+
+主持人  38:24
+ It's not just the magnitude, right, like if it's operating through pollution, there's other ways to reduce pollution other than financial crises that might be better for welfare.
+
+演讲嘉宾  38:33
+ Do you have something in mind? Sorry.
+
+主持人  38:37
+ 哈哈哈哈哈！
+
+演讲嘉宾  38:39
+ None of them. I know this is the macro policy seminar, but this is. These are our blunt instruments. I am just trying to tell you if you wanted to analyze what are the welfare consequences of recessions, I'm going to argue that you might want to seriously think about the mortality consequences as well.
+
+主持人  38:55
+ But it's holding fixed all the other domains of policy.
+
+演讲嘉宾  38:58
+ Of course, yeah, this is not an argument for recessions as a pro.
+
+主持人  39:02
+ 对对对！
+
+演讲嘉宾  39:04
+ Okay.
+
+主持人  39:04
+ 是。
+
+演讲嘉宾  39:07
+ But I still think you want to know like you know, the Great Recession was was huge. I mean, it's not right economically, and is this just sort of? Does this matter at all for that? And the answer is going to be yes, which I at least didn't realize totally did these types of calibrations. So you have a simple model in which you know each period you're either alive or not. So S is the probability you're alive and it's your mortality rate. If you're alive, you get utility from consumption, you discount factor data okay, And the only thing we're going to do you know differently when we calibrate these models is take the sort of hall and Jones flow posterior utility function which you get.
+
+演讲嘉宾  39:52
+ You know C R a utility over consumption with some curvature, and then B is, you know Gamma is the risk aversion parameter that governs that curvature, and then B is the value of the statistical life here or utility from being alive, right?
+
+演讲嘉宾  40:08
+ So this is the model that Hall and Jones used to think about. You know the income elasticity of demand for healthcare okay and so. We're going to consider some event, the association or Nafta. We're going to let this capital Delta Dt denote the welfare impacts inclusive of mortality effects, where we're going to express these welfare impacts as a willingness to pay as a percent of life from consumption to experience the event or to avoid experiencing the event.
+
+演讲嘉宾  40:44
+ And then we're going to let you know, Delta denote the welfare effects with exogenous mortality, which is all the kinds of things that macroeconomists would usually think about, so welfare effects from changes in consumption, changes in prices, etc.
+
+演讲嘉宾  40:57
+ Okay. And then you can simply take up for we show in this other paper, which I presented a couple of years ago, using a further approximation in which you get a very intuitive result, which is the welfare effects of an economic shock with endogenous mortality is just the sum of the welfare effect with exogenous mortality. And this adjustment term, where Dt is the percentage change in life expectancy? That's where the endogenous mortality comes from. So you take the mortality estimates and run them through a life table for the ten or 15 years that you estimated to get a percent change in life expectancy, scaled by the value of the statistical life expressed as a percentage of annual consumption.
+
+演讲嘉宾  41:39
+ So you know, people argue about, you know this is this is you know, 250 or or 400 or 800. But what matters in these models is, you know, relative to consumption, so pretty intuitively, if you want to sort of say how important is is, are these endogenous mortality effects? We're estimating? We're going to compare these deltas, which we'll either calibrate directly or take from other people, and we'll and our mortality impacts, which will give Usdt and scale it by some assumed ratio of the value of the statistical life here to consumption.
+
+演讲嘉宾  42:11
+ And if you don't like, you know our, You know what we do, which I think everything I'll show you here. I think we're showing a ratio like a five. So that's like a annual consumption is about 50000. That's like a 250000. You can, you know, multiply them up or down?
+
+发言人4  42:29
+ It's better than the B thing, but I'm not sure I was in this thing. So is it the same for, you know, same proportional mortality change for an 85 year old and a 25 year old?
+
+演讲嘉宾  42:45
+ So so this this was really interesting. So Dt is the percent change in life expectancy, which is what matters, so it's it's all about years of that's how it gets translated. Yeah, so you go from what you have to go from mortality to to life expectancy, Okay, so we're going to consider three types of events.
+
+演讲嘉宾  43:05
+ We're going to consider a typical recession. And for that, in terms of getting this capital Delta, we're going to use the Krebs model, which was calibrated, you know, recession probabilities and impacts on earnings and used it to estimate the welfare cost of recessions coming from economic changes.
+
+演讲嘉宾  43:23
+ And then we'll just add in our term the Great Recession, we're going to just directly use that same strategy to estimate the consumption effects of the Great Recession. And, you know, rather than calibrated soft feds, and we can also consider that.
+
+演讲嘉宾  43:36
+ And then this is mortality. And for Nafta, we're gonna just use a prior paper by Taliano who estimate in a general equilibrium model that the you know welfare gains from Nafta were about.0 8% okay, and so each in each case. We're going to get our change in percent change in life expectancy based on the mortality estimates. We'll say they either run for ten or 15 years, whoever long we went and just run them through a bike table to change, You know, percent changes in mortality into life, years lost or gained.
+
+发言人4  44:12
+ I don't know the Krebs paper, but there's sort of a relevant thing here, which is going back to Lucas, the calculation that recessions don't really do much.
+
+演讲嘉宾  44:21
+ Yeah, so so Krebs, yes.
+
+发言人4  44:22
+ And then there's a lot of ways of making that a lot bigger, but.
+
+演讲嘉宾  44:25
+ So that's exactly what crabs is trying to do. Krebs is a direct response to that and and the approach there was to say, you know, Lucas assumes that everyone has, whatever a 1% you know, idiosyncratic shock. But of course some people. In fact, some people, nothing happens to them and some people lose their jobs and get a persistent earning shock.
+
+演讲嘉宾  44:46
+ And that that was exactly the point of the crowd's paper is that that I think I'm getting like two and a half percent of consumption welfare loss from a typical recession. So happy to use another number if you guys want, As I said, for the Great Recession, we just actually estimate the consumption losses directly. Okay, so let me just give you some.
+
+演讲嘉宾  45:11
+ I can present the results in in great detail, but this is using the Krebs analysis. We get that accounting for pro cyclical mortality would reduce the willingness to pay to avoid future recessions by more than half or 45 dollars or 45 dollars.
+
+演讲嘉宾  45:27
+ Now, if you think the Krebs number is too low, you can jump out accordingly for the Great Recession. For a 55 year old, endogenous mortality reduces the welfare costs by about 25%,, you know at the risk of being needlessly provocative for the elderly. If you think, and as some estimates suggest, that they're actually like very limited economic impacts of the Great Recession, then the Great Recession could even be out there, increasing. So I mean, if the optimal social policy tool, it just suggests that if you're elderlyear-on-yearou're not economically affected by a recession, you might benefit.
+
+演讲嘉宾  46:07
+ Yes, we're I get to. So this was in the local labor market variation the last department, but certainly their earnings were much.
+
+发言人1  46:14
+ As an extrapolation, it would be interesting to see whether you find that the Great Depression in the thirties was welfare improving. If that if, if that's what you, if that's what you find, there might be some information about your method in them.
+
+演讲嘉宾  46:31
+ You don't find even that the Great Recession was welfare improving, except potentially for the elderly. The main point we want to make from this is that, whatever you think, the longer cost of recessions, the recessions were, these are non trivial benefits relative to them.
+
+演讲嘉宾  46:48
+ And we're keeping in mind, especially because you know they're heterogeneous in in who they're impacting. But yeah, there actually, I think has been some, some work suggesting that mortality actually declined during the Great Depression as well. Okay, and then for Nafta, this is a little bit. It's a little bit anticlimactic because it turns out, as I mentioned earlier, the welfare gains from Nafta were really small. Which you know is not surprising given how low tariffs were that it was zero for on Canada and they were, like, you know, average, maybe 2% on Mexican goods over there was a lot of variation.
+
+演讲嘉宾  47:28
+ So calibrate the welfare gain for Nafta, it's about.8% of annual consumption depending on what age we look at and what we assume for the value of statistical life here. We're getting that, that once you account for indooring this mortality that changes from a welfare gain to a welfare loss.
+
+演讲嘉宾  47:46
+ Now, the reason I say that it's a little anticlimactic is that it's a really, really small welfare gain, and now it becomes a really, really small welfare loss, so it's not that hard to flip something when it's small to begin with again. It just suggests that if you're thinking about Nafta as a policy, mortality effects are quantitatively important that they might actually flip the sign unless, of course, you're worried about the missing intercept right, which Greg is already.
+
+演讲嘉宾  48:17
+ So before I get there, let me just say this is like my pitch, you know, to to marry health and macro more, which is that there's been a lot of work showing that if you incorporate health into comparisons of welfare across countries and over time, but that's very consequential.
+
+演讲嘉宾  48:34
+ It turns out that might be true for economic shocks as well. And maybe we should be paying more attention to it. Yeah, is there any role of persistency of the effect for the weather? So what we did is we looked out. You know, 1510 years in the case of the Great Recession, 15 years in Nafta. So when we're calculating the you know change in life expectancy, we assume that it is only for those ten or 15 years now.
+
+演讲嘉宾  49:00
+ Maybe that's conservative, because we don't know if it's going to go further out of sample than that. Okay, let's get to the missing intercept and to the new work. Okay. Great Recession and Nafta are both national shocks. Obviously, everything we've been showing you about our mortality estimates are capturing the relative impact on mortality of being in an area that's more versus less exposed to that shock, so that will miss any nationwide general equilibrium effects of these shocks, which is, as we know, you know, the well known and the original shocks to inform estimates of aggregate shock.
+
+演讲嘉宾  49:46
+ Okay, So my understanding of the literature is that there's sort of two main approaches out there, but you guys can tell me if I'm missing one or misinterpreting them. One is to do the types of cross regional estimates that we've done and then translate those into aggregate outcomes by a structural model. The other is the demand equivalence approach. Which is, you know, deriving conditions under which you can combine household level and time Series evidence to inform aggregate effects and we're going to do neither we're going to do something a little different, and perhaps ad hoc, so we're going to for Nafta, What we're going to do is we're going to say plausibly, how large could the general equilibrium mortality benefits from Nafta be?
+
+演讲嘉宾  50:33
+ And we're going to argue that they're trivial compared to the mortality increases that we estimate. And then for the Great Recession, we're going to do something a little more ambitious. Which is we're going to try and directly estimate the aggregate effects of the Great Recession using a time series or Dynamic factor model analysis and compare it to what we got from the local labor market analysis. And this former alert here is that, at least for mortality, these results are very similar because there doesn't seem to be a missing.
+
+演讲嘉宾  51:06
+ Okay, so let me start with Nasa. So you know. Okay. So the first thing that I want to convey, which is kind of surprising, is that actually, it's not at all clear that the economic real income increase from from Nafta, which calendar and estimate is about.1% of Gdp, should convey any mortality benefit. It is, of course, true, and as Ben was talking about earlier, there's a well documented negative relationship between income and mortality within countries, across countries and over time. But like for a long time, economists have not thought that this was likely the causal effect of income, and as has written a lot about this, and in fact, we've been a bunch of people who want to estimate the causal effect of income over time horizons closer to business cycles.
+
+演讲嘉宾  52:07
+ You know, using stimulus payments, cash transfers, bequests, lottery winnings of various sizes, and they all tend to find either no or extremely limited impacts on health, primarily mortality over, you know the few years that they're looking.
+
+演讲嘉宾  52:25
+ Moreover, there's even evidence that income may be bad for health. In the short run, there are a number of papers that show that after cash, right after you receive a cash transfer and you get an increase in risky drug and alcohol use and in mortality from these causes. We also saw that the declines in non manufacturing employment were good for health. So one thing I just want to convey, you know, the as a you know, someone coming from the health literature, you know to talk to you guys is actually there's not so much to my surprise.
+
+演讲嘉宾  53:01
+ We don't have either good reasons or good evidence to suggest that just like making people richer, at least immediately, is good for their mortality. That being said, we wanted to give, you know, Nafta, the good college try, and so what we did is we took that cross sectional evidence right? We took. In particular, you know the work that Robert Chetty and David Cutler and others have done, looking at the relationship between income and life expectancy in the cross section, which would imply an elasticity of the contributed causally of life expectancy with respect to income of about.02. And so you can, you know, take that income benefit from Nafta, multiply it by.02 and you're getting a tiny increase in life expectancy compared to our estimated decrease in mortality.
+
+演讲嘉宾  53:47
+ Okay. So even if you think income is great for mortality, which I'm not sure we know, it's just that the economic or income benefits from Nafta are too small to nationally to generate much of a mortality gain or another way of saying this from a health perspective, what actually is relevant is the local labor market effect from the Ge effect? Yeah.
+
+主持人  54:10
+ And to make it like even smaller isn't a bunch of their stuff like you can get avocados at one time of year and not another. And that's a real income increase, but not the type of thing to translate into health.
+
+演讲嘉宾  54:20
+ Yeah, I mean, Ii. Yeah, potentially. I mean, also the reason you know there are other papers that have done other work and suggested maybe we're under overestimating the welfare gains from trade shocks again. My point is not to relitigate those just to give you a sense of magnitude. Okay, now let's talk about what we try and do ourselves.
+
+演讲嘉宾  54:45
+ We're going to actually try to estimate in the in the national data the mortality impact of the Great Recession. So this is the the new work that I, you know brought to sing for my supper. So what we're going to do is we're going to take national age, adjusted quarterly mortality rates from 1969, which is as early as they go.
+
+演讲嘉宾  55:06
+ Well, they start in 1968, but the first difference them through 2016 and we're going to take two approaches. The first is we're just going to estimate a time series relationship between mortality and unemployment, you know, you know, controlling for quarter of year-on-year trend and just look at what you know.
+
+演讲嘉宾  55:24
+ This was the sort of simplest thing we could think of to do with the time series data. And the second thing we're going to do is take the stock and Watson Dynamic Factor model of the Great Recession and add mortality to it. More specifically, we're going to take the model, they estimated through 2500.
+
+演讲嘉宾  55:43
+ They estimated a dynamic factor model on about 132 different economic indicators. They recover six factors. And they use it to do a bunch of things out of sample and through the Great Recession, such as saying, you know, was the Great Recession, like was there a different factor?
+
+演讲嘉宾  56:00
+ Or was it just you know, larger changes in the underlying factors? It was the latter. We're just going to take those factors that they estimated and examine the relationship between the cyclical component of mortality and those factors. So it's just a way of, you know, doing something more than unemployment or this is just going to be contemporaneous unemployment. This is going to allow for leads and lags and collapsing. This, you know, sort of very high dimensional hundred and 30 different economic indicators down to something, and in both approaches, either one of them.
+
+演讲嘉宾  56:32
+ What we do is estimate the relationship using data from 2500 and then use those estimates to get the impact of the Great Recession on that. Okay, so this is the simple Time series approach, and this is the closest we could think of as to what the panel data literature was doing using regional variation.
+
+演讲嘉宾  56:53
+ They're just looking at the contemporaneous relationship between unemployment and mortality at the local area level. So we're just doing this at the national level. Let me explain what I'm showing. You see, Black is as close to the raw data as we're willing to show you, which is this sort of seasonally adjusted law of mortality rate. In blue, we show the estimate from a just linear time trend.
+
+演讲嘉宾  57:18
+ That's where you get that, you know, secular decline in mortality we've been talking about and then in in red. We've instead, in addition to allowing for a a secular trend in mortality, we're allowing the mortality to change with the quarterly unemployment rate, just contemporaneous, no leads or lags. And we estimate the model through 2500 and then these dash parts are the predictions out of sample. And we, like, you know, narrow in on those so you can see. And and I found this quite interesting, right? This was as close as we could come to taking our Gagen style spatial variation in the unemployment shock and just, you know, which was also looking contemporaneously and just doing the same thing in the national data.
+
+演讲嘉宾  57:59
+ And you see both that what you predict in the National Time series is that during the Great Recession and after unemployment, sorry, mortality should fall, and to my eye at least relative to trend, you can see some of that in the data, although it certainly seems to recover a little more quickly in the prediction. Okay, so that's one piece of evidence on the missing missing, and yeah.
+
+发言人4  58:23
+ Maybe just a what you're taking away from this, so you say these room papers. That said, historically, recessions have been good for health.
+
+演讲嘉宾  58:32
+ That was using the local area like Yeah.
+
+发言人4  58:35
+ That was all using local.
+
+演讲嘉宾  58:36
+ Everything has been like you state your panels, but but they're also were contemporaneous, right? So that's why we were trying to. The first thing we're going to do is like I'm not sure this is not sure this is the best only approach, but to say what's like the closest analog to that room style state year season hall data approach, where you address log mortality and contemporaneous unemployment at the state year level in the national data?
+
+发言人4  59:03
+ This is essentially saying in previous recessions there's also been declines in work help.
+
+演讲嘉宾  59:06
+ Yes, exactly. And I think actually, that's how they yeah so.
+
+发言人4  59:12
+ So the 1980s that are are looking like the Great Recession.
+
+演讲嘉宾  59:16
+ Yeah, so we did this in gray. We put the and the R recessions right? So I don't know. We thought this was interesting. But then, of course, you know, this is not accounting for leads and lags and unemployment, as we know is a you know, an imperfect measure of the economy in general, and perhaps particularly during a recession.
+
+演讲嘉宾  59:35
+ So, as I said, the other thing we do is we estimate a dynamic factor model. Take a replication package of it and then you know smooth and localities on on the dynamic factors and then use, use those factor loadings to predict out of sample.
+
+演讲嘉宾  59:57
+ You know what would have happened? What what do the given the changes in factors observed during the Great Recession? What was the predicted impact on mortality and what you see is, you know that these standard errors are quite large, so we're not like swimming in precision here.
+
+演讲嘉宾  1:00:14
+ But we get, you know, an average annual decline in mortality from the Great Recession over that ten year period of about 1.8% probably what I found most interesting was to compare side by side the estimates, from the Dynamic Factor model to the estimates using the spatial variation.
+
+演讲嘉宾  1:00:33
+ And now as we scaled these, so that the the size of an average shop rather than a one percentage point change in in employment, so you can actually, you know, sort of compare both the pattern and and the magnitude. And so what we find is for similar time patterns.
+
+演讲嘉宾  1:00:52
+ Both both approaches are suggesting a sort of rapid decline in mortality in o, seven and o eight. It then is persisting out through the end of the period. And again, you know there's, you know, confidence intervals on all of this. But you know, roughly speaking, these magnitudes are not radically different. So what we took from this, at least, is that, at least for recessions, it wasn't obvious that there was a missing intercept problem. Now, presumably if you wanted to look at consumption and you're talking about the elderly in the stock market there there might well be, but at least for for you know whether the Great Recession was great for your health.
+
+演讲嘉宾  1:01:36
+ It looks like that's true even in a time series approach. Which I have to say we were pretty surprised by it, because you know, we've gotten a lot of comments that we should be very worried about this missing intercept problem, actually, but so much. Interestingly, if you look at the various you know factors that are, you know, correlated with mortality from from the factor model. It's the same factors that are loading onto employment and not the ones that are loading onto assets and and prices. So that is also, you know, consistent.
+
+发言人1  1:02:06
+ Do do you have a view about why these effects that you're estimating last so long? Because just a casual chit chat around the table has emphasized stuff that would go away. Like was it? Greg, who mentioned pollution? Somebody mentioned somebody mentioned, maybe improved care for the elder elderly?
+
+演讲嘉宾  1:02:30
+ 哎呀！
+
+发言人1  1:02:32
+ Why does this last so long?
+
+演讲嘉宾  1:02:33
+ So this is a really good question and I apologize. I probably, you know, made the sort of working mistake of assuming that you remember like, you know, table nine of a paper I presented here three years ago. So with apologies, couple of things are important. First, as Danny Eagan had demonstrated and we replicate, you know, the employment recovery from the Great Recession was not quick, so there are employment declines persisting out to the end of sample. So even in 2015, 2015, the economy has recovered, but employment had not.
+
+演讲嘉宾  1:03:07
+ And second, and relatedly, using our local labor market variations approach, we show that the decline in pollution is also persisting up to the end of our sample. So there's another model you could have in mind in which you know health is a stock, not a flow, and therefore investments or lack of insults in it.
+
+演讲嘉宾  1:03:29
+ In past periods, you know, translate into lower mortality in the future that could also be going on. But I just say, prima facie, you could potentially explain this all with it's just it's a contemporaneous relationship. But in fact the Great Recession, both the employment effects and the consumption effects were persistent.
+
+演讲嘉宾  1:03:46
+ Should policymakers take these advance into account, how should they get you into account? If I was deciding on trade policy, would I be? Would you going back in time? Is it done to Nafta? I mean, I mean, okay, so this is going fairly off stretch and I won't.
+
+演讲嘉宾  1:04:04
+ And then my co authors over this. I found, you know, the whole revisiting. So I sort of, you know, awakened as a potentially sentient human being soft economist for the Nafta debate, but that was my first like main exposure to like economic. An economic debate and all these economists were weighing in on how you know whatever. 300 famous economists signed a Blood girl crowd in the room, signed a letter to Clinton urging him to pass Nafta right? And and there are two things that surprised me about that the first. The main thing that surprised me is that even going back in time like the Cbo was forecasting economic gains from Nafta that were like maybe half a percent or 1% of Gdp, and there's a great when we present the Nafta paper.
+
+演讲嘉宾  1:04:57
+ There's a, you know, Paul Krugman quote from like 93, saying, I expect it to be that gain of about.1% of Gdp. And you know, ten years and lots of work later, Calando and Paro get you know, 11. So he was, you know, so so I actually forget anything I did about health. I just have a different question, which is it's not clear why other than I understand the visceral sense of like there is like a friction. It would be welfare improvement to correct it, therefore it should be corrected. I get that. But if you think of anything about Ea, either distributional consequences or limited political capital with hindsight, it's not clear to me why we as a profession should be spending our political capital on on promoting free trade.
+
+演讲嘉宾  1:05:42
+ Now. Maybe that gets me kicked out of this and others, and I mean.
+
+主持人  1:05:45
+ **。
+
+演讲嘉宾  1:05:53
+ I'm curious your views, But then I would say separately, I think you know this is now. I'd hope to have something on this by today. And I don't, But separately one of the we've been starting to think that maybe one way to think about the mortality impacts of Nafta is a sort of data hack for getting at the heterogeneous impacts of Nafta on consumption, right?
+
+演讲嘉宾  1:06:17
+ So we know that, that Ge gain of.8% of consumption, you know is a lot of people having very small gains and some people having very, very large gains. And my sense, but I would love to be educated otherwise, is that there hasn't been a lot of empirical work trying to sort of just make the obvious point that you know if if we think that utility is concave over consumption, large losses for a small number of people may outweigh in a welfare sense.
+
+演讲嘉宾  1:06:45
+ Small gains for for the rest of us And I think that's not because you know we're stupid or lazy, it's because actually getting you know consumption data at all, let alone at a granular level, is really, really challenging. And so, one thing Matt and Stephen and I have been thinking about is is are there models under which if you think what's going on with these Nafta mortality increases is that they're coming from consumption declines in these concentrated consumption declines, we can use the mortality estimates to kind of back out the heterogeneous welfare effects of Nafta.
+
+演讲嘉宾  1:07:20
+ But yeah, I guess my view is, yeah, I don't totally understand why in hindsight, or even at the time we thought it was so important to do Nafta and that but that almost has nothing to do with our mortality estimate that that just is sort of like putting the nail in the so to speak? Yeah.
+
+主持人  1:07:38
+ That said, how do you assess the?
+
+发言人1  1:07:40
+ Mortality, consequences of tariffs. Is it going to be symmetric to what you're finding here?
+
+演讲嘉宾  1:07:46
+ So I don't.
+
+主持人  1:07:47
+ I mean that raises might be raise manufacturing jobs and cut service jobs you might have to lay out.
+
+演讲嘉宾  1:07:52
+ So so as I mentioned, what we don't have, so we don't know that we don't. We're trying to look to find evidence looking at the data to whether we can see whether these effects are symmetric because the honest truth is.
+
+主持人  1:08:04
+ 嗯嗯嗯！
+
+演讲嘉宾  1:08:06
+ I don't think we, or at least I. I won't speak for my co authors deeply understand what it is about manufacturing job loss that makes it so bad for mortality. My sort of very casual, you know, on the armchair, sociologist in me feels like it's. It is not just about the consumption. That's a feeling that's not a you know, empirical statement.
+
+演讲嘉宾  1:08:30
+ Although there is really interesting evidence from Brazil that you know, I told you about the evidence that you know when people lose their jobs, mortality goes up. They replicate that in Brazil. But then they cross that with variation in the unemployment replacement rate.
+
+演讲嘉宾  1:08:44
+ And they show, you know, so some people lose their jobs and lose 50% of their income. Some people lose their jobs and lose. You know, 10% of their income. Nobody loses zero, But they get pretty close. And that does very little to mitigate the mortality effects from job displacement.
+
+演讲嘉宾  1:09:00
+ So that has led me to speculate to myself. And I guess now publicly, since you ask that it may not just be about the consumption effects, It may also be about some loss of sense of self or identity or way of life or whatever. And if that were true, I don't know how to write that in a formal model to begin with. And I certainly don't know if that unwritten formal model would predict symmetric effects from job gain. So we would like to look at that. But yes, my best guess would be that increases in manufacturing jobs would be good for mortality, but I don't. I don't. Even I don't have that. I have the decrease in manufacturing jobs to be.
+
+演讲嘉宾  1:09:41
+ Okay, so let me just wrap up because I think I'm almost out of time. So, as I said, the key empirical findings are that areas that are more exposed to the Great Recession experience, mortality decline, areas that are more exposed to Nafta or the China Shock experience.
+
+演讲嘉宾  1:09:58
+ Mortality increases manufacturing and non manufacturing employment decline seem to have opposite effects on local area mortality, and this can not just reconcile these results, you know those sort of results qualitatively, but and maybe this is as close to forecasting as I really get you know, what we calculate is that a counterfactual recession that is as concentrated in manufacturing as a typical trade shock would increase mortality. By what we observe is the mortality increase from trade shocks. Now why I've tried to give you some suggestive initial evidence emphasis on both suggestive and initial.
+
+演讲嘉宾  1:10:37
+ Hopefully if you're kind enough to have me back in another five years, I might have something to say on this, and I thought of both series, but also have get at it empirically. I mean, I like Jason's suggestion and occupation, we'll certainly look at that we will prepare to do more.
+
+演讲嘉宾  1:10:55
+ The other thing I want to emphasize is that the health effects of these shocks are first order. The welfare impacts of the endogenous mortality we estimate are quantitatively large and, in both cases, opposite sign to the economic effects of the shocks we're studying, which is, you know, as I said, some sense, I think my main message to you is that macroeconomists should pay more attention to health impacts and vice versa. Probably, health economists have not paid enough attention to the health effects of both large macroeconomic shocks or has been the same economic growth. And finally, the missing intercept is not impure seem to be important for understanding the mortality impacts of shocks.
+
+演讲嘉宾  1:11:35
+ I suspect that is because, as I said, there's very little reason to think that at least you know, over the time cycle of a business cycle it changes in income have much effect on on mortality. And so we did that both with a calibration exercise and then also by trying to directly do time series estimation of the effects of the recession and compare it to the local labor market. So that's what I have happy to talk more. Thank you.
+
+主持人  1:12:10
+ And it's 4min for more.
+
+演讲嘉宾  1:12:12
+ 还有两个同学 ii did you always on嗯，这就是。
+
+主持人  1:12:24
+ Is there any sense to differentiate between the kinds of mortality that we see?
+
+演讲嘉宾  1:12:28
+ Yes, we've done a lot of work on that. I glossed over it. In the interest of time. We did not do anything of Time series analysis, but in the local, so in the greatest, so so we talked about you might have seen people basically, except for cancer, which is the second leading cause of death. Mortality declines everything, and it's roughly proportional, so we can see declines in deaths and despair.
+
+演讲嘉宾  1:12:53
+ But they're a small share of the total cardiovascular disease and the biggest decline, respiratory disease, etc. One thing I've learned in working on that paper is, you know as well, how can pollution be affecting all these things? It turns out that these very small, like Pm 2.5 These you may know more about this, but it it. It's small enough that it can cross the cell membranes.
+
+演讲嘉宾  1:13:17
+ And there's been work showing that it affects, you know, cognitive functions, motor vehicle accidents, work showing it affects suicide, cardiovascular disease, respiratory disease. So this is potentially a mechanism for all of that with with Nafta, basically all kinds of mortality go up, even including cancer, which initially, we were sort of concerned about since we thought the lack of a mortality decline in cancer in the recession was reassuring because it was very hard to think of a mechanism by which that would happen, you know quickly.
+
+演讲嘉宾  1:13:50
+ It turns out that there's a lot of work showing that increases in stress while they don't cause cancer, they cause deterioration in, and increased mortality in cancer patients. So, what we think maybe is speculative, but all of these increases in mortality is not.
+
+演讲嘉宾  1:14:11
+ We also see it in deaths of despair in infectious disease. This was a time period also where Hiv was A was a big deal and a quarter of the increase in infectious disease deaths. We're finding up from Hiv, so the results are consistent with some kind of increased stress and also increased risky behavior. So we see increased smoking and these seasons in the data that look like you use deaths from infectious disease, which could be from either you know, risky ** behavior or just increase alcohol. Consumption increases your vulnerability for that? Yeah, so that's what what we think is going on. Interestingly, we don't see what we thought might be going on, which is people lose their health insurance and therefore use less medical care.
+
+演讲嘉宾  1:14:55
+ We do see a fairly big shift among men like 45 to 64 going from private health insurance to to Medicare, which is the disability coverage which is consistent with them losing their jobs and also them not doing well in terms of their health. But we do have a channel of you lose your health insurance, and that's bad for your health, at least in the data we can.
+
+发言人1  1:15:17
+ The limit of your session that post stress too.
+
+演讲嘉宾  1:15:19
+ I'm sorry.
+
+发言人1  1:15:19
+ Wouldn't the Great Recession have caused stress too, and so the absence of a cancer effect?
+
+演讲嘉宾  1:15:22
+ Totally again again.
+
+发言人1  1:15:26
+ Slow puzzle.
+
+演讲嘉宾  1:15:27
+ If you again, I'm really speculating wildly beyond the evidence. But if you take seriously something different about manufacturing and non manufacturing jobs, and if it's something you know, it is true that in these concentrated manufacturing communities there it's not just, you know Gabriel's. Of course, exactly right construction jobs are also disproportionately concentrated in in net inbro educated men.
+
+发言人1  1:15:44
+ It is, It's it's.
+
+演讲嘉宾  1:15:50
+ My sense is that manufacturing jobs is sort of this household structure with the sole owner. They're just They're also more likely to be married than other low educated men, but the life isn't working. So again, this is like some armchair sociology that there's something about. This is the way of life and therefore, you know, even if your wife now goes to work in a pink collar job to make up for some of the lost earning and the data say that these mortality and mortality increase and basically all these causes of death, and then I was wildly speculating as to why we don't.
+
+主持人  1:16:23
+ Amy, see you again in two years.
+
+发言人1  1:16:31
+ Indeed, that it was just A.
+

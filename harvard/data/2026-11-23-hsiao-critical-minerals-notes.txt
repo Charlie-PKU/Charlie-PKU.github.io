@@ -1,0 +1,630 @@
+研究人员  00:00
+ Take it away, thank you, it's so great to so great to be here. This is joined with my fantastic co authors Tomas and Jonathan. Okay, so this is a lithium brine mine in Argentina. The lithium brine contains lithium salts that you see here. The brine sits underground, you pump the you pump this brine out from the ground, you set it on the ground. Here, the sun evaporates off the water and you're left with the salts. The lithium salts will get refined into lithium that gets transformed into battery components that will power the green transition.
+
+研究人员  00:42
+ And so as we move towards the green transition, as we move away from fossil fuels as we move towards critical minerals, these minerals, lithium, nickel and cobalt will be particular, particularly important for enabling that green transition because they're used as critical components of advanced batteries. These minerals are highly concentrated geographically, but of course, traded globally.
+
+研究人员  01:07
+ And in this project, we're really interested in this concentration. In many ways, We're asking a very classic question what are the effects of energy resource concentration that we've thought about in the context of fossil fuels with Opec?
+
+研究人员  01:21
+ And like the Opec conversation, we're going to also engage with geopolitical implications. In geopolitics, they tend to emphasize power and interdependence. We're going to be about market power and interdependence. Supply chain vulnerability comes through dependence on input markets and input production.
+
+研究人员  01:41
+ But then we're also going to have an eye towards the green transition, thinking about what this concentration of mineral resources means for low mineral prices, low battery prices and a smooth green transition. So I'll start out with some statistics on the concentration of these endowments. As I mentioned, we thought about concentration of energy resources In the context of fossil fuels.
+
+研究人员  02:05
+ We already think of fossil fuels as highly concentrated. This is why we talk about and worry about Opec, the top three producing countries for food, oil and natural gas account for something like 4040 5% of global production. As we think about this next generation of energy resources.
+
+研究人员  02:22
+ Nickel cobalt and you were talking instead about 70 to 85% of global production. One country, the Drc, accounts for 7070 5% of cobalt production and the concentration of these endowments gives these mineral endowed countries market power. And that's what we're interested in in this paper. And indeed these countries are talking about exercising that market power. In the following sense, Indonesia are weighing deep cuts to nickel mining, reducing quantities to increase prices and increase Indonesian producer profits. Australia thinking about the same for lithium, the Drc for Cobalt, Chile and Argentina looking to a lithium, Opec.
+
+研究人员  03:06
+ So what are we going to do in this paper? We're going to have a quantitative model of global mineral markets. We're going to think about market power. If you're living at the level of the country, the producing country. We're going to think about Australia and Indonesia, for example, as the top lithium and nickel producer in the world, exercising market power through trade policy or or production taxes, lowering quantities to increase prices. We're going to think about the implications of that down the supply chain for minerals and batteries. But what I'm going to highlight here is that these different minerals, these three minerals, are joint inputs in battery production.
+
+研究人员  03:46
+ They're used together, and so that's going to open the door to think about complementarity and substitution, because these minerals are substitutes across batteries, across battery technologies. In the following sense, we have Lfp batteries, which are kind of lithium intensive batteries that do not use nickel, so one can substitute away from nickel towards lithium by substituting from nickel heavy batteries to lithium heavy batteries. But within a battery technology within nickel heavy batteries, for example, which use both nickel and lithium, these minerals are complements.
+
+研究人员  04:22
+ If nickel heavy batteries get more expensive and people consume fewer nickel heavy batteries, Nmc, Nca, these are some of the current technologies, then they consume less nickel, but at the same time they're consuming less lithium. Within that battery consumption, it's going to put downward pressure on lithium.
+
+研究人员  04:42
+ Okay. So we're going to be about this complementarity and substitution in this paper. So let me just preview results, The first thing I think is reassuring in a kind of global policymaker sense, as we think about powering the green transition, and we may worry about this intense geographic concentration of mineral resources.
+
+研究人员  05:00
+ But of course, in a classic way, substitution helps to protect us against that mineral market power, because substitution towards Lfp batteries, which exist today as a technology, allows consumers to switch away from nickel and cobalt. So if Indonesia exercises nickel market power, we can move away from that from the complementarity is going to enter in. And I'm stressing the complementarity because this is different here relative to fossil fuel markets in Opec. With Opec, everyone is substitutes here.
+
+研究人员  05:31
+ We have this complementarity. That complementarity is going to further limit the harm from this mineral market power in two ways. The first is that suppose nickel restrictions come in by Indonesia. Indonesia restricts nickel quantities, increases nickel prices, nickel prices go up, nickel heavy batteries become more expensive, consumers consume fewer nickel heavy batteries.
+
+研究人员  05:55
+ Those nickel heavy batteries also use lithium, so lithium demand within those batteries goes down, and that puts downward pressure on lithium prices. The substitute uses that lithium, so this decrease in lithium prices puts in a cross subsidy to the substitute to the lithium heavy battery substitute, and that's going to help even more. The complementarity is going to magnify this protection from substitution. The complementarity is also going to do one more thing, which is that this is a negative externality from nickel policy onto lithium producers. So now let's think about nickel producers and lithium producers coming together to form a cartel.
+
+研究人员  06:41
+ Nickel producers are putting in a markup, but now they care about the lithium producers because they're optimizing producer profits jointly so they don't want to hurt their lithium friends. And so now they're going to reduce their markup, and they're going to reduce the double markups on both the lithium and nickel. That's further going to help in terms of keeping prices down and keeping clients.
+
+研究人员  07:04
+ So in terms of where we're positioned within the literature, we of course benefit from a rich literature on resource, market power, natural resource market power, but we have this complementarity element that makes it different from Opec, where all of the producers are substitutes with each other. We're also going to be adjacent to this growing literature on geoeconomics and geopolitics.
+
+研究人员  07:28
+ More broadly, we're going to have some micro level evidence we're going to have estimation at the mine level for the universe of mines globally. For cobalt and nickel, we're going to have some kind of micro evidence to still think about these equilibrium implications by focusing on a specific industry to complement the largely theoretical work in this literature, although there are more and more more and more empirical papers here.
+
+研究人员  07:56
+ And then we're also going to think about the green transition and the move to adopt advanced batteries, the move to switching to electric vehicles and Mark's paper is here as well where here, where we distinguish ourselves is we're really going to focus on the upstream. Where we're strong, where we have that mine level data and think about mineral policy at the top relative to papers that think a little closer to the Ev and Ev adoption, and the Ira in the Us, for example, to encourage. So let me jump into some background.
+
+研究人员  08:30
+ I'm talking about critical minerals, different governments around the world maintain lists of these critical minerals that broadly are sort of have a commonality and that they isolate substances that have these limited substitutes. And through geographic concentration, high supply risk, there are broadly two buckets of critical minerals and we're going to focus only on one. Okay, so one bucket of uses of these minerals is green technology, advanced batteries. That's where we're going to live, and we're going to focus specifically on lithium, cobalt and nickel, which are important for these green technologies.
+
+研究人员  09:07
+ There is a separate but also important class of critical minerals that we're not going to be about, which is rare earths, which are used for advanced magnets and things that have that go into missiles or whatever and have these kind of military national security applications. That's going to be separate by the way, the economics of rare earths is that as a little bit of an aside, rare earths are not actually rare. Everyone can process rare earths, but you need certain economies of scale to do so, and you need sort of lax environmental regulation to to thrive in this industry. And so China has been the world leader in rare earths, but this is a little bit more of a kind of national monopoly returns to scale fixed infrastructure investment kind of economic story by focusing on lithium and nickel, we're going to be more about this.
+
+研究人员  09:53
+ When I estimate demand for these minerals, it's going to be demand for Ev batteries, which sound a little bit specific. But batteries are important for green technology because the sun doesn't shine every hour of the day. So we need to be able to store this energy. That's why batteries are important for the green transition and Ev. Batteries account for 80% of battery production by capacity, so this is accounting for big batteries versus small batteries, 80% are for electric vehicles, and this is where there's a lot of okay. And then we're going to focus on lithium, cobalt and nickel. The lithium used in Ev batteries accounts for 65% of all lithium demand in the world.
+
+研究人员  10:36
+ Cobalt is 45%. Nickel is a smaller proportion because nickel is also used for stainless steel as well. But this is just say that when I estimate demand, it's going to be for Ev batteries of this. So we also have what we call recipes in this paper, which is we have a certain set of battery technologies that we're interested in, and these different battery technologies consume these different minerals according to specific Leon combinations, Leon ratios and we're going to have this matrix of this input matrix. So what are these technologies? We have Lfp technology.
+
+研究人员  11:18
+ The L and Lfp stands for lithium. This is now the most used technology worldwide for for these advanced batteries. But it's overtaken Nmc, which is number two only within the last two years, and then Nca, the N and Nmc and Nca. Both of these are and for nickel, Nca is also in here as well.
+
+研究人员  11:42
+ And and we're actually in the demand estimation. I'm going to show you today, we're going to be these. But we have these, this recipe recipe matrix that we draw from engineering data. That kind of articulates what these layon layon of combinations are based on the molecular properties that make it such that for a an optimal, stable Nmc battery, we want this 62 to 24%,, and we're going to take this as one thing I like about this is that I'm emphasizing the substitution and complementarity. The substitution is going to be across these different battery technologies. So naturally, when we estimate demand.
+
+研究人员  12:25
+ We're going to need to be about estimating those patterns of substitution that will be important. This complementarity is also going to come in here. Exactly the complementarity that we're talking about comes through the joint use of these minerals Together. That's going to come straight from engineering data. That's where we're going to embed the complementarity in the empirical model, and this isn't something that we're going to. Okay, so let me take you through the stages of production from the lithium brine or the lithium ore in the ground, down to the use of these minerals in their finished form in electric vehicles.
+
+研究人员  13:02
+ And we're going to take this moment to say where we're a bit stronger in this paper and where we're a bit weaker. I think we're strongest upstream, upstream is mining and processing mining is I pull the rock out of the ground. Processing happens at the on site at the mine, where you separate the dirt from the ore because you can only sell the ore.
+
+研究人员  13:23
+ If you can't sell the dirt, you want to process that we have that mining and processing at the mine level for the near universe of mines for lithium, cobalt and nickel worldwide, where we know quite a lot about what these mines are doing, we know their method of extraction, you know how much they're extracting and producing. We know the costs of production and we know what they can sell these these products for.
+
+研究人员  13:52
+ And what I want to highlight here is that there's concentration. As I've already shown you in Australia and Indonesia and the Drc, there's another important actor in the upstream, which is China. China owns 60% of cobalt mines in the world. So most Drc mines are owned by Chinese owned firms. And we're going to be able to in counterfactuals because we know who owns what also think about China, potentially exercising market power upstream. So this is where our data are strongest and where complimentary substitution is going to kind of have implications for policy being done upstream.
+
+研究人员  14:31
+ And that's what our counterfactuals are going to highlight from there. Australia and Indonesia, there's no foreign direct investment, it's all local or they do have foreign direct investment. And we see all so we know China owns some mines in Indonesia, and we know which mines China owns, but it's just that this foreign direct investment is especially is is an especially large proportion of Drc mines. Maybe a little bit unsurprising in that, in terms of local capital markets in the Drc, maybe that foreign direct investment is a little bit more than yeah. But I mean, it's just it doesn't just matter because of which countries are affected or how it affects you, but also the profit, the profits that stay there, the profits that are repatriated to and I don't know how much you're going to take that into account.
+
+研究人员  15:20
+ Yeah, so in in our welfare calculations, we are going to what I'm showing you today, all of it all, extraction that happens in Indonesia. We're going to count as Indonesian profits. That's what I'm going to show you. It is very straightforward to do.
+
+研究人员  15:35
+ And and we did this in the paper in the robustness section. What if we do not count the profits of mines in Indonesia that are owned by Chinese owned firms? So that's going to be another bound? But then I'm going to live somewhere in the middle because there are some profits that go to China, but there are also, you know some of those costs are wages paid to Indonesian labor.
+
+研究人员  15:58
+ So in that sense, Indonesian people still benefit at least a little bit from the activity happening in Indonesia, but exactly we know who owns what so we can play this game of what we count and what. So this is where I think we're weakest in this paper. After you get the lithium ore that lithium ore is not fabric grade lithium, it cannot go into a battery. I mean this is relevant not only for welfare but also for the optimal policies. Yeah, absolutely policies of the different countries come from, whatever fraction they own. Absolutely. I agree, I agree, because optimal policy is maximizing Indonesian welfare, for example.
+
+研究人员  16:47
+ So if you count welfare this way versus that way, the optimal policy will change, and indeed we again I don't. I don't have it on the slides for you today, but instantly do it, for you know it is still going to be the case that even if the mines are not owned by Indonesian firms, that nickel, when it gets sold into world markets, has to cross through the Indonesian port. So Indonesia can still put an export tax on that nickel.
+
+研究人员  17:15
+ It's still within Indonesian jurisdiction, in some sense at least, but then whether you count the profits for Indonesian welfare or not, that's exactly this accounting exercise that we need to do carefully. So the process Lithium ore is not battery grade lithium. It needs to be refined into battery grade lithium.
+
+研究人员  17:38
+ And then that battery grade lithium gets turned into a cathode and the cathode goes into, gets paired with a bunch of stuff and then turns into an e battery in the manufacturing process. And all of this is happening in a way that we're not fully modeling and it's happening mostly in China. So there is a role, a big role for China here, and a big role for market power and concentration here, and we're going to be a bit science. What we're going to do is we're going to recover a midstream wedge that is inclusive of, you know, actual costs that fully get passed through like I need to combine the lithium with some copper, for example, for it all to form the battery pack.
+
+研究人员  18:19
+ Okay, that's going to be in that wedge, but in that wedge, there will also be potentially Chinese refiners or battery manufacturers exercising market power. We're going to recover that wedge to match the data, but then we're going to hold it fixed in all of our counterfactuals. So what we're going to miss is if Indonesia exercises market power upstream with mineral policy, we're going to miss how Chinese refining policy affects. It's just hard to get data here. So that's that's that's what we have and what we don't have. But what I want to highlight is that within the battery manufacturing where we do have some data is on these battery recipes.
+
+研究人员  18:54
+ This is where the minerals get turned into batteries and combined at some layout layout proportion, and we have that okay. And then from there the battery, the manufactured batteries are going to go into Ev manufacturing that we're calling downstream and this is going to be demand for us. And here I think we're doing an okay job. Okay, not as strong as supply, but we have data at the market level of the battery consumption by these consumers and for us consumers are Ev manufacturers because it's consumers of batteries and we're going to know what technologies they're consuming. There is some concentration here in that not every country in the world produces, Evs and and consumes these manufactured batteries, but this is not all happening just in China.
+
+研究人员  19:43
+ It's sort of spread out China, the Us, Europe, Korea, I guess China's all over the place. How like how vertically integrated is this is some of those midstream guys, the same big conglomerate, some upstream miners. Maybe Byd owns a big share in them. So in practice there is some vertical integration. And we're not taking that super seriously empirically, at least for now.
+
+研究人员  20:06
+ What we are going to do in counterfactuals leaning in on this idea that China is up and down the supply chain is when I think, for example, in in one of the sets of counterfactuals that I will show you today about the incentives of China to exercise mineral market power upstream, internalizing that if it pushes up mineral prices upstream, Chinese consumers of batteries are going to have to eat some of that markup and internalizing this downstream spillover.
+
+研究人员  20:35
+ Maybe China doesn't want to insert such large markup upstream. We're going to be able. But I think basically this piece in the middle here, this is what we're really, really missing. We just don't have data on the refiners and there is margin concentration. So so let me just walk through the substitution and complementarity in a little bit more detail, thinking about market concentration with this complementarity. So this is the thought exercise. Let's consider Indonesia, which exercises market power for nickel. They're going to restrict nickel quantities. Nickel production, it can be through a production tax, it can be through an export tax, and that's going to push nickel prices up.
+
+研究人员  21:19
+ This is just like Opec cutting supply in order to raise oil prices, and when nickel prices go up, Indonesia is a nickel producer, their profits are going to go go up. That's why they're exercising market power to begin. However, Indonesia needs to be a little bit careful here because consumers can switch away from the batteries that use a lot of nickel, and they can switch towards these batteries that are lithium intensive instead of nickel intensive.
+
+研究人员  21:45
+ So there's substitution happening between nickel heavy batteries and lithium heavy batteries, and this is going to lead to a positive spillover on Australian lithium because lithium heavy batteries use lithium intensely. So if demand for these batteries goes up, then demand for lithium goes up.
+
+研究人员  22:01
+ And that puts positive pressure on the lithium price. And Australia, as a lithium producer, likes that they're happy with Indonesia, their friends with Indonesia, because Indonesia doing what's good for them is also good for Australia. If this force, this substitution force, dominates, then there's going to be a complication, which is that in this world where Indonesia and Australia are friends, the nickel price has gone up. The lithium price has also gone up, so all of the mineral prices have gone up, all the batteries are going to get more expensive, and that's going to be bad for adoption.
+
+研究人员  22:36
+ That's going to be bad for the green transition. Okay, but what about the nickel heavy batteries? This is again where the complementarity lives, they still use lithium, so as I said before the nickel price goes up, consumption goes down of nickel heavy batteries which got more expensive. They still use lithium, so lithium demand inside of these batteries goes down. That puts negative pressure on lithium prices, and that's a negative spillover on Australia. Australia and Indonesia are not friends in this scenario. And if this force dominates, there's going to be something good for the green transition, which is, as those lithium prices fall.
+
+研究人员  23:15
+ They're going to subsidize these lithium heavy batteries and support. So you can actually see that we're going to be in this paper about quantifying the substitution for quantifying this complementary force and seeing how we.
+
+发言人2  23:29
+ Just what fraction is cobalt or is more cost than these two metals?
+
+研究人员  23:34
+ It's not what it's not 50%,, so I don't. I don't want to have the exact number off the top of my head, but all of the minerals together are going to be under 10%.
+
+发言人2  23:43
+ Instead of having thinking of a mirror of a lot of actions is right, right and Cobalt goes from the guy who controls Cobalt.
+
+研究人员  23:54
+ Yeah, that's right. So Cobalt is also going to be easier as well in the empirical implementation We have the Cobalt. In this simple example, I'm I'm abstracting from Cobalt and he's talking about like in the middle, maybe in this understanding question.
+
+发言人2  24:07
+ No, I, just I I worry about going forward in the Drc is Cobalt Cobalt's, China Cobalt's, Everywhere. So you think with the guys who has the biggest market has the biggest power in it?
+
+研究人员  24:20
+ Perfect, perfect, okay, I agree with everything you said, so let me clarify where cobalt enters in. This discussion here is that cobalt is used in nickel heavy batteries, so maybe I should call this nickel cobalt heavy batteries. It is not used in lithium heavy batteries, it's not in lithium so that's why I've abstracted from cobalt.
+
+研究人员  24:40
+ I'm just using nickel to mean nickel and cobalt, but your intuition is exactly right, which is that lithium is in everything. So Australia has more market power today, at least then with Rcep and Indonesia, because you cannot substitute away from Australian lithium and we're going to see that in the counterfacts, and precisely for that reason, at the end, in terms of policy takeaways, one thing I'll mention is that we expect that governments can invest in technological innovation into sodium ion batteries, for example, which don't use lithium.
+
+研究人员  25:14
+ That's going to open up the possibility to substitute away from Opm also, and that also can can help this market population. But the intuition isn't right.
+
+发言人3  25:24
+ I mean, before you said all that about Cobalt, I was thinking there's a simpler way to think about. This is just there's just a derived demand for lithium and nickel. You don't have to feed it through which type of battery and there are various recipes, right?
+
+发言人3  25:40
+ It's just at the end of the day.
+
+研究人员  25:42
+ 第二一下。
+
+发言人3  25:43
+ Consumption of those two minerals, but I guess it is interesting that one of the paths drags in the cobalt and the other path doesn't right, so that's then it's a three good system. But.
+
+研究人员  25:51
+ Yeah, so there's there's that richness. I think what you're also picking up on is this positive spillover on Australian Lithia negative spillover on Australian Lithia. This doesn't really need the complementarity I could just estimate in the data when the price of one goes up.
+
+研究人员  26:07
+ Does the price of the other go down and we would have this? This is this is about the net effect and you know, I guess the response is going to be of the flavor of okay, the model is going to allow us to decompose the net effect into this complementarity force and substitution force and tell us the size of these two offsetting forces, which with the simple price regression, would only get us the gross complementarity and gross substitution.
+
+发言人3  26:30
+ But I guess I'm asking why and one answer would be cobalt, right? But is there another answer like before you brought in?
+
+研究人员  26:36
+ Is the is there another answer for?
+
+发言人3  26:40
+ For why we would need to know, like if it's just a reduced form demand system for lithium and cobalt batteries then like that would suffice for lots of questions I wouldn't need to know. Yeah, the net complement substitutes would be what matters, not this this separation anyway.
+
+发言人3  26:56
+ Maybe I'm just.
+
+研究人员  26:58
+ No, I don't. I don't think it missed anything. We're we're going to be about decomposing the two forces separately. To the extent that we only care about the net, I think you're right that we wouldn't need to go through the full battery thing. I think that's maybe the the the full battery thing is what gives us the joint use of minerals together in a specific proportion, and that's what's going to give us this complementarity piece, and that's how we're going to separate the the two forces that obviously set each other in the net.
+
+研究人员  27:31
+ And so, then I guess what I have to try to argue is that this complementarity versus substitution and the full sizes of the two forces is is interesting. Partly though, I guess you really have to have to have to have to change the relevant usage of the lithium versus the nickel battery change over time, and that's right, you do that's right.
+
+研究人员  27:53
+ That's right, see how the effects are effects. I think that the sodium ion thing, how does that come in and change the substitution patterns? That means to go through that as well. But you're assuming Lonia at this point, right now, it's Lonia and there's no sodium ion anywhere but for a counterfactual, the sodium ion, you would need to go through the values and you go through the minerals.
+
+研究人员  28:16
+ So maybe that's thank you for your question. You say exercise market power, you're going to be introducing export taxes or how yeah we're specifically going to do a production tax, actually, but export tax, and we worry about what happens to taxes.
+
+研究人员  28:33
+ I mean, are they used to effectively or not the revenue of the taxes when I'm when I'm choosing to optimize? Yeah, but I mean, you tend to worry about how that revenue is going to be used. Who's going to pocket it if I worry about that in general in life, but not in producer surplus, consumer surplus plus producer surplus plus government fair enough.
+
+研究人员  29:01
+ Okay. So as before we dive into the the empirical model, then these are the pieces that we're going to be working with. I would want to be able to estimate the supply curves. And when I say supply, I mean supply of minerals, and we're going to have a number of in response to Dave's question about the review. With this, I suppose that when you calculate the optimal policies of Australia, Indonesia and so on, just knowing the net effect is probably not enough, is it? Yeah, I think I think that's right.
+
+研究人员  29:43
+ I think there's also a a version of this, I think, is if in the reduced form, when the nickel price goes up by 1%,, the lithium price goes down by 2%, That's in the observed variation that we see in the data. And as we talk about optimal trade policy, I want to think about a tariff of 10%,, 20%, 30%, 40% and be able to solve out how all of that nets out to pick the optimal trade policy, which I think is is potentially a version of what what Alkan is pointing out.
+
+研究人员  30:15
+ So so you know, this is another another attempt to kind of say what the pieces are and why they matter. So we're going to have supply curves for minerals, they're going to be dynamic extractors. This I think a little bit about in terms of the geopolitics, because here I want to know what the supply curves are, so I know what the producer surplus is at any given world price, and that's going to help me think about the optimal trade policy for these mineral producers across countries. On the demand side, we're going to have demand for batteries across these lithium heavy Lfp batteries, this nickel heavy Nmc batteries, and I want to know about the demand curves.
+
+研究人员  30:54
+ Maybe this is also a bit of an answer to this question because I hear about the adoption of batteries per se, because that's relevant for the green transition and the adoption of batteries is going to be our green transition of culture. And and if I didn't route the batteries, then I wouldn't have have batteries and then the recipes are going to connect the minerals and batteries, and that's where it comes.
+
+发言人2  31:17
+ I don't have to if I was a car company and I switched these batteries in and out and just not in the same chassis and they were going to have to. And you know they really substitute go right away. They're gonna have to do investments and spend another three years bringing new model in.
+
+研究人员  31:33
+ Yeah, so my understanding is that and this matters for how we estimate demand, for example, and whether there are static demand. estimation is good enough or not, my rough heuristic is is the following is that it's not exactly just you can swap it out immediately, but it's not that you need to fully redesign the car and I'll give you a particular example.
+
+研究人员  31:56
+ Lfp batteries took off. I won't put that, but Lfp batteries really took off in the last five years. They were invented, actually in North America, but were developed at commercial scale. In China, Lfp batteries are a cheaper set of batteries.
+
+研究人员  32:10
+ Their range is shorter, but they're much cheaper to produce. They reach commercial scale in China. But because of various intellectual protection, legal protection, whatever barriers did not really diffuse outside of China until those barriers fell in 22, 23.
+
+研究人员  32:26
+ And you see, Tesla in Tesla factories in the Us making the switch from Nmc, which is higher quality, more premium but more expensive over to Lfp within one year. So this is gives you the rough sense of how how quick it is. But you know it is going to be the case that we, when we estimate demand, it's going to be static demand.
+
+研究人员  32:46
+ So, the full kind of innovation over time and whether I need to switch or not within. Okay. So I'm going to start with estimation of the supply model because this is where we're doing something a little bit more novel than at least relative to demand.
+
+研究人员  33:03
+ So what we're going to do is we have our cost data. We have our production cost data, and we're going to attempt to construct our directly from these cost data inspired by John ask Alan Coxfer doing the same thing for Wells, Oil Wells and Opec and knowing how much the production cost at each of these wells globally, it is. What you can do is you can arrange the wells or in our case, the mines in terms of cumulative capacityear-on-yearou can plot out low cost, up to high cost.
+
+研究人员  33:36
+ So this is like a Mckinsey cost curve, for this is an observed average cost curve. A supply curve is not an observed average cost curve, it is a counterfactual marginal cost curve, And and we're going to need to make a jump from observed average to counterfactual marginal. How how did asper and all do it?
+
+研究人员  34:03
+ They just assume that marginal cost equals average cost, and that allows them to read directly from the average cost data, the marginal cost and the cost structure of the industry. We're going to relax that specifically, okay, so this is the model that we have. This is a hotelling model, so it's going to be dynamic.
+
+研究人员  34:21
+ I'm not going to show you full on dynamic optimal trade policy. So we may be under exploiting the dynamics in counterfactuals, and we can discuss that when we get there, but the dynamics are very natural, at least for natural resource people because these are finite reserves and you can't just extract everything, You don't want to just extract everything today. Okay, so hoteling is going to have a hoteling condition, which is the same as an euler condition and intertemporal. I'm going to equalize marginal profits, revenues, minus costs today to expected future marginal profits, and this is how we're going to set up the problem.
+
+研究人员  35:00
+ We're going to think about a mine I in a given year T Extracting x. If it extracts x, it that extraction has a grade, which we observe at the mine level where if you dig out one ton of dirt, half of it, 50% is ore that you can sell for money? Okay, So the output is that 50% times the extraction amount and then you sell that for price P And so your marginal revenue for a given unit of Extraction x is going to be price P times, the 50% that you can sell. But the should be similar assumption, The the mines are price takers. Okay, So market power for us is living at the country level, and we're going to think about that country level market power in terms of trade policy and counterfactuals, but mines are all going to be small within countries.
+
+研究人员  35:49
+ I think it's not that crazy because there are hundreds of mines and they're mining things that are kind of elements on the periodic table. So your cobalt in the Drc doesn't need to compete with Cobalt. Do the Chinese mines behave the same way we are going to allow in the next slide, I'll show you the intuition in a simplified version of the model, but I'll show you the actual empirical specification that we use. We are going to allow Chinese owned mines to have Ai was going to say a different cost function, but we're going to have a term to say, are you owned by China, Chinese owned firm or not, and therefore the cost structure is going to be allowed to differ in some simple linear?
+
+研究人员  36:30
+ So that's your marginal revenue. The marginal cost, this is a simplified version of the marginal cost function that we use in the paper, and I'll show that to you in just a bit. The marginal cost is going to be increasing in the amount of extraction by this factor, Kappa, which is the cost convexity. This says that your marginal cost can go up the more you extract, and this is exactly where we're relaxing that marginal cost equals average cost. Now it doesn't now marginal cost rises relative to average cost, and as you extract more and then there's going to be an unobserved cost shock, okay.
+
+研究人员  37:04
+ And so the name of the game to estimate the cost structure of this industry is just going to be to capture this cost convexity. This is what we want to estimate. But of course, these cost shocks are going to be correlated with the amount of extraction. So there's going to be some endogeneity problem we need to.
+
+研究人员  37:20
+ So this is what we're going to do. This is how we're going to use the cost data to deal with this problem. So let me set it up. I'm going to simplify down to the static first order condition just for intuition, simplify down, like, to the point of being trivial so you can see exactly exactly what we're doing with the cost data and and the many various assumptions we're making okay.
+
+研究人员  37:41
+ So price taker is going to set marginal revenue equal to marginal cost, subject to some optimization error, for example, that marginal revenue is still the same Png from before the marginal cost is the same Kappa x plus Epsilon. So typically then you would try to estimate this linear estimating equation. But as I mentioned before, if you have high cost shocks, then there's less production and indeed you're going to extract less. So these two bits are correlated, and that's going to be a problem in terms of estimation. So our core intuition is very simple, I'm going to do two things. I'm going to take the average cost data super, literally, and I'm going to lean in on functional form, and you'll see how this plays out.
+
+研究人员  38:28
+ So the intuition is that the average cost data have within them a measure of the cost shocks, because if the wages were high in a given year, then that drives up the costs, and we see those costs manifest themselves in the average cost data okay, there are lots of things that maybe the average cost data don't capture within this data. So this is what I mean by taking the average cost data super literal. If this is our marginal cost function Kappa x, then total costs are Kappa over two x Squared plus Epsilon x. If I take the derivative of Kappa over two x squared, that's Kappa x, here's the Kappa x.
+
+研究人员  39:07
+ If I take the derivative of Epsilon x with respect to x, I get the Epsilon, that's the Epsilon. Okay, so this total cost matches up with this marginal cost expression, and then if I divide the total by the extraction x, then I get this for the average cost expression, okay, and the point here is that we can invert this expression here.
+
+研究人员  39:30
+ We can keep this as well known. We're going to get this bit here where the orange is data and the non orange is not data. And the point here is that if I really trust the functional form kind of taken a stance on quadratic costs already, and if I trust the average cost data, then these unobserved cost shocks are just a simple function of the data, and then now I can get rid of this epsilon here, and then that's just a bit of a flow between the Epsilon and then I can get with a simple linear regression address.
+
+研究人员  40:03
+ This combining I'll say two more things, which maybe may or may not help. One is, I said that I'm really leaning in on functional form here, so what works and what doesn't work okay. Kappa over Two x Squared plus Epsilon x. This works Kappa over two x Cubed plus Epsilon x. That's okay too. I just need to be able to do this inversion. But I do need a non degeneracy, so if, for example, this is, I could just do it here. If this is Kappa x plus Epsilon x, it's not going to work Kappa x Plus Epsilon x because the Kappa and Epsilon are sitting next to each other there. What you're going to find is if you do this inversion and plug everything in, you're going to lose the Kappa.
+
+研究人员  40:48
+ The Kappa is going to cancel out, so the thing's going to be degenerate. I can't accommodate with that. Okay, but Kappa x squared no problem. Kappa x to the 4th Power plus Epsilon x No problem. The other thing I'll say that sometimes helps in terms of intuition is that what's the alternative? The alternative here is you kind of figure out an instrument for x and you argue the exclusion restriction, what is that doing? That's giving you an extra moment that you use for estimation. This is our extra moment instead of the Iv moment here.
+
+研究人员  41:20
+ Okay, this is always true. This is very simple, it's just Kappa over two and Kappa, okay, and then you invert. This is always true. But normally this is not a moment because you don't see the average cost and so you don't. You can't leverage this equation here in a way that you can leverage because we have the average but again, subject to treating the average cost data super. I would have imagined there's a lot of fixed costs in this sector so that the average cost data you have is just average variable costs. Or, yeah, it's average variable cost. Which which is going to bite, you'll see it in counterfactuals where the counterfactuals we're thinking of specifically and this is where we're going to miss.
+
+研究人员  41:59
+ Something is, we're going to think about the capacity having been invested in already in this given extensive exactly and then this x is going to move around. As the price goes up, I can extract more as a function of my capacity. But for me to expand my capacity, that's a five, ten year process for me to build a new mine. That's a ten to 15 year process. And so I'm okay. If people think about these counterfactuals as over a three to five year horizon, I'm fine, but that's what we're going to allow.
+
+发言人4  42:32
+ I see the point about the the difficulty, but there's another thing about the functional form, which is you're going to essentially use both, extract how much you extract an average cost and then use that to try and estimate the the Kappa. I mean, the issue is it might not actually be separable. I mean, you've written a form where it's separable, but it might not be. It might not be separable.
+
+研究人员  43:01
+ Yeah, I'm already. You're you're exactly right. I'm this. Plus Epsilon is already A.
+
+发言人4  43:07
+ Yeah, yeah, yeah. So then you put it in and now you're getting a separate, but it's not clear that that'll be.
+
+研究人员  43:08
+ Is an already in such additive separate? Yeah, yeah, yeah, yeah, you know. I mean, imagine this is Kappa x Times Epsilon. If I take logs, I can still do this inversion, so I might be okay. I just I need that inversion.
+
+发言人4  43:24
+ Yeah, but for example, that would be a different, yeah, functional, form if you did it in logs and it would be a different interaction. Yeah.
+
+研究人员  43:27
+ No, no, exactly, exactly, totally, totally so. So we're we're. We're taking a stance on this particular functional form, but when we specify the cost function, we're always taking a stance on on on the function.
+
+发言人2  43:38
+ So the Ait can't be known by the term when it was because because if any, screws up here.
+
+研究人员  43:48
+ No, I think that's right, I think we we basically we need the average cost data that get reported to to be informative of this of this.
+
+发言人2  43:59
+ It depends on the question whether it is sort of correlated with that and you.
+
+研究人员  44:04
+ Yeah, yeah, yeah. We can test that I don't have the answer for you, but we can test that, you know, I mean the Ait. If they're serially correlated, then the A, the average costs are also going to be serially correlated. And we do see these average costs so we might.
+
+发言人2  44:24
+ The average cost can be suited, probably for lots of reasons.
+
+研究人员  44:28
+ Exactly. I mean, I think this is this is another way of saying if this is Eta one and Eta two and only Eta one is inside of average cost. We're going to miss the Eta two stuff and we were still going to be subject to its right, but this is the we're attempting to extract what we can from the cost data, not setting marginal cost equal to average cost, and this is very important what we can.
+
+发言人2  44:51
+ I think I expect to see your interpretation expectation there.
+
+研究人员  44:56
+ In the In the Dynamic model, yes, here. It's not because this is the static one, but I have. I have the dynamic ones here exactly.
+
+发言人2  45:03
+ Depends what I mean is forward for the realization.
+
+研究人员  45:12
+ I see I see, yeah, I think what you have in mind is the extraction decision. I got it the extraction decision.
+
+发言人2  45:18
+ Someone loses it? Yeah, and then there's realization.
+
+研究人员  45:23
+ x is chosen with something and then the this is measured after the realization. Yeah, I agree with that. So this is kind of this Epsilon one, Epsilon, two for, right? Okay, so our empirical specification is going to be a little bit richer because it's dynamic. We're going to have the expected profits tomorrow relative to the profits today, so we're going to difference, and that's where the Deltas are coming in.
+
+研究人员  45:52
+ You still see the P and the G, you still see the average cost here. By the way, it's kind of nice if this is on the left hand side, because then if the average cost error is measured with classical measurement error, then kind of we're still okay and then what we're going to do then this is where we're taking a specific functional form stance.
+
+研究人员  46:10
+ We're going to think about extraction relative to the capacity which we observe. And so this is like a soft capacity constraint, because now you can go beyond your capacity, but as opposed to having capacity just be a hard constraint, we're going to incorporate because we're in a world where these countries might already be putting in industrial policy or subsidies or export taxes, whatever.
+
+研究人员  46:34
+ Those are also going to affect the prices that you get. They're going to affect the price P and the price is multiplied by a G. So those taxes are also going to be multiplied by this Grade G. And we're going to think both about fixed effects in the countries where the mines sit and fixed effects based on ownership of the mines and the countries where those companies sit.
+
+研究人员  46:56
+ And to Mirko's question, this is where Chinese ownership can potentially, but then it's going to be this kind of interaction between the cost function and then it's not going to change. And then, in this dynamic world now, this Eta is not an optimization error, but rather an expectation.
+
+研究人员  47:15
+ You might think it will change. No, you you, you might think it will change. In a sense, this is our attempt to deal with the okay. We're talking about this market power and you're you're simulating it out, but we should have lives saying that countries are already potentially doing something, then this is the least.
+
+发言人3  47:33
+ Make sure you're saying if the Chinese firms were already acting as one like the conduct is not competitive, but if they already collude then that this would solve that problem.
+
+研究人员  47:43
+ Yeah, it's going to get absorbed here. But then unsatisfyingly, that market, that strategic action by Chinese firms is going to be held fixed at whatever that rationalizing much is currently in the data. And then when we think and then what it means is that when we think about Chinese market power being exerted by China in counterfactuals, it's all going to be on top of this happening.
+
+发言人3  48:08
+ I'm just a bit surprised that, like that kind of unique conduct amongst Chinese firms would just be a time invariant vertical shifter of the function of the Foc, like when they interact with everything else like.
+
+研究人员  48:17
+ I see, yeah, yeah, yeah, yeah, no. Exactly, exactly so. If we have this at the this is common across mines within a mineral and it's common across Chinese owned mines. So I think it's fine for this to be Omt. I think that's okay. Yeah, it just can't be. It can't be.
+
+研究人员  48:36
+ It can't be mine specific, a mine specific lecture, because then it's so that's right? Yeah, so I think we could make this a ownership country time fixed effect conceptually, at least that would help them and define the time span. Or would you 15 years on this?
+
+研究人员  48:59
+ So it's it's not one year? Yeah, it's a really long time. We could do time trends here that would help. Wouldn't that be super interesting to see whether I don't know in your sample you have announcements of possible export constraints? Yeah, whether China exports?
+
+研究人员  49:17
+ No, I like that I like. I think intuitively. The reason we went down this fixed effects route is because for identification, but exactly if we have real identifying variation, then we could potentially be much richer.
+
+发言人4  49:30
+ I'm so there's the claim effect, but there's also the interaction with the x's. Like I would have thought, say that that China was exerting market power. That you would have a term that would also depend on on the extraction levels across the different mines that China owned with a it wouldn't be just a single. It wouldn't be a single effect, you know. Like if, if you at the extreme, if China were a monopoly owner of the mines, right, it was, it would equalize the marginal cost.
+
+研究人员  50:06
+ Yeah, Absolutely. Absolutely.
+
+发言人4  50:08
+ Across the the mind.
+
+研究人员  50:10
+ Yeah, I, I agree. So I think what we're what we're doing is we're lowering all of that Chinese exercise of market power, whatever, into the price and then the price is changing and then that's going to get multiplied by the mind's grade. And yeah.
+
+发言人4  50:24
+ Right And for the price, but it would also extract different amounts at the different mines.
+
+研究人员  50:30
+ Okay, if that minds would react differently in terms of extraction to the extent that they're solving the extraction problem, taking into account the price being higher or low. If they're Chinese owned because they're getting a subsidy, for example, then they're solving the extraction problem still.
+
+发言人4  50:50
+ No. But then then, in that extraction problem, then the there's there's going to be the cross mine in interactions, right?
+
+研究人员  51:03
+ I see our minds are are all small.
+
+发言人4  51:06
+ Yeah, yeah, no, no. But now you're taking.
+
+研究人员  51:07
+ 没。
+
+发言人4  51:09
+ So that's the older equation for that.
+
+研究人员  51:10
+ I think yeah.
+
+发言人4  51:12
+ But once you do, the China exercise, like the the mines, are no longer small because there's a foreign nation across all the Chinese on mind.
+
+研究人员  51:18
+ I see sure, sure. So then then I should be more precise when we think about Chinese market power, we're still in the world where mines are all small.
+
+发言人4  51:27
+ They're all small and after the fact they they, they collect the output. And then yeah.
+
+研究人员  51:28
+ In China's collectively, yeah, exactly, exactly, exactly, exactly we're living in that. Thank you, good, okay, so these are. These are the estimates. I'll be brief here. We did sort of interesting heterogeneity. The Drc, for example, not all mining in the Drc is artisanal, but they have an artisanal segment that can come in because of low capital costs and kind of reliance. More on labor. They can come in quickly as the price comes up, and indeed you see the Drc more elastic relative to rest of the world, tiny perfect.
+
+研究人员  52:03
+ How long is the time period for so the 15 years is the length of the difference, the length of the time period, the time period is one year. The time period we are using the panel data just because we're attempting to capture these dynamics in a static model, we would need to do it.
+
+发言人4  52:17
+ Yeah, no, no further question that the cells temperature.
+
+研究人员  52:21
+ Okay, on the demand side, we want to give this estimate, these patterns of substitution across different batteries. J, we're going to have data at the regional level for a quarter T. So we're going to have this almost ideal demand system. And so I was I was having a great conversation with Mark about how they estimated demand in their paper. So it's possible that we totally change out the demand system here, but I'll show you what I'll tell you what we actually did in what I'm showing you today.
+
+研究人员  52:48
+ So we have this almost ideal demand system that thinks about the expenditure shares or a badly type J in a region K quarter t where we're going to because this is a product based demand system, not need to specify exactly the characteristics that govern substitution. We're going to be flexible in that sense.
+
+研究人员  53:08
+ And we want to be flexible because these substitution patterns are one important for us and two and are not perfect substitutes. One is more upmarket, one is more downmarket, but we're still going to have. This is so we're going to need instruments.
+
+研究人员  53:21
+ The instruments we have endogeneity on price, endogeneity on the demand side, what do we want? We want a supply shifter, we want a cost shifter, and this is demand for batteries. Batteries have inside of them the lithium, cobalt and nickel.
+
+研究人员  53:35
+ But if I use the lithium, cobalt and nickel price, well, I said before that 65% of lithium use is for Ev batteries. So the lithium price is definitely correlated with the demand for lithium batteries. So we're going to instead rely on secondary mineral inputs like aluminum and manganese, which are used in very small proportion in electric vehicles but are still relevant in the sense that they're still part of the cost of putting a battery pack together. And therefore, as these secondary mineral prices go up. It's going to be a cost shift to raising the battery prices through the recipes that we have because we know how much aluminum is being used in these different technologies, and this is what we get.
+
+研究人员  54:20
+ Iv is bigger than Ols in terms of magnitude. That's what you would expect downward bias or attenuation towards zero because of price endogeneity, but it only happens when we subset the minerals for the secondary minerals. So that is to say that indeed, as intuition would suggest, the lithium price is just correlated with the lithium demand shock. So it's like using Ols when we use those lithium prices and cobalt prices and nickel prices as the instrument.
+
+研究人员  54:50
+ We just get the same thing as Ols and we don't see the separation until we move to these excluded minerals. The price elasticity is bigger for the Lis for Lfp, bigger for the Lfp lithium heavy batteries relative to the nickel heavy batteries. Again, because the lithium heavy batteries are cheaper and sort of more downmarket and consumers are more price sensitive and then the cross price elasticity is as the lithium battery price goes up. What does that mean for nickel battery demand? That's the switching, that's the substitution.
+
+发言人2  55:27
+ Can you go back to the annunciation for 1s?
+
+研究人员  55:30
+ 这这个。
+
+发言人2  55:30
+ That one? Yeah yeah, no the actual demand system, so why are they shares? I mean why it seems like numbers can be greater than one or less than zero, Why is it W and not demand on the left hand side?
+
+研究人员  55:48
+ So here it shares, this is just following the above, that is that.
+
+发言人2  55:52
+ Well, all you have is an equation with, you know, I think everybody in it, my, my demand is assumed to be everybody's price on my own price.
+
+研究人员  56:04
+ Yeah, totally we could have. We could have done that.
+
+发言人2  56:07
+ But isn't this **, don't you generate? You know with price is high enough? Don't you get shares greater than one less than zero?
+
+研究人员  56:19
+ I see if the price is high enough. Okay, I see exactly what you're saying if this is this.
+
+发言人2  56:28
+ Yeah, it's. It's just I would change the left hand side variable.
+
+研究人员  56:31
+ I see okay the the one other thing is that the almost ideal demand system has an adding up restriction, so you need to drop one of the products, and that's what ensures that the that things add up to one. But now I okay, I see exactly what you're saying.
+
+研究人员  56:47
+ I'm not sure I'm not sure what.
+
+发言人3  56:48
+ Okay, there's another equation for the capital P, right that makes it.
+
+研究人员  56:51
+ Yeah, I see okay. This is a translog price index and Maybe that helps us use it.
+
+发言人3  56:56
+ Than that defines such that I.
+
+研究人员  56:58
+ Yeah, and I guess where I'm getting confused is exactly what Ariel said, sort of. If this is massive, then this thing can be big. And then yeah, with adding up, it's all going to add up to one. But this could be 200% and adding up.
+
+发言人2  57:10
+ The the, the adding up, or indeed really instead of that is a zero option.
+
+研究人员  57:15
+ Yeah, yeah, yeah, let me not belabor this because yeah, once like if we're gonna we're gonna switch this out, probably. And then and then we'll keep this in front as we as we switch it out. Okay, so this is the with with.
+
+发言人2  57:25
+ 有就是不知道。
+
+研究人员  57:27
+ So now we can talk about counterfactuals. Okay, so what we're going to have is mineral prices clearing mineral markets, We're going to have the supply of minerals from the supply model, from the the mineral supply model. We're going to have demand from the demand system. And then if one lithium battery uses one part lithium, one part cobalt, then that's going to get added up to clear the lithium market, the mineral prices are going to as they rise. We're going to pass through directly to battery prices.
+
+研究人员  57:54
+ If the lithium component of the Lfp battery gets more expensive, the Lfp battery gets more expensive subject to this fixed midstream wedge, which I mentioned before. That's not going to move around unsatisfyingly in counterfactuals, and then because we have this dynamic model we're going to, it could also save that response.
+
+研究人员  58:13
+ You can also yeah, so we can map this, we can map this absolutely. Thank you. And then we're going to have the sequence of prices, and we kind of clear the market, and we're literally running the model for about a ten year period. But I think given that we are not modeling for example, the entry of a ton of new mines because it does take about ten years for new mines to come totally fine for people to think of what I'm going to show you as kind of three to five year horizon.
+
+研究人员  58:42
+ But just said, second part, like a fixed markup, there are you concerned that it's driving some of the strategic complements or substitutability with pricing? In terms of the pricing game. I mean. I think I'm one layer away from even answering the question because in terms of the pricing game, we're not solving for kind of Nash equilibrium strategic pricing across all of the mineral producers in any way, we're instead just going to have Australia moving, putting in unilateral policy and evaluating the impacts down the chain.
+
+研究人员  59:15
+ And so to the extent that this messes up the equilibrium pricing game, and we don't, really. Okay, so let me start with supply chain vulnerability. What I'm going to do is we're going to remove the top producer Lithium. Australia is the top producer of lithium and we're going to take all Australian lithium out of the market. We're going to solve for the equilibrium prices both in the battery market and in the mineral market. And we're going to compare that to the baseline where lithium is inside of the inside of Australia and lithium is inside of the system. So let's start without Australia.
+
+研究人员  59:55
+ Lithium prices about double and battery prices. Both the lithium heavy batteries and the nickel heavy batteries where nickel heavy batteries combine at Mcn Nca go up about 10%. Okay, so there are a couple of things to note here. One, both of them are using lithium, so that's why both of them get more expensive. One cannot substitute away from lithium lithium use in the batteries. But then the other thing to note, this is related to Ariel's question about Cobalt from before in terms of how much is the cobalt input. In terms of the battery price, it's not that big, there's other stuff inside of the battery, so you know I don't know if you needed our model to see that, but if the lithium price doubles, it doesn't mean that the battery price doubles because you have non lithium things inside here as well, but you can see that the the battery price still goes up.
+
+研究人员  1:00:48
+ Compare this, for example, to the Drc, the Drc gets taken out of the market. They have massive market share Now cobalt prices go up nearly Ten x, but battery prices here do not go up nearly as much because as the battery and the nickel heavy battery that's more expensive. Consumers can substitute a wafer nickel to Lfp batteries, which do not use nickel, and as they substitute away, that's going to dampen how much the the nickel heavy battery price goes up as they release the lithium used in these nickel heavy batteries. That's going to put downward pressure on the lithium price and the price of the lithium heavy battery and it's going to fall, not fall.
+
+研究人员  1:01:31
+ And so here you see a lot of dampening happening through that substitution.
+
+发言人3  1:01:37
+ I'm sorry, could you remember what we do with the demand for, say, nickel outside the battery sector. How you estimate that?
+
+研究人员  1:01:43
+ Yeah, absolutely so for for nickel, what we have is that 8080 9% and quantitatively, this is important that 89% of nickel not being used in Ev batteries. We're going to calibrate to some estimate in the literature, so it's not going to be fully inelastic.
+
+研究人员  1:02:01
+ It's going to move around. But it's not going to be on an estimated elastic and I think 10% elasticity or something is is what we use. So the the nickel price goes up by 1%,, the non Ev nickel demand goes down by.1% we made that up. That's what we're doing in terms of that residual demand. And then the nickel demand that we're actually estimating comes from that demand system.
+
+研究人员  1:02:28
+ So for nickel, we're going to miss a bit more. But for lithium, we're going to capture most of it through the demand that we're actually. Okay. So that's supply chain vulnerability for the Drc. For example, we're going to think a little bit more about supply chain vulnerability and a little bit less about sort of optimal trade policy, which requires a certain amount of institutional coordination for Australia and Indonesia.
+
+研究人员  1:02:51
+ We're going to think more about market power and optimal trade policy. Optimal trade policy is not to go into autarky and to pull yourself out of production, it's going to be able to. It's it's going to be to tax lithium in the Australian case to maximize producer surplus and and tax revenue. And so what you see here is that the lithium price rises. This is the point of why Australia wants to tax lithium. It does it by having the quantity fall, and then nickel prices and cobalt prices are also going to fall because that complementarity force, it turns out on that dominates the substitution force.
+
+研究人员  1:03:27
+ And so you have this negative price spillover and this gross complementarity, where is the dynamic, the prices, the dynamic, I'm just plotting for you the average over time And this is what I meant before, when I said we might be kind of under extracting, under exploiting the the full dynamic system. The only place it shows up right now is that when we solve for equilibrium, it's going to be over that sequence of prices. Our demand is static anyway.
+
+研究人员  1:03:54
+ But then the supply side is going to look at that price profile over time and choose how much to extract over time. And right now, and what I'm going to show you that's that's the extent of it. In the paper we also have, do you put in trade policy for three years, five years, seven years? And you can see the dynamics a little bit more fully there. And that's one place where we're trying to figure out if we should exploit, for example, is there a sense of like there's a limited supply of actual yeah, but that, that we do directly, right? So because we have this hotelling model and this optimal extraction over time, that's precisely the calculus that the mind goes through as they see this price profile over time.
+
+研究人员  1:04:35
+ They're going to think about the opportunity cost of extracting today and selling at a lower price. If I just hold on to it, I can sell at a higher price tomorrow. And that's where the dynamics.
+
+发言人2  1:04:44
+ Right? Is there a condition that the substitution fill mates or the complement fill mates? Maybe it's a conditional on the demand system? And then it's a question of whether it's always there or, let's say, for certain quantity or other quantity. I don't.
+
+研究人员  1:05:04
+ Yeah, no, it's a good question. I also don't know the answer. That is to say, I think with the okay for the almost ideal demand system, it's kind of complicated, so I really don't know the answer. But maybe with a simpler Ces demand system, you could actually derive the conditions under which one might dominate or not and kind of characterize them empirically.
+
+发言人2  1:05:04
+ I don't know the answer to this.
+
+发言人2  1:05:24
+ A lot, a lot of, you know, lingering expansion. It's a simple, but that's a cheap easy, for they're not really dangerous.
+
+研究人员  1:05:33
+ Sure, so Ii just need to do the homework to actually derive in the demand system.
+
+发言人2  1:05:35
+ Yeah, that's yeah.
+
+研究人员  1:05:38
+ Whether I can deliver for you that that mathematical expression or not, I don't know. Okay, so then there are these negative cross price spillovers, so when Australia restricts lithium the complements lose out because of this gross complementarity, but then the substitutes win out by a lot. Surely their welfare goes up by a lot in Australia just because it's the price went up and they didn't have to. They love the higher price. The welfare okay, we can also think about the common use and the complementarity at play here, so let's think about a counterfactual where we do not use any lithium in the end battery, okay nickel heavy batteries in the data, the actual recipe is that they use both lithium and nickel, let's move to those batteries not using any lithium.
+
+研究人员  1:06:30
+ Lithium isn't everything lithium is a common input, so when you move from lithium not being a common input to lithium being a common input, the impact of Australia exerting market power in the lithium space. Is to exacerbate by quite a bit how much the loss is in terms of green adoption and battery quantities and the green transition.
+
+研究人员  1:06:50
+ You can't substitute away from lithium so that joint use that common input bit is going to worsen the adoption losses. Nickel is a complement because in the actual recipe, nickel and lithium are complements with each other. But if we move to a world where there is no lithium being used in the nickel heavy battery, then you remove that complementarity, that complementarity as we introduce it back in blunts the losses.
+
+研究人员  1:07:20
+ Because it's that complementarity that leads nickel restrictions to push down lithium prices and cross subsidize the lithium heavy battery. And that substitution towards the lithium heavy battery is going to offset the adoption losses on the nickel side so that complementarity is going to help and reduce and blunt the losses.
+
+研究人员  1:07:42
+ In terms of quantities from this market power, we can also think about the lithium countries joining together in an Opec style arrangement, a cartel that restricts lithium, more countries joining in this order, bigger cuts, bigger price effects, bigger quantity losses.
+
+研究人员  1:07:59
+ But we can also build up to think about an Opec for nickel and an Opec for lithium, two cartels competing against each other or merging together. So we can think about the lithium and nickel cartel setting their taxes, their optimal policy, either separately or jointly.
+
+研究人员  1:08:18
+ If they do so separately, then they're not kind of internalizing these cross mineral spillovers. They're not internalizing that complementarity. On the other hand, if they move together jointly, then you now potentially have on the substitution side, these substitutes coming together, and you can see that these bars look very similar, it's because in our setting, the substitution and the force and the complement force offset each other.
+
+研究人员  1:08:47
+ Okay, if you merge substitutes, then now that's going to be anti competitive. Battery prices are going to go up. More battery quantities are going to go down more as well, but if you merge complements, then it goes in the other direction, because now they're internalizing that nickel restrictions hurt their lithium and these two forces. So maybe I'm missing something, but this objective function is hard to think.
+
+研究人员  1:09:13
+ Is it missing stuff like, why are we sure they're kind of maximizing the terms? Then why are they not doing this for iron like they control 7% of iron? They still care about domestic producers, but this is a lot more. I feel about China as my own buyer, like there's one of power and I somehow don't want to be. I'm trying to understand how much of this inter country or you know, in the in the Drc China plays a bunch of roles to be like how much of this is, sort of. Yeah, we're. We're definitely reading out some of those elements I'll give you one example of which is that in Indonesia, they had an actual policy change, which is that you cannot export raw nickel, You have to refine it in Indonesia.
+
+研究人员  1:10:05
+ That, to me, is kind of like the exercise of market power on the global stage because what it's doing is it is their their exact kind of reasoning, for it is we want to capture more of the value added in within Indonesian borders. Okay, if Indonesia doesn't have market power, then why am I going to pay the money to refine over there? I'm doing it in China because it's cheaper in China, so then I'm just going to switch to someone else, but refiners actually had to move operations into Indonesia specifically because they have. They have market power. This is like a quantity restriction as a sort of price instrument, which I'm doing here, but to me is consistent with this idea of exercise of market power at the country level.
+
+研究人员  1:10:43
+ But I also totally agree with you that there is other monopsony bargaining with China that we definitely don't have because we don't have a very rich.
+
+发言人4  1:10:53
+ And a question I think that was related to what I was asking you before when you're doing the cartel policy here, it still seems like it's having the mine still behave as if they're not internalizing those cartel effects. So it would be a different answer if you just had all the Chinese mines behaving as if they were in all the mines by ownership were were competing in, say, Cornell as a Marshall.
+
+研究人员  1:11:27
+ I think that's right, I think that's right. Another way to say it is for us. Mines are both price takers and policy takers. We're going to be passive both in terms of the world price and in terms of the policy that China rural development is putting in place.
+
+研究人员  1:11:40
+ And that's what we're gonna have.
+
+发言人4  1:11:41
+ It could be interesting to think, yeah, how your answer would change if if they were if the minds were behaving relative to their ownership.
+
+研究人员  1:11:51
+ Absolutely thank you. Good, okay, having a bunch of these big cartels cohere with each other is that easy, not easy. Indonesia and Australia benefit a lot ten. 20 billion dollars worth from being in that big cartel, Chile, Argentina, the Philippines, Russia, they lose out. They kind of want to unilaterally deviate.
+
+研究人员  1:12:14
+ Maybe we want some transfers here. I promise Chinese ownership. China owns 70% almost of the world's cobalt producing mines, and this is production weighted, so this is a share of old production. They also own mines in lithium and nickel. And so maybe China internalizes these cross mineral complementarities.
+
+研究人员  1:12:35
+ And maybe that helps because I mentioned before that internalizing the complementarities helps even if we're not in this full on lithium nickel cartel. Okay, it helps a little bit, just a little bit. Mineral prices come down just a bit because they own a lot in Cobalt, but they don't necessarily own 100% of the other minerals.
+
+研究人员  1:12:51
+ But then China also produces downstream. And so if we account for that downstream battery consumption. If I jack up the mineral prices on my Chinese owned lines upstream, part of who's paying for it is my battery consumers, my own Chinese battery consumers downstream that helps a little more and trims this price spike by about 10%. We can also compare that to the top producers exercising their market power, and Chinese market power here is small, at least relative to these top producers. Okay. So let me conclude with some policy takeaways. For a policymaker, I think we want to focus on battery exposure just because the mineral price goes up doesn't mean the battery price spikes a lot because there's that substitution.
+
+研究人员  1:13:34
+ Maybe we want to invest in new technologies right now. The current set of technologies cannot escape and avoid lithium, but maybe investment in new technologies like sodium ion can help us to also be able to substitute away from lithium, and we want to distinguish market power within and across minerals because that coordination across complements is maybe less harmful. So that's what I have for you, critical minerals are the next generation of energy resources. Thank you.
+

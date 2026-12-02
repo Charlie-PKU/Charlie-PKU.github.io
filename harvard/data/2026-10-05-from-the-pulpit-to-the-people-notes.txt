@@ -1,0 +1,1534 @@
+# Harvard Development Seminar Note
+## From the Pulpit to the People: Experimental Evidence on the Impact of Friday Sermons
+
+**Author:** Adil Ahsan, Harvard University  
+**Paper type:** Job Market Paper  
+**Version read:** September 18, 2026  
+**Seminar attended:** Harvard Economic Development Seminar  
+**Date:** October 5, 2026  
+**Field:** Development Economics / Political Economy / Economics of Religion / Persuasion / Gender Norms
+
+---
+
+# 1. My overall impression
+
+This was probably the most difficult seminar I have attended so far during my Harvard visit.
+
+The empirical strategy itself is not especially difficult:
+
+- randomize sermon content;
+- measure beliefs and costly behavior;
+- compare treatment and control groups.
+
+What made the seminar hard to follow was instead the combination of:
+
+1. an unfamiliar religious and institutional setting;
+2. many concepts involving Islam, mosques, imams, and Friday sermons;
+3. several nested experimental arms;
+4. an RCT followed by a theoretical Bayesian framework;
+5. endogenous responses on both the demand and supply sides;
+6. very fast presentation and relatively unfamiliar terminology.
+
+After reading the paper, however, the core argument is much clearer than it felt during the seminar.
+
+The simplest way to remember the paper is:
+
+> **Sermon content → beliefs and behavior → attendance response → imam response → future sermon content**
+
+That is the central chain linking the experimental and theoretical parts of the paper.
+
+---
+
+# 2. One-sentence research question
+
+The paper asks:
+
+> **Can religious sermons causally change people’s beliefs and costly behavior, and how do congregants and religious leaders endogenously respond when sermon content changes?**
+
+A second question is:
+
+> **Does the persuasive power of a sermon depend on whether the message is framed in religious or secular terms?**
+
+The broader contribution is therefore not simply:
+
+> Do sermons matter?
+
+but:
+
+> How does a market for religious persuasion operate when both the supply of information and demand for that information are endogenous?
+
+---
+
+# 3. Why this question is difficult empirically
+
+Normally, sermon content is not randomly assigned.
+
+There are two sources of endogeneity.
+
+## Supply side
+
+Imams choose what to preach.
+
+Their choices may depend on:
+
+- their own beliefs;
+- the characteristics of their congregation;
+- local norms;
+- politics;
+- the religious conservatism of mosque-goers.
+
+So sermon content is endogenous.
+
+## Demand side
+
+Congregants also choose:
+
+- whether to attend;
+- how often to attend;
+- potentially which mosque to attend.
+
+Therefore, audiences exposed to different sermon content are also non-randomly selected.
+
+This creates a simultaneous relationship:
+
+\[
+Sermon\ Content
+\leftrightarrow
+Congregant\ Preferences
+\]
+
+This is why observational correlations between sermons and beliefs are difficult to interpret causally.
+
+The paper solves the first problem by experimentally randomizing sermon content, and then studies the endogenous response of attendance and subsequent imam behavior.
+
+---
+
+# 4. Institutional setting
+
+The study takes place in **Punjab, Pakistan**.
+
+The Friday congregational prayer, or **Salat al-Jumu'ah**, is an important collective religious institution in Islam.
+
+For adult Muslim men, attendance at Friday congregational prayer is generally considered obligatory in major Sunni traditions.
+
+The prayer is preceded by a sermon, or **khutbah**, delivered by the **imam**.
+
+The imam is the main religious leader of the mosque.
+
+The sermon may discuss:
+
+- religious doctrine;
+- morality;
+- Islamic history;
+- ritual practice;
+- social issues;
+- politics;
+- economics;
+- health.
+
+Women generally do not face the same obligation to attend Friday prayer and are largely absent from the congregations in this empirical setting.
+
+Therefore, any effects on women are mainly **indirect**, through husbands transmitting information or changing behavior at home.
+
+---
+
+# 5. Why this setting allows an RCT
+
+The key institutional feature is the **Punjab Auqaf and Religious Affairs Department**.
+
+The Department:
+
+- administers state religious properties;
+- employs the imams in the study mosques;
+- has legal/institutional authority to mandate sermon content.
+
+However, in normal weeks, it generally **does not exercise this authority**.
+
+This creates an unusually clean experimental opportunity.
+
+The researcher can ask the state to mandate specific sermon scripts in randomly selected mosques while control mosques continue delivering their ordinary business-as-usual sermons.
+
+The experiment covers:
+
+> **309 state-administered mosques**
+
+and these mosques collectively serve approximately:
+
+> **116,000 mosque-goers each week**
+
+This is a genuinely large-scale field experiment embedded in a natural religious institution.
+
+---
+
+# 6. Experimental design
+
+The main randomization has three topic conditions:
+
+1. **Women’s rights**
+2. **Neighbors’ rights**
+3. **Control**
+
+There are 103 mosques in each topic condition.
+
+Treatment mosques are additionally cross-randomized along two dimensions:
+
+### Framing
+
+- Religious framing
+- Partially secular framing
+
+### Information sharing
+
+- Share
+- No-share
+
+This produces a **2 × 2 × 2 factorial structure** for treatment mosques, plus the pure control group.
+
+The full experiment therefore contains nine experimental cells.
+
+Randomization is stratified by:
+
+- mosque Friday attendance tercile;
+- whether the mosque is in a residential or commercial area.
+
+---
+
+# 7. The treatment sermons
+
+Each treatment consists of:
+
+> **two distinct sermon scripts delivered on two consecutive Fridays**
+
+This was something I remembered correctly from the talk.
+
+---
+
+# 8. Women’s rights treatment
+
+The women’s rights sermons emphasize:
+
+- kindness toward women;
+- women’s education;
+- women’s employment;
+- women’s social participation.
+
+They conclude by asking men to:
+
+> discuss their daughters’ aspirations with their wives.
+
+This is intended to generate not merely abstract agreement but some household-level behavioral response.
+
+---
+
+# 9. Neighbors’ rights treatment
+
+The neighbors’ rights sermons emphasize:
+
+- kindness toward neighbors;
+- helping neighbors in need;
+- obligations toward poor neighbors;
+- community cleanliness.
+
+They conclude by encouraging men to:
+
+> spend an hour cleaning their neighborhood during the following week.
+
+---
+
+# 10. Religious versus secular framing
+
+This part is central to the paper.
+
+The religiously framed sermons ground their arguments in:
+
+- Quranic verses;
+- the life of the Prophet Muhammad;
+- early Islamic history;
+- religious duties and obligations.
+
+For example, religious arguments may describe helping neighbors as a religious obligation.
+
+The partially secular versions contain essentially the same prosocial message, but the final quarter of the sermon uses secular arguments.
+
+Examples include:
+
+- educated women can improve their children’s education;
+- women’s employment can supplement household income;
+- good relations with neighbors allow households to share resources.
+
+So the treatment does not simply compare:
+
+> religious versus secular sermons.
+
+Instead it asks:
+
+> Does the **same broad prosocial message** become more or less persuasive depending on how it is justified?
+
+---
+
+# 11. Why the two topics are theoretically useful
+
+This is one of the cleverest parts of the design.
+
+The two topics differ in how prevailing religious beliefs line up with the prosocial treatment.
+
+In the Pakistani context studied:
+
+### Women’s rights
+
+Religious interpretations tend to be relatively **conservative**.
+
+Therefore, a strongly prosocial message about women may conflict with existing religious priors.
+
+### Neighbors’ rights
+
+Mainstream Islamic teachings already strongly emphasize kindness toward neighbors.
+
+Therefore, religious priors are relatively prosocial.
+
+This creates useful variation in the relationship between:
+
+\[
+Religious\ priors
+\quad \text{and} \quad
+Treatment\ message
+\]
+
+which later becomes central to the Bayesian model.
+
+---
+
+# 12. Compliance and sermon text
+
+The author records and transcribes sermons in treatment and control mosques.
+
+A custom LLM is used to rate sermon content.
+
+Imams complied fairly strongly with the assigned scripts.
+
+Average adherence is around:
+
+> **7/10**
+
+and does not differ meaningfully across treatment arms.
+
+The treatment clearly changes actual sermon content.
+
+Control sermons:
+
+- rarely discuss rights;
+- focus much more on purely religious topics;
+- are more conservative;
+- are more likely to contain hate speech.
+
+This establishes a strong first stage.
+
+---
+
+# 13. What “pre-registered behavioral outcomes” means
+
+This phrase confused me during the seminar.
+
+It is actually quite simple.
+
+The researcher specified **before analyzing the results** which behavioral outcomes would count as the primary outcomes.
+
+The study was registered in advance with a pre-analysis plan.
+
+This reduces concerns about:
+
+- outcome cherry-picking;
+- specification searching;
+- selectively reporting favorable results.
+
+The paper pre-registers **five primary behavioral outcomes**:
+
+- three for women’s rights;
+- two for neighbors’ rights.
+
+Importantly, these are mostly **costly actions**, not merely survey opinions.
+
+That makes the evidence more persuasive.
+
+---
+
+# 14. Primary behavioral outcomes: women’s rights
+
+There are three.
+
+## Outcome 1: dictator-game allocation
+
+Each respondent receives:
+
+> PKR 300
+
+and chooses how much to keep and how much to allocate to a fund helping women find employment.
+
+Because the money is real, this is a costly behavioral measure.
+
+---
+
+## Outcome 2: spouse survey consent
+
+Men are asked whether they consent to having their wife independently surveyed by phone.
+
+The author interprets this as a proxy for willingness to give wives greater autonomy in a context where male household members often mediate women’s interactions with outsiders.
+
+---
+
+## Outcome 3: petition signing
+
+Men are asked whether they would sign a public petition supporting greater women’s representation in Pakistan’s parliament.
+
+This measures costly/public support for women’s political participation.
+
+---
+
+# 15. Women’s rights behavioral index
+
+The three outcomes are pooled into an:
+
+> **inverse covariance-weighted (ICW) index**
+
+following Anderson (2008).
+
+This is expressed in standard-deviation units relative to the control group.
+
+So the phrase “behavioral index” does not mean something mysterious.
+
+It is simply a standardized summary measure combining several related outcomes.
+
+---
+
+# 16. Primary behavioral outcomes: neighbors’ rights
+
+There are two.
+
+## Outcome 1: poor-neighbor dictator game
+
+Respondents receive PKR 300 and decide how much to allocate to a poor person in their local community.
+
+---
+
+## Outcome 2: community cleanliness
+
+Enumerators independently evaluate community cleanliness on a 0–10 scale.
+
+This attempts to detect whether the sermon request to clean the neighborhood translated into visible real-world changes.
+
+The two measures are pooled into a neighbors’ rights behavioral index.
+
+---
+
+# 17. Main empirical specification
+
+The main regression is a very simple mosque-level ITT design:
+
+\[
+y_{im}
+=
+\alpha
++
+\beta_1 WomenRights_m
++
+\beta_2 NeighborRights_m
++
+\theta_s
++
+\epsilon_{im}
+\]
+
+where:
+
+- \(i\) indexes individuals;
+- \(m\) indexes mosques;
+- \(WomenRights_m\) indicates assignment to the women’s rights treatment;
+- \(NeighborRights_m\) indicates assignment to the neighbors’ rights treatment;
+- \(\theta_s\) are randomization-strata fixed effects.
+
+Standard errors are clustered at the mosque level because treatment is assigned at the mosque level.
+
+---
+
+# 18. What ITT means here
+
+**ITT = Intent-to-Treat.**
+
+It estimates:
+
+> the effect of being assigned to a treatment mosque
+
+rather than:
+
+> the treatment effect only among people who definitely heard every word of both sermons.
+
+This distinction matters because actual exposure is imperfect.
+
+So the estimates may actually understate the effect of fully hearing both treatment sermons.
+
+---
+
+# 19. Main result: sermons change costly behavior
+
+This is the cleanest headline result.
+
+## Women’s rights
+
+Men assigned to women’s-rights sermon mosques:
+
+- allocated **33% more** money to the women’s employment fund;
+- were **19.5% more likely** to consent to having their wife surveyed;
+- were around **11% more likely** to sign the petition supporting women’s political participation.
+
+The pooled behavioral effect is:
+
+\[
+\boxed{0.23 SD}
+\]
+
+---
+
+# 20. Neighbors’ rights
+
+Men exposed to neighbors’ rights sermons:
+
+- donated about **19% more** to poor neighbors;
+- showed no statistically significant improvement in enumerator-rated neighborhood cleanliness.
+
+The pooled behavioral effect is:
+
+\[
+\boxed{0.19 SD}
+\]
+
+So only **two sermons** generated sizeable changes in costly behavior.
+
+---
+
+# 21. Beliefs versus behavior
+
+One thing I was confused about in the seminar was how the paper measures “beliefs.”
+
+Beliefs are measured using survey questions.
+
+For women’s rights, respondents are asked about dimensions such as:
+
+- women’s competence;
+- education;
+- employment.
+
+The women’s-rights sermon increases the pooled belief index by about:
+
+\[
+0.11 SD
+\]
+
+with particularly strong effects on beliefs about women’s education.
+
+Interestingly:
+
+> behavioral effects are larger than self-reported belief effects.
+
+For neighbors’ rights, behavior changes but the corresponding belief changes are much weaker.
+
+This is important because the paper does not rely solely on self-reported attitudes.
+
+---
+
+# 22. Effects on wives
+
+Women largely do not attend the Friday sermon.
+
+Therefore, wives form a useful test of **downstream / intra-household transmission**.
+
+Conditional on the husband allowing the survey and the wife consenting, female enumerators survey wives by phone.
+
+Wives of husbands exposed to women’s-rights sermons report:
+
+\[
+0.19 SD
+\]
+
+more prosocial beliefs about women’s rights.
+
+They also perceive some changes in husbands’ beliefs and household behavior.
+
+The author is careful to describe this evidence as **suggestive**, partly because the wife sample is selected.
+
+---
+
+# 23. Framing result: the striking asymmetry
+
+This is probably the paper’s most interesting result after the main treatment effects.
+
+For **women’s rights**:
+
+\[
+Religious\ framing \approx 0.33 SD
+\]
+
+versus:
+
+\[
+Secular\ framing \approx 0.14 SD
+\]
+
+The religious framing is substantially more effective.
+
+But for **neighbors’ rights**, the pattern reverses:
+
+\[
+Secular\ framing \approx 0.25 SD
+\]
+
+versus:
+
+\[
+Religious\ framing \approx 0.14 SD
+\]
+
+So:
+
+> religion is not uniformly more persuasive.
+
+Instead, the effectiveness of framing depends on the relationship between the message and existing priors.
+
+This is what motivates the theoretical model.
+
+---
+
+# 24. The paper is not simply an RCT
+
+At this point, the structure of the paper changes.
+
+The experiment establishes that:
+
+> sermon content causally changes behavior.
+
+But the author then asks:
+
+> Why do different frames work differently?
+
+and:
+
+> What happens after the intervention when people and imams respond endogenously?
+
+This is where the theoretical model enters.
+
+---
+
+# 25. The simplest way to remember the model
+
+There are two agents:
+
+### Demand side
+**Congregants**
+
+They decide:
+
+1. whether to attend the mosque;
+2. how to update beliefs after hearing the sermon;
+3. how to behave.
+
+### Supply side
+**Imams**
+
+They decide:
+
+> what sermon content to provide.
+
+This creates a dynamic market for religious information.
+
+---
+
+# 26. Demand side: Bayesian updating
+
+Congregants begin with **priors**.
+
+They are uncertain about the optimal action in two domains:
+
+1. a **religious objective**;
+2. a **secular objective**.
+
+Loosely:
+
+> What does God want me to do?
+
+and:
+
+> What action is good for my worldly life?
+
+The sermon provides a signal.
+
+Congregants then update their beliefs.
+
+So conceptually:
+
+\[
+Prior
++
+Sermon\ Signal
+\rightarrow
+Posterior
+\]
+
+This is standard Bayesian persuasion logic.
+
+---
+
+# 27. Religious priors and secular priors
+
+One thing that initially felt very abstract during the seminar becomes clearer in the paper.
+
+People may hold separate priors about:
+
+- religious desirability;
+- secular/worldly desirability.
+
+For women’s rights, the data suggest:
+
+> religious priors are less prosocial than secular priors.
+
+For neighbors’ rights:
+
+> religious priors are more prosocial.
+
+This asymmetry turns out to be crucial.
+
+---
+
+# 28. Why persuasion can create backlash
+
+The model introduces a cost of changing behavior.
+
+Suppose a sermon tells someone something very far from their prior belief.
+
+Then following the sermon requires a large behavioral revision.
+
+If the behavior is high stakes — for example changing gender roles inside a household — that revision can be costly.
+
+Congregants therefore face something like:
+
+\[
+Value\ of\ sermon
+-
+Cost\ of\ changing\ behavior
+\]
+
+If the required revision becomes too costly, some congregants stop attending.
+
+This gives the model an endogenous demand response.
+
+---
+
+# 29. Demand-side backlash
+
+The clearest evidence is for religiously framed women’s-rights sermons.
+
+These mosques experience approximately a:
+
+\[
+\boxed{20\%}
+\]
+
+decline in attendance relative to control.
+
+The secular women’s-rights arm has only a small and statistically insignificant short-run decline.
+
+Neighbors’ rights sermons produce no comparable attendance decline.
+
+The author interprets this as:
+
+> **backlash**
+
+Mosque-goers effectively:
+
+> “vote with their feet.”
+
+This is particularly interesting because the same treatment that generates the strongest positive behavioral effect also generates the largest attendance loss.
+
+So:
+
+\[
+Strongest\ persuasion
+\quad \leftrightarrow \quad
+Strongest\ backlash
+\]
+
+---
+
+# 30. Attendance decline happens quickly
+
+The attendance decline is already visible after the first women’s-rights treatment sermon.
+
+It therefore does not appear to require repeated cumulative exposure.
+
+This suggests that even one highly prosocial intervention conflicting strongly with priors can induce some people to leave.
+
+---
+
+# 31. Supply side: imam choice
+
+Now consider the imam.
+
+The imam chooses sermon content \(C_I\).
+
+His objective includes two components.
+
+---
+
+# 32. “Preaching” utility
+
+The imam has his own beliefs.
+
+He receives utility from teaching what he thinks is correct.
+
+This is called:
+
+> **preaching utility**
+
+In plain English:
+
+> “I want to say what I genuinely believe people should hear.”
+
+---
+
+# 33. “Pandering” utility
+
+The imam also values having a congregation.
+
+Therefore he has an incentive to choose content closer to what congregants want to hear.
+
+This is called:
+
+> **pandering utility**
+
+Plain-English version:
+
+> “I may soften or adjust my message because I do not want people to stop coming.”
+
+Important correction to our earlier conversation:
+
+The paper does **not** claim that mosque attendance mechanically determines the imam’s salary.
+
+The Punjab Auqaf Department employs the imams.
+
+Instead, in the theoretical model, the imam simply places value on congregation size.
+
+So pandering is about audience retention/influence, not necessarily direct financial compensation.
+
+---
+
+# 34. The imam’s content choice
+
+The model implies that sermon content is approximately a weighted average of:
+
+\[
+Imam's\ own\ belief
+\]
+
+and:
+
+\[
+What\ the\ imam\ thinks\ congregants\ believe
+\]
+
+The imam learns about congregant preferences from attendance movements.
+
+Therefore:
+
+\[
+Attendance
+\rightarrow
+Information\ about\ demand
+\rightarrow
+Future\ sermon\ content
+\]
+
+This closes the dynamic feedback loop.
+
+---
+
+# 35. Short-run supply-side persistence
+
+An interesting result is that treatment does not end when the mandated scripts end.
+
+In the first sermon after treatment, when imams are again free to say whatever they wish, treatment imams continue to:
+
+- discuss rights more;
+- deliver less conservative sermons;
+- use less hate speech.
+
+This is **supply-side persistence**.
+
+---
+
+# 36. Why does sermon content persist?
+
+The paper proposes **self-persuasion**.
+
+By publicly delivering prosocial sermon scripts, imams themselves become more prosocial.
+
+Surveys of imams support this interpretation.
+
+The effect is especially strong in the religiously framed women’s-rights condition — precisely where subsequent sermon content also becomes most prosocial.
+
+So:
+
+\[
+Mandated\ preaching
+\rightarrow
+Imam's\ own\ belief\ change
+\rightarrow
+Short-run\ content\ persistence
+\]
+
+This was one piece I did not fully understand during the seminar.
+
+---
+
+# 37. Why content eventually reverts
+
+The model predicts that this supply-side persistence should not last forever.
+
+The imam observes attendance decline.
+
+This tells him that the congregation’s preferences are more conservative than he may have expected.
+
+Then the pandering motive pushes sermon content back toward audience preferences.
+
+So in the long run:
+
+\[
+Self-persuasion
+\rightarrow
+more\ prosocial\ imam
+\]
+
+but:
+
+\[
+Attendance\ loss
+\rightarrow
+pandering
+\rightarrow
+content\ reversion
+\]
+
+The paper returns to mosques **6 months to 1 year later**.
+
+It finds that the prosocial sermon-content effects have mostly faded in women’s-rights mosques.
+
+---
+
+# 38. But attendance does not recover
+
+One particularly interesting dynamic is:
+
+> content reverts, but attendance remains depressed.
+
+The decline in attendance after women’s-rights sermons persists 6–12 months later.
+
+Why?
+
+The proposed mechanism is an **information friction**.
+
+People who stopped attending do not observe that the mosque’s content has subsequently become less progressive again.
+
+Therefore they do not necessarily return.
+
+This produces a persistent demand-side effect despite supply-side reversion.
+
+---
+
+# 39. Why the standard Bayesian model is not enough
+
+The standard model generates a prediction:
+
+> persuasion should be stronger when priors are farther from the signal.
+
+But one puzzle remains.
+
+The secular women’s-rights treatment is weak even though secular priors appear relatively low enough that one might expect substantial updating.
+
+Meanwhile, the secular neighbors treatment is strong despite fairly high secular priors.
+
+So the simple one-domain Bayesian model cannot fully explain the framing asymmetry.
+
+---
+
+# 40. Religious priors “gate” secular persuasion
+
+To explain this, Ahsan extends the model.
+
+The intuition is:
+
+> people may not seriously engage with secular arguments if those arguments conflict too strongly with their religious worldview.
+
+Religious priors therefore act as a **gate**.
+
+If religious priors strongly reject an action, secular information receives little effective weight.
+
+Once the action becomes religiously acceptable, secular reasoning becomes more influential.
+
+Symbolically:
+
+\[
+Effect\ of\ secular\ signal
+=
+f(Religious\ prior)
+\]
+
+The key empirical prediction is:
+
+> secular treatment effects should increase with more prosocial religious priors.
+
+This is very different from a standard Bayesian model in which priors in one domain should not determine updating from another domain’s signal.
+
+---
+
+# 41. Empirical support for the gating mechanism
+
+The paper finds that for women’s rights:
+
+> the secular treatment effect is nearly three times larger among respondents with above-median religious priors.
+
+The difference is statistically significant at about the 10% level.
+
+This is suggestive rather than definitive evidence, but it helps rationalize the main framing asymmetry.
+
+---
+
+# 42. Why this matters for gender interventions
+
+This gives the paper a potentially important policy implication.
+
+In highly religious settings, purely secular campaigns may fail not because their economic arguments are weak but because:
+
+> religious beliefs block people from engaging with those secular arguments.
+
+Therefore:
+
+> religious institutions may simultaneously be a source of conservative gender norms and a powerful lever for changing those norms.
+
+This is one of the paper’s broader development-economics implications.
+
+---
+
+# 43. Information-sharing treatment
+
+Half of treatment sermons include a request that men:
+
+> share what they heard with their wives.
+
+Theoretically this could work in two directions.
+
+### Amplification
+
+Talking about the sermon may:
+
+- reinforce the message;
+- create cognitive dissonance if men say prosocial things but do not act accordingly;
+- trigger household conversations.
+
+### Attenuation
+
+Men may resist sharing because women’s-rights information could alter household bargaining power.
+
+Empirically, however, differences between the sharing and no-sharing arms are relatively small and statistically insignificant.
+
+Therefore:
+
+> explicit encouragement to share information does not appear to be a major mechanism.
+
+---
+
+# 44. Social norms mechanism
+
+Another possible channel is second-order beliefs.
+
+Because sermons are public, a listener may infer:
+
+> “Other people in my mosque are hearing this too.”
+
+Therefore sermons could change perceived community norms.
+
+But the paper finds little evidence for this channel.
+
+Treatment changes:
+
+- personal beliefs;
+- religious beliefs;
+
+but does not meaningfully change:
+
+- perceived social norms.
+
+Treatment effects also do not vary much with congregation size in the way a strong social-norm channel might predict.
+
+So social norms do not appear to be the main mechanism.
+
+---
+
+# 45. The full dynamic chain
+
+This is the single most useful way for me to remember the paper:
+
+## Step 1 — Experimental information supply
+
+The state randomly changes what the imam says.
+
+\[
+RCT
+\rightarrow
+Sermon\ Content
+\]
+
+## Step 2 — Persuasion
+
+Congregants update beliefs and change costly behavior.
+
+\[
+Sermon
+\rightarrow
+Beliefs / Behavior
+\]
+
+## Step 3 — Demand response
+
+If the message conflicts strongly with priors and requires costly behavioral adjustment, some people stop attending.
+
+\[
+Large\ belief\ conflict
+\rightarrow
+Backlash
+\rightarrow
+Lower\ attendance
+\]
+
+## Step 4 — Imam learning
+
+The imam observes attendance.
+
+\[
+Attendance
+\rightarrow
+Information\ about\ congregant\ preferences
+\]
+
+## Step 5 — Supply response
+
+The imam balances:
+
+\[
+Preaching
+\quad vs. \quad
+Pandering
+\]
+
+and adjusts future sermon content.
+
+## Step 6 — Long-run equilibrium
+
+Prosocial content partly reverts toward congregant preferences, but attendance losses can persist because people who left no longer observe the updated content.
+
+This is the paper’s endogenous information-market mechanism.
+
+---
+
+# 46. Why the “market for information” framing is interesting
+
+This was one of the parts I found intellectually most interesting.
+
+Normally we think about markets as:
+
+\[
+Price
++
+Quantity
++
+Goods
+\]
+
+Here the “good” is:
+
+> information / persuasion / religious teaching.
+
+The **supplier** is:
+
+> the imam.
+
+The **consumers** are:
+
+> congregants.
+
+Demand is measured partly through:
+
+> attendance.
+
+And the supplier learns demand conditions through:
+
+> attendance movements.
+
+The equilibrium content of information is therefore endogenous.
+
+This makes the paper more than a simple information-treatment RCT.
+
+---
+
+# 47. A simple analogy for the model
+
+A useful analogy is a media outlet.
+
+Suppose a newspaper has:
+
+- its own editorial ideology;
+- readers with ideological preferences.
+
+The editor wants to publish what he believes is important.
+
+That is:
+
+> **preaching**
+
+But the newspaper also wants to retain readers.
+
+That is:
+
+> **pandering**
+
+If the newspaper suddenly publishes content much more progressive than its audience wants, some readers cancel subscriptions.
+
+The editor observes the cancellation.
+
+Future content then moves partly back toward reader preferences.
+
+The mosque model has a similar logic, except the “subscription decision” is Friday attendance.
+
+---
+
+# 48. Why this paper was hard to present
+
+After reading the paper, I think part of my difficulty was not that the paper itself lacks structure.
+
+The actual structure is quite logical:
+
+1. institutional setting;
+2. RCT;
+3. behavioral effects;
+4. framing heterogeneity;
+5. attendance backlash;
+6. supply-side persistence;
+7. Bayesian model;
+8. long-run equilibrium;
+9. mechanisms.
+
+However, the talk requires the audience to simultaneously remember:
+
+- two topics;
+- two framing conditions;
+- sharing treatment;
+- individual outcomes;
+- mosque-level outcomes;
+- husbands;
+- wives;
+- imams;
+- priors;
+- posterior beliefs;
+- secular and religious objectives;
+- short-run versus long-run effects.
+
+For someone unfamiliar with the institutional context, this creates high cognitive load.
+
+---
+
+# 49. Presentation lesson for me
+
+A paper like this needs an extremely simple roadmap early in the presentation.
+
+For example:
+
+> **First, I randomize what imams say.  
+> Second, I show sermons change behavior.  
+> Third, I show the strongest messages drive some people away.  
+> Fourth, I show imams respond to that audience feedback.**
+
+If I had heard this four-line summary at the beginning and kept it in mind, I probably would have followed the seminar much more easily.
+
+This is useful for my own future presentations.
+
+---
+
+# 50. Another presentation lesson: define the agents early
+
+This paper has two critical agents.
+
+### Imam
+Supply side.
+
+### Congregant
+Demand side.
+
+A presenter should establish this immediately and repeatedly.
+
+A simple slide could say:
+
+\[
+\boxed{Imam = Information\ Supplier}
+\]
+
+\[
+\boxed{Congregant = Information\ Consumer}
+\]
+
+Then much of the model becomes intuitive.
+
+---
+
+# 51. My corrected understanding of “pandering”
+
+Before reading the paper, I initially interpreted pandering mostly as:
+
+> saying what people want to hear.
+
+That intuition is correct.
+
+But the precise model is:
+
+> the imam derives utility from the size of his congregation, so he has an incentive to choose content closer to congregants’ priors because highly conflicting content may reduce attendance.
+
+This does not require a direct salary link.
+
+---
+
+# 52. My corrected understanding of “backlash”
+
+Backlash does not mean that the behavioral treatment effect itself becomes negative.
+
+Quite the opposite.
+
+The religious women’s-rights treatment produces:
+
+- the **largest positive behavioral change** among the measured respondents;
+
+and simultaneously:
+
+- the **largest negative attendance effect**.
+
+So there are two different margins:
+
+### Intensive margin
+People who remain / are measured change behavior in a more prosocial direction.
+
+### Extensive margin
+Some people stop attending the mosque.
+
+That distinction is crucial.
+
+---
+
+# 53. My corrected understanding of the outcome measures
+
+During the seminar I thought the behavior measure might mainly come from repeated surveys.
+
+That is not correct.
+
+The strongest primary outcomes are costly behavioral measures:
+
+- real-money dictator games;
+- spouse survey consent;
+- petition signing;
+- observed community cleanliness.
+
+Survey beliefs are important but secondary to the main behavioral outcomes.
+
+This substantially strengthens the paper.
+
+---
+
+# 54. Main quantitative results worth remembering
+
+If I only remember six numbers:
+
+### Scale
+
+\[
+309\ mosques
+\]
+
+\[
+\approx 116,000\ weekly\ mosque-goers
+\]
+
+### Main behavioral effects
+
+\[
+Women: 0.23 SD
+\]
+
+\[
+Neighbors: 0.19 SD
+\]
+
+### Framing
+
+Women, religious:
+
+\[
+0.33 SD
+\]
+
+Neighbors, secular:
+
+\[
+0.25 SD
+\]
+
+### Backlash
+
+Religious women’s-rights attendance:
+
+\[
+-20\%
+\]
+
+These capture most of the paper.
+
+---
+
+# 55. Four-sentence explanation to another economist
+
+If I need to explain this paper very quickly:
+
+> Ahsan randomizes the content of Friday sermons across 309 state-administered mosques in Punjab, Pakistan, assigning imams to preach about women’s rights, neighbors’ rights, or business-as-usual content. Two sermons generate sizable changes in costly behavior, with women’s-rights messages especially effective when framed religiously and neighbors’ messages more effective when framed secularly. The strongest women’s-rights treatment also causes a roughly 20% decline in mosque attendance, revealing backlash. A Bayesian supply-demand model interprets the results as a dynamic market for religious information in which congregants update and choose whether to attend while imams trade off preaching their own beliefs against pandering to audience preferences.
+
+---
+
+# 56. Even simpler explanation for a non-economist
+
+> The paper asks whether religious leaders can change how people behave. The researcher randomly changed what imams preached in hundreds of Pakistani mosques and found that just two sermons changed men’s behavior toward women and neighbors. But the strongest progressive sermons also caused some men to stop attending. Because imams can see when people leave, they later adjust what they preach, creating a feedback loop between religious leaders and their audiences.
+
+---
+
+# 57. Main contribution as I now understand it
+
+The paper has three layers of contribution.
+
+## Contribution 1: Causal effect of religious persuasion
+
+It provides rare field-experimental evidence that naturally delivered religious messages can change costly real-world behavior.
+
+## Contribution 2: Framing and priors
+
+The effectiveness of religious versus secular framing depends on underlying religious and secular priors.
+
+Religion can constrain whether secular persuasion is even processed.
+
+## Contribution 3: Endogenous supply and demand of information
+
+Persuasion changes not only beliefs.
+
+It changes:
+
+- audience participation;
+- information available to the sender;
+- future information supply.
+
+This turns a static persuasion experiment into a dynamic information-market problem.
+
+---
+
+# 58. Personal takeaway
+
+Although this was the hardest seminar for me to follow so far, after reading the paper I think it is actually a very interesting development-economics paper.
+
+The most valuable conceptual insight for me is:
+
+> **Information is not simply supplied to passive receivers. Receivers can respond by exiting, and that exit changes what information suppliers choose to provide in the future.**
+
+The mosque setting makes this especially visible:
+
+\[
+Imam
+\rightarrow
+Sermon
+\rightarrow
+Congregant
+\rightarrow
+Attendance
+\rightarrow
+Imam
+\]
+
+That feedback loop is probably the most important thing I should remember from the paper.
+
+---
+
+# 59. Vocabulary
+
+### sermon
+宗教布道 / 讲道
+
+### Friday sermon / khutbah
+星期五聚礼前的讲道
+
+### imam
+伊玛目；清真寺宗教领袖
+
+### mosque
+清真寺
+
+### congregant
+参加宗教礼拜或聚会的人；会众成员
+
+### congregation
+会众；参加宗教活动的人群
+
+### pulpit
+讲坛
+
+The title *From the Pulpit to the People* therefore literally means:
+
+> 从讲坛到民众
+
+### persuasion
+说服；劝服
+
+### prosocial
+亲社会的
+
+### backlash
+反弹 / 反作用
+
+### prior
+先验信念
+
+### posterior
+后验信念
+
+### Bayesian updating
+贝叶斯更新
+
+### preaching
+坚持传播自己认为正确的内容
+
+### pandering
+迎合受众偏好
+
+### pre-registered
+预注册的
+
+### intent-to-treat / ITT
+按最初随机分组估计的处理效应
+
+### costly behavior
+需要实际付出成本的行为，而非仅仅口头表达态度
+
+### self-persuasion
+自我说服
+
+### information friction
+信息摩擦
+
+### framing
+信息的表达框架 / 呈现方式

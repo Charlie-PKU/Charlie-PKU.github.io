@@ -1,0 +1,1006 @@
+# Seminar Note #008
+
+## Basic Information
+
+**Date:** September 30, 2026  
+**Location:** Littauer Center 301, Harvard University  
+**Institution:** Harvard Department of Economics  
+**Speaker:** Coly Elhai  
+**Title:** *Data Centers: Location Choice and Grid Externalities*  
+**Format:** Economics Research Seminar / Job Market Paper Presentation
+
+**Research Areas / Tags:**  
+Energy Economics; Electricity Markets; Data Centers; AI Infrastructure; Spatial Economics; Firm Location; Grid Externalities; Environmental Economics; Industrial Organization; Energy Policy
+
+---
+
+## One-Sentence Takeaway
+
+The paper studies how the location choices of rapidly expanding U.S. data centers interact with heterogeneous regional electricity grids, showing that data-center siting is endogenous to local electricity-market conditions and that policies targeting one state can generate substantial electricity-price and climate externalities elsewhere.
+
+---
+
+# 1. My First Harvard Economics Department Seminar
+
+This seminar was personally meaningful because it was the first research seminar I attended that was directly organized by the Harvard Economics Department.
+
+As an economics PhD student, I had been looking forward to experiencing the seminar culture here and comparing it with the economics seminars I regularly attended at Tsinghua.
+
+The overall structure was actually quite familiar.
+
+The seminar began with a very short introduction, followed by approximately 75 minutes of presentation and discussion.
+
+The presenter introduced a job market paper, while faculty members and other participants interrupted throughout the talk to:
+
+- ask clarification questions;
+- challenge assumptions;
+- suggest alternative interpretations;
+- discuss institutional background;
+- comment on framing;
+- and suggest improvements to the paper and slides.
+
+In this sense, the seminar culture at Harvard and Tsinghua felt surprisingly similar.
+
+---
+
+# 2. One Difference I Noticed in Seminar Culture
+
+My impression, based only on this first experience, was that Harvard faculty were particularly active in the discussion.
+
+Even professors who were not necessarily specialists in energy economics participated actively.
+
+At the same time, the discussion was well controlled.
+
+People did not remain on one question for so long that the presenter became unable to finish the paper.
+
+The seminar used almost the entire 75-minute slot, but the presenter still managed to reach the final parts of the research.
+
+I thought this was a very effective balance:
+
+> intensive discussion without losing the overall structure of the presentation.
+
+This is something I would like to observe more carefully in future Harvard Economics seminars.
+
+---
+
+# 3. Motivation: Why Data Centers Matter
+
+The paper begins from an extremely timely phenomenon.
+
+Data centers are expanding rapidly in the United States, partly because of:
+
+- cloud computing;
+- AI;
+- large-scale computation;
+- digital services.
+
+They are unusually important from an electricity-market perspective because they represent very large and geographically concentrated loads.
+
+The central question is therefore not simply:
+
+> How much electricity do data centers consume?
+
+Instead, the paper asks:
+
+> **Where do data centers choose to locate, and what electricity-price and emissions externalities do those location choices create?**
+
+This is what makes the paper particularly interesting.
+
+---
+
+# 4. The Data Contribution
+
+A major foundation of the paper is the construction of a detailed linked dataset.
+
+I understood the data as having two main components.
+
+### Part I: Data centers
+
+The authors combine several sources to construct a database covering a very large share of U.S. data centers.
+
+The dataset contains roughly:
+
+- around 2,700 data-center campuses;
+- their geographic locations;
+- characteristics and scale;
+- the electricity utilities / markets serving them;
+- existing and planned facilities.
+
+One especially useful source mentioned in the presentation was **Aterio**, which provides information on planned data-center developments.
+
+This is important because the authors do not only observe the existing stock of data centers.
+
+They can also observe part of the future pipeline.
+
+There was also another academic data source cited in the presentation whose author name I did not capture correctly and should verify from the working paper later.
+
+---
+
+# 5. Electricity-System Data
+
+The second half of the data comes from electricity-system sources, including agencies such as:
+
+- EIA;
+- EPA;
+- and other electricity-market datasets.
+
+These data contain information on:
+
+- electricity generation;
+- power plants;
+- generation technologies;
+- fuel types;
+- marginal generation costs;
+- electricity demand;
+- electricity prices;
+- carbon emissions;
+- utility / market regions.
+
+The central empirical contribution therefore begins with linking:
+
+> **data-center locations and characteristics**
+
+with
+
+> **the electricity system serving those locations.**
+
+---
+
+# 6. Regional Electricity Markets
+
+The United States does not have one homogeneous electricity market.
+
+The paper divides the country into a set of major electricity regions / grid areas.
+
+Examples discussed included regions such as:
+
+- PJM;
+- ISO-NE;
+- NYISO;
+- ERCOT;
+- and other regional electricity systems.
+
+These markets differ substantially in:
+
+- generation mix;
+- marginal costs;
+- renewable penetration;
+- transmission constraints;
+- electricity demand;
+- supply elasticity.
+
+Therefore:
+
+> the same additional data-center load can create very different consequences depending on where it is located.
+
+This regional heterogeneity is fundamental to the entire paper.
+
+---
+
+# 7. The Dispatch Model
+
+The first major modeling component is an electricity dispatch framework.
+
+The intuition is surprisingly simple.
+
+The authors construct electricity supply curves using information on power plants and their marginal generation costs.
+
+Then they observe electricity demand.
+
+The intersection determines the market-clearing electricity price.
+
+The interesting question is:
+
+> What happens when a large data center adds additional electricity demand?
+
+---
+
+# 8. Steep versus Flat Supply Curves
+
+This can be understood using a basic supply-and-demand diagram.
+
+Suppose additional data-center demand shifts electricity demand outward.
+
+### If the electricity supply curve is steep
+
+A relatively small increase in demand can generate:
+
+> a large increase in the market-clearing electricity price.
+
+### If the electricity supply curve is flat
+
+The same increase in electricity demand produces:
+
+> a much smaller price increase.
+
+This is an intuitive but powerful mechanism.
+
+It immediately shows why data-center location matters.
+
+---
+
+# 9. Marginal Price Effects
+
+The authors can use the dispatch model to ask:
+
+> What is the marginal electricity-price effect of adding a data center at a particular location?
+
+The key outcome is not merely the average electricity price.
+
+It is the change in the equilibrium / market-clearing price generated by the marginal increase in electricity demand.
+
+This allows the paper to quantify the electricity-price externality created by a data center.
+
+---
+
+# 10. Marginal Emissions
+
+The same logic applies to emissions.
+
+Additional electricity demand requires additional generation.
+
+But the marginal generator differs across:
+
+- markets;
+- locations;
+- hours.
+
+Therefore, adding a data center can induce different quantities of carbon emissions depending on where it is located.
+
+The model allows the authors to estimate:
+
+> **marginal emissions induced by additional data-center demand.**
+
+Integrating these marginal effects provides an estimate of total additional emissions associated with the data center.
+
+---
+
+# 11. Location Creates Grid Externalities
+
+This leads to the basic economic insight:
+
+> a megawatt of data-center demand is not socially equivalent across locations.
+
+A data center located in one electricity market may:
+
+- produce relatively little price pressure;
+- induce relatively low emissions.
+
+The same facility in another market may:
+
+- substantially increase electricity prices;
+- activate more carbon-intensive generation.
+
+The grid consequences of data-center growth are therefore spatially heterogeneous.
+
+---
+
+# 12. Counterfactual Location Exercises
+
+After establishing the dispatch model, the authors construct counterfactual location scenarios.
+
+The basic idea is:
+
+> What would happen if data centers were located differently?
+
+Two useful benchmarks are constructed.
+
+### Minimum consumer-price-impact allocation
+
+Relocate data centers so that the increase in consumer electricity prices is minimized.
+
+### Maximum consumer-price-impact allocation
+
+Relocate them in ways that maximize the price effect.
+
+These provide lower and upper benchmark cases.
+
+The actual geographic distribution of data centers can then be compared with these counterfactuals.
+
+---
+
+# 13. Where Does the Real World Sit Between the Bounds?
+
+This was one of the most interesting results.
+
+The actual location pattern is not random between the two extremes.
+
+Instead, the realized allocation appears to be much closer to the **consumer-price-minimizing** side than to the consumer-price-maximizing side.
+
+This suggests that private location choices already contain some tendency to locate data centers in electricity markets where additional demand produces relatively smaller price increases.
+
+In intuitive terms:
+
+> data centers disproportionately locate where the electricity supply curve is relatively favorable.
+
+---
+
+# 14. An Important Nuance: Sequential Optimization
+
+One point raised in the seminar concerned the fact that the counterfactual optimization is sequential.
+
+Because of the particular optimization procedure, the theoretical “minimum” shown in a particular figure should not necessarily be interpreted as an absolute global lower bound in every dimension.
+
+This helped explain why one realized observation could appear outside what initially looked like the minimum benchmark.
+
+This was also a good reminder that figures showing optimization bounds need to be interpreted together with the algorithm generating them.
+
+---
+
+# 15. Weighting Matters
+
+Another faculty comment concerned the weighting of the results.
+
+Some curves / aggregate statistics in the presentation were weighted across regions.
+
+A professor suggested that this should be stated more explicitly.
+
+This was a small presentation detail but a useful lesson:
+
+> when aggregation or weighting materially affects the interpretation of a figure, it should be visible rather than buried in the methodology.
+
+---
+
+# 16. Reduced-Form Evidence
+
+After the dispatch-model results, the paper also attempts a reduced-form empirical analysis.
+
+The empirical question is:
+
+> What happens to local electricity prices after a data center begins operating?
+
+This is difficult because data-center location is clearly endogenous.
+
+Data centers do not randomly choose locations.
+
+They may choose places based on:
+
+- electricity costs;
+- land;
+- infrastructure;
+- regulation;
+- taxes;
+- access to fiber;
+- other local characteristics.
+
+Therefore, simple comparisons between data-center and non-data-center locations would not identify a causal effect.
+
+---
+
+# 17. Addressing Endogeneity
+
+The authors attempt several strategies to make the treatment and control groups more comparable.
+
+My recollection is that the analysis included approaches such as:
+
+- difference-in-differences;
+- carefully constructed comparison groups;
+- shift-share-style variation.
+
+However, this section remained empirically challenging.
+
+The estimates were relatively noisy.
+
+Therefore, I interpreted the reduced-form evidence as:
+
+> **suggestive rather than fully decisive causal evidence.**
+
+This was a useful example of a paper being transparent about where the evidence is strongest and where identification remains difficult.
+
+---
+
+# 18. Moving from Grid Effects to Location Choice
+
+The next major contribution is the location-choice model.
+
+This is where the paper moves from:
+
+> “What happens if a data center appears in location j?”
+
+to:
+
+> **“Why does the data center choose location j in the first place?”**
+
+This is essential because location cannot be treated as exogenous.
+
+---
+
+# 19. A Classical Spatial Location-Choice Structure
+
+The location model looked familiar from spatial economics.
+
+Each potential location provides some expected payoff / utility to the firm.
+
+The probability that a data center selects location \(j\) takes a logit-like form:
+
+\[
+P_j =
+\frac{\exp(V_j)}
+{\sum_k \exp(V_k)}
+\]
+
+where \(V_j\) represents the value associated with locating in region \(j\).
+
+This is a standard discrete-choice structure.
+
+What is interesting is what the authors put inside that location value.
+
+---
+
+# 20. Expectations Matter
+
+Data centers are large, long-lived investments.
+
+A firm choosing a location today therefore does not care only about today's conditions.
+
+It cares about expected future:
+
+- electricity prices;
+- grid conditions;
+- costs;
+- policies;
+- local characteristics.
+
+The paper therefore treats location as a forward-looking choice rather than a purely static response to current prices.
+
+---
+
+# 21. Bayesian Nash Equilibrium
+
+The authors incorporate expectations through a **Bayesian Nash Equilibrium (BNE)** framework.
+
+This allows firms to make location choices under uncertainty while forming expectations about relevant future market conditions and potentially about other firms' decisions.
+
+I found this combination particularly interesting:
+
+> classical spatial discrete choice  
+> + expectations  
+> + Bayesian Nash Equilibrium.
+
+This turns the location-choice component into much more than a simple reduced-form regression.
+
+---
+
+# 22. Counterfactual Simulation
+
+The authors then use the estimated location model for policy counterfactuals.
+
+As I understood the setup, they hold the **2019 grid network** fixed and simulate later electricity-market conditions for roughly **2021–2025**, incorporating changes in variables such as:
+
+- generation;
+- demand;
+- fuel costs;
+- expected electricity prices.
+
+Data centers then choose locations under different policy environments.
+
+This allows policy to influence not only the grid directly, but also:
+
+> **where future data centers choose to locate.**
+
+---
+
+# 23. Why Endogenous Location Matters
+
+This is one of the strongest conceptual contributions of the paper.
+
+Suppose a state imposes a new cost on data centers.
+
+A simple policy analysis might calculate:
+
+> the effect of that cost on data centers currently located in that state.
+
+But firms can respond.
+
+They may locate somewhere else.
+
+That new state has:
+
+- a different electricity supply curve;
+- a different generation mix;
+- different marginal emissions.
+
+Therefore:
+
+> **policy changes geography, and geography changes externalities.**
+
+This is exactly why the location-choice model matters.
+
+---
+
+# 24. Policy Counterfactual I: Carbon Tax
+
+One counterfactual introduces a carbon tax.
+
+Because data-center electricity consumption induces additional generation and emissions, a carbon price changes the private cost of locating in more carbon-intensive electricity markets.
+
+The model can then examine:
+
+- how locations shift;
+- how electricity prices change;
+- how emissions change;
+- how total consumer damages change.
+
+---
+
+# 25. Policy Counterfactual II: Virginia Electricity Surcharge
+
+Another particularly timely counterfactual involves a new electricity surcharge affecting data centers in Virginia.
+
+A **surcharge** simply means:
+
+> an additional charge added on top of an existing price or bill.
+
+The policy is useful for the paper because Virginia is an extremely important data-center market.
+
+The surcharge directly changes the private cost of locating or operating a data center there.
+
+The location model can therefore simulate:
+
+> whether data centers leave Virginia, where they go instead, and what grid externalities follow.
+
+I did not retain the exact statutory details or surcharge rate from the talk, so this should be verified from the paper before being published as a precise policy description.
+
+---
+
+# 26. Policy Counterfactual III: Single-State Moratoria
+
+The paper also considers **single-state moratoria** on new data-center development.
+
+A moratorium means a temporary prohibition or suspension.
+
+Several states have discussed or adopted restrictions on new data-center development.
+
+The model can ask:
+
+> What happens if one state prevents new data centers from locating there?
+
+At first glance, this may appear beneficial to the state.
+
+It may avoid:
+
+- local grid pressure;
+- electricity-price increases;
+- emissions.
+
+But data centers do not disappear.
+
+They move somewhere else.
+
+---
+
+# 27. Local Policy versus National Externalities
+
+This creates an important spatial policy problem.
+
+Suppose State A bans new data centers.
+
+The data centers relocate to State B.
+
+If State B has:
+
+- a steeper electricity supply curve;
+- more carbon-intensive marginal generation;
+
+then the policy may reduce damages in State A while increasing total damages elsewhere.
+
+Therefore:
+
+> **local welfare improvement does not necessarily imply national welfare improvement.**
+
+This is one of the most interesting lessons from the paper.
+
+---
+
+# 28. Consumer Damage
+
+To compare policies, the authors construct a measure of consumer damage.
+
+As I understood it, two major components are:
+
+### Electricity-price damages
+
+Consumers pay higher electricity prices because additional data-center demand increases the market-clearing price.
+
+### Climate damages
+
+Additional generation creates additional carbon emissions.
+
+These emissions generate climate damages.
+
+The model monetizes these components and combines them into a broader measure of consumer / social damage.
+
+---
+
+# 29. Climate Damages Appear Important
+
+From the tables presented in the seminar, my impression was that climate damages often represent a substantial share of total damages.
+
+However, faculty discussion suggested thinking carefully about other potential components of welfare.
+
+Possible extensions might include:
+
+- broader household electricity expenditures;
+- other environmental damages;
+- additional social costs;
+- distributional effects.
+
+I should verify the exact welfare definition from the working paper before using more precise language.
+
+---
+
+# 30. The Outlier Discussion
+
+One of the most memorable seminar moments came from a scatter plot containing two unusual outliers.
+
+A professor asked:
+
+> Why are these two regions so different from the model prediction?
+
+For one outlier, the presenter had a convincing institutional explanation.
+
+The divergence between the simulated dispatch-model result and the observed outcome reflected a specific feature of that electricity market.
+
+For the second outlier, however, the presenter did not yet have a clear explanation.
+
+---
+
+# 31. A Lesson About Institutional Knowledge
+
+The faculty response to the second outlier was useful.
+
+The suggestion was essentially:
+
+> understand the institutional background of every unusual result in your paper.
+
+A quantitative model may identify an anomaly.
+
+But institutional knowledge often explains why the anomaly exists.
+
+Electricity markets are especially complicated because different regions have different:
+
+- regulations;
+- utility structures;
+- market rules;
+- transmission constraints;
+- generation systems.
+
+A researcher needs to understand these details, not merely run the model.
+
+---
+
+# 32. A Presentation Lesson I Want to Remember
+
+This was perhaps my most practical takeaway from observing the seminar.
+
+If a result appears in my presentation, especially an unusual outlier:
+
+> I should expect someone to ask about it.
+
+Therefore, before presenting, I should ask myself:
+
+- What are the obvious anomalies?
+- Do I know why they occur?
+- Is there an institutional explanation?
+- Is it a data issue?
+- Is it a limitation of the model?
+
+And if I genuinely do not know, the best response is not to invent an explanation.
+
+It is:
+
+> “Here is what I know, here is what I do not know yet, and here is what I will investigate.”
+
+---
+
+# 33. Why This Paper Is Relevant to My Dissertation
+
+This seminar was especially interesting because it connects directly with my work on electricity transmission and the U.S./Chinese power system.
+
+My UHV research also concerns the spatial structure of electricity markets.
+
+A transmission line changes:
+
+- where electricity is generated;
+- where electricity flows;
+- regional electricity prices;
+- potentially firm and demand location;
+- emissions;
+- welfare across regions.
+
+This paper asks a closely related question from the demand side:
+
+> What happens when a very large electricity consumer chooses where to locate?
+
+---
+
+# 34. A Common Spatial-Energy Framework
+
+The connection can be summarized as:
+
+### My UHV work
+
+**Transmission infrastructure**
+
+→ changes spatial electricity flows
+
+→ changes regional prices and production
+
+→ generates general-equilibrium effects.
+
+### This paper
+
+**Data-center location**
+
+→ changes spatial electricity demand
+
+→ changes regional prices and production
+
+→ generates grid externalities
+
+→ feeds back into future location decisions.
+
+Both are fundamentally:
+
+> **spatial equilibrium problems inside an electricity network.**
+
+This makes the paper particularly relevant to my dissertation thinking.
+
+---
+
+# 35. Connection to the EV Managed-Charging Seminar
+
+This seminar also connects nicely with the EV charging paper I heard at the Harvard China Project.
+
+The EV paper focused primarily on:
+
+> **temporal flexibility**
+
+When should electricity demand occur?
+
+This data-center paper focuses primarily on:
+
+> **spatial flexibility**
+
+Where should electricity demand occur?
+
+Together they suggest a useful framework for electricity economics:
+
+### Temporal allocation of electricity demand
+
+Managed charging, storage, demand response.
+
+### Spatial allocation of electricity demand
+
+Data centers, industry, firm location.
+
+### Spatial allocation of electricity supply
+
+Transmission networks, including UHV.
+
+These dimensions increasingly interact as electricity demand grows and renewable penetration increases.
+
+---
+
+# 36. Connection to AI
+
+The paper is nominally about data centers.
+
+But it is also indirectly about AI.
+
+Rapid AI development is increasing demand for:
+
+- computation;
+- data centers;
+- electricity;
+- grid infrastructure.
+
+Therefore, AI has important physical and spatial consequences.
+
+The AI economy is not purely digital.
+
+It requires:
+
+- land;
+- electricity;
+- transmission;
+- cooling;
+- power generation.
+
+This makes data-center economics an increasingly important part of energy and environmental economics.
+
+---
+
+# 37. What I Learned About Research Design
+
+The paper combines several empirical and structural components:
+
+1. **New linked data**
+   - data centers;
+   - electricity markets.
+
+2. **Dispatch model**
+   - price externalities;
+   - emissions externalities.
+
+3. **Realized-effects comparison**
+   - where actual location choices sit relative to counterfactual bounds.
+
+4. **Reduced-form evidence**
+   - suggestive evidence on actual price effects.
+
+5. **Location-choice model**
+   - endogenous firm location.
+
+6. **Policy counterfactuals**
+   - carbon tax;
+   - surcharge;
+   - state moratoria.
+
+I liked this architecture.
+
+Each component answers a slightly different question.
+
+---
+
+# 38. Why the Structural Model Is Necessary
+
+The reduced-form section alone cannot answer the most interesting policy questions.
+
+For example:
+
+> What happens if Virginia changes its policy?
+
+Historical variation may not contain enough examples to identify the answer directly.
+
+And firms can relocate.
+
+Therefore, the structural location model allows the researcher to simulate:
+
+> policy environments that have not yet existed.
+
+This is one of the advantages of combining reduced-form evidence with structural modeling.
+
+---
+
+# 39. Remaining Questions I Have
+
+There are several things I would like to understand better after reading the paper.
+
+### Data
+
+- What is the exact source and construction of the comprehensive data-center database?
+- What academic paper was cited alongside Aterio?
+- How accurately can planned data centers be observed?
+
+### Dispatch model
+
+- How exactly are transmission constraints represented?
+- How are imports and exports across electricity regions handled?
+- How sensitive are marginal emissions to the dispatch assumptions?
+
+### Reduced form
+
+- What is the exact identification strategy?
+- How are treatment and control regions selected?
+- How strong are the pre-trends?
+- Why are the estimates noisy?
+
+### Location model
+
+- What variables enter the location utility?
+- How are expectations formed?
+- How exactly is the Bayesian Nash Equilibrium solved?
+- What assumptions generate independence across location choices?
+
+### Welfare
+
+- What exactly enters “consumer damage”?
+- How is the social cost of carbon calibrated?
+- Are local air pollution damages included?
+- Are employment / tax benefits from data centers included?
+
+---
+
+# 40. Questions Triggered for My Own Research
+
+- Should large electricity consumers be modeled as endogenous in my UHV work?
+- Could transmission expansion itself change the spatial distribution of firms?
+- Can electricity infrastructure attract energy-intensive industries?
+- How much of transmission welfare comes through endogenous location responses?
+- Should carbon and electricity-price effects be combined into one spatial welfare framework?
+- Can a policy benefiting one province generate negative spillovers elsewhere?
+- How different would these mechanisms look in China, where electricity-market institutions are very different from the U.S.?
+
+These questions may be useful when thinking about the broader framing of my UHV chapter.
+
+---
+
+# 41. A Personal Reflection on Harvard Economics
+
+Beyond the paper itself, I enjoyed seeing a Harvard Economics seminar from inside.
+
+The professors were highly engaged.
+
+Questions came from different perspectives:
+
+- model interpretation;
+- identification;
+- institutional detail;
+- presentation;
+- weighting;
+- outliers.
+
+The presenter had to understand not only the formal model but also the underlying electricity institutions.
+
+That made the seminar feel intellectually demanding but also constructive.
+
+I would like to attend more Harvard Economics seminars during my visiting year.
+
+---
+
+# 42. My Main Takeaways
+
+### 1. Data centers create spatially heterogeneous grid externalities.
+
+The same load produces very different consequences across electricity markets.
+
+### 2. Electricity supply elasticity matters.
+
+Additional demand produces much larger price effects where the supply curve is steep.
+
+### 3. Marginal generation determines emissions effects.
+
+Average grid carbon intensity is not enough.
+
+### 4. Actual data-center locations appear systematically selected.
+
+They are closer to consumer-price-minimizing locations than random / worst-case allocations.
+
+### 5. Location choice must be endogenous.
+
+Policies change where firms locate.
+
+### 6. Local regulation can export externalities.
+
+A state moratorium may simply push data centers into another electricity market.
+
+### 7. Local welfare and national welfare can diverge.
+
+Spatial spillovers are crucial.
+
+### 8. Structural models and reduced-form evidence play complementary roles.
+
+Reduced-form evidence anchors the analysis; structural models enable new counterfactuals.
+
+### 9. Institutional knowledge matters.
+
+An unexplained outlier can reveal something the model misses.
+
+### 10. Every figure in a seminar is potentially a question.
+
+Researchers should understand the economic and institutional story behind unusual observations.
+
+---
+
+## Personal Rating
+
+**Overall interest:** Extremely high  
+**Relevance to my dissertation:** Extremely high  
+**Energy economics relevance:** Extremely high  
+**Spatial economics relevance:** Very high  
+**Empirical IO relevance:** High  
+**Data contribution:** Very high  
+**Technical difficulty:** High  
+**Policy relevance:** Very high  
+**Value of seminar discussion:** Extremely high  
+**Value as my first Harvard Economics seminar:** Extremely high
+
+---
+
+## Short Version for Homepage
+
+**Coly Elhai — *Data Centers: Location Choice and Grid Externalities***  
+Harvard Economics · September 30, 2026
+
+My first Harvard Economics Department seminar examined how the rapidly expanding U.S. data-center industry interacts with spatially heterogeneous electricity markets. The paper links a detailed database of existing and planned data centers with power-plant, electricity-price, generation, and emissions data, then combines an electricity dispatch model with an endogenous spatial location-choice model. The key insight is that data-center demand creates very different price and carbon externalities depending on where it locates, while firms themselves respond to those grid conditions. This makes local policies such as carbon pricing, electricity surcharges, or state-level moratoria inherently spatial: restricting data centers in one state may simply shift them to another grid with different price and emissions consequences. I was especially interested in the connection to my own research on UHV transmission—both problems study how spatial changes in electricity infrastructure or demand propagate through regional power markets. The seminar discussion also provided a useful research lesson: unusual outliers are not merely statistical details; understanding their institutional origins can be essential to understanding the economics itself.

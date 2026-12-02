@@ -1,0 +1,612 @@
+---
+title: "Vertical Integration and Electricity Transmission: Seminar Notes and Research Reflections"
+date: 2026-11-06
+type: seminar-notes
+tags: [electricity, transmission, vertical-integration, industrial-organization, power-markets, renewable-energy, China, UHV, Eaton-Kortum]
+status: working-notes
+source: "Approximately 60-minute seminar presentation and subsequent discussion; transcript supplied by the attendee"
+---
+
+# Vertical Integration and Electricity Transmission
+
+*Detailed seminar notes, technical reconstruction, and research reflections for a PhD project on China's ultra-high-voltage (UHV) electricity network*
+
+> **Source and attribution.** The speaker is referred to here as **Yixin**, following our conversation. Her slides, exact paper title, authorship information, and paper manuscript were **not independently verified**. The notes are based on the ~60-minute presentation transcript and our subsequent discussion. Statements labeled **[Seminar]** recount the presentation; **[Interpretation]** means an explanatory reconstruction; **[My UHV research]** identifies a separate, prospective idea rather than a finding from Yixin's research. Timestamps refer to the seminar recording. Some wording and numerical values are imperfectly transcribed, so do not cite these notes as a substitute for the paper or slides.
+
+## Executive summary
+
+**[Seminar]** Yixin studies whether **vertical integration between electricity transmission owners and generators** distorts transmission investment in the United States. The central tension is two-sided. Integration can improve investment incentives by allowing the network owner to internalize benefits accruing to its own power plants. But it can also induce **foreclosure**: integrated transmission owners may concentrate network improvements near affiliated generators and shield their expensive plants from competition by lower-cost rivals. The paper uses local projects in **MISO** and **PJM**, power-plant and transmission ownership information, observed investment projects, detailed demand and supply conditions, and a two-stage investment/dispatch model. Counterfactuals compare the current ownership structure to non-integration and alternative planner objectives.
+
+The core reported results are substantial. The presentation says integrated utilities invest more near affiliated power plants; a model with no vertical integration produces a larger reduction in consumer payments than the status quo; and the current ownership structure directs investment gains toward affiliates, while the effect on wind generation depends on whether wind is affiliated with the transmission owner. **This is not a generic claim that integration always hurts renewables.**
+
+**[My UHV research]** For the China UHV paper, the most transferable elements are the **two-region illustration, spatial price wedges, transmission-capacity constraints, equilibrium effects on producer/consumer surplus, and careful separation of transmission decisions from market-clearing outcomes**. Ownership-based foreclosure should **not** be imported automatically into a setting with different institutions, data, and investment authority. An EK-style electricity trade framework plus later CGE integration can address interprovincial sourcing and spatial gains, but it is **not equivalent** to an engineering dispatch model.
+
+---
+
+## 1. Research question, motivation, and setting (00:09–12:55)
+
+### 1.1 Why transmission investment matters
+
+**[Seminar]** The U.S. electricity grid faces an unusually large potential investment cycle because of (i) renewable-energy transition and remote resource locations, (ii) aging infrastructure, and (iii) increasing electricity demand, including demand associated with artificial intelligence and data centers. The speaker displays growing approved transmission investments in two major U.S. wholesale market regions, **MISO (Midcontinent Independent System Operator)** and **PJM Interconnection**. The question is not simply whether more transmission is useful but **whether the investments are proposed and located efficiently given the incentives of the parties controlling them**.
+
+**[Seminar]** The focus is on **local transmission projects proposed by individual transmission owners (TOs)** rather than regionally coordinated, large-scale transmission buildout. This distinction is important: regional projects may be more important for long-run decarbonization, but a large share of investment is locally proposed, and local bottlenecks can strongly affect generators' prices. Network owners can meaningfully influence which lines are upgraded even if independent market operators dispatch the grid.
+
+### 1.2 Industry ownership: the motivating stylized fact
+
+**[Seminar]** The speaker plots the fraction of generation capacity owned by a local transmission owner, broken down by generating technology and state. Ownership links are widespread among **coal and gas** plants. Renewable generation shows a different pattern: much **solar** capacity is independently owned, and the level of utility ownership in **wind** is highly variable geographically. The speaker mentions Iowa as a relatively high-affiliation wind region (approximately **55% or more** in one illustrative discussion). These figures should be treated as oral presentation estimates, not independently verified statistics.
+
+**[Seminar]** An audience member asks whether this difference is driven by technology or the historical timing of entry. The speaker emphasizes historical structure: traditional utilities owned generation and network assets before much of the recent renewable expansion, while newer solar and wind investments often have different owners. Another audience member suggests showing how important each generating technology is in aggregate, not just within-technology ownership percentages.
+
+### 1.3 Congestion creates a wind-price disadvantage
+
+**[Seminar]** Wind farms often operate in areas with strong wind potential far from load centers. Transmission congestion can prevent cheap wind energy from reaching consumers, depressing prices received by wind generators relative to demand-weighted system prices. The speaker's graph suggested a wind receipt-price gap of roughly **$7–8/MWh** near the end of 2024, versus system prices of roughly **$30–40/MWh**, but these numbers and the precise sample need verification against slides.
+
+**[Interpretation]** This is a version of **locational marginal pricing (LMP)**: when a link is constrained, the shadow cost of serving an additional MWh differs by location. Importantly, a generator's price disadvantage can result from congestion and geography even without anti-competitive conduct. An audience question proposed linking **wind potential, realized wind siting, and price wedges**, to distinguish resource geography from local opposition to turbines and transmission constraints.
+
+### 1.4 The central hypothesis: investment alignment vs foreclosure
+
+**[Seminar]** The paper introduces two competing effects:
+
+- **Investment alignment / internalization.** A transmission owner affiliated with a generator may account for the generator's increased profits when expanding a connection. An unintegrated owner that captures only regulated transmission returns might invest less in some beneficial upgrades.
+- **Foreclosure / raising rivals' constraints.** An integrated owner may favor transmission upgrades that help its own generators and underinvest in upgrades that expose those generators to competition from cheaper rival plants.
+
+These forces make the *identity of the generator affiliated with the transmission owner* as important as the simple existence of integration.
+
+### 1.5 Key research boundaries
+
+**[Seminar]** The study focuses on **local** investment in MISO/PJM; assumes **non-strategic generator bidding**, **static** production capacity in counterfactuals, and a transmission-investment stage followed by hourly market clearing. **Dynamic generator entry and exit** are explicitly set aside, although the speaker recognizes their importance for future wind siting.
+
+---
+
+## 2. Foundational economic concepts clarified in our discussion
+
+### 2.1 Vertical integration vs horizontal integration
+
+**Vertical integration** means common ownership or control across **different stages** of a value chain. In electricity, a utility may own generating plants **and** transmission infrastructure (and possibly distribution/retail assets). The definition concerns ownership/control, not necessarily a single manager manually deciding both power dispatch and grid investment. In the U.S. study, actual dispatch is generally handled by RTOs, not transmission owners.
+
+**Horizontal integration** means common ownership/control across firms or assets operating at **the same stage** of a value chain: for example, two generating companies merging, or one generator buying another generator. Vertical integration = upstream/downstream stages; horizontal integration = the same stage.
+
+**In our conversation:** The description “the same agent determines electricity generation and transmission simultaneously” was refined. A vertically integrated corporate owner can value profits from both assets, but transmission investment and real-time dispatch are *distinct decisions made under separate institutions and timelines*.
+
+### 2.2 “Affiliated” and “non-affiliated” do not mean different prices
+
+In this talk, **an affiliated generator** is a power plant linked by ownership to a given transmission owner; **a non-affiliated generator** is an independent or rival plant from the perspective of that owner. A parent company that owns both a network utility and a coal plant provides a typical example. An independently owned wind farm connected to the network is not that owner's affiliate.
+
+This is **not a label for price discrimination**. The mechanism is an **investment-location distortion**: a transmission owner can choose to improve links more intensively around its own plants, even when market dispatch and wholesale prices are set by a common system operator. The paper's final “affiliated vs non-affiliated” market-share plots are about *ownership*, not discriminatory retail tariffs.
+
+### 2.3 Foreclosure vs explicit discrimination
+
+**[Seminar, ~13:01–14:48]** An audience member asks whether it is legal for a regulated network operator to discriminate against rivals. The speaker's answer is nuanced: the model does not require openly refusing rivals network access. Favoring certain **project locations** or allocating more upgrade investment near affiliates can generate unequal competitive effects without explicit price discrimination. Another participant notes that regulation may force a utility to internalize some consumer and rival interests; the model represents these constraints using **reduced-form weights**, rather than modeling every regulatory requirement.
+
+### 2.4 China is not merely a U.S. RTO with missing ownership data
+
+**[My UHV research]** China's electricity system has different grid geography, pricing, administrative decisions, electricity-trading arrangements, and vertically related state-owned corporate groups. **State Grid and China Southern Power Grid are major grid enterprises, not the entirety of China's generation ownership structure and not “two electricity markets” in the same sense as two U.S. wholesale RTOs.** There are many generating firms and evolving interprovincial and provincial markets. Even if affiliation can be defined for some firms, it is not necessarily the economically decisive friction for a China-wide UHV research question. The better baseline for the proposed thesis work is **interprovincial electricity trade and infrastructure constraints**, with ownership incentives treated as a separate empirical question if data permit.
+
+---
+
+## 3. U.S. electricity market institutions (14:48–18:48)
+
+**[Seminar]** The speaker distinguishes four participants and regulators:
+
+| Actor | Main role | Income/incentive in the presentation |
+|---|---|---|
+| **Generators / power plants** | Produce electricity and sell into wholesale markets | Revenue at local market price minus generation cost; can be affiliated or independent |
+| **Transmission owners (TOs)** | Own and maintain lines; propose some local improvements | Regulated allowed return on eligible capital investment, offset by cost of raising capital; do not directly clear wholesale markets |
+| **RTOs / ISOs** | Operate the grid and clear the wholesale market, coordinating dispatch subject to technical constraints | Modeled as independent nonprofit system operators rather than asset-owning profit-maximizers |
+| **Load-serving entities / consumers** | Purchase wholesale power and deliver electricity to retail customers | Pay for electricity and charges recovering transmission revenue requirements |
+| **FERC** | Federal regulator of interstate wholesale transmission and related wholesale market matters | Sets/approves relevant transmission tariff and return rules |
+| **State public utility commissions** | State utility regulation, retail rates, and aspects of siting/permitting | Mostly outside the model |
+
+**Important nuance.** “RTOs and ISOs are identical” is a convenient simplification used **for this talk**, not a universal legal or institutional statement; their structures and scopes vary. “Transmission owners do not operate transmission assets” in the seminar means they **do not centrally dispatch the wholesale market**; they still have important physical asset ownership and maintenance responsibilities.
+
+**[Interpretation]** Why can ownership shape outcomes if an RTO centrally operates the grid? Because *the network itself* is endogenous. The RTO optimizes generation given available line capacities, but the TO's investment choices influence that feasible set. Separation of **asset ownership**, **investment proposal**, and **dispatch** is crucial.
+
+---
+
+## 4. Yixin's two-region toy model (18:48–23:22)
+
+### 4.1 Setup
+
+**[Seminar]** The presenter uses two regions joined by one capacity-limited transmission line:
+
+- **Region A** has fixed, inelastic electricity demand \(D\) and an upward-sloping marginal generation-cost curve (or a merit order of plants with heterogeneous marginal costs and capacity limits).
+- **Region B** has, for the illustration, **zero local demand** and a fleet of wind plants with approximately **zero marginal cost** and finite available capacity \(\bar W\).
+- Electricity can flow from B to A, with \(0\le f\le K\), where \(K\) is line capacity.
+- A centrally dispatched system chooses generation and flow to **minimize production cost** while serving demand and honoring capacity constraints.
+
+A simple representation is
+
+\[
+\min_{q_A,f}\;C_A(q_A)+C_B(f)
+\quad\text{subject to}\quad
+q_A+f=D,\quad 0\le f\le \min\{K,\bar W\}.
+\]
+
+For the stylized example, \(C_B'(f)\approx0\). Initially, \(K\) binds and some available wind is **curtailed** (not generated because it cannot be delivered).
+
+### 4.2 Before expansion: low B prices, protected A generators
+
+**[Seminar]** In A, local plants supply most of the load, including relatively expensive marginal units; hence the market price and producer surplus of incumbent A generators are relatively high. Wind in B has limited access to A; the local price received by wind can be close to zero in the illustrative setup, yielding little producer surplus.
+
+### 4.3 After expansion: lower A prices, higher B surplus
+
+Increase transmission capacity from \(K\) to \(K'>K\), possibly enough to accommodate all available wind. More wind is dispatched and costly thermal generation in A is displaced. In this toy example:
+
+- **A generators lose producer surplus** because their price and often their dispatch decline.
+- **B wind generators gain producer surplus** because their electricity reaches the consuming region and, under uncongested conditions with no losses, prices converge.
+- Production costs decline; **A consumers gain** from a lower wholesale price, before considering the cost of investment and how it is recovered.
+
+### 4.4 Where the ownership tension enters
+
+**[Seminar]** If the transmission owner owns **A's incumbent thermal plants**, expanding the line can harm its generation profits; it may resist the improvement. If it owns **B's wind plants**, greater transfer capacity can increase its generation profits, making the improvement more attractive. Thus, the same physical investment can be favored or opposed depending on affiliation.
+
+**Transcription correction:** Around **22:47**, the transcript says a TO integrated with B generators “may not find it profitable” even though B generator surplus has just **increased**. This appears internally inconsistent and is probably a transcription or speaking error. The logically consistent reading is that **B affiliation can increase** the incentive to expand. Check the original slides/audio before quoting.
+
+### 4.5 What makes this toy model effective
+
+**[Our discussion]** The model is academically useful not because “cheap electricity gets transmitted,” but because it highlights an **economic friction**: a project may be efficient in aggregate while hurting a private decision-maker's generation portfolio. This is precisely what motivated the desire to construct a comparably compelling, but **distinct**, illustration for the UHV thesis.
+
+---
+
+## 5. Data and descriptive empirical evidence (24:26–36:37)
+
+### 5.1 Investment and network data
+
+**[Seminar]** The study compiles transmission investment proposals and upgrades during approximately **2016–2023**, using **MISO Transmission Expansion Plans** and **PJM Regional Transmission Expansion Plans**. Project documents are matched to geographic locations using **substation names** and contain project cost, engineering characteristics, year proposed, commissioning information, type, and proposing utility.
+
+A baseline network is assembled from an engineering-derived **county-to-county capacity dataset** attributed in the presentation to NREL; the dataset name is badly transcribed and must be checked. Project descriptions are converted into inferred capacity additions on county-to-county links, with some imputation. This reconciliation is a central data challenge: **MW of new network capacity are not directly identical to dollars spent, circuit-miles, or a universally usable bilateral transfer capacity**.
+
+### 5.2 Demand, supply, and ownership
+
+**[Seminar]** The speaker discusses **hourly county-level electricity demand**, constructed **hourly supply curves** reflecting fossil-fuel marginal costs, plant capacities, wind-resource availability, and observed dispatch for other generators. Major outcomes include **hourly LMPs** and **plant-level generation**. Ownership of generation and transmission assets comes from a commercial vendor, transcribed as “Map search” (likely vendor naming needs verification), supplemented with other information.
+
+### 5.3 Finding 1: more upgrades near affiliates
+
+**[Seminar, ~27:38–28:43]** Local transmission investments around an integrated utility's own renewable plants are reported to be approximately **22–30% higher** than near comparable rival renewables, conditional on the presentation's controls. For traditional plants (including thermal and nuclear), the difference is reported around **70%**. These are descriptive regression associations, **not by themselves proof of strategic foreclosure**.
+
+### 5.4 Identification challenge: geography and endogenous ownership
+
+**[Seminar, ~28:43–33:54]** Audience members press an important alternative: generators owned by a utility may cluster near its existing service territory and therefore be less costly or more natural to connect. The presenter shows maps, including a Berkshire Hathaway utility in Iowa, and defines territories using places with dominant transmission ownership plus a **50-km buffer** for some analysis. Attendees suggest that **mergers and acquisitions** might alter ownership incentives while holding physical geography relatively stable; the presenter recognizes the identification value but does not claim to have such a design.
+
+**[Interpretation]** The econometric challenge is to distinguish:
+
+\[
+\text{Ownership preference / foreclosure}
+\qquad\text{from}\qquad
+\text{geographic opportunity, topology, demand, and engineering cost}.
+\]
+
+This is an especially useful methodological lesson for infrastructure research: a correlation between project placement and business interests can reflect both **strategic choices** and **feasible low-cost investment locations**.
+
+### 5.5 Finding 2: rivals' efficiency matters asymmetrically
+
+**[Seminar, ~34:17–35:48]** The speaker investigates whether efficient rival power plants receive fewer nearby upgrades. In MISO, the seminar reports that rival renewables receive roughly **half as much nearby investment** as some comparator traditional plants. For fossil units, a **10% lower heat rate** (higher thermal efficiency) is associated with around **12% more nearby investment** for **affiliated** plants, without a comparable gradient near rivals.
+
+**Heat rate** = fuel-energy input per unit of electricity output; lower heat rates generally imply higher thermal efficiency, holding other factors constant. These patterns are consistent with **investing where one's own plants are competitive** while not similarly helping rivals, but alternative explanations warrant scrutiny.
+
+---
+
+## 6. Structural model: investment first, dispatch second (35:48–51:25)
+
+### 6.1 Timing and Nash equilibrium
+
+**[Seminar]** A static two-stage game is presented:
+
+1. **Stage 1: transmission owners** simultaneously choose continuous, link-specific network upgrades \(I_{j\ell}\), each subject to its investment budget.
+2. **Market conditions are realized:** hourly shocks affect demand, fuel costs, and renewable availability.
+3. **Stage 2: RTO dispatch** selects hourly generation and flows to minimize total production costs given the upgraded network.
+4. The model calculates generator profits, consumer payments/surplus, regulated transmission returns, and total welfare.
+
+Each TO chooses its best investment response given other TOs' choices; the model solution concept is a **Nash equilibrium** in investment.
+
+### 6.2 The dispatch problem
+
+**[Interpretation of the seminar model; notation standardized]** At hour \(t\), for nodes \(n\), plants \(g\), and edges \(e\):
+
+\[
+\min_{y_{gt},\,f_{et}}
+\sum_g MC_{gt}(\varepsilon_t)y_{gt}
+\]
+
+subject to generation limits
+
+\[
+0\le y_{gt}\le \bar C_{gt}(\varepsilon_t),
+\]
+
+line limits
+
+\[
+-\bigl(K_e^0+I_e\bigr)\le f_{et}\le K_e^0+I_e,
+\]
+
+and nodal power balances
+
+\[
+\sum_{g\in n}y_{gt}
++\sum_{e\in\operatorname{in}(n)}f_{et}
+-\sum_{e\in\operatorname{out}(n)}f_{et}
+=D_{nt}(\varepsilon_t).
+\]
+
+The dual variable \(\lambda_{nt}\) associated with nodal balance is the **locational marginal price**, i.e. the marginal system cost of serving another unit of demand at that node, under suitable regularity conditions.
+
+**Limitations of this written reconstruction:** The oral model references physically constrained network dispatch, but the transcript does not establish whether the slides use DC load-flow/PTDF equations or a simplified transport-flow model. The conservation/edge-capacity formulation above is a **conceptual skeleton**, not a claim to reproduce all slide equations or power-flow physics. Demand in the talk may be represented by a cutoff willingness to pay rather than an always-binding equality; the simple equality is valid for an inelastic, fully served demand case.
+
+### 6.3 Prices, congestion, and non-strategic bidding
+
+**[Seminar]** Without binding congestion (and abstracting from losses and other differences), nodal prices tend to equalize. Binding constraints create regional price wedges. A seminar attendee asks whether generators bid at marginal cost and whether pivotal suppliers can exercise market power. The speaker explicitly assumes **non-strategic marginal-cost bids**, motivated by the regulation and independent market-monitor reports described in the talk. This is a maintained assumption and should not be treated as proof that market power never exists.
+
+### 6.4 Generator profits
+
+For generator \(g\), **[Interpretation]**
+
+\[
+\pi_g(I,\varepsilon)
+=\sum_t\Big[\lambda_{n(g),t}(I,\varepsilon)-MC_{gt}(\varepsilon)\Big]y_{gt}(I,\varepsilon),
+\]
+
+subject to the presentation's simplifying constant-marginal-cost treatment and ignoring omitted fixed/entry costs. This representation highlights why a line can alter profits by changing both **prices** and **dispatch quantities**.
+
+### 6.5 Transmission owners: regulated returns and capital costs
+
+**[Seminar]** A TO earns an allowed regulated return on qualifying transmission capital but incurs financing/opportunity costs. The presentation's stylized **net return per investment dollar** is roughly the regulated return \(r_j\) minus a cost-of-capital term \(s_j\). The speaker cites indicative allowed ROE around **10–12%**; such ROE must not be conflated with realized net profits or a uniform WACC.
+
+**[Seminar]** A participant asks: if extra capital earns a positive margin, why not invest infinitely? The speaker points to potentially increasing capital costs and, centrally, an **exogenous investment budget**. The model assumes the allowed-return margin is high enough for each TO's budget to bind. Consequently, many investment-cost/return terms become constant across **alternative locations of the same total budget**.
+
+This gives the counterfactual a particularly sharp interpretation: **with budgets fixed, welfare differences arise largely from *where* network investments are allocated, not how much is invested in total.**
+
+### 6.6 Consumers and transmission charges
+
+**[Seminar]** Demand is treated as largely **inelastic**, with a valuation/cutoff structure in the model. Consumers pay wholesale electricity prices plus a **transmission tariff** that recovers the regulated revenue requirement. Thus a cheap wholesale dispatch outcome is not automatically the same as a low final delivered bill: a new line can also increase transmission cost recovery. The speaker sets aside detailed retail pricing and permitting/siting policy.
+
+### 6.7 Aging-line benefits
+
+**[Seminar]** Upgrading aging infrastructure may bring maintenance savings and/or improved reliability. The model adds a **linear benefit term** for investments in designated aging lines, with an estimated parameter that the speaker says is positive but noisy. This captures projects motivated by replacement and system health, not just price arbitrage.
+
+### 6.8 Reduced-form objective and estimated weights
+
+**[Interpretation based on the talk]** A stylized objective for TO \(j\) is
+
+\[
+\max_{I_j}\;
+\mathbb E_{\varepsilon}\left[
+\sum_{g\in A_j}\pi_g(I,\varepsilon)
++\omega_j CS_{\mathcal T_j}(I,\varepsilon)
+\right]
++\beta_j H_j(I_j)
++\text{regulated net return}_j(I_j),
+\]
+
+\[
+\text{subject to}\qquad C_j(I_j)\le B_j.
+\]
+
+Here \(A_j\) is the set of generator affiliates; \(CS_{\mathcal T_j}\) is an appropriate consumer-surplus object in the utility territory; \(H_j\) captures aging-line benefits; \(B_j\) is the budget; and \(\omega_j\) is a reduced-form weight on consumer outcomes. **Exact slide normalization, the definition of consumer surplus, and cost-function form should be verified from the manuscript.**
+
+**[Seminar, ~51:25]** The speaker reports an estimated relative consumer weight of about **0.2**, describing a vertically integrated TO as valuing a dollar of consumer surplus at around **$0.20** relative to a dollar of its own producer surplus. This is a **model-implied normalized relative weight**, not a literal universal psychological valuation or an observed government rule.
+
+---
+
+## 7. Counterfactual design and reported quantitative findings (51:48–59:40)
+
+### 7.1 Counterfactual scenarios
+
+**[Seminar]** The model compares a **no-new-investment baseline** with four alternatives:
+
+| Scenario | Who makes investment decisions? | Objective/assumptions |
+|---|---|---|
+| **Status quo** | Observed TOs with existing vertical links | Integrated TOs put substantial weight on affiliated generator surplus and smaller weight on consumers; non-integrated TOs are modeled as consumer-oriented |
+| **No vertical integration (No VI)** | Hypothetical non-integrated TOs | Each maximizes consumer surplus within its own territory |
+| **Consumer-surplus planner** | Coordinated planner | Maximizes aggregate consumer surplus across the network |
+| **Total-surplus planner** | Coordinated planner | Maximizes consumer + producer surplus across the network |
+
+**Critical design point:** TO-specific investment **budgets are held fixed** at observed amounts under all scenarios. Therefore “No VI” is a model counterfactual about investment incentives and asset relationships, **not** a claim that removing vertical ownership in reality would have no impact on financing, regulation, generator entry, or contracts.
+
+### 7.2 Magnitudes, as reported orally
+
+**[Seminar]** For approximately the **15 largest TOs**, the discussed expansion totals around **40.5 GW of line capacity**, roughly **3% of total network capacity** in the chosen network representation. Be cautious: aggregate network line capacities and their physical comparability need definition.
+
+Relative to the no-investment baseline, the speaker reports:
+
+| Outcome | Status quo | No VI | Interpretation / caution |
+|---|---:|---:|---|
+| Consumer payments | **−1.3%** | **−3.5%** | The no-VI investment allocation reduces bills/payments more in the model |
+| Aggregate producer surplus | **+7%** | **−2%** | Producers as a group can lose when investment is directed toward consumer benefit |
+| Wind generation | **+3.2%** | Around **one additional percentage point** of increase, per oral discussion | Check table/slides for precise baseline and definition |
+| Wind producer surplus | **+12%** | **+4%** | More wind output need not imply higher wind profits when prices change |
+
+**[Seminar]** The speaker also describes No VI as achieving about **95%** of the attainable consumer-surplus-planner gain versus around **35%** under the status quo. The exact denominator and benefit metric are ambiguous in transcription; the direction is clear but the percentages should be confirmed from the presentation slide before public numeric citation.
+
+### 7.3 “Merit order” and market-share reallocations
+
+**[Seminar, ~56:04–58:18]** The speaker orders generating plants along a **merit-order curve** (a supply stack ranked by marginal generation cost), focusing on fossil and wind plants; a separate nuclear category accounts for some generation excluded from that display. The key result is **not** that all cheaper generators benefit uniformly.
+
+Under the status quo, affiliated generation units gain market share, including some higher-cost affiliated plants that are protected relative to non-affiliated competitors. Under the **No VI** counterfactual, cheaper non-affiliated generators gain relatively more, while expensive affiliated generators lose share. This is presented as evidence that the existing ownership incentives **steer transmission investment benefits toward affiliates**.
+
+The audio reports specific percentage-point market-share movements (e.g. approximately **0.75 pp** for a subset and **0.5 pp** on net for affiliates), but the values are attached to plots not available here. Verify before reproducing exact plot-level effects.
+
+### 7.4 Wind results by state: affiliation matters
+
+**[Seminar, ~58:18–59:40]** The speaker focuses on **Iowa, Minnesota, and Illinois**, which collectively account for a large share of MISO wind production in the study. For **Iowa and Minnesota**, where wind generation has greater affiliation with transmission owners, wind production is reported to be higher under the status quo than under No VI. For **Illinois**, with relatively low wind–transmission affiliation, the comparative pattern reverses: wind generation and surplus do worse under the status quo relative to No VI.
+
+**Essential interpretation:** Vertical integration can **benefit affiliated wind**, while harming **rival wind**. It is misleading to summarize the study as “vertical integration uniformly reduces renewable output.”
+
+### 7.5 What the paper does not yet establish
+
+The presented framework abstracts from new generator entry, retirement, long-run shifts in renewable siting, many retail-market details, and complete political/regulatory mechanisms. A welfare comparison depends on the chosen objective: **consumer surplus alone**, **producer surplus alone**, and **aggregate social surplus** are not interchangeable. It is also important to distinguish **changes in producer surplus from changes in real production costs**.
+
+---
+
+## 8. Main seminar discussion and methodological questions
+
+### 8.1 Can regulated utilities legally favor their own generators? (~13:01)
+
+The audience challenges the foreclosure story given transmission nondiscrimination requirements. The paper's argument is primarily about **where the grid is expanded**, not explicit discriminatory use of the operating network. Regulatory oversight can be imperfect; the study approximates constraints with **consumer-surplus weights**.
+
+### 8.2 Is geographic clustering being mistaken for strategic investment? (~28:43–33:54)
+
+The audience asks for controls on **location, service territory, plant density, demand, and engineering costs**, and raises M&A as a possible source of ownership changes. This is arguably among the most important identification challenges in the descriptive exercise.
+
+### 8.3 Why assume cost-based, non-strategic generation bidding? (~39:44–41:36)
+
+The speaker cites wholesale market monitoring and regulatory discipline as motivation. Nonetheless, a model with competitive dispatch deliberately excludes other possible sources of market power; the assumption may be more or less plausible across market designs or periods.
+
+### 8.4 Why does a positive regulated return not induce unlimited investment? (~45:00)
+
+Model answers: financing costs can rise, and TOs face **exogenous budgets**; empirically, the speaker argues budgets bind. This intentionally shifts the research emphasis from **aggregate spending levels** to **spatial investment allocation**.
+
+### 8.5 How do ROE, debt costs, and vertical ownership interact? (~49:07)
+
+The speaker discusses allowed returns that may differ across transmission company types and finance costs varying by utility size. This is an important institutional detail, but a **regulated return on equity** is not equivalent to the actual marginal profit on total project cost: debt/equity shares, cost recovery, timing, and risk matter.
+
+### 8.6 Does increased renewable generation always benefit renewable owners? (~55:19)
+
+No. Increased dispatch and decreased local prices can move **producer surplus** in opposite directions. This is why the paper reports both wind MWh and wind producer surplus, and why state-level affiliation explains counterfactual heterogeneity.
+
+---
+
+## 9. How this connects to my China UHV thesis: research strategy
+
+> **[My UHV research — independent reflection, NOT a result from Yixin's paper]**
+
+### 9.1 Current project structure
+
+The thesis treats **electricity as a tradable commodity across Chinese provinces**. The baseline trade framework adapts the **Eaton–Kortum (2002, *Econometrica*)** tradition: heterogeneous production costs, bilateral trade barriers (often expressed as iceberg trade costs), and equilibrium provincial electricity-sourcing shares. Commissioning UHV transmission can reduce the cost of moving electricity between particular province pairs. A later stage can feed calibrated electricity prices, trade shares, trade costs, or other carefully chosen sufficient statistics into a **CGE model** to estimate effects on output, industry, regional income, and other economic outcomes.
+
+**Workflow envisioned:**
+
+\[
+\text{UHV project / route / commissioning}
+\longrightarrow
+\text{province-pair transmission capacity or effective cost}
+\longrightarrow
+\text{electricity sourcing and prices (EK-style trade model)}
+\longrightarrow
+\text{sectoral input costs and GE outcomes (CGE)}.
+\]
+
+This needs careful interface design so that the electricity price or trade-cost change is **not counted twice** between models, and so equilibrium constraints remain internally consistent.
+
+### 9.2 What can be borrowed from Yixin—and what cannot
+
+| Transferable lesson | Application to UHV | Important caveat |
+|---|---|---|
+| Two-region toy model | Motivate spatial electricity trade, constrained cheap supply, and regional winners/losers | Need a conflict beyond the truism that cheap imports help buyers |
+| Transmission-capacity constraints | Add \(f_{ij}\le K_{ij}\) or a network-consistent capacity feasible set | **MW capacity is not directly annual MWh traded**; utilization and dispatch matter |
+| Marginal-cost differences / price wedges | Explain why interprovincial trade can raise operating efficiency | Regulated and contract prices may not equal nodal marginal-cost shadow prices |
+| Consumer vs producer surplus | Show distributional effects within the electricity sector, before CGE | Inelastic demand means some consumer-surplus effects are primarily payments/transfers |
+| Ownership/affiliation | Possible future institutional extension | Not the baseline thesis friction without ownership and decision-authority evidence |
+| Dispatch as an optimization layer | Useful physical/economic benchmark and possible validation | EK trade allocation and hourly power dispatch are **not identical** |
+| Spatial investment incentives | Suggest heterogeneity and policy relevance | China's UHV approvals and allocation rights differ from local U.S. TO proposals |
+
+### 9.3 EK electricity trade model versus dispatch model
+
+**EK-style trade model:** In a conventional schematic EK structure, bilateral sourcing shares depend on an exporter-side cost/technology term, an iceberg cost, and a trade elasticity. One illustrative expression is
+
+\[
+\pi_{ij}=
+\frac{T_i(c_i\tau_{ij})^{-\theta}}
+{\sum_k T_k(c_k\tau_{kj})^{-\theta}},
+\]
+
+where \(\pi_{ij}\) is province \(j\)'s electricity expenditure share sourced from \(i\), \(T_i\) captures generation technology/productivity, \(c_i\) is a cost index, \(\tau_{ij}\) is a bilateral trade barrier, and \(\theta\) is the trade elasticity. This is **an illustrative standard EK form**, not a claim that the user's exact model has already adopted these symbols or assumptions. An EK model expresses **equilibrium sourcing shares and price indices**, often abstracting from physical Kirchhoff laws, time-of-day balancing, and individual generators' constraints.
+
+**Dispatch model:** At an hourly or subhourly level, the operator typically minimizes dispatch costs subject to generator availability, electricity demand, network limits and, in fuller formulations, DC/AC flow physics. Its outputs include unit generation, electricity flows, congestion shadow values, and nodal prices. **Dispatch allocates a physical network flow given capacity and market assumptions**; the EK framework uses an economic trade representation. They may speak to similar economic forces but are not mathematically interchangeable.
+
+**Possible bridge:** Translate line investments into (i) a bilateral **effective iceberg trade cost**, and/or (ii) an explicit **capacity constraint** alongside EK allocation. But adding \(f_{ij}\le K_{ij}\) to expenditure shares alone is nontrivial: one must define bilateral quantities versus expenditures, feasibility of multilateral flows, shadow prices/rents, and whether the trade network can reroute power. For physical electricity, a simple pairwise trade matrix may need an electricity network-flow or engineering-consistency layer.
+
+### 9.4 Research data priorities
+
+The conversation identified particularly valuable missing or hard-to-obtain Chinese data:
+
+- **Actual annual—and ideally monthly—MWh transferred by each UHV DC line**, not just nameplate rated MW capacity or the date it began operating.
+- **Province-to-province electricity transfers**, including non-UHV transmission, to identify baseline electricity sourcing and changes in allocation.
+- UHV project commissioning and route, nameplate power, availability/utilization, losses, transmission tariffs and contract prices (where available).
+- Provincial generation by technology, marginal/average costs, demand, renewable endowments, curtailment, and important constraints.
+
+For calibration, **available capacity × hours** is only a *maximum theoretical energy envelope* (subject to availability and relevant engineering constraints), not realized MWh. The distinction matters for a credible EK calibration and counterfactual.
+
+---
+
+## 10. A separate UHV toy model developed in our discussion
+
+> **[My UHV research proposal, NOT Yixin's model]** After first considering a simple “cheap electricity helps importers” story and then a manufacturing/CGE competitiveness channel, we decided to keep the **toy model entirely inside the electricity market**. A compelling toy model must show an **economic tension**, not only a mechanically beneficial transfer.
+
+### 10.1 Two provinces, both with consumers and producers
+
+Let **A** be an initially low-cost electricity province and **B** a high-cost province. Both have **fixed local electricity demand** \(D_A,D_B\) and upward-sloping inverse supply curves:
+
+\[
+p_A(q_A)=a_A+b_Aq_A,\qquad p_B(q_B)=a_B+b_Bq_B,\qquad b_A,b_B>0.
+\]
+
+Assume \(a_A+b_AD_A<a_B+b_BD_B\): without cross-border trade, A's marginal electricity cost is lower. Let \(f\) denote exports from A to B, subject to \(0\le f\le K\). Nodal balances are
+
+\[
+q_A=D_A+f,\qquad q_B=D_B-f.
+\]
+
+For a **binding capacity constraint** and beneficial exports, \(f=K\), so
+
+\[
+p_A(K)=a_A+b_A(D_A+K),\qquad
+p_B(K)=a_B+b_B(D_B-K).
+\]
+
+Therefore, as capacity increases while the constraint remains binding,
+
+\[
+\frac{dp_A}{dK}=b_A>0,\qquad
+\frac{dp_B}{dK}=-b_B<0.
+\]
+
+The interpretation is immediately intuitive: the exporting region's electricity becomes more valuable when generators can access external demand; the importing region's local electricity becomes cheaper as imports displace expensive marginal supply.
+
+### 10.2 Winners and losers—within the electricity market
+
+| Province | Electricity producers | Electricity consumers |
+|---|---|---|
+| **A: exporter** | Tend to **gain** as the local market price rises (for inframarginal producers) | Tend to **lose** because electricity costs more |
+| **B: importer** | Tend to **lose** as the local price falls and local output declines | Tend to **gain** as electricity costs less |
+
+This is a genuine **distributional conflict** within the electricity sector. It requires neither manufacturing output nor a full CGE system; it is also distinct from Yixin's **ownership-driven investment incentive** conflict. If demand is perfectly inelastic and fully served, consumer surplus changes are primarily changes in payments; aggregate gains arise from **avoided real generation costs**, adjusted for investment and losses.
+
+### 10.3 Efficient capacity and the marginal price wedge
+
+Define variable production cost \(C_A(D_A+f)+C_B(D_B-f)\). Let investment cost be \(C_T(K)\). When capacity binds, the derivative of **gross** system welfare with respect to capacity is
+
+\[
+\boxed{\frac{dW_{\mathrm{gross}}}{dK}=p_B(K)-p_A(K)>0.}
+\]
+
+The marginal efficiency gain equals the **congestion price wedge** in this competitive, lossless, fixed-demand toy model. The wedge shrinks as trade increases:
+
+\[
+\frac{d[p_B(K)-p_A(K)]}{dK}=-(b_A+b_B)<0.
+\]
+
+If an interior optimum exists, and the project cost function is expressed in consistent present-value units, then
+
+\[
+\boxed{p_B(K^*)-p_A(K^*)=C_T'(K^*).}
+\]
+
+Strictly speaking, **price-wedge × flow** is related to *congestion rents* and distribution of payments; it should not be casually equated to the *total* gains from network expansion, which involve an **integral of the marginal price wedge**. If the constraint ceases to bind, the marginal gross operating gain of additional capacity is zero in this basic model.
+
+**Conditions and omissions:** competitive dispatch, no losses, no emissions externalities, a single directed intertie, valid economic prices, fixed demand and generating capacities, and no loop flows. A national regulated market may not exhibit these exact price or surplus responses. Also, for an importing province with price-sensitive demand, changes in quantities alter the formula but the core spatial arbitrage logic can persist.
+
+### 10.4 Why this toy model is useful—and how to improve it
+
+This is an attractive starting figure for a UHV paper: two local supply-and-demand graphs; an initially binding transmission line; a larger line; divergent local price changes; and distinct consumer/producer changes in each province. It supplies a **clear price/cost wedge**, **diminishing returns**, and an **optimal investment condition**.
+
+However, we also acknowledged that **regional winners and losers are not automatically enough for a top economics paper**: the ultimate research contribution must identify a meaningful, policy-relevant source of **inefficiency or incomplete integration** rather than merely document transfers. Possible extensions to investigate—not to assert as established facts—include binding transfer constraints, distorted interprovincial contract prices, provincial market fragmentation, investment cost-sharing, curtailment and resource misallocation, and differences between centralized grid planning and provincial incentives. Each extension should be supported by relevant institutional evidence before it becomes the paper's main “friction.”
+
+### 10.5 Why we deliberately postponed the manufacturing/CGE story
+
+An alternative suggestion had emphasized how exporting provinces could see higher electricity prices that harm electricity-intensive manufacturing, with the opposite effect in importing provinces. This is potentially relevant for the **later CGE stage**, but it was *not* the requested toy-model focus: it introduces wage, output, and industrial-location responses too early and makes welfare signs hard to see. The agreed direction is to **motivate the UHV electricity trade equilibrium first**, then introduce downstream general equilibrium consequences as a separate extension.
+
+---
+
+## 11. Questions and checks before using these notes in a publication
+
+**Paper verification:** Obtain the actual slide deck/manuscript and confirm exact paper title, author name, model equations, estimation methodology, variable definitions and result tables. This was explicitly described as **work in progress**; do not present the numbers as peer-reviewed final estimates.
+
+**Key model questions:**
+
+1. How exactly are TO budgets defined and inferred? Are they **binding by construction** or empirically testable, and what happens if budgets are relaxed?
+2. Which consumer-surplus object is weighted in a TO's payoff: wholesale bill savings, retail consumers, territory-specific outcomes, and/or reliability?
+3. How are network physics encoded (transport flows versus DC power flow)? What do the reported **40.5 GW** and **3%** aggregate figures measure?
+4. How are **affiliation links** identified under complex holding-company structures and partial ownership?
+5. What empirical strategy separates **geographic co-location** from incentive effects? Could owner changes or regulatory shocks offer quasi-experimental variation?
+6. Do counterfactuals include **all transmission revenue requirements**, real investment costs, congestion rents, and benefits of aging-line replacement?
+7. How sensitive are wind results to **state-level affiliations**, cost heterogeneity, curtailment, hour-by-hour wind conditions, and generator entry?
+8. What is the exact interpretation of the **95%/35% planner gap**, and do consumer payments refer to wholesale expenditure alone or all-in delivered bills?
+
+**For UHV:**
+
+1. How do Chinese UHV **capacity and network topology** translate into feasible bilateral provincial electricity flows? What about multi-terminal flows, non-UHV networks, and rerouting?
+2. Does the EK model represent MWh sourcing, expenditure shares, or both, and how does it ensure electricity supply meets demand?
+3. Which prices are observed wholesale prices, administered settlement prices, or model-based marginal shadow costs? These should not be conflated.
+4. Which friction has the strongest empirical support: bilateral transfer cost, quantity rationing, curtailment, provincial segmentation, dispatch priority, or project-level governance?
+5. How should annual EK equilibrium and hourly/seasonal constraints be linked? A line can be congested during critical hours without reaching its annual theoretical transfer ceiling.
+6. Which model outputs are passed to CGE, and how are costs, welfare transfers, and physical electricity quantities reconciled?
+
+---
+
+## 12. Short glossary for seminar listening and future writing
+
+| Expression | Meaning | 中文 |
+|---|---|---|
+| **Vertical integration (VI)** | Common ownership/control across stages of supply chain | 纵向一体化 |
+| **Horizontal integration** | Common ownership/control within the same supply-chain stage | 横向一体化 |
+| **Affiliated / non-affiliated generator** | Generator linked/unlinked by ownership to a given TO | 关联 / 非关联发电商 |
+| **Foreclosure** | Conduct that disadvantages rivals' market access or competitiveness | 排斥竞争对手、市场封锁 |
+| **Transmission owner (TO)** | Entity owning transmission assets | 输电资产所有者 |
+| **RTO / ISO** | Regional/independent grid operator and wholesale market operator | 区域 / 独立系统运营商 |
+| **PJM / MISO** | Major U.S. wholesale electricity grid operator regions | 美国两大区域电力市场运营体系 |
+| **FERC** | Federal Energy Regulatory Commission | 美国联邦能源监管委员会 |
+| **LMP** | Locational marginal price | 节点边际电价 |
+| **Merit order** | Dispatch ordering of available generators by marginal cost | 边际成本排序 / 优先调度序列 |
+| **Curtailment** | Potential generation reduced/not dispatched, often because of grid conditions | 弃风弃光 / 限发 |
+| **Heat rate** | Fuel energy consumed per unit of electrical output; lower = more efficient | 热耗率 |
+| **Shadow price / dual variable** | Marginal value of relaxing a constraint | 影子价格 / 对偶变量 |
+| **Congestion rent** | In a simple network, price difference times constrained electricity flow | 输电阻塞租金 |
+| **Regulated return / ROE** | Approved return on eligible transmission equity | 受监管的股本回报率 |
+| **Cost of capital** | Financing or opportunity cost of funds | 资本成本 |
+| **Consumer surplus / producer surplus** | Welfare measures of buyer/producer benefits | 消费者剩余 / 生产者剩余 |
+| **Inelastic electricity demand** | Load treated as essentially fixed for market-clearing analysis | 缺乏弹性的电力需求 |
+| **Wholesale dispatch** | Optimization of electricity production and flows | 批发市场出清 / 调度 |
+| **Iceberg trade cost** | Fractional delivered-cost penalty associated with shipping goods | 冰山贸易成本 |
+| **Eaton–Kortum (EK) model** | Ricardian international trade model with heterogeneous productivity and trade barriers | EK 李嘉图贸易模型 |
+| **CGE** | Computable general equilibrium | 可计算一般均衡 |
+| **UHV** | Ultra-high-voltage transmission | 特高压输电 |
+| **Spillovers / internalization** | Effects on others / incorporating those effects into one's objective | 溢出效应 / 内部化 |
+| **Reduced-form weight** | Estimated preference parameter standing in for detailed institutions | 简约形式权重 |
+| **Nash equilibrium** | Each investor best-responds to other investors | 纳什均衡 |
+
+### Useful English for explaining this paper
+
+- “**Vertical integration affects not only the amount of transmission investment, but also where it is allocated.**”
+- “**Affiliation refers to a common ownership relationship, not price discrimination.**”
+- “**An integrated transmission owner may internalize the benefits to its own generators while failing to internalize gains to rival generators.**”
+- “**The paper highlights a trade-off between investment alignment and foreclosure incentives.**”
+- “**Transmission congestion creates spatial price wedges and can lead to renewable-energy curtailment.**”
+- “**The counterfactual holds utility-level budgets fixed, isolating the allocation of investment rather than total spending.**”
+- “**In my UHV research, I use an Eaton–Kortum-style trade model to analyze interprovincial electricity sourcing, with transmission expansion reducing trade costs or relaxing capacity constraints.**”
+- “**A trade model and a dispatch model share spatial-allocation intuition, but they impose different economic and physical constraints.**”
+- “**I want a toy model that reveals an economic tension, not merely the mechanical benefit of importing cheaper electricity.**”
+
+---
+
+## 13. Personal synthesis and implications
+
+The strongest insight from the seminar is a **separation of three margins**: (1) the physical network determines which trades are feasible, (2) the dispatch/market-clearing mechanism determines prices and production conditional on that network, and (3) incentives and institutions determine which network improvements are made in the first place. Yixin's main theoretical and quantitative intervention is at the **third margin**: common ownership changes how local TOs allocate investments, creating an alignment-versus-foreclosure trade-off.
+
+My UHV thesis is currently organized differently. Its first contribution can be at the **first and second margins**: how long-distance transmission reshapes provincial electricity sourcing and spatial price/cost differences, with the **general equilibrium** repercussions analyzed later. I should preserve this separation instead of mechanically importing vertical-integration language from the U.S. setting.
+
+A future UHV introduction should ideally proceed from **congestion and geographical cost variation**, to **a two-province supply-and-demand illustration with distributional conflict and diminishing gains**, to **a multi-province EK equilibrium with realistic trade costs/capacities**, and finally to **CGE mechanisms** and policy counterfactuals. The main open challenge is to identify a rigorously supported Chinese electricity-market friction—and to show that quantitative modeling does more than confirm that lower transmission costs improve aggregate allocation.
+
+**Bottom line:** Yixin's paper shows why **who owns the generating assets can change which transmission investments are made**. The UHV project can ask a different question: **how does major interprovincial transmission infrastructure reshape electricity trade, efficiency, and the regional distribution of gains under China's actual electricity-market institutions?**
+
+---
+
+## Source map / timestamps
+
+This document draws from the user's approximately one-hour transcript of **Yixin's presentation** plus the subsequent spoken research discussion, not from verified published paper text.
+
+| Time | Presentation section |
+|---|---|
+| 00:09–05:44 | Motivation; MISO/PJM transmission investment; ownership and local projects |
+| 05:44–10:28 | Congestion, wind price wedges, alignment vs foreclosure |
+| 10:28–14:48 | Research scope; local versus regional projects; legal discrimination discussion |
+| 14:48–18:48 | Market agents; FERC; TOs; RTOs; retail and state regulators |
+| 18:48–23:22 | Two-region wind/import toy model; producer surplus and affiliation |
+| 24:26–27:38 | Investment, network, demand, generation and ownership data |
+| 27:38–35:48 | Descriptive investment regressions; geography, mergers, plant efficiency |
+| 35:48–42:56 | Two-stage investment and hourly market-clearing model; shocks and prices |
+| 42:56–51:25 | Generator/TO payoffs, allowed returns, budget, aging lines, consumer weights |
+| 51:48–55:19 | Counterfactual objectives and headline welfare numbers |
+| 55:19–59:40 | Merit-order plots, affiliate market shares, wind heterogeneity by state |
+
+**Transcription uncertainties to review before publishing:** speaker's official name and title; project dates; source/vendor names; some ownership percentages; unusual remark at 22:47 about B-plant incentives; exact equation normalizations; and some quantitative table labels. The transcript incorrectly renders technical words like “MISO,” “PJM,” “FERC,” “merit order,” and “wholesale”; those are standardized here.

@@ -1,0 +1,483 @@
+主持人  00:00
+ Okay, in that case, that's great. Okay, in that case, let us start our business. It is a huge pleasure for me to be able to introduce Dr. Rudd today, who has an astonishing resume. You may know something about it if you've taken the time to book in for this and this talk, and I won't read all of it, and sort of take the the short time that we have to do that. But let me give you a few of the key highlights about Ruby.
+
+主持人  00:21
+ He's an honorary fellow on global public health at the Asia Society Policy Institute Center for China Analysis, which, as you know, has become very high profile and quite a short time down in Washington, Dc. Tian, Kevin Rudd and others very much involved with that.
+
+主持人  00:37
+ Ruby is quite unlike most people, at least people like me here at Hgs because she actually knows things. Being a doctor, she is a physician consultant and she's a writer who has done research, bridging healthcare systems, technology and innovation between China and the West.
+
+主持人  00:54
+ She's run her own consultancy and has also done government service, working in the British National Health Service during the Covid pandemic. Thank you literally thank you for your service on that. And also serving as head of health at the British Embassy in Beijing in terms of bilateral liaison policies between Britain and China on healthcare issues, as well as being a health advisor to the United Nations resident coordinator in China.
+
+主持人  01:19
+ You've got a widely read newsletter, China Health Pulse, which again, I think is available online for those who want to get into it, and you sit on a variety of public institutions. You're also what I believe is now known collectively as a short Cis, that right, and that you're a graduate of the now established Schwartzman Scholars program based at Tsinghua University in Beijing. It's been what is it now? Several hundred of you guys?
+
+主讲嘉宾Dr. Rudd  01:44
+ Thousand, I think.
+
+主持人  01:45
+ Thousand, I mean, that's that's quite the the cohort and you were trained in medicine at Cambridge, Oxford and University College London. Born in China, raised in the Uk. A very fine combination, if I may may say so, and you are here in particular to talk about the what you call China cure, in other words, the rise of biotech, Ai medicine and global and global health superpower.
+
+主持人  02:09
+ So Ruby's thinking on this is published in this fantastic new book just out. In fact, this month, I think, and and we're going to talk for about 15min or so, then I'll sort of come back and forth with a little bit of conversation. If I can actually fit it, run, it's a great. And then there's plenty of time for people to ask you, q and A before we start that could we welcome our guest, Dr. Ruby Wang? The door, as if you do the microphone, will be yours, but you'll work with the human voice at the moment. If that, if that works for you, please go ahead.
+
+主讲嘉宾Dr. Rudd  02:39
+ Yes, so thank you so much to Professor Ron Mitter for inviting me here. It's such a pleasure to be at the Harvard Kennedy school to talk about my new book. You might notice he's top billing right here, so endorsed by Professor Mitter, which is great, and also, you know, in writing the book I brought your support and Professor Howard's support as well in guiding kind of the technical angles. So as you mentioned, I sort of worked and lived across China and the world in terms of health systems, clinical practice policy. Global health and I felt like throughout my experiences as a consultant, as a researcher and writer.
+
+主讲嘉宾Dr. Rudd  03:23
+ There's just so much that's still misunderstood about China as an entity and and all of its development, including in technology and then about health as well, which all of us noticed during the pandemic where many things get in the way for health delivery and outcomes, especially politics, economics and strategic imperatives that different countries fall under. So I wrote this book to try to talk about three main propositions.
+
+主讲嘉宾Dr. Rudd  03:54
+ One is that China's health products, whether medicines or medical devices or any kind of health product, are not just fast and cheap and scaled, but now also their quality is just as good, if not better than competitors, and that means they are now reaching all of our shores, whether the Western countries in the U S and Europe all across developing countries as well.
+
+主讲嘉宾Dr. Rudd  04:24
+ So the fact that these products are coming to the rest of the system, and not just, you know, designed and delivered for Chinese patients inside China, you know, diseases of their borders, the medicines of their borders, what does that mean for us here?
+
+主讲嘉宾Dr. Rudd  04:39
+ For us as patients taking these medicines and drugs potentially, or our family members doing so too. So I think that needs better understanding, and I wanted to explain that piece. Firstly, a second piece is the methodology, so what China is doing in terms of health and integrating innovation in healthcare.
+
+主讲嘉宾Dr. Rudd  05:00
+ And this is the sector which is the hardest to innovate in, as you all know the risks of experimentation. You know, in terms of human lives, you know there's no higher risk. So in terms of ethics, in terms of safety, what China is doing is really, really incredible and interesting.
+
+主讲嘉宾Dr. Rudd  05:20
+ You know you might have been to China and experienced it yourself, you might read it on the news. But things like Ai doctor avatars, things like whole scale digital digital health infrastructure to the point where almost every physical health structure with a hospital clinic, we can now probably expect there to be a digital form, a digital twin, a cloud hospital, an Internet hospital, and if we compare that to the U.
+
+主讲嘉宾Dr. Rudd  05:47
+ S. You might see that across certain private sector structures, maybe Kaiser, Permanente or others if you compare that to the Uk and Europe woefully behind, and there's many reasons for that, you know, overcoming existing infrastructure, bureaucracy, and things like that.
+
+主讲嘉宾Dr. Rudd  06:04
+ But there's something about what China is doing, and you know the reasons behind that are driven by the scale of urgency, the aging population, all of these crises and demands pressurizing the system to look for solutions and to choose to look for solutions in technology even if it's harder to do so. I think that methodology is really relevant for any health system. You know in the Us here, health demands are ever growing too Cancer burden, aging population still with, you know, persistent preventable infectious disease and future pandemic.
+
+主讲嘉宾Dr. Rudd  06:40
+ So all of these issues access inequality, affordable healthcare, what China is doing to try to address that I think are important lessons of what to do, but even more so what not to do for any health system. So the second piece is about methodology, and then the final piece is about the impact.
+
+主讲嘉宾Dr. Rudd  07:02
+ So you know, no matter what happens in terms of design, ideation and even products reaching a consumer or a patient through a health system, whether reimbursed or not, does that actually lead to an improvement in health outcomes? And we don't know yet? But again, what China is doing is very interesting and the implications now of these methodologies and products, both ways reaching and impacting other countries, there are differences and also similarities in terms of which country is interacting with all of that. So is it a country in the West, you know, the U. S.
+
+主讲嘉宾Dr. Rudd  07:44
+ Europe, caveated by geopolitical competition, by perception, by resistance. And we can talk about that in a bit of, you know, the biosecure and biosecure and all of those things, Or is it a developing country where we can sort of generalize that their reaction and response to what China is offering in terms of health? Innovation is much more practical. They have urgent health needs. Maybe there's less bias or you know, sensitivity or perception towards China in a less negative way, and they're oftentimes willing to partner with China and are confident in retaining health sovereignty in certain ways, even if the development community believes that there is great risk in what China is trying to do in scaling footprint on in global health, especially with the retreat of Us aid and so on.
+
+主讲嘉宾Dr. Rudd  08:44
+ So those are sort of the three main pieces, and I structured the book in six chapters with a front and an end So.
+
+发言人3  08:54
+ As.
+
+主讲嘉宾Dr. Rudd  08:59
+ China's health innovation to rise so rapidly from, you know, barefoot doctors and really, you know, backwards healthcare to today of this kind of dystopian landscape, almost where daily life is so digital and factors I pull in, I'll kind of go over quickly. Now you know cultural factors, historical factors, societal factors, sort of including the collective versus the individual, and when that bleeds into the health setting in China.
+
+主讲嘉宾Dr. Rudd  09:30
+ Oftentimes, the family member consents on behalf of the patient for a medical procedure, whereas that's, you know, not the case. In the West, it's a breach of confidentiality. So all of these pieces are brought forth within healthcare in very interesting ways, as well as the fact that Chinese people are on average, more open and optimistic towards technology as a whole compared to many consumers general population in the West.
+
+主讲嘉宾Dr. Rudd  09:58
+ And that means that the uptake of digital health platforms and therefore then the iteration and scaling and improvement of digital health tools can then progress faster. In chapter two I talk about the biotech trajectoryear-on-yearou know, as with much of the book, I keep on trying to pull in the human stories to try to make this misunderstood, sometimes dry topic a bit more interesting and empathetic and easier to understand.
+
+主讲嘉宾Dr. Rudd  10:27
+ So I talk about the case of my grandmother and she's actually the reason I wanted to become a doctor when I was nine and I was already in the Uk with my mom, who's doing a Phd. My grandmother was diagnosed with a end stage, a very rare type of cancer, and the only drug that could help her was a Swiss drug by Novartis.
+
+主讲嘉宾Dr. Rudd  10:48
+ And it was only because my mother was in the Uk and could access English language forums in the early days of the Internet in the early 2000s. And we somehow managed through luck and miracle to get my grandmother access to that foreign drug even though she was in China.
+
+主讲嘉宾Dr. Rudd  11:05
+ And you know, she's still alive today. So it's really a miracle. But now 25, six years later, it's the other way around. So now American patients are wanting Chinese drugs. I think in the New York Times last week, an American son, I think or grandson, travelled to China, bought, you know, six months, twelve month supply of this cancer medication that was not yet approved in the Us and brought it all back for his family member to save their life.
+
+主讲嘉宾Dr. Rudd  11:34
+ So that reversal in such a short time, I think, is really incredible. And it speaks to and explains the statistics we see today, which is the number of Chinese out licensing deals you know, ever growing us farmer hit by patent cliffs wanting to source the best science and finding that it's happening to come from China.
+
+主讲嘉宾Dr. Rudd  11:56
+ So that development is in Chapter two. Then in chapter three, I talk about Ai medicine. So the dystopian you know environment that people in China live in today, you know, scanning to pay for things with their face. Ai doctor avatars where senior healthcare professionals are willing to put their names and medical licenses on the line and upload their training and expertise and patient records to a private sector company and Arfu to create individual doctor avatars that then patients and consumers can talk to Deepseek chatbot style again, something that would never happen even in 50 years, time in the West because of the way we receive and trust and fear technology, but something that's already happening today.
+
+主讲嘉宾Dr. Rudd  12:46
+ So what can we learn from that? I think that's really interesting. In chapter four, I talk about the human side, so how does all of this impact patients and doctors in China, but also then indirectly, around the world and I share experiences of another Doctor, Wang that I met in China. And I think about my experiences as a clinician in the Uk, and how that compares. So trying to break down against on the front lines, what are the pain points, the growing pains of when innovation is trying to be integrated, what's the actual impact on healthcare, but for the people actually receiving it? Then in chapter five, I talk about the engines of power.
+
+主讲嘉宾Dr. Rudd  13:31
+ So breaking down the institutions, the different health ministries in China, their responsibilities, the academic actors, the industry side, the health providers and the very important piece, which is governance in China. So this long term planning versus top down bottom up the very kind of diverse, uneven development of the country to try to explain you know something which always has to be explained through caveats. Every time you give an example of forward innovation, you, you can then always counter that one example of you know, somewhere in China where things are still very far behind, so that kind of push pole and the engines of power driving that and how successful they are to the present day is in chapter five and then in chapter six, I look at across borders.
+
+主讲嘉宾Dr. Rudd  14:22
+ So I compare actually Kendall Square in Boston and I talk about it, you know the leafy in Cambridge? Sorry, no, I do. I do hear Cambridge, actually.
+
+发言人3  14:28
+ 哎！
+
+主讲嘉宾Dr. Rudd  14:32
+ Kendall's growing Cambridge and sort of, you know, as you all know, the emptying offices, that the biotech landscape here, which is getting wobbly and the reality of that. And you know, I do this a lot in my work as a consultant for big pharma clients and so on the opportunity versus the risk and that push pull.
+
+主讲嘉宾Dr. Rudd  14:53
+ And the reality is that maybe some parts of what's happening, investors or industry actors or policymakers can and should be worried, which is that China's early stage development is now excellent and world leading, but that we can actually be confident that the later stage development, which needs a lot of capital, which only someone like the U. S can provide, and where commercialization, which is very, very tricky market access, the West and the U. S is still leading on.
+
+主讲嘉宾Dr. Rudd  15:22
+ And then I contrast that with specifically a conversation I had with a West African diplomat that I've kept in touch with who I've known since in my work at the Pheidippe in Beijing and his sharing of the pragmatism I mentioned earlier of China providing potential solutions to their health challenges and and less kind of circular conversations about fear and risk and leadership. And kind of that contrast between them just presenting that on the table to really query, there's no right or wrong.
+
+主讲嘉宾Dr. Rudd  15:54
+ But what should we really be paying attention to and be worried about or excited about even when it comes to China's health innovation? So that's sort of the book as a whole. I would only add one thing, which is that this book has been about biotech, the drugs, Ai, health and digital, and sort of those two areas to represent health innovation.
+
+主讲嘉宾Dr. Rudd  16:18
+ But actually, if I was going to write this book again, or if I'd written it a year later or two years later, I'd probably need a third significant category with at least a dedicated chapter, which is hardware. So health surgical. You know we all know that generally, the drones we see online, the dancing robots, all of that is up and coming, it's sort of bring.
+
+主讲嘉宾Dr. Rudd  16:43
+ We're seeing that transition actually happening today, The robots dancing the Spring Festival Gala last year do not compare to the ones dancing this year, what are they going to be like next year? And what does that mean in the health sector? So I think in terms of hardware, that's very, very, I think exciting for patients around the world, and we're already seeing parts of that come into play so brain computer interfaces, which is what Elon Musk is trying to do with.
+
+主讲嘉宾Dr. Rudd  17:12
+ Neuralink China in March became the first the first company in the world to be commercially approved for a Vci around the world. You know there's reasons, you know nose and they go into your brain, whereas this is like on the outside of the dura like less nose, but that product can now be sold and is actually implanted in patients, in humans and being used, whereas neuralink is mostly still monkeys and and whatever, so that kind of frontier edge of exciting but also terrifying innovation in hardware China is doing now, and what is it going to do next year? Is that product going to be approved by the Us Fda?
+
+主讲嘉宾Dr. Rudd  17:52
+ Is that going to be available in the Us? We don't know, but it's very exciting to be watching, so that's the only thing I would add since I finished editing this, I just wish I had more time to cover that.
+
+主持人  18:05
+ There's always the paperback. Thank you so much for an absolutely fascinating, you know overview of what I can assure you, Bill, Bishop and James. I'm also show you that you have a wonderful book on an absolutely catalytic subject, and I know there are points here.
+
+主持人  18:23
+ We have you know these heart. I'd say for q and A in May. I'm going to start with a couple of quick fire back and forth just to sort of draw out some of the points you've made, both in terms of some of the things that are in the book, but also some follow on areas that flat up in terms of policy applications. Of course, you are currently at the Harvard Kennedy School, which we like to think of as a place that has policy at its heart.
+
+主持人  18:49
+ And so you wouldn't be surprised that perhaps some of the conversation is in that area, as well as about the technology, which is also something that we do concentrate on very much here. So let me start with a kind of kind of starstruck question.
+
+主持人  19:01
+ In a sense, you've talked in a broad sense about the astonishing innovations that we're seeing at the moment in the Chinese tech environment when it comes to when it comes to medicine. If you had to pick a top couple, where would you say that this technology in obviously a very short time has been most transformative in terms of healthcare outcomes from what you've seen in China?
+
+主讲嘉宾Dr. Rudd  19:28
+ I guess the the Ant Arthur example is one and it just hit closer to home because I think last year Tony Blair, you know, previous Prime Minister of the Uk talked about Ai doctors and nurses in a very excited sort of way it was reported on and he faced huge backlash in in the Uk.
+
+主讲嘉宾Dr. Rudd  19:48
+ So the sense that you know the general public. Their fear or trust in technology, especially in the health setting, where it's so emotional, like the sensitivity of your safety, the privacy of your data, you know at risk that those factors and it will be similar in the Us as that was proposed, meaning that that kind of thing is unlikely to happen. No matter how much technology progresses. It's the reception of it in society that would make sure it's not done, whereas in China this is already happening and you know, I went and I went to an Arthro Hq. I was able to speak to some of the senior clinicians, you know, heads of department who put their licenses on the app to ask them why.
+
+主持人  20:33
+ I just does everyone here know what the the answer is to the briefly explain.
+
+主讲嘉宾Dr. Rudd  20:36
+ There's a digital health app where you can book consultations you know have online consultations, but it's Usp is really this Ai doctor avatar piece. And you know, just to give a sense of 20 million consults per day on it, a hundred and 20 million users within a year, if you compare it to any digital health app in the Us, even with this large population or in the Uk very much smaller for a startup to boast, you know 2000 interactions is kind of impressive, but you know millions and millions so that scale is incredible.
+
+主讲嘉宾Dr. Rudd  21:15
+ And one of the reasons is that, you know, I guess it talked about it already, but it's the Chinese consumer sensibility towards technology as a solution to their needs. And I don't know how much it would then bleed into the trust in the institutions or in the governance and regulations behind the piece. But certainly that part China actually does better than we assume. For example, the risks of something going wrong are very low. Again, I'll go back to the New York Times, which I seem to end up doing, but recently you might have read there was a Chinese American woman who used Chatgpt to reduce her epilepsy medicine and their bot kind of went haywire.
+
+主讲嘉宾Dr. Rudd  21:59
+ It was an early edition, and then she passed away because obviously it was unsafe. This would not happen on the Chinese bots because you cannot. It would not give you a diagnosis or a treatment plan that's illegal in Chinese law. Anything for a diagnosis should be human face to face.
+
+主讲嘉宾Dr. Rudd  22:17
+ So the app is trained to stop at certain points. Whereas you know apps like Claude is trying to do medicine these days. Those are not as sound currently because the regulatory landscape has not been caught up, and it's really up to the big tech companies to try to define their own rules, whereas in China, because of the governance side of things. They're adamant about putting harder lines first and then trying things out later in terms of healthcare specifically. And another example is as far back as 2024, there was a white paper stating 84 scenarios or Ai applications in healthcare. I mean so specific, so broad, so comprehensive that we don't see that level of governance guidance in many parts of the world.
+
+主讲嘉宾Dr. Rudd  23:06
+ So those factors as well as kind of the consumer side of openness and almost expectation for health to also be digital because every other part of life is digital, then creating this situation where something that's seemingly dystopian already exists. And I think that kind of contrast and the lessons we can take from that was kind of yeah.
+
+主持人  23:29
+ I think that's very, very, very well put. I would say that that's not the only story about a prominent Chinese American in The New York Times at the moment, but perhaps we won't go down that pathway at the at the moment.
+
+主讲嘉宾Dr. Rudd  23:37
+ 嗯！
+
+发言人4  23:39
+吃。
+
+主持人  23:41
+ That story involves technology as well, not not dating apps. Let me ask one more if I may ruby, and then let's open up to the room. So as I said, social policyear-on-yearou know kind of health economics is also something that's of great interest here at the Kennedy School beyond here at the T Chan School and so forth. Basically the best researchers. I get most of my data from watching Tv and so because I'm sure it's highly reliable and very accurate, right? Okay, I don't know if you remember seeing a few years ago a movie that was quite a big hit, I think in China Called so I think is dying.
+
+发言人5  24:19
+ 吃饭。
+
+主持人  24:19
+ Dying breeds and it's a little bit like an American movie that came out a few years ago called Dallas Buyers Club, which is basically about the high costs of healthcare and how difficult it was even when you had the technology. This is all the Ai introduction in the last few years.
+
+主持人  24:36
+ We knew, of course, in the days of J and Jinja back in the nineties early 2000s, healthcare costs was bizarrely enough, but maybe not so bizarre. One of the reasons why many of these cultures began to expand is because people couldn't afford to actually pay for hospital healthcare.
+
+主持人  24:52
+ Tony's kind of weird to say virtuals were really the best chance. Everyone in this room who's had experienced the Us will know about the flaws as well as the virtues of the Us healthcare system. Probably maybe this will lesser, but in general, I'd say that most people who work in health, economics that I've met don't know that much about the Chinese system. And yet, you know, he's the world's largest in a sense in this sort of area. What are the implications for social change in healthcare, economics and costs of the of the developments that we're talking about?
+
+主讲嘉宾Dr. Rudd  25:30
+ I think China, like broadly speaking, I think China is looking at innovation as potentially be one of the only solutions towards you know, sort of cost reduction. Because health in any country is only a drain, you can never spend enough, people are always dying in pain, can be treated earlier.
+
+主讲嘉宾Dr. Rudd  25:53
+ Workforce burdens are always lacking actually, you know, caveat, but I think perhaps in healthcare, the Ai workforce issue is not so much an issue because it's so lacking and also the professional kind of responsibilities are so multidisciplinary that there's never one function you're just replacing.
+
+主讲嘉宾Dr. Rudd  26:12
+ It's always super boosting or aiding, hopefully despite other kind of digital literacy issues. But I think overall, it's very clear from kind of top down that the state, a government, a leadership, looks at technology and healthcare as one of the only solutions they've been pushed to do it.
+
+主讲嘉宾Dr. Rudd  26:30
+ And I talk about this in Chapter one like the urgency for change because it's just the scale of burden, the fact that you have, you know, cities like Shanghai and Beijing. Where we've got these Vip hospitals that Western patients are traveling to for medical tourism, but in the most remote regions, there's still lack of access.
+
+主讲嘉宾Dr. Rudd  26:48
+ You know they're urgently trying to fight that because the earlier you address health burdens and the less the cost will be later. They simply don't have enough money, especially because Covid took so much more out of the pot. There was blatant corruption. You know, crazy spending local level, so they're still struggling on the back of that.
+
+主持人  27:07
+ That would never happen here, actually.
+
+主讲嘉宾Dr. Rudd  27:09
+ So you know that kind of density and the urgency and the pressure has led them to look at innovation very pragmatically and not just, you know, mention it as a hashtag or a green tick box exercise like we see in the Uk. I'm not sure about how I don't follow Us health policies so closely, but what do the leadership say when they talk about Ai in health is that let's try it and then kind of not really do it. But in China you really see it happening, so I think that that is the big difference.
+
+主持人  27:40
+ Thanks very much, really a lot to think about there. We have a room I think full of listeners here who have many things I'm sure to ask or to say themselves. Yeah, so let's start right in here. I don't know who you are.
+
+发言人6  28:02
+ Hello, I'm I'm from the college junior studying econ and Gov here. My question is on cooperation between countries. So I guess right now, with everything going on, even the news today, Us China relations kind of very, very wobbly. We'll see what happens next week in Shenzhen and things like that. But I was wondering what kind of cooperation there there was or there is between the Uk and China in terms of healthcare, What kind of benefits do does China reap from a cooperation or a partnership with the Uk? And then what does the Uk kind of benefit from from Chinese partnership?
+
+发言人7  28:44
+ 你太有意外。
+
+发言人6  28:45
+ Ukuk or yeah, in your experience.
+
+发言人7  28:48
+ Yeah, yeah.
+
+发言人6  28:48
+ Maybe in the embassy and kind of what happens when there might be kind of a disagreement in one area of policy and if that affects the healthcare area or.
+
+发言人3  29:01
+ 对呀！
+
+发言人6  29:02
+ If that's kind of separate, individuals like actually channel there. And that's pretty sturdy in terms of cooperation between two countries.
+
+主讲嘉宾Dr. Rudd  29:08
+ Firstly, I feel like I should be the one to speak because you all the act on Uk, China, Us China relations.
+
+主持人  29:13
+ No, you're the person who works in the British Embassy.
+
+主讲嘉宾Dr. Rudd  29:14
+ 我觉得。
+
+主持人  29:15
+ I'm the person who goes and gets a free dinner at the British Embassy. It's not the same sort of qualification.
+
+主讲嘉宾Dr. Rudd  29:22
+ So I mean, I could write, you know, you could write books about this? I think, whether Uk, China or Us China. Historically, it's been, you know, decades of very positive collaboration. But the caveat is that the characteristic of that collaboration tended to be the West teaching China. Very kind of patriarchal, you know we know better than you. China is a developing country kind of official development assistance. Almost like international development that was given, you know, even in the sixties, seventies, eighties, whether there was foundations like Ford or you know later Clinton and Gates, or through government programs on Hiv and Aids on infectious disease, on malnutrition, basic health system strengthening technical program engagement, similar to how in more recent decades, you see the U.
+
+主讲嘉宾Dr. Rudd  30:16
+ S in the African continent or in Latin America. Those types of technical collaborations to promote global health and health outcomes were long standing and very, very positive, because they were between experts, so scientists, doctors, professionals and because the style of the collaboration was sort of safe because the West felt like they were the ones teaching and they were the selling ones, you know, giving out expertise and funding very generously then they were very positive.
+
+主讲嘉宾Dr. Rudd  30:50
+ And I think the switch up now is that the collaboration is more on an equal footing, and I think emotionally, that's very difficult to swallow for the West. And specifically in biotech, it's it's very, very difficult. Like logical arguments like you know, all patients lives matter, or American patients need drugs, just as any other patients in the world. British patients do too.
+
+主讲嘉宾Dr. Rudd  31:19
+ Somehow that's not really good enough, and ideas of competition and empowerment and changes in the global order come to the forefront, so leadership in biotech becomes an economic issue, a security issue, an industrial capacity issue rather than a global health and global good issue. And that's what I saw when I was at the British Embassy, too. So when I actually arrived there, most of my job was to deliver something called the Prosperity Fund, and I had 20 million people laugh. It's a sad tale. It's a tragic tale.
+
+发言人4  31:54
+ 对对对！
+
+主讲嘉宾Dr. Rudd  31:55
+ So I had 20 million pounds of British government money to spend in China to do technical collaborations which were neutral and very positive. You know there was little you could say that was negative. I mean understandably, firstly the Uk doesn't have very much funding money anymore, its economic situation is not great and secondly, the Uk felt like China was rich enough. It doesn't need British money. Maybe it can benefit from Uk expertise, Uk expertise being better than Chinese health expertise, perhaps, but then you know that switch up meant that my job change.
+
+主讲嘉宾Dr. Rudd  32:31
+ You know that program was cut. My predecessor went around China signing all these Mau S promising amazing partnerships and then I had to firstly be stuck in Beijing because of Covid restrictions and then secondly, basically apologize over and over again and at that point you know this is funny now, but my kind of training in medicine of breaking bad news to patients I had to like deploy that time and again because I was facing very angry, you know, Chinese counterparts who've been promised money and partnerships and then went with nothing.
+
+主讲嘉宾Dr. Rudd  33:05
+ And because the Uk kicked itself out of that collaboration, then I think it harms the Uk in turn because it's not only no longer leading in setting kind of global standards in healthcare, but also then losing access into what China is really doing because I think access and insight is still useful, whether you're using that to boost your own security or knowledge or competitive edge. So losing out on that I think, is really risky.
+
+主讲嘉宾Dr. Rudd  33:33
+ And we do see that I think today being a risk in terms of kind of us, China, Uk, China, biotech and medical collaborations. I think I mean, maybe we can talk about this a little bit, but I don't know if you, all of you have followed the Biosecure Act or coins or Biza.
+
+主讲嘉宾Dr. Rudd  33:53
+ But these are proposed restrictions on Chinese biotech licensing or investments like various levels of restriction, which could potentially mean that certain Western farmer who have partnered with Chinese drug assets those can't happen, and that would be a huge loss, I think, for kind of science and for health outcomes.
+
+主讲嘉宾Dr. Rudd  34:20
+ But I guess how do I put this? It's such a complex situation. For example, after this, I'm flying to New York to give this like talk to investors about it's a very different angle to our conversation now about the risk of still working and finding Chinese biotechs to investors.
+
+主讲嘉宾Dr. Rudd  34:42
+ Is that still good in terms of science, so we should do it and therefore good commercial opportunity or other risks of potential restrictions coming into play, going to damage. And there's no answer to this, because if the restrictions do come into play, you can't give them a Mckinsey style three stage scenario of low to medium to high because there's no logic behind these decisions, whether it's from Congress or from Treasury or from anywhere else. They're purely geopolitical rather than pragmatic.
+
+主讲嘉宾Dr. Rudd  35:14
+ And I think that is, you know, a huge problem, What what can scientists and doctors and even industry actors who care about commercial stuff but don't care about technical progress. They only put their money where they see the really good stuff is if that doesn't happen because of these political decisions. In the sort of the same way we saw in the pandemic where politics got in the way of science to the detriment of, you know, lives everywhere, then that would be, you know, such a shame. So I think it's a very difficult situation today and I do wish that the Uk, Europe, Us could be a bit more practical, but it doesn't seem to be the I mean, even in the Uk.
+
+主讲嘉宾Dr. Rudd  35:58
+ I mean, as you might have read this, there's then all these pieces out about Uk, China, science, collaboration, kind of high risk and all of these things you know.
+
+主持人  36:07
+ On the other hand, Kierstan, who was all forgotten but briefly was the prime minister, did take not one but two heads of pharmaceutical companies out to Beijing back in January. It feels like a million years ago, but it was actually was earlier this year, which is a sign that clearly that liaison is not by any means to understand it. But I think you're right, It's complex, not not a problem, just to say because I know that you've got a kind of hard start and we've got a lot of folks here.
+
+发言人4  36:30
+ Yeah是的是的。
+
+主持人  36:30
+ Could we get some some more? Yeah, you know, lots of questions, so let's go. Okay in that case, but I'll take two at a time and then come back to you so we can shortly do that. So I think I saw Youtube James first the other two speakers here as they will come.
+
+发言人5  36:45
+ Thank you for this talk. My name is Lisa. I'm a practicing physician here and also a fellow at the Act Center. My question is about, like you said, probably you can write books about this question, But but why? Why is this update different in these different populations in Us, Uk and and of technology?
+
+发言人5  37:03
+ Or and probably also like when we do trials and it's sometimes challenging to get patients enrolled here compared to China and more more about your experience. I think you've grown up in China for a bit and and why some thoughts I had, which I would like you to comment on, is like, is this like democracy, autocracy, picture that angle?
+
+主持人  37:23
+ That nice, nice small question. I think we have to ask you just a little of your time if you're flying your to keep answers so well as you would like them.
+
+发言人5  37:31
+ 对！
+
+主持人  37:32
+ I just let's get another question in here and then we'll do the next round in a minute. Yeah, go ahead.
+
+发言人8  37:36
+ Hi, I'm Ben Clutier. It's a pleasure to meet you. Thank you for being here. My question is related to what you brought up around the Ai doctors. And specifically, I want to ask about this differentiation between the Chinese model of adapting to the Ai versus the West, because I think beyond sort of just political institutions or ideologies, there is also sort of a spiritual dimension to this, and you know, an element of human dignity that is a really big component of this, but I think a lot of not just Western, but I'm working with doctors in India and Africa.
+
+发言人8  38:14
+ They're also incredibly concerned about this type of usurpation of their human dignity is actually a term I hear a lot so.
+
+主持人  38:22
+ Great question, Ben, Thank you. Okay. So let's take those two different populations and Ai doctors and human dignity really?
+
+主讲嘉宾Dr. Rudd  38:28
+ Yeah, it's a.
+
+主持人  38:29
+ You come here. You get the workout, the internet workout.
+
+主讲嘉宾Dr. Rudd  38:33
+ I guess they're kind of they're kind of different parts of the same question, maybe uptake, you know, depending on perceptions of human dignity. Why do I begin? I? I don't want to regurgitate the entire book. I think Uptake is different just because.
+
+主讲嘉宾Dr. Rudd  38:53
+ The factors I said before, you know that the attitude towards technology culturally it's just a different way of living in a society that looks to technology as convenient as expectation. And so if you imagine every part of your life is digital, you book your food, you book your appointments, you go travel everywhere on your phone, you access technology in every part.
+
+主讲嘉宾Dr. Rudd  39:18
+ Then in terms of healthcare, it's like if it's not digital, too, it's sort of weird. You expect it to reach your expectations rather than exceed. And also the fact that there's this digital infrastructure these rails in place means that it's much easier to build tech onto an app platform or whatever, whereas kind of in other countries, you need to do it from scratch.
+
+主讲嘉宾Dr. Rudd  39:40
+ And maybe a poor analogy is like a shiny part onto a very rusty engine versus you know something very easy to integrate. So I think those are factors. There's also the piece that. There's also a piece that I mean, I guess I said it already again like. I, I think it's just I always.
+
+主讲嘉宾Dr. Rudd  40:11
+ I'm always very hesitant to talk about, like the collective versus the individual, because that's such a generalization of East as well, but the sense that you know what is, what is the Western sphere of your own data being so private to you like? That's a very particular belief, kind of of human dignity of your rights and so on. It's not that in China, they don't have that. I think it's just a different to generalize take on what healthcare means. Even when you think of someone being ill, it's not your own burden to bear.
+
+主讲嘉宾Dr. Rudd  40:48
+ It's actually sometimes your family members because they pay for you. They look after you. They sign a consent form instead of you, like in the film the Farewell. They don't tell you you're sick, they hide it from you like the own, the disease in your own body because they think they know better because there's and you know Arthur Kleinman, who was professor here. You know who's one of the I.
+
+主持人  41:04
+ And then you don't know. Great professor of anthropology.
+
+主讲嘉宾Dr. Rudd  41:08
+ Yes, you know, he talked about this a lot. In this book called Deep China, you know the sense that there's duty and like a collective burden and and your sense of self and and what health means to you. It's sort of it's interesting because you know health is so vulnerable and so particular, so this is a particular dimension in which transformation and change and how technology interacts with us, then kind of manifests in certain ways, and all I can do in this book.
+
+主讲嘉宾Dr. Rudd  41:41
+ And not being an anthropologist, not being a philosopher or a sociologist is kind of just hold together pieces that I'm seeing, but definitely I can't speak to or explain the reasons why I can only say, look, look at what's kind of happening, isn't it interesting to observe?
+
+主讲嘉宾Dr. Rudd  41:59
+ There's not enough comparative analysis on this, but it wasn't really interesting because tech is here to stay in healthcare, so let's watch how it unfolds and whether pieces are rejected. And then there's also I guess more practical pieces of a lot of these digital tools are consumer facing, so they're not regulated.
+
+主讲嘉宾Dr. Rudd  42:19
+ So then in a system like in China, where it's mostly public sector, if you also got a thriving commercial public sector out of pocket, then you can pay like you know, like one dollar for like a health access tech tool. And you know in many other countries you can't do that where there's a public health system so you can here. So those are kind of more practical reasons. Maybe again, in terms of human dignity, I don't know if I can answer that question, you know, I'm not the expert on those types of things.
+
+主持人  42:48
+ You say quite a lot about in the book. To be fair, I'm not in those terms, but it's.
+
+主讲嘉宾Dr. Rudd  42:51
+ Yeah, could you explain a bit more what you mean by human dignity?
+
+主持人  42:54
+ We can.
+
+发言人8  42:55
+ So I'll try. Well, I mean, I think it's sort of a religio cultural phenomenon for us, right? Like a lot of us are come from a you know geo Christian ethic that really puts like human dignity at the center of our existence and so that leads into sort of these ethical considerations about our knowledge and our data, but also about sort of, how we are interacting with each other.
+
+发言人8  43:20
+ And so, I I think there's this question that comes up a lot. I work with an organization that you know doctors or you know experts in particular, areas of healthcare are spreading knowledge and doing patient management with primary care physicians around the world and in China as well. But I think as soon as Ai comes into the conversation, and this is years ago now, everyone said, absolutely not right. This is not something we would consider because the human interaction is part of the value that we're bringing to the people.
+
+主持人  43:51
+ And that's part of it. We'll answer that right now. Let's get the next set of questions in because they may also relate to other areas that we'll go to this and then feel free.
+
+发言人6  43:56
+ 变快变变变。
+
+主持人  43:57
+ We'll give you a time to kind of put in some thoughts, but Ben, thank you for that.
+
+发言人7  44:01
+ Thank you so much So I'm an associate in Asia Center and I came here and I've got attracted by your fascinating topic and Ai and and medical what is happening in China, so even though I never studied any medical area but I got attracted by your topic.
+
+发言人7  44:22
+ Sorry. And especially, you mentioned since it happening in China and also what is compared with the Uk and and and United States, even Candle Square Candle Square Candles Square in in Cambridge. So I will teach a course a global politics, space and place, so I think your case is a vivid case study.
+
+发言人7  44:50
+ So my question is when I, when I heard all of your content of your, your book and I, my question is that what do you think of the the the Ai and medical experiences in China, and especially Ai Doctor, what impact for other the rest of the whole world? I mean, especially you mentioned the Uk and the Us, you are familiar with that.
+
+主持人  45:19
+ Great question. Thank you for that next one in here as well. Go ahead.
+
+发言人3  45:21
+ Thanks for being here. My name is Doug Cohen. I'm also a student of law and I'm Alicia fellow with Ash Center, and my question also relates to Ai doctors, so I think that there are certain initiatives by Tsinghua University to establish or they already established an Ai agent hospital, and there is also a similar initiative in Hainan province.
+
+发言人3  45:52
+ So I'm curious. Are these pilot projects or part of larger initiative by the Chinese government to incorporate Ai in healthcare? And how successful are these projects in terms of diagnosis and prescribing drugs? And also as a physician, what's your take about the use of Ai in healthcare in general?
+
+主持人  46:16
+ So we're getting a certain sort of themes in actually, just with it. Does anyone have a question in that area that they wanted to ask us as well or around? Okay, So let me come back to you on that?
+
+主讲嘉宾Dr. Rudd  46:23
+ Okay, maybe I'll answer this in two parts. So firstly, the Ai hospital and team parts of the Pesatanian world I know quite well, I think you would be a pilot. I think it's kind of sort of a brand. You can't really have an Ai hospital, it will be different small projects, kind of under an umbrella that sounds very nice to call it an Ai. It'll be called a digital platform with maybe Ai in the imaging department for Radiology Ai here and there, and then you can call it that to make it sound and look good and be impressive as an achievement.
+
+主讲嘉宾Dr. Rudd  46:59
+ But so in chapter three, when I talk about Ai health, I break it down into the particular levels in which Ai is integrated in health, and I think that might be helpful to just answer everyone's questions. Really, because I guess it seems so vague and fancy to talk about Ai in health and not really think about where it's reaching.
+
+主讲嘉宾Dr. Rudd  47:16
+ So I look at the body as a metaphor and I break it down into nerves, muscle and brain. So the nerves. Part of Ai in health is the sensation piece where the patients access the health service, so the ways in which Ai helps there are consultations, maybe a pre triage chatbot.
+
+主讲嘉宾Dr. Rudd  47:37
+ Maybe you know anything like an at home wearable, that kind of deciphers, you know, biomarkers, all of that is between the home and the hospital. So I count that as nerves in the system of the body, then the muscles is the action points. So diagnosis and treatment and that is supporting the health provider side, so super boosting the doctor, perhaps helping you know better quality of care that could be Ai imaging of skin of x rays, whatever that could be Ai scribes that help you know consultation go faster and that side of things and the final, which is the brain.
+
+主讲嘉宾Dr. Rudd  48:15
+ Is kind of the back end coordination? So using Ai for kind of system integration, big data tracking, whether that's on a ward or across hospitals. So I think if we break it down into those practical applications, whether me as a health professional or a digital health advisor, then I think about that very practically, and it's you know, the human dignity piece comes into it. Perhaps when it's patient facing, but when it's like practical tools that address certain technical questions or things you want to improve, then it's less about the emotional side of things. And I think as a clinician myself and interviewing doctors in China, they're pretty practical.
+
+主讲嘉宾Dr. Rudd  48:56
+ A Doctor, Li that I interviewed in Chapter Four. He's maybe in his sixties, but now he's put his name on the app, the Ai Avatar app. He uses Aia lot. It's not because he wants to. He's of an age where it's quite difficult to use technology. In his daily work, he had to be trained a lot, and his juniors are much better because he sees the whole trend of it. He knows he's going to be left behind. So in terms of a survival strategy, as a clinician, simply being a clinician is not good enough. In China, you can't continue to just be manual. You have to kind of comply even if the digital literacy gap impacts him as well as the elderly patients he's trying to treat.
+
+主讲嘉宾Dr. Rudd  49:36
+ So again for doctors, he's not worried about it because he thinks it will replace him. He wants to use it so he can be his best self compared to other doctors who are also using Ai, so it's that competition rather than kind of a workforce piece.
+
+主持人  49:53
+ Thanks very much indeed, that's great. Yep questions. Let's grab a couple more, and I think that will take us up to time. Yes, two, two here. Yep, go ahead, Yep.
+
+发言人4  49:59
+ Hi, how are you? My name is Palanciano. I'm from Argentina. My question is whether or not you think the pandemic has helped to accelerate the the the process to China to develop to be in the frontier, because in Argentina, we have had major concerns about the effectivity of the vaccines, But now we see China as a leader in the in the M and in development, do you think the pandemic has helped China to to lead the in the frontier or or no in China?
+
+发言人4  50:44
+ Great thanks for the yeah. I'm from South Korea and I'm presenting between so I think that the biotech company, Chinese Companies Achievement and Ai Doctor in China is fascinating.
+
+发言人5  51:02
+ Kind of so I'm showing some policy driven innovation effectiveness in China. And on the other hand, I also ask about some kind of cost related to some zero carbon policy. And I wonder how you can judge this as a.
+
+主讲嘉宾Dr. Rudd  51:18
+ 就是 copy policy kind of policy perspective or some。
+
+发言人5  51:22
+ Health innovation.
+
+主持人  51:24
+ Great. Thanks. So I think two last questions there, and also if you had any other wrap up thoughts you wanted to give us, we're just looking at the clock here. I think we have certainly have time for that, but just probably.
+
+主讲嘉宾Dr. Rudd  51:33
+ Is to my sensitive question, so it comes in every country around the world was digitized because they were forced to even countries that are very worried about technology and health were forced to do it because doctors couldn't see patients so they had to go online.
+
+主持人  51:37
+ So that's a lot.
+
+主讲嘉宾Dr. Rudd  51:50
+ And things like that, and in China definitely helped to accelerate even more. We probably compare and say if there wasn't a pandemic, where would China's digital health system be today? But we don't really need to think about that scenario. It doesn't matter where we are today. But definitely I mean, even in 2019, pre pandemic, I did a consulting project looking at Internet hospitals in China. And at that time since 2018, with the license and the law of an Internet hospital license was legally defined. They had gone from kind of 300 to a thousand or so by the time I did the the survey.
+
+主讲嘉宾Dr. Rudd  52:32
+ And you know, I interviewed various doctors and with lots of growing pains, you know, clinicians wasting their time doing kind of technical admin rather than seeing patients. So the burden was greater than the benefit. But since the pandemic now you know, I mentioned just now, as of 2023, there were over 3000 Internet hospitals and now in 2026 they stopped counting.
+
+主讲嘉宾Dr. Rudd  52:52
+ There's no need. All of them have an online platform, so that rate of acceleration driven by demand and expectation has really been helped by the pandemic, but they have been in the Us too, in the Uk too. But I think it for good. You know the same reason that the pandemic gave us the Mrna vaccine and acceleration we would not have seen in terms of scientific innovation and efficiency and speed and progress. And so sometimes urgency and pressure kind of drives, you know, amazing, you know achievements in terms of zero Covid.
+
+主讲嘉宾Dr. Rudd  53:29
+ Actually, I did this. I did a very small talk with Professor Winnie on on Tuesday here, and she's kind of Harvard. Th Chan, you know, expert on China's health system and governance, and internal, you know, health politics, and she says something you know, I thought was great, which is that zero Covid. You can only define it as a decision and outcome of the current administration in China. It's not representative of health policy making in a Chinese characteristic sense, and it's not really explainable in kind of health policy sense either, because it was definitely a political decision.
+
+主持人  54:13
+ To push a little further, would the vacation be that one particular person in China, very high placed, not decided that that was the Yeah.
+
+主讲嘉宾Dr. Rudd  54:17
+ Right? Yes. And and you can say the same about other seemingly devastating, strange, illogical decisions and to do with health policy, including the one child policy, you know you can define one person being countable versus various people influencing them.
+
+主讲嘉宾Dr. Rudd  54:36
+ So these sort of incidents or you know manifestations, we can't explain them in a practical way that makes sense, because you can never predict the kind of butterfly effects of what happened again. And then the what aboutism of that piece is, you know, definitely many people in China passed away were suffering all at once, and therefore that number in density seemed extreme, and then in other countries you know it was steady deaths, steady pain across the board.
+
+主讲嘉宾Dr. Rudd  55:09
+ So, then overall, the number of people that passed away was not perhaps more or less in China at the very end than it was at the beginning. Obviously, I say that with huge numbers of caveats for you know, mental health, you know quality of life versus quantity of life, like all of the detrimental impacts which are going to impact all of our generations from now forward.
+
+主讲嘉宾Dr. Rudd  55:32
+ But in terms of pure like death incidents and and that kind of thing, with zero Covid, it was a political decision just as the decision for China never to approve a foreign vaccine in China, even though efficacy rates were scientifically better. So you know, unexplainable basically.
+
+主持人  55:50
+ I learn as politics right on that note. Yes, it's a poignant note in a sense, but I think an important one. You've given us a tremendous range of things to think about, including, I think, the key takeaway. Which is that there is for all of us, wherever we do in the Us, Uk or elsewhere, a huge new landscape and ecology in which healthcare policy and Ai come together in ways that are highly innovative and regardless of what you think of them, certainly deserve much closer examination.
+
+主持人  56:20
+ They cannot get in this part of the of the world. So this is a signal achievement and we congratulate you on it. I'm so glad that you've taken some time before you rush off to see your investors in New York. I hope that's a good meeting and hope to welcome you back for further conversation here. Please, please, thank our speaker really well. And thank you all for coming today. It's.
+

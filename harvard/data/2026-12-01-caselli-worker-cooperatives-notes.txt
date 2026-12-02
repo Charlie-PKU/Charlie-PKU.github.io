@@ -1,0 +1,1626 @@
+主讲人  00:01
+
+ Okay, so Ben and Jason and everybody, thank you very much for the opportunity. It's always a bit like a you know, heart pumping harder when we're presenting at the tower, but very, very interesting and so the title of the book. Obviously it's an allusion to domesticity capital 21st century that come out just just among many other works, which is a book that does many, many things, not all of them super convincingly. But one thing that is certainly did with a big bang was to bring to a broad audience facts about increasing inequality in many advanced countries, Facts that have continued to be true ten years after his book and that include things like extremely sluggish growth of living standards in the bottom 50% of the income distribution.
+
+
+
+主讲人  01:06
+
+ In some places actually no growth whatsoever, and at the same time, massive concentration of income and wealth in the top few percentiles of the income distributions. Now, normally, I can take it for completely for granted that everybody in the room thinks this is a problem.
+
+
+
+听众1  01:29
+
+ No. No.
+
+
+
+听众2  01:30
+
+ 这个。
+
+
+
+听众1  01:31
+
+ Not Greg Greg is cheering.
+
+
+
+听众2  01:35
+
+ But you've got another vote for your side as well.
+
+
+
+主讲人  01:38
+
+ I was just going to say that I spent enough time with some of the people in this room to know that that assumption is not completely, but in this case. So all I'm going to say is that even if you don't agree with with many arguments for why this is a problem, some of those arguments, by the way, were articulated in a fantastic book on on the moral basis of growth.
+
+
+
+主讲人  02:06
+
+ But even if you don't buy these arguments, maybe you still kind of know deep down that this is not sustainable and that the pitchfork. And so even then, you may be interested in offering some alternative to various forms of pitchforks that you might might might like less.
+
+
+
+主讲人  02:27
+
+ And so I think even even if you're okay with with this, you may still be interested in in an agenda to address this, which is not the so do these numbers include transfers? No, this is market, so you can never fix this problem with transfers because you're not going to include it.
+
+
+
+主讲人  02:49
+
+ You mean you mean, but you mean tax and tax and tax and transfers? No, I mean giving money to poor people by a transfer payment? No, no, you are sorry, yes, so these is market incomes. If I showed you after tax and transfers. Obviously the the widening is less, but it's still being a very large widening, okay, and but we'll talk about more the taxing task. So I'm there is no way I'm gonna go over the whole presentation because there will be many, many questions I go, but I do want that. I do want to give you an overview of the book of the book that before I jump in.
+
+
+
+听众1  03:34
+
+ It's much.
+
+
+
+主讲人  03:36
+
+ So part one you know is why worker cooperatives and does begin Robert with a critique of the distribution in pre distribution approach, which is the usual proposal in response to this increasing inequality, and then, you know, I would like to say why I'm not convinced by these solutions and then I partly partly on the basis of the of the arguments here, I will say why I think worker cooperatives could be a better solution and also talk about what are the typical Italian benefits of cooperatives.
+
+
+
+主讲人  04:12
+
+ Then, with that done, the bulk of the book is really about the economics of worker cooperatives, and that is something that is partly based on my own reflections, partly based on which I discovered, which I wasn't completely aware of before starting the project.
+
+
+
+主讲人  04:35
+
+ But to now to be very rich from the mainly from the eighties, which develops a lot of the arguments that support worker cooperatives and and so. And then and third, also, you know a bit of common sense. So, that in that part, I talk about a little bit of empirical evidence.
+
+
+
+主讲人  04:55
+
+ And here there is one fact I want to anticipate from there, because I think it's going to be useful to have it on the on the table, in the data. If you compare labor productivity or other measures of productivity of worker cooperatives with comparable conventional firms controlling for observables such as industry firm size and so on, you almost universally find that worker cooperatives are at least as productive as conventional firms.
+
+
+
+主讲人  05:29
+
+ In the data in many studies, they actually statistically, significantly more. In most studies, they are less productive. So I just put it up there, and that motivates, then a search for theoretical explanations for why all the alternatives might be as efficient, as productive as conventional firms.
+
+
+
+主讲人  05:51
+
+ And of course, obviously these are not perfect instruments, and so there's a discussion of shortcomings and challenges. And then partially based on that analysis of shortcomings and challenges, there is part three, which is how do we get to an economic system where there are many more worker cooperatives and that divided, you know, to a kind of bottom up agenda from the classroom stuff and potentially a top down agenda with the government leading that change.
+
+
+
+主讲人  06:19
+
+ Okay, so that's the overall feature, so let me start with part one briefly and talk about. Sorry. No before I do that one throughout all part of the book is that as I write the book, I try to distill principles of cooperative design and these are principles that will enhance the chances of success of the worker Cooperative and I summarize the set of principles that gradually develop with the agronomy Ic codes and where Ic stands for incentive compatible codes.
+
+
+
+主讲人  07:04
+
+ And so the idea is, can we design worker cooperatives? Or can we learn from successful worker cooperatives in a way that they are designed to take into account even individual incentives, even self interest, and not be dependent on things that are outside of the usual kind of set of assumptions that economists make about individual? So first first point is my skepticism about redistribution as a solution to this problem.
+
+
+
+主讲人  07:40
+
+ There are various arguments in the book I just mentioned. Some few ones. Some are on the side of desirability. Obviously, there is the classic public finance argument about distortionary taxes when when you have this gigantic increase in market incomes, the kind of redistribution you need for a you know, returning to levels of after tax inequality that are maybe more similar to what we had in the Eighties are pretty gigantic. That may be potentially very distortionary but also, I think possibly more profoundly. I think we're we're heading towards in a direction whereby if we rely on a redistribution as the mechanism to contain inequality, we are looking at a situation where a very, very large part of people's income, people in the bottom 50% income is coming from subsidies as a possible.
+
+
+
+主讲人  08:38
+
+ So we're looking at a progressive divorce between a person's income and a person's work. And I just think there are many, many reasons, from a psychological point of view, from a cultural point of view, from a social point of view, to be concerned about a world in which people's work and people's ability to pay for themselves and their families become separate.
+
+
+
+发言人5  09:06
+
+ I thought pretty soon none of us will be working right.
+
+
+
+主讲人  09:10
+
+ Yeah. So I have.
+
+
+
+听众2  09:11
+
+ That was yesterday's seminar. Is the macro one that was.
+
+
+
+主讲人  09:17
+
+ Yeah, so Ii think I have a whole set of arguments for why Ai is a further reason why we need to quickly to go to work a cooperative and and we can talk about that, but let me talk about that now. So 101 of the features of Ai is that so Ai is doing two things.
+
+
+
+主讲人  09:43
+
+ Potentially. One is to just just massively accelerate this, this this process of of increasing award because it concentrate enormously the benefits of the benefits of growth into the hands of the the employers, those who deploy Ai in firms. So 101 thing that award cooperative does is that it brings profit into it, distribute the profits among all the members of the firm. Let's talk about in a second. And so it is one way of distributing profits much more equally.
+
+
+
+主讲人  10:30
+
+ But the second thing is, you know, Ton has this, this view of pro worker Ai, He's making his argument that Ai doesn't have to be designed to substitute for workers at all costs. In a world where the demand for Ai products comes from worker cooperatives, I argue in the book it is quite possible that that demand will also change direction and it will be more directional, complementing workers.
+
+
+
+主讲人  11:04
+
+ Okay, so so. I gave some arguments for why distribution may not be desirable. By the way, that's one reason why I in the book I try to say if you're a conservative, especially a cultural conservative, you should like that you should like this because it's a solution to the inequality problem that keeps work at the center, that doesn't resolve the problem through subsidies and handouts.
+
+
+
+主讲人  11:28
+
+ It solves it by keeping work and living standards attached to each other, so I think it should be much more appealing to conservatives than the. And then there is an argument more for the leftists, which is, if you try to achieve more equal living standards by distribution, you may succeed in the short term. So we can imagine a situation in which 2028 the Democrats win everything presidency, Senate Congress on a platform for massive redistribution.
+
+
+
+主讲人  12:07
+
+ But the problem is that this eras of big increasing distribution, they tend not to stick, and they tend not to stick because the financial elites economically expressed interests tend after the fact to begin eroding these policy changes that increase the distribution. And so. And that's because of the concentration of wealth that leads to a concentration of political power and so on. On all these grounds, I'm a bit skeptical about the institution.
+
+
+
+听众1  12:42
+
+ Just to pause, that seems like a generalization to make for the U. S Because Social Security is stuff, unemployment insurance is stuff, food stamps is stuff all all. If you just think of all these things we didn't have a hundred years ago, they're all still with us.
+
+
+
+听众2  13:02
+
+ They generally get expanded over and over again.
+
+
+
+听众1  13:04
+
+ 是。
+
+
+
+听众2  13:04
+
+ Including by a Republican president, most of them get expanded up until last year. No, no, no. I'm stressing your argument.
+
+
+
+听众1  13:11
+
+ So social security has never disappeared and large part of the retired elderly, and that is their main source of income these days, so at least in the Us context, some of them seems to work with a wrench.
+
+
+
+主讲人  13:27
+
+ So this is an argument for about the distribution as compared to what you do.
+
+
+
+听众2  13:34
+
+ 哎呀，可以再这样。
+
+
+
+主讲人  13:35
+
+ To prevent the kind of increasing inequality we're seeing, so you know.
+
+
+
+听众2  13:38
+
+ The Republicans are right.
+
+
+
+主讲人  13:40
+
+ Despite these things we are seeing even after tax and transfer inequality increase very dramatically, right? So if you say you know, the the benchmark is we're going to try to keep we we're going to try to keep after the tax. I think that's a very important problem increasing all the time.
+
+
+
+主讲人  13:59
+
+ Clearly there's been a success, a success in preventing that from happening. So so all of these things lead me to suggest to you that we may want to look at a solution where, instead of trying to resolve the inequality from the market ex post after wealth is created, we try to look at a solution where the creation of wealth and its more equitable distribution happen simultaneously.
+
+
+
+主讲人  14:33
+
+ So we don't say let's let's create a certain distribution of wealth, and then let's fix it afterwards. Let's create the more equal distribution at the same time as we as we as we create wealth. And that means we need to look at a firm level because it's in firms that wealth is created and wealth is first distributed.
+
+
+
+主讲人  15:01
+
+ So let me talk about worker managed firms briefly and tell you what they are. First of all, these are firms that have no outside owners, so you think about the firm essentially being a legal entity that owns itself and in which workers elect a board and management, or maybe they elect management directly via a board.
+
+
+
+发言人6  15:25
+
+ Are you gonna? I mean, so far, it looks like you're describing Anthropic.
+
+
+
+主讲人  15:31
+
+ Well, yeah.
+
+
+
+发言人6  15:31
+
+ And I'm just saying, yeah, and and so I'm just trying to figure out so tech firms look an awful lot like this, so you're gonna tell us why? That's because that seems to make things worse, not better. Yeah, at least that's my casual observation.
+
+
+
+听众2  15:43
+
+ Will they reduce inequality within the firm?
+
+
+
+发言人6  15:45
+
+ Well, maybe maybe not. We can discuss the you know Robert's janitor, but.
+
+
+
+听众2  15:52
+
+ The anthropic janitor works for a different company there are.
+
+
+
+发言人6  15:55
+
+ Yeah, that's true. Okay, so anyway, are you gonna?
+
+
+
+主讲人  15:59
+
+ Yeah, so the difference. So the difference is two, two differences, one smaller, one bigger. The small difference is that, of course, the shares in Anthropic are not distributed equally among the people who work there. But more importantly, the difference is that Anthropic shares are tradeable so you can buy and sell those shares, especially after the Ipo.
+
+
+
+发言人5  16:27
+
+ It's not just the anthropic.
+
+
+
+主讲人  16:27
+
+ Not for control. Sorry.
+
+
+
+发言人5  16:30
+
+ Shareholders do not elect the board board is elected in the Antarctic.
+
+
+
+主讲人  16:34
+
+ Yeah, yeah, yeah, that's a difference.
+
+
+
+发言人5  16:36
+
+ A trust which chooses the board.
+
+
+
+主讲人  16:39
+
+ Yeah, so that's that. What?
+
+
+
+发言人5  16:40
+
+ It's it's a difference.
+
+
+
+主讲人  16:41
+
+ So that's another. That's another. That's another.
+
+
+
+发言人5  16:42
+
+ Model其实这是一个。
+
+
+
+听众2  16:43
+
+ But how probably Anthropic isn't the most responsible company? How do you raise capital if you don't give outside people a say in anything?
+
+
+
+主讲人  16:54
+
+ Okay, so let me tell you about my skipping 20 slides. Let me let me tell you what my financial system have financial system, my financial system works like this, you have, of course you have these order cooperatives in the producing for the market goods and services. Then you have a financial system which is made up of pension funds, which is, by the way, a huge part of the financial system right now is pension funds, and these pension funds are themselves worker cooperatives and there are many of them, and they compete with each other, and what happens in this economy is that workers, save in the form in these pension funds, dispersion funds, lend back to worker cooperatives in the market for goods and services, and of course they do that in a diversified way, because they they lend to a whole bunch of different firms, including entrants.
+
+
+
+听众2  17:55
+
+ But there's no equity in your world, there's only debt financing.
+
+
+
+主讲人  17:56
+
+ There's not. It's all, it's all loans, loans from the petrol map.
+
+
+
+听众2  18:01
+
+ Well, that is when they go bankrupt.
+
+
+
+主讲人  18:03
+
+ When they go bankrupt, the same thing happens. That happens now that they that they all, that the creditors, which is the pension funds, they get the assets that were collateralized.
+
+
+
+发言人5  18:11
+
+ So they become a shareholders, so at that point it becomes owned by outside.
+
+
+
+主讲人  18:21
+
+ They get the assets, they get the assets so the assets become part of the asset pool of the.
+
+
+
+发言人5  18:27
+
+ Yes, but I mean if they want to keep the thing going.
+
+
+
+主讲人  18:27
+
+ 我们的练的。
+
+
+
+发言人5  18:29
+
+ They would now be outside. That's what creditors, I mean, not through a bankruptcy proceeding if if there's a reorganization.
+
+
+
+主讲人  18:40
+
+ Yeah, yeah, they. Well, I haven't thought about it too much, but I you know they they can invite bids for workers to come in and as a worker cooperative, manage these these assets.
+
+
+
+发言人5  18:54
+
+ 晚上为什么他意思的？
+
+
+
+主讲人  18:54
+
+ And they they let with exactly like in any worker buyout the the owner says okay the the deal is this. Here are the assets you owe me now, and so you will not pay interest out of the profits or out of the cash flow for future things just like, just like now when you know which is something that happens not completely infrequently, is that a an entrepreneur who wants to retire and wants to kind of pass on the firm.
+
+
+
+主讲人  19:31
+
+ There are cases where they set up worker buyouts in which the the the the owner, transfer, the control of the firm to the workers in the cooperative and the cooperative will pay pay overtime back to the owner.
+
+
+
+发言人5  19:50
+
+ It's like saying there's new dad or something. You're you're always.
+
+
+
+主讲人  19:52
+
+ Yes for correct. So let me talk about some of the so by the way, as I'm completely clear, I mean none of this. None of this is in any way imaginable, incompatible with free markets, so these firms complete completely complete, completely freely on free markets or completely free free markets. In fact, one of the arguments in the book is that you are much more likely to preserve free markets from Monopoly if you have worker cooperatives operating these markets than if you have large corporations that then lobby the government to weaken antitrust laws.
+
+
+
+发言人5  20:38
+
+ Can I? Can I just go back to this point? You're you're basically if if if I am a worker property that I borrow and I default, then nobody can buy my firm. I mean if somebody in a bankruptcy proceeding goes up for sale.
+
+
+
+主讲人  20:54
+
+ Yeah, yeah.
+
+
+
+发言人5  20:56
+
+ The highest bidder is someone who wants to run it as a regular company.
+
+
+
+主讲人  21:00
+
+ So so. Nothing stops. Nothing stops.
+
+
+
+发言人5  21:01
+
+ Would you allow that or not do that?
+
+
+
+主讲人  21:02
+
+ And yes, I allowed it another cooperative, another cooperative can buy the assets.
+
+
+
+发言人5  21:06
+
+ No, no, no. I suppose it's just a regular person who wants to run it as a standard for profit company now.
+
+
+
+主讲人  21:12
+
+ Yeah.
+
+
+
+发言人5  21:13
+
+ You allow that in a bankruptcy proceeding.
+
+
+
+主讲人  21:19
+
+ I don't know. I don't think about that.
+
+
+
+发言人5  21:23
+
+ Because if you do this, all of these will be temporary. Yeah.
+
+
+
+听众2  21:28
+
+ You're not like banning every other form of.
+
+
+
+主讲人  21:30
+
+ No, No, Not yet.
+
+
+
+听众1  21:34
+
+ 我。
+
+
+
+主讲人  21:36
+
+ I want to get there, but I think I feel sorry. Yes, I I.
+
+
+
+发言人7  21:39
+
+ That's when the pitch for.
+
+
+
+听众1  21:40
+
+ In your plan, is it necessary that there be no outside owners at all, because the example I have in mind is all these Wall Street partnerships that must qualify as what you think of as a worker owned cooperative?
+
+
+
+发言人5  21:56
+
+ Yeah, yeah, yeah.
+
+
+
+听众1  21:58
+
+ Either have sold or are selling minority shares in themselves on the capital markets.
+
+
+
+发言人2  22:04
+
+ Yeah, yeah.
+
+
+
+听众1  22:07
+
+ Most of the investment banks already have done so, and I shouldn't say most. But a large number of the law firms now are beginning to do so, and typically they're looking to sell maybe 30% of the equity in the firm to some outside thing. Does that disqualify from your?
+
+
+
+主讲人  22:27
+
+ Well, let me let me say why, let me say one reason why I I'm not that enthusiastic about that. Let me just come to that in a second, so let me just go through this thing here. So some of the why? So why does cooperative have egalitarian benefits?
+
+
+
+主讲人  22:46
+
+ One obviously we already touch on. Is this less paying accordingly? But another one is. So how are the wages determined here? Okay, so wages are going to be determined by? I don't know how to proceed. You're not going to tell me so wages are going to be determined by management making a proposal to workers and workers basically accepting or or not accepting it in practice. What we see successful working cooperatives do is they tend to have some inequality.
+
+
+
+主讲人  23:21
+
+ So you know management gets paid more than rank and file workers and so on. There is a gradient, but it is much less extreme than in commercial firms, so they tend to end up in somewhere somewhere somewhat unequal, but not not nowhere like nowhere near where Ceo gets 500 times.
+
+
+
+发言人7  23:38
+
+ When the most talented workers want to go work with non worker workers.
+
+
+
+主讲人  23:41
+
+ Yeah they they will some so let me talk about that I can. I just finish this the.
+
+
+
+发言人7  23:47
+
+ 找你事儿呗！
+
+
+
+主讲人  23:48
+
+ Yeah. So. So one of coming back to Ben and then coming back to so one one of the one of the things that if you absolutely don't have ownership shares in the firm, then that's eliminated and it goes back to the workers. It all goes back to the so now is the profit share goes entirely to the worker. Now, part of the reasons why inequality has increased so much over the last 50 years that the labor share has decreased a lot.
+
+
+
+主讲人  24:24
+
+ And by most accounts, the profit shares has increased significantly. We think there have been significantly increasing in markups. There is significant evidence of increasing monopsony power in labor markets so the profit share, pure profit share has increased.
+
+
+
+主讲人  24:40
+
+ So when you have when you don't have outside owners, that's that's all and third, is and this is coming back to your, your thing of your question, Ben. Precisely because you don't have tradable shares, because because there's firm that own ownership tradable shares, it is very difficult to create gigantic ownership stakes in the economy, which are, I think, one of the main vehicles that have been used to create this extremely large individual and family fortunes.
+
+
+
+主讲人  25:16
+
+ And so you remove this vehicle for extreme concentration of wealth. And so that's one reason why I think it's it's it's desirable now. So then then we need to talk about whether you're going to lose your best workers to do that. So here is what I, how I think about it. There are three things I want to say about that.
+
+
+
+主讲人  25:38
+
+ So first of all, is if you look now at successful worker cooperatives, clearly the fact that there are quite a few people who are very happy to take a compensatory differential or a compensatory discount to work in a worker cooperative rather than a corporation, right? Just like you know, many of the people in this room could make more money by working in a business school or or consulting. Or you know, or working for a hedge fund, you know almost everybody in this room could make more money doing something else.
+
+
+
+主讲人  26:14
+
+ We choose not to do that. So for a similar reason, there are people who are quite quite happy to take a compensating discount to working over the corporate, and that's probably because it provides a little bit more meaning, a little bit more sense of mission, a little bit more sense of usefulness to the people around you. So then so that's point, number one point number two is what is the latent supply of people who are willing to take a compensating discount to work in a work for a work?
+
+
+
+主讲人  26:51
+
+ So one of the things that is very, very clear from anecdotal accounts, data and so on is that there is an incredible lack of awareness of the worker cooperative form that one of the reasons why we have very few cooperatives is that people don't know about this, and many, many of the people who know about them have a lot of prejudices about them like it's communism and things like that. So so my suspicion is that the latest supply is there for many, many, many more people who will be quite happy to to do what we do, which is to take a competitive discount to do something more rewarding. I do think that a later supply is probably very different, different countries based on culture, so you know no offense.
+
+
+
+主讲人  27:41
+
+ But I think in the Us it's going to be smaller than in other places, but I think it's there now. Having said all that, I actually don't think it would be the end of the world. If war hopes ended up having to accept up a bit more with infer pay inequality. I think it would be it would be all right, because you have other benefits in terms of lowering the quality, and so I'd be I'd be, you know, prepared to to be okay with with more inequality. That's that's how I think.
+
+
+
+听众1  28:13
+
+ In your definition of a worker, cooperative is every worker a part owner?
+
+
+
+主讲人  28:22
+
+ Yes, there are. It's a one worker, one vote. That doesn't mean that you are making all the decisions all the time. In a perennial assembly you elect. Management and management has power. So if you walk into one of those firms, you can't tell it's a worker co because the management is the management. The basic management makes decision only. I mean there is difference who they are accountable in a corporation, they are accountable to this remote and the future shareholders in a coop.
+
+
+
+主讲人  28:54
+
+ They are accountable to the workers. That's the difference.
+
+
+
+听众1  28:58
+
+ In that case, my analogy to partnerships is wrong because in a partnership, the partner, it's the partners who own it and a lot of people are employees.
+
+
+
+主讲人  29:11
+
+ Yeah, it's so there are.
+
+
+
+听众1  29:13
+
+ You, but you have no employee.
+
+
+
+主讲人  29:15
+
+ I have no employees so I I I say no employees. Now that's not to say that all worker coops in the real world don't hire employees, they do some some do, but I say that's nominated here. Okay. So so just to just to say so. The most recent attempt to quantify numbers is 2017, where they found about a quarter of a million worker coops worldwide, about 11 million.
+
+
+
+主讲人  29:52
+
+ Now these are the ones that we are actually able to count in the report, they clearly says. You know, we are missing a huge number. Their estimate is maybe multiplied by four. So these are obviously tiny numbers in terms of incidents of employment and firms in the world.
+
+
+
+主讲人  30:10
+
+ But in absolute terms, this tells you that this is something that actually happening on the ground, and I want to skip the the examples from Italy, but you know there are some great stories I can tell you about some of these. So now obviously the big question is okay. Worker coops. Maybe they can curb inequality, but you know is what's the price to pay for that reduction?
+
+
+
+发言人6  30:37
+
+ Are you going to tell us something about what happens to individual wage fluctuations? Because I thought, yeah, okay, because individual, I mean, yeah, usually we have these sort of contracts that stabilize our wages implicitly, and that's a good thing.
+
+
+
+主讲人  30:48
+
+ Yeah, I think.
+
+
+
+发言人6  30:53
+
+ And you're going to destabilize them now intentionally.
+
+
+
+主讲人  30:54
+
+ I'm gonna be, well, no. I'm gonna say something that I hesitate to say, because here is what here is, what I think about it. So our story, we tell ourselves, is that we have these fixed wages and then the employers is taking all the risk employees now, if you, my reading actually is that a lot of the time these fixed wages are something that end up hurting the worker, because what it means is that when the firm is in crisis, the solution is to fire. And and in fact, in the data, one thing that we found that people have found is that if you look at if you compare over time conventional firms with worker coops, when when they, when they, when they when they have a recession or a crisis, you tend to see the conventional firm firing people, in some cases actually shutting down the firm.
+
+
+
+主讲人  32:02
+
+ And then you see and instead you say the worker coops what they do, the worker, they deliberately say okay, we're gonna pay yourself a bit less. We're not gonna be tied to this fixed wage. We're gonna we're gonna pay, pay ourselves a little bit less for a while, and then when the session is over, we're gonna go back to where we were before.
+
+
+
+主讲人  32:21
+
+ And this is not zombie. This is not zombie survival, because you can see this like five years later, ten years later, survival rates are higher for the crops. And it's also the reason why many worker coops are actually born of of firm crisis.
+
+
+
+主讲人  32:37
+
+ So there are so many stories where the employers say we need to shut down. Sorry guys, and then the workers say, actually, we don't believe you. They organize a worker. Bia, you know, And some of some of the some of the coops I showed you in, the I didn't show you. But I flicked through in Italy that I show you that they're born and got you these things, and they're still running 15 years later, expanding **ing in all the world and so on. Okay, so this is the result that Ii foregrounded before so 15, plus studies in published in peer reviewed journals comparing worker coops with conventional firms.
+
+
+
+主讲人  33:22
+
+ In some cases they do the before and after so before you know, transition from worker coop to conventional firm, many different countries, and then controlling for observables like industry size and other observables, And there are exactly zero of these papers that show a higher level of productivity in conventional firms. Some of these studies have Tfp, some others have return on assets, so there are other measure of of success and efficiency, but there is zero that show a statistically significant drop for for for a coop.
+
+
+
+听众2  34:02
+
+ Isn't that like just a really narrow part of what a business is like the owner who starts a business and puts everything into it or the capital you attract to grow your business?
+
+
+
+主讲人  34:09
+
+ Yeah, yeah.
+
+
+
+听众2  34:13
+
+ I mean, there's so many different stages of it than just a static point.
+
+
+
+主讲人  34:17
+
+ Yeah, yeah, yeah, yeah. So we agree, so yeah, so this is this is a static comparison. Let me, we'll come. Let's come to that, you know, we'll talk about that now. One thing about these things that need to be very, very upfront is that none of this is causally identified, so these are all these are all comparisons of. These are all cross sectional comparisons. There is no.
+
+
+
+主讲人  34:44
+
+ There is one paper that comes somewhat close to causal identification, but it's not really there, so I think this is this is really a missing paper, the one that does the causal identification. Having said that, I do think there are very strong logical reasons not to be surprised by this result and to actually to expect it.
+
+
+
+主讲人  35:06
+
+ And so that's what I want to go into now to just to say, you know, why would we expect level relativity to be higher in a conventional firm? So I want to. I want to go over these things. So the first one is something that the literature of the eighties.
+
+
+
+主讲人  35:22
+
+ I I alluded to peer monitoring and this has to do with with shirking and effort. So you know, the the applied theory relationship on on on labor relations on employer and employee relationship has 101 overarching topic, which is the topic of of shirking.
+
+
+
+主讲人  35:43
+
+ And that's that's, you know, by far the the most studied problem, which is the moral hazard between the employer and employee, and that that moral hazard typically leads to some combination of suboptimal effort by the worker because monitoring is imperfect and and or monitoring cost paid by the firm, which is also inefficient.
+
+
+
+主讲人  36:12
+
+ So there is there is an intrinsic and efficient to the to the standard firm where you have a manager and you have a worker and the manager is trying to figure out the work. Now in firms what something that is being recognized both because it makes sense and because there is survey evidence, I show this there is a huge amount of embodied knowledge in the workforce about other workers effort.
+
+
+
+主讲人  36:41
+
+ I work with other people on the factory floor or on the office floor. I can tell how many coffee breaks they take. I can tell how much time they spend checking social media and all that stuff, but the problem is that by and large that all that information that is embodied in workers about other workers effort is hard. It's difficult to assess for the for the employer.
+
+
+
+主讲人  37:07
+
+ In fact, as I you know, my typical example is that you know if I see someone if I'm on a factory floor or or an office work and I don't particularly like the boss and I see I see a coworker slacking off, you know, I'm not particularly bothered by that.
+
+
+
+主讲人  37:22
+
+ In fact, maybe I even like it that they are, you know, sticking, sticking to the market. But in a worker coop, that can be quite different because if I see a colleague who is lacking off, they are hurting directly me because we are all residual claimants and so there is a natural incentive that is present in the worker coop, much less easily exploited in the employer employee relationship, to enforce peer monitoring and make sure that you know the workers enforcing each other each other. And for what is worth, there is definitely anecdotal evidence that this is going on many, many accounts of, for example, transitions from conventional firms to worker cooperatives where management says we don't need to check them anymore.
+
+
+
+主讲人  38:17
+
+ They they do it themselves. We actually have. We're able to cut the number of or the cut the cut, monitoring costs, and all that. That's that's one seemingly straightforward advantage that worker Coop have over conventional firms that would help explain why they are a treatment productive, if not more productive. The other thing now we're moving into corporate corporate finance monitoring of management.
+
+
+
+主讲人  38:44
+
+ So we already kind of alluded to this when I talked about the distinction between managing being accountable to absentee, remote and very dispersed shareholders versus being accountable to workers again, colossal literature in economics, about the agency problem between created by the separation between ownership and control in corporations and the fact that again, that problem has not been solved to particularly satisfactory. You know, five Adj, you know, party with Angelina Jolie and all these things now they now move to Worker Cooperative and the situation could be very different because the workers they are there every day.
+
+
+
+主讲人  39:31
+
+ They are every day in the firm working and experiencing directly on their day to day work, the consequences of the decisions made by management. They can see if the new the new person who comes in their branch is the nephew or of the of the Ceo, or actually someone who seems to to know what they're doing. They can tell if when they raise an issue it gets solved or doesn't get solved. They can tell again, as we said before, if workers still lack of get disciplined or don't be disciplined, and so they have much more direct information about what's going on inside the firm than do these remote shareholders.
+
+
+
+主讲人  40:13
+
+ And so once again, the worker co will tend to do much better, potentially than the corporation into solving this very well known. I mean, Adam Smith pointed out the problem of separation of, so they're going to do much better with this problem of separation between management and control.
+
+
+
+主讲人  40:35
+
+ Another thing is flow of information. I'm going to go faster on this last two because I want to move on to other things, but a lot of information, so again, we know that workers have a lot of information they use in management. Management also is more effective if they can confidently convey information to workers and explain things.
+
+
+
+主讲人  40:55
+
+ Again, there is a literature that not as big as the other, but there is a literature that explains why in conventional firms there are problems for mutual trust whereby it is difficult for workers to confidently pass on information upwards and for management to pass information downwards. In a cop, you have conceptual reasons to explain that to be easier. And also there is the problem of the you know, the two directional hold up in human capital investment. Again, Williamson and many others have studied that in corporations, but again, work cooperatives should do much better in overcoming the hold up problem in human capital.
+
+
+
+主讲人  41:38
+
+ So there are there are plenty of reasons to think that work cooperatives in a static sense. Jason, I agree, can do better than so. Let's come to then let's move to what Jason wants me to talk about, which is some of these more dynamic things.
+
+
+
+主讲人  41:58
+
+ So one question that you will ask at this point, I'm sure is if cops are so great, why there are so few of them. And so that's obviously the question that was that was looming in everybody's in everybody's mind. So I want to try to address that. And I want to say there is a there are again. There are two parts of this, and one part of this is private benefits versus social benefits. So I want to. I would like you to think about as the worker cooperative as bringing a bunch of social benefits. Okay, so you're going to produce output, you're going to produce that you're going to do that more equitably, and then there are also other social benefits I haven't talked about now, but I'll talk about later, such as arguably less externalities on society and also protection of free markets.
+
+
+
+主讲人  42:57
+
+ And so there's going to be a bundle of benefits, social benefits and because of all the things I said. I believe that the social benefits of creating a firm as a worker cooperative exceed the social benefits of creating it as a conventional firm. However.
+
+
+
+主讲人  43:17
+
+ When you start thinking about the private benefits of creating a firm as a worker, cooperative or a conventional firm, then it's very different because if I'm a prospective firm founder and I have these two options, I'm going to capture a much bigger share of the pie if I enter as a private, as a private firm and and so I'm going to cook a smaller pie. But because the share I'm going to capture is much bigger, I'm better off. I'm better off doing that. So I think that's one reason why we have very few worker.
+
+
+
+发言人5  43:56
+
+ By your by your argument, that's not obvious to me. I mean, you could set up your phone. Maybe initially as a for profit firm, and then you know, once it's going, you realize these workers are going to be so much better at so much more productive if they're owners, so I'm going to sell it to them. They're going to borrow. You know you love this borrowing and I don't. But anyway, they're going to borrow a lot of money, they're gonna pay the owner, and now they're gonna be a happy and productive worker for that's what we ought to be seeing.
+
+
+
+主讲人  44:29
+
+ Hundred percent that's for that. There's still this harp here that we need to do. But what you have articulated is one of my policy proponents, which is that we do exactly that we encourage.
+
+
+
+发言人5  44:47
+
+ Why? Why isn't it happening now?
+
+
+
+主讲人  44:48
+
+ Well, because the ecosystem in which we are operating now is extremely averse to worker cooperatives, okay, so let me let me talk about that for a second. So the first thing to say is that there is an enormous lack of awareness of the worker cooperative form, and when there is awareness, it's actually completely shrouded in prejudice, right? So if I am that person that you just described, started the firm, do it a bit and now they want to say pass it on to the workers, they are not. In many, many cases they're gonna have no idea that's even an option. Okay, and that's that.
+
+
+
+发言人5  45:31
+
+ We sophisticated founders about ignorance.
+
+
+
+主讲人  45:36
+
+ Look, the lack of knowledge and understanding about what the cooperatives is gigantic. I mean, I talk to Soviet people all the time and I can promise you that nobody knows almost anything about it. And if again, if I, if I, the typical answer is but that's communism, so I don't think that we have that level of knowledge and awareness in the common?
+
+
+
+主讲人  46:01
+
+ Yeah.
+
+
+
+发言人2  46:01
+
+ In the 1970s in the Us, the Kelso model was very talked about. And and what study, what studies indicate about the performance of firms that are Kelso versus competitive firms that are not Kelso? There's some, some embarrassing.
+
+
+
+主讲人  46:15
+
+ So cancer is that is the easy it is easy right is is is the easy cancer? Is the easy? Yeah yeah.
+
+
+
+发言人2  46:18
+
+ Huh? Yeah, yeah. Louis Kelso, right, right? Russell Wong.
+
+
+
+主讲人  46:22
+
+ Yeah, yeah, so okay. So you know these, these 15 studies comparing the world cooperatives with conventional firms, and so there is a huge literature doing the same thing with Eops and conventional firms, and they also tend to find higher productivity in Eops.
+
+
+
+发言人2  46:38
+
+ Rate of employment growth significantly.
+
+
+
+主讲人  46:41
+
+ Yeah, yeah, that successful.
+
+
+
+听众1  46:44
+
+ Every.
+
+
+
+主讲人  46:44
+
+ And then and then Oliver, even if you do know about it, even if you do know about this and you want to do it, you just don't have the in many, many places. You just don't have the infrastructure in terms of accountants, lawyers, advisors that will set it up for you.
+
+
+
+主讲人  47:05
+
+ And this is a complicated process, so you know there are plenty of times, plenty of places where you want to run an accountant, theyear-on-yearou say. I want to start a firm or I want to. I want to retire. What should I do? What are my options? They're going to tell you private equity or sell to a competitor. That's what I tell you. They don't want to tell you. By the way, there is also a worker. They just not want to tell you and why, because they don't know it, they they don't know about it.
+
+
+
+听众1  47:32
+
+ Is there a reason the Mackenzies and Booz Allen of the world? Don't recommend this to clients.
+
+
+
+主讲人  47:39
+
+ I think it totally should.
+
+
+
+听众1  47:41
+
+ No, no, that that's the issue, whether it should is different. But listening, listening to you, I can easily imagine that some entrepreneur who starts a firm we could say doesn't know anything. But there's a whole world of people out there, firms that are in the business of advising on corporate structures, corporate strategy, corporate anything.
+
+
+
+发言人7  48:02
+
+ It seems like the answer is it seems like the answer is is workers have no capital and you would say, but they're borrow capital and so we say we're gonna have, we're gonna have a a new firm with an infinite debt equity ratio, presumably the infinite debt equity ratio.
+
+
+
+发言人7  48:16
+
+ You're going to have to pay a pretty high interest rate to get to borrow.
+
+
+
+发言人2  48:18
+
+ So why not go outside and just gather some workers who are working out here right now who work for Shaman construction? Shaman is a worker owned operation. It's been a worker owned operation for 25 years. It's extremely successful. Harvard uses it on a regular routine basis it competes with for profit firms.
+
+
+
+发言人2  48:36
+
+ It would be very interesting to actually have something empirical and local to discuss.
+
+
+
+主讲人  48:45
+
+ So what I can say is is that.
+
+
+
+发言人2  48:45
+
+ Sorry.
+
+
+
+主讲人  48:49
+
+ Recently in the Uk there has been legislation to make it easier to set up worker buyouts and clearly there is an increasing take up, so there are more and more people retiring who choose that form of retiring as opposed to giving it to their.
+
+
+
+发言人6  49:13
+
+ I think there are two separate issues, right? I think, Greg, your question is, how do I start one of these from scratch? And you're answering the question by saying if I have some conventional firm, how do I convert it into one of these?
+
+
+
+主讲人  49:22
+
+ Well, that's part of my ask.
+
+
+
+发言人2  49:24
+
+ So on the Internet.
+
+
+
+发言人7  49:24
+
+ What else does the answer there?
+
+
+
+发言人6  49:25
+
+ No, but but the the financing of the de Novo one seems like a complicated.
+
+
+
+发言人7  49:32
+
+ Evening to convert one. If you want to convert even the workers to buy it out, how can the workers buy it out? Most workers have no capital.
+
+
+
+发言人6  49:39
+
+ Do they have to borrow?
+
+
+
+发言人7  49:39
+
+ They had to borrow, but but but but I say what, so you go to the bond market and you say I'm looking to lend to a firm with an infinite debt equity ratio, he said. Well, well, I'll charge you a pre high interest rate for that. Not gonna not gonna pay the table rate for it, because that's going to be pretty financially fragile, which I think is one of the reasons Oliver's probably not so enthusiastic about about that, right? But this is dead.
+
+
+
+发言人5  49:59
+
+ Well, I mean they can. I mean they can borrow against the cash flow. It's not like they can't borrow anything.
+
+
+
+发言人7  50:01
+
+ Why? No, it's been pretty risky and it's been pretty risky environment.
+
+
+
+发言人5  50:06
+
+ Yeah, that experience. Yeah, because if if if earnings are uncertain, for sure, you're quite need to go bankrupt.
+
+
+
+发言人7  50:12
+
+ Yeah, exactly that that.
+
+
+
+发言人5  50:14
+
+ Leads to the next.
+
+
+
+发言人7  50:15
+
+ That's why I think it would be so that's what's kind of hard to do.
+
+
+
+主讲人  50:19
+
+ Okay. The second second part of the answer is to say, because the social benefits exceed the private benefits. There is a completely textbook public economics argument for subsidies, right?
+
+
+
+发言人7  50:34
+
+ You you guys, you haven't gone, you haven't gone to detail what those social benefits are. So if you have some Fogoian subsidy here then I understand that I understand that.
+
+
+
+主讲人  50:41
+
+ Okay, well, well, 101. One big one is the lesson point. That's one. Okay, so.
+
+
+
+发言人7  50:47
+
+ That's not that's not a conventional externality, right?
+
+
+
+主讲人  50:51
+
+ Don't nationality, no, but but but it's something that Italian social, so let me talk about some other benefits, okay, so this one we already talked about. So in the data, conventional firms tend to shut down in recessions seemingly often inefficiently.
+
+
+
+主讲人  51:17
+
+ And that's the reason why the inefficiently is because we actually see that the firm second overworkers are still operating ten, 15 years. So that's that's another benefit. That's let's add it to the reason why you want to do this second one, I mean, we can debate about this.
+
+
+
+主讲人  51:36
+
+ But I do think that we have enough evidence from social psychology and labor psychology to tell us that people are happier when they are not at the bottom of a very rigid hierarchy, when they have a sense of control of what they do on a day to day basis, when they have a sense of purpose, that what they do is meaningful. And I think all I think, well, I think we have we have surveys, worker surveys that show us that a sense of status, sense of control and purpose are higher in worker cooperatives than they are in conventional firms.
+
+
+
+主讲人  52:15
+
+ And so in that sense you contribute to people's mental well being and psychological well being by shifting to these things. So let me add that to the benefits externalities, the most obvious example textbook example, in fact, is the environmental externalities.
+
+
+
+主讲人  52:36
+
+ If your firm is polluting and your family lives next door, the firm and you are, you have ultimate control. You are much more likely to internalize the externalities than if you are a firm, but more generally. But more generally, you know worker members, worker cooperatives, they're going to be much more identified with consumers. You know, typically the average consumer in society, and so anything that hurts consumers in general, they will tend to internalize more because they are consumers themselves. And then the last point is.
+
+
+
+发言人5  53:15
+
+ Just just a little comment on that. It's not obvious to me. I mean, if we're talking about an externality far away, you've got workers who actually have quite a big stake in the firm. And so they may actually put more emphasis on profit than his first shareholders if they were asked, since they have a very small stake in the firm.
+
+
+
+主讲人  53:40
+
+ Okay, yeah, I can see the argument. I iso this. I'm a Metro priors. I I understand the argument. I still would think intuitively or introspectively, that the workers are more likely to, certainly for the local externalities.
+
+
+
+发言人5  53:57
+
+ 是吧，所以呢？
+
+
+
+主讲人  53:59
+
+ And then the last week maybe, and then the last, the last argument is protection of free market. I hope, Oliver, you don't like this, but we see, so you know Oliver has made the point recently that that there has been a very significant decline in the zealousness with which antitrust authorities have operated and try to prevent the creation of monopoly positions.
+
+
+
+主讲人  54:32
+
+ And he has linked that I hope I'm not misrepresenting your work and has linked that in part to a large part to the political action of corporations by a lowing, by revolving doors, political campaign, very political donations and so on, and so once again my argument here is that again.
+
+
+
+发言人5  54:58
+
+ It was, as I can just say, it was more about the externalities than the antitrust, but anyway, in other words, they were loading like Exxon, loading against Sensible.
+
+
+
+主讲人  55:09
+
+ I guess I guess.
+
+
+
+发言人5  55:10
+
+ Sensible climate regulation. That's what I.
+
+
+
+主讲人  55:13
+
+ I see.
+
+
+
+发言人5  55:16
+
+ I'll take the credit.
+
+
+
+主讲人  55:17
+
+ Okay yeah嗯！
+
+
+
+发言人5  55:18
+
+对对对！
+
+
+
+主讲人  55:20
+
+ And and again, my my argument is similar to the one I just I just made. If if you have a bunch of worker cooperatives and someone has the idea, you know let's not be to give less resources to the market competition authority, you know you're going to benefit very little bit as as as producer, but you're going to lose big as a consumer because that extra monopoly power is across all all markets where you are a consumer and so again, you are more like less likely to be supportive of that kind of political activity by the government.
+
+
+
+主讲人  56:11
+
+ And so protection of free market, I think, is another of the things that I would like.
+
+
+
+发言人6  56:16
+
+ Could I ask how how do co ops do in terms of innovation, investing in new technology that requires fewer workers that you know, if you're the management saying, let's build a better?
+
+
+
+主讲人  56:27
+
+ So I just put the academic paper on there, so let me tell you about this paper. So so I think to so the important thing and this is actually to go back to to Jacob's question about innovation and so so let's talk about a really existing firm that is considering adopting a new technology.
+
+
+
+主讲人  56:48
+
+ So, and maybe it's a liberal safety technology, right? So now, if you are in a conventional firm and you're a worker and you have any way to resist that you try to resist that right because it's that's really bad for you. But in a worker, it's very different because the benefit of the new technology, I'm going to be shared among the workers, they're not going to some some owner of firm, and so in fact, I just what I show is that I compare a monopson is that is considered in this adoption and a worker cooperative, consider this adoption and the condition under which it is optimal to adopt the new technology are identical.
+
+
+
+主讲人  57:33
+
+ So if it's if it's profitable for the monopsonist to adopt, the new technology is also optimal for the workers or the worker cooperative, because they're going to share the benefit of that all the extra profits they're going to is going to come from.
+
+
+
+听众1  57:48
+
+ How how do they share it if they look, if they, how do they share it, if they lose their jobs and and leave the firm?
+
+
+
+主讲人  57:53
+
+ There is obviously so this is a so the automation paper so you have, you have these two, you have these two. You have this task based task based system if if you and and so you you. Tasks that are associated with unskilled labor tasks associated with skilled labor, and the experiment is the automation.
+
+
+
+主讲人  58:25
+
+ If you adopt it, widens the range of active tasks that associated with the unskilled labor and so concentrate all the unskilled workers into a fewer remaining tasks, which means they diminishing the marginal productivity of labor and and the wages goes up.
+
+
+
+主讲人  58:45
+
+ So that's that's why they suffer in the Monopsony model and all the profit all the rents from adopting technology they go for the to the office. But here, with a world of operative, it's still the case that in terms of efficient allocation of labor, you're still concentrating all the unskilled workers in these fewer tasks. So that still happens. So same thing and so, but the but, but the benefit that they get is that these extra revenues created by the automation they go to them nonetheless, even though they are, they are all squeezed into these fewer tasks.
+
+
+
+听众1  59:19
+
+ Translated, that means you're assuming that when a firm adopts labor saving technology, nobody loses his job.
+
+
+
+主讲人  59:25
+
+ Yeah, correct.
+
+
+
+听众1  59:27
+
+ Well, this is an assumption, but lot, lot lots of people lose their jobs.
+
+
+
+主讲人  59:33
+
+ Yeah, but but but the work so, but you translate to the to that, the same mechanism to a model where workers can can have a choice whether to fire workers or not, it means that they might decide to still keep, keep higher employment and share some of the benefits in that way.
+
+
+
+主讲人  59:59
+
+ Have you studied kibbutz in Israel as an example of what you're doing? It's not talk about the kibbutz. So the kibbutz is a place where you have to send your children to sleep in a different barrack and you can only see them. Maybe a few hours in the weekend.
+
+
+
+主讲人  1:00:18
+
+ You have to have all your meals with everybody else in the kibbutz, you have to have all your leisure time with everybody else in the kibbutz. You have to ask permission to the kibbutz to go to university, so that's a lot of work cooperative.
+
+
+
+主讲人  1:00:32
+
+ You know, that's a that's a commune. Actually, the kibbutz is super interesting because the kibbutz, if you look at the numbers of kibbutzim today, is almost the same number as it was 40 years ago. But what has changed is that they become much more like more cooperative.
+
+
+
+主讲人  1:00:50
+
+ So they gotten rid of all these communal, living, communal leisure, communal eating communal. They gotten rid of all that stuff and they kept more of the all, the so it works better in agriculture. I think it probably works worse in agriculture than anywhere else, and and one reason for that is that I think peer monitoring is much weaker in agriculture, because by the nature of the of the activity, so I I think agriculture is is not my favorite thing.
+
+
+
+主讲人  1:01:34
+
+ Okay, so I think I did not do a good job before on that. I probably do any my worst job now, but I try it again. So my view is in a world with Ai worker hopes a little more and one is what we just said before. I think right now we are heading to a situation where a company adopts Ai and the benefits are incredibly concentrated at the top. But if you have a system, a way of sharing, the company is value added. Most everybody gets well, and so I think it's a huge advantage in terms of not having this super concentrated benefits. Let me just think.
+
+
+
+主讲人  1:02:27
+
+ And the second thing is this is the pro worker, responsive worker. You know, we have this notion of directed technical change, which is to say, the direction of technology develops depends on the demand side. Now, I think intuitively, if you are selling Ai to employers, we're going to get 100% or 99%. Of the benefits of playing with Ai could have very different implication in terms of the direction in which you train your models than if you're selling to companies that are managing workers. So I think in terms of the direction of Ai, I think a world where the demand side for Ai worker cooperative could be much more humane and much more favorable to the workers.
+
+
+
+发言人2  1:03:19
+
+ Could I ask how so how in a world of cooperatives, would you raise the capital to fuel all these data centers? Or maybe you would say that's not such a good thing, But the trillions of dollars we're being, we are now putting into that kind of innovation. Where would that money come from from the pension funds?
+
+
+
+主讲人  1:03:34
+
+ It's already coming from pension funds, right? I mean venture capitalists, venture capitalists, they get the money from pension funds.
+
+
+
+发言人5  1:03:40
+
+ Though, it's all.
+
+
+
+主讲人  1:03:42
+
+ It's a lot. Okay. So. So now the kind of the the actual plan to get there, I think you know you all all want to. You all want to do this now so.
+
+
+
+发言人7  1:04:03
+
+ 嗯！
+
+
+
+听众1  1:04:06
+
+ Greg and Robert have signed up to lead the target.
+
+
+
+主讲人  1:04:16
+
+ So first and foremost, a recommendation to worker cooperatives do well, and by doing that, what I mean really is we have. We have a variety of experience. So with the average worker, cooperatives in the market is doing pretty well as I showed you. But of course there are a lot of bad examples, and so part of the thing is here is creating more success cases with the cases, and I think we have a little bit of evidence for that for the fact that there is a lot of geographical concentration among the Co, so there are some regions of the world.
+
+
+
+发言人7  1:05:00
+
+ Ready to call Christine from using.
+
+
+
+发言人5  1:05:01
+
+ Sorry.
+
+
+
+主讲人  1:05:03
+
+ There are some regions of the world where there is a very high concentration, like in Romania, in Italy or the Basque region in Spain, very, very high concentration. In some cases, you know 10% of employment. In all that says something about potentially something that in the literature is known as demonstration effect, that if you start seeing success stories, you encourage the people to do this then. You know a big I think a huge part of the story is with raise awareness and knowledge about about this system.
+
+
+
+主讲人  1:05:44
+
+ I think there are there is a lot that professional organizations can do, so I was giving the example of the advisor to a retiring owner. You know they should tell them, look, this is an option. Don't just think that the only option is to send to privativity financial intermediaries.
+
+
+
+主讲人  1:06:02
+
+ You know there are lots of stories out there of people going to financial intermediaries and finding not not a you know articulated reason for not doing this, but just I have no idea how to evaluate. I know I have no idea how to think about risk because I never.
+
+
+
+主讲人  1:06:25
+
+ I never dealt, and so upskill staff develop protocols and templates. I think these things could make a big difference. And again, in these regions, I mentioned, like Mexico or or **stan, you have a whole ecosystem of professionals, financial intermediaries.
+
+
+
+主讲人  1:06:41
+
+ You know in some cases, you know in past you have a business school that focusing on training cooperative managers, so all that I think would be good academic economists. They should teach about cooperatives, I mean. I, you know, I think I spent almost my entire teaching career saying, you know, a firm is an organization that maximizes profits for its owners, which I really feel bad about. Now, you know, there are many types of firms and by the way, not just conventional firms and more cooperatives, there are many types of firms, and I think we economists should be much more open about the fact that there are different types of firms.
+
+
+
+发言人2  1:07:28
+
+ Here, the Usgar alphabet has been quite a prone. Facebook. Usgar Alphabet has written quite a bit about co ops in the United States, but he situates it in what he calls the pluralist Commonwealth model, which recognizes that this kind of institutional change that has to address the larger politics Geist in which it operates. I don't see you taking that up so much. It's a focus on the development of the co ops, not the political environment with which they will operate with the hostility that they might be developing. Gar, he permits, teaches at Maryland been doing it for 40 years.
+
+
+
+主讲人  1:08:05
+
+ Yeah, no, I'm. I'm trying to come to it from the point of view of incentives and markets, and the you know that's my training business schools, introduce Master of business administration and then firm owners. You know, you know if you want to go ahead, get rich, but then then exit through a worker buyout rather than policy wise, I think the main thing is I think it's completely legitimate to think about costs of public goods, and so it's completely okay to subsidize.
+
+
+
+主讲人  1:08:45
+
+ I think that's the that's the general. That's the general point that we make, they bring a lot of social benefits and they are currently underprovided now. You could you could also help by providing a clearer and a stronger legislative framework for worker cooperatives in many, many places. It's actually very hard to register a worker cooperative because the legislative framework is extremely opaque or or underdeveloped.
+
+
+
+主讲人  1:09:19
+
+ And so, again, it's there is there is improvement. And and and there are semi natural experiments that indicate that when when legislation about worker cooperatives becomes clearer and better articulated, you actually get more more entry.
+
+
+
+听众1  1:09:36
+
+ Linda Blow.
+
+
+
+主讲人  1:09:40
+
+ So the government also could potentially be tougher on professional orders and financial companies that don't that don't offer services that just refuse to offer services to workers. They don't have to saying this is your only option, but saying, you know, if you are just prejudicially gonna refuse lending, we already do that.
+
+
+
+主讲人  1:10:11
+
+ In many cases there are many. There are many instances where we say you know you're not allowed to discriminate against this particular category or group. You know that that position will be that ability to offer services to cooperatives. Okay, so we are now going into very shaky, very, very controversial, even more controversial waters. You know, we talked about this work with this worker buyouts possibility that at the time of retirement of the owner, if you were really, really determined to increase the number of worker cooperatives, you could actually make advantage of that at the time of retirement of the owner, you have to have a referendum of a worker buyout could win, could lose, but you could have it and of course I would set the price in such a referendum.
+
+
+
+主讲人  1:11:11
+
+ You would hire some advisors, you would hire some, you know. I think many times even now, when when there are transfers of ownership of firms, you involve professionals that come up with a report on the value of the firm, and that's kind of the.
+
+
+
+听众1  1:11:29
+
+ What does a referendum mean that if the workers vote to to do it and you're the seller, you must accept their bid?
+
+
+
+发言人2  1:11:43
+
+ 我觉得看了。
+
+
+
+听众1  1:11:43
+
+ What what, what, what if you yeah, what? What if you have a better algorithm?
+
+
+
+主讲人  1:11:51
+
+ Yeah, no, no, no, Yeah.
+
+
+
+听众1  1:11:53
+
+ Lots of things you would do at price A but not at price B if if the workers would be happy to vote to take it over at some low price, but you could get a bigger price.
+
+
+
+主讲人  1:12:00
+
+ No, no, no, no, no, no, no. No, no, no, no, no, no. What mandatory is is to allow the workers to be.
+
+
+
+听众1  1:12:08
+
+ To allow them to bid, Yeah, okay, I got it.
+
+
+
+主讲人  1:12:12
+
+ And then, of course, icing on the cake is, you know, make. If you want to learn more about this book is coming up in Germany.
+
+
+
+发言人2  1:12:31
+
+ I can see that listening across the politics.
+
+
+
+听众1  1:12:33
+
+ We have time for another couple of another couple of questions.
+
+
+
+发言人2  1:12:39
+
+ My understanding is that there's a result in the literature long ago from, I think it's an injury board that says if one of these firms experiences an increase in demand they can actually contract.
+
+
+
+主讲人  1:12:53
+
+ Not much because I think that's like in the literature, you're right, I mean, that's one of so that that's a 1968 result by Benjamini. And I think it led to ten years of at the end of trying to show the many, many ways in which that is actually pretty weak and you can. You can overturn it by the complementarity with other inputs and things, so it's not a very robust result. I don't think it's that important.
+
+
+
+发言人7  1:13:26
+
+ The workers I succeed, they differ systematically from other firms like they have lower capital labor ratios or.
+
+
+
+主讲人  1:13:33
+
+ Now, from what we can tell, I mean, the data becomes sparser. So I saw 15 papers looking at labor productivity, other outcomes. The number of papers shrink, so my uncertainty about the answers increases proportionally. But for what we can tell, they are neither systematically lower capital intensity nor do they tend to concentrate in low capital intensity.
+
+
+
+主讲人  1:14:02
+
+ Why do you think you see more in some regions than others? Why do you think you see more of them? Yeah, there seems to be this past dependence, so there seems to be. So I mean the the example of of the Basque country is quite striking. You know, there was this priest in the fifties that had this idea and Ba spent his life starting worker cooperatives, and then they did well, and then that established this.
+
+
+
+主讲人  1:14:33
+
+ You know foothold of the public cooperative movement in the Basque Country, and then since then there's been a spread of spent and Emilia Romagna similar stories. I mean, some of these come from a leftist tradition of, you know, labor, labor militants. But then you know the country becomes free market and all the corporations start competing on free markets doing really well and again demotion effect and ecosystem effect. And so, I think there is there is a lot of past dependence.
+
+
+
+听众1  1:15:09
+
+ And we are out of time and everybody knows what they're supposed to get all their friends for Christmas. Thank you.
+
+
+

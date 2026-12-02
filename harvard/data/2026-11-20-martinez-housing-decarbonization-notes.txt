@@ -1,0 +1,989 @@
+Formal presentation and discussion excerpt. Opening informal conversation omitted.
+
+主持人  06:03
+ Okay, yeah, so this is my job market paper. I'm really excited to have the opportunity to present it and get your feedback on it, so please feel free to ask questions and interrupt kind of just before I start. I would like to echo some of the same sentiments this S G mentioned.
+
+主持人  06:19
+ This paper has been in a work in progress for many, many years, something like three almost four years, and you know, in the past year it has evolved much more quickly than it did in any of the first three years, just because not only did I have another couple of months to work on it, but I also through like my work that I'm doing here at the lab and some of the other papers that I have going on with working with.
+
+主持人  06:47
+ It kind of helped me form my agenda and kind of gave me more perspective about what role this paper serves in the broader literature and just kind of helped me identify or solidify my identity as like a researcher in my agenda. So.
+
+研讨会参与者  07:03
+ So in that sense, I think doing research, doing our own research this field is it's not just science, it's also art, right?
+
+主持人  07:09
+ Yeah, for sure.
+
+研讨会参与者  07:10
+ It's not like just get some coefficients done. It's more like how you cook a meal with delicious meal that all the interactions you have, no matter whether your coauthors or others or other projects and because you are here and this chemistry will happen and then this paper will be much better.
+
+主持人  07:29
+ Yes, so I I'm gonna jump straight in. I don't want to have several.
+
+研讨会参与者  07:34
+ Okay, I don't want to talk random things. Go ahead.
+
+主持人  07:37
+ So just let me start off by giving you all some some broader motivation, right? So in the Us, the built environment accounts for about 30% of total emissions, that number is dramatic. It's outsized for these densely populated areas. So for New York, it's 70% more than double what what is true for the entire Us, and so in response to growing demands from constituents, policymakers are now implementing penalties and other types of regulation for large buildings in order to control the emissions. And so this is happening in New York City as well as Boston and Cambridge, as well as St. Louis, and this is just a selected number of them.
+
+主持人  08:21
+ But this policy or type of policy is popping up across the Us and Europe has its own set and a different approach. But the point is, it's important to regulate the carbon emissions that are coming out of our buildings. And so for the most part, these policies all have in common that the penalty is levied on the owner of the building.
+
+主持人  08:43
+ But in buildings, especially residential buildings, market forces are going to interact so that the cost, the cost is not going to stay with the landlord. It doesn't fully make sense for them to absorb all of the penalty costs. It's going to be passed through, at least indirectly, to the people who occupy those buildings, whether you're a company or in this case, the focus of this paper is renters.
+
+主持人  09:05
+ So residential buildings. And so, as we know, housing markets specifically, they take a very long time to adjust to new policies and new regulation, and partly because of heavy, like zoning regulation. So in New York, it's very hard to you can't just construct a new building anywhere it has to be in. You have to have permission from the city, and it's a permitting process.
+
+主持人  09:29
+ It takes very long time. And so the issue is that this policy went into effect in 2024. But the long run impacts because of the housing market, it cannot be observed right now. And so the actual cost, the full equilibrium cost of the policy is going to be seen through long term voting values, the supply of these properties and rents. And so, New York City's local 97 is the most stringent, and that's what I am focusing on. It's also the oldest, So just to give you a sense of its reach, it covers about 27000 multifamily buildings. So in like just levels, that's a very small part, right?
+
+主持人  10:15
+ That's 14, almost 15% of the entire multifamily stock in New York. But it's 60% of the floor area, so on square feet, it's 60% and so the penalty itself, there's two parts that the city sets. So first it sets this this penalty, and it's applied to by square foot applied to the building's emissions over the cap, so the the policy has the penalty and the cap. And so because of exactly what I mentioned before, we can't directly, I can't run a necessarily a regression right now, with the data that's available and the information I have right now to understand what the impacts are going to be in 20 years or 30 years.
+
+主持人  11:02
+ And so in this paper, I study exactly that what are the long run impacts of a decarbonization mandate and who pays for it both in in welfare like utility as well as building values for landlords? And so this this sounds like a very kind of small like, almost meaningless example, but more broadly, or at least it tries to answer a conventional question in in the literature, which is what happens when a regulation raises the cost of a real asset. So do owners of zorbay, or at least are they able to pass through any of it to housing through two households through housing costs and supply responses?
+
+主持人  11:45
+ And so what I do is I build a general equilibrium model of New York housing the the housing market in New York prior to the announcement of the policy. So I use several data sets that I'll show you in a bit in order to replicate the model or replicate the economy prior to the announcement. And then I can impose different assumptions and policies to estimate what, what is the impact of local 97 in the long run, as well as what what can we do to make it better? And so there are a few results that I'm going to kind of introduce right now.
+
+主持人  12:21
+ Just that you have in mind, the first is that emissions are going to fall short. So essentially the long run goal of the policy is to reduce emissions from these buildings by two, zero, basically. And so the goal is 100% In the long run. My model shows that it will actually fall very short of that.
+
+主持人  12:40
+ It's going to produce a reduction of about 40%. The buildings that the policy covers are actually going to lose value. Perhaps this is this is intuitive, but I'm able to quantify that fall. So I'll show you kind of the mechanics and what leads to this reduction. But effectively, buildings that are 25000sq ft or larger buildings are going to lose about 3.5% at the announcement of the policy. That's landlords property that they hold from one day to the next. In between that that local 97 is announced the next day, their building is worth 3.5% less.
+
+研讨会参与者  13:24
+ But yes, when you, when you, when you introduce your results, like in this way, it's not very clear about what time point you are talking about just now, you mentioned this price is come like 3.5% next day. But the emission for short, I guess you are seeing by 2050 right? And because on by 2050 the policy want to cut to zero but actually only cut by 40% and the the rent rise everywhere. And what's what's the time frame?
+
+主持人  13:59
+ Both in the short run and well, I guess this is a long run adjustment. You're right, So.1 is long run because these investment decisions, they take a while to kind of to implement and construct, and and do all of that. So that's the long run. The building value loss that number is is immediate at the announcement. But rent.
+
+主持人  14:24
+ The rent increase is long run, so yeah, you're right.
+
+研讨会参与者  14:27
+ And also it's a little bit strange, hard to understand because you say all the prices dropped because because of this negative and they means they they they have to retrofit then and then the rents will rise. I guess the rent with the greener ones will rise and the rent with the browner ones will drop.
+
+研讨会参与者  14:52
+ Why why all will rise?
+
+主持人  14:54
+ Because so Ii have a slide that goes through like step by step. What happens in short, it's because there's more people that have the supply is in green. So there's rents increase there, push people out into uncovered, like the the small buildings, and then demand increases there. So, and in the covered market increases. And then on the yeah.
+
+研讨会参与者  15:16
+ So everyone will will will will软件。
+
+主持人  15:17
+ Yes, but this is this is just through the supplier's minds. Third, is the fact that the burden is regressive, so the poor people who have less wealth to absorb this rent increase are going to lose under the policy so that that number is about half a percentage, half a percent of of welfare relative to the baseline.
+
+主持人  15:41
+ So owners, however, are going to gain by almost the same amount, so you can almost think of this as a transfer from renters to owners. And lastly, is that the design matters, so there are lots of different types of policies or alternative policies that are being advocated for. One of them is a cap and trade program, which is just where you allow landlords to sell their allowance. So if I, if the cap is a hundred and I produce 80, then I can sell the 20 carbon 20 allowance credits for those carbon carbon emissions. And so my model of.
+
+研讨会参与者  16:23
+ So why why your result you? You didn't mention your distributional effect.
+
+主持人  16:26
+ This for me, the language is a little bit.
+
+研讨会参与者  16:28
+ But but in like a lower, lower, lower lower income, higher income government.
+
+主持人  16:33
+ Yes, that's yes, that's right. But the reason that it's for the lowest quartile, the one that you're picturing is like that. It's because more of the poor people rent and of the wealthy. But you're right, I need to think about that.
+
+研讨会参与者  16:47
+ So within writers you you, you don't further sleep.
+
+主持人  16:50
+ No. Also also that it's so it's.
+
+研讨会参与者  16:51
+ 而且有手机可以写这样。
+
+主持人  16:52
+ Yeah, it's a wealth in in a wealth issue as well as a like a tenure issue. I will be briefing. Do you have like the framework like a benefit cost analysis because mentioned the benefit to reduce carbon emission and cost to degrade the property values? Do you have something to calculate?
+
+主持人  17:19
+ Yes. So the the landlords in my decision in my model are going to make are going to evaluate their choices or determine whether they invest or not based on exactly this, so they know how much money they can get in higher rents, how much they could save on the other side, how much they could save in terms of the penalty that they don't have to pay and energy reduction bills, and I believe that's it. So there's yeah they.
+
+主持人  17:45
+ They quantify these tradeoffs so used to have, like the net effect of the policy in terms of the like, do I can? I estimate an or an Irr is that yes, I can. I don't. I haven't. I don't think I have any of those numbers in here, but essentially, yes, it's like a very.
+
+主持人  18:08
+ It's like a pro forma that they are. They have it's baked into.
+
+发言人1  18:14
+ I want to challenge your interpretation of how you use the literature here a little bit. These papers are mostly looking at climate risk and sea level rise exposure, whereas you are looking at transition risk, which is.
+
+研讨会参与者  18:27
+ That's one papers say, yeah, but you are, you are right.
+
+发言人1  18:30
+ Yeah. Like both the Giglio Paper and the Bernstein paper, the Baldoof and I think Baldoof and both and Bernstein are both about the climate change, physical exposure and you're claiming it is if you're extending that, whereas you are looking almost exclusively at transition risk, so I will be a little bit careful how to phrase that in in your in your space.
+
+主持人  18:53
+ Yeah, no, that's fair. I think the point here was more so that.
+
+发言人1  18:58
+ Climate matters for real estate, yes, but.
+
+主持人  18:58
+ Yeah, climate managed for real estate, and with the first part of your criticism is true for everything except for that, Arnold, and so I will rephrase that. But yeah, you're right.
+
+研讨会参与者  19:13
+ But this is good, right, because others are the only the most of the study physical risk and can be starting this transition risk, but just you need to reframe in a way.
+
+主持人  19:24
+ Yeah, and I think for the most part, these are all empirical steps that are like.
+
+发言人1  19:28
+ Absolutely.
+
+主持人  19:29
+ So the point is yes. Climate and real estate are intertwined, and it's important I add an equal and a row model, but yeah, you're right.
+
+发言人1  19:36
+ Also, the types of investments are very different, right? One is like invest to mitigate damages, the other one is having a gambling on how stringent, how stringent the law is going to be in the future, etc. Like it's different type of.
+
+主持人  19:49
+ 对！
+
+发言人1  19:50
+ A different investment that you're making even if you have an equilibrium model for this literature than for that literature. So but like again, these are the papers. Decide here just.
+
+主持人  19:59
+ Yeah, you're you're right, I'll yeah, kind of kind of the same. This is the second one. Some of it is climate I I will think about this a little bit better, but a lot of this is just how how different things like certification or regulation kind of manifest in building values or real estate values.
+
+主持人  20:26
+ And so many of these papers also model like supply rents and they're essentially just they combine valuation and regulation. I also have contributions for the investment and financing frictions around real estate. So core part of my my model is landlords decide how much, when and whether to invest, and so I add to this a collateral constraint for my landlords as well as heterogeneity in depending on the building. And so, the second to last is quantitative models.
+
+主持人  21:05
+ So, there there's a lot of research in this area where they they focus on heterogene, your housing decisions depending on a set of features about you education, income, and then many of them layer in regulation and what it does to the broader housing market. And so, I add to this the climate component as well as the the well, the climate component as a function or climate component as regulation, not just rent, control or rent stabilization. The last are the is the literature on climate economy models.
+
+主持人  21:46
+ And so many of these policies, it's just the environmental component and not housing. And so I've blended the two together.
+
+发言人1  21:52
+ Before you on this lumpy investment and financing frictions. They usually call this literature capital replacement costs, and Cooper has another article in Aer. I think in 2012 that you might cite there it's like like a like a capital replacement costing or they're neither lumpy investments. But the reason why they're lumpy investments is because you're destroying the capital that is already there.
+
+主持人  22:29
+ 也是。
+
+发言人1  22:29
+ And they're very big, like fixed costs. So it's not a financing friction like cost of capital is too little, but it's a fixed cost in making the upgrade to the assets, which is generally how they phrase this in econ and finance to my best knowledge.
+
+主持人  22:45
+ Yeah, that's the lumpy part, right? It's.
+
+发言人1  22:48
+ The lumpy investments are lumpy because of the fixed cost, but it's the fixed cost that makes them look. You're not financing for purely selfish generally.
+
+主持人  23:00
+ Yeah, I agree. I'm I'm listing them as two separate things here. But maybe maybe I shouldn't go back to that. So let me give you some background on the policy setting here before I move on. So local nine. Seven, as I mentioned it was passed in 2019, went into effect in 2024, with the first lines becoming due in 2025. So that that first period is what I would call run up.
+
+主持人  23:26
+ Second is the phase one. So this is now. The policy is, in effect, phase two is next five years and then the the later later phases are meant to tighten the cap over time and eventually it's going to reach zero by 2050. And so the reason that there's not additional kind of labeling here is that the initial policy that was written in 2019 doesn't really set any information about this period.
+
+主持人  23:50
+ It says it will be left to further or to later roll right? And so you can think of my model as kind of taking what landlords knew in 2019 and seeing what what happens under that policy, and so just to to give you a sense of what the penalty looks like.
+
+主持人  24:07
+ This is the same formula that I showed you before. The amount owed is a function of the this tau, which will not change over the the period to 2050. It's always going to be two, 68 and this number becomes smaller as time goes on. And so just to this is very simple. The emissions that a building is going to produce depends on the energy use and the fuel, the carbon coefficient so electricity will have one, gas will have another, one oil will have.
+
+主持人  24:39
+ And then the allowance, the cap that a building is subject to is just going to this is already set by the policy, so it's one number at its first worth, so to give you a sense of who the building will cover. So the policy itself covers all buildings in New York City that they're larger than 25000sq ft or they meet other tax law requirements. But essentially that's going to be 60000 buildings In total, New York has about 1 million buildings, so this is a small percentage, right? Almost 6%.
+
+主持人  25:14
+ It's still true that it's the majority of the square footage in the city, and so this is the number I showed you before. Multi family is going to count for 60% of these square.
+
+发言人1  25:25
+ When you pitch it, start with like hey, This law affects more than half of the square footage area and it said, like the number of buildings is somewhat smaller because you know it's New York and then just you put a lot of emphasis that it's only 5% of buildings.
+
+发言人1  25:41
+ But put emphasis on that. It's more than half percent.
+
+研讨会参与者  25:44
+ This is a very big building and also when you present this slide, you will, of course, you will say, always people's perception is like local Law 97 is only about office buildings, right? But you, you want to use this to say that not just an office building story, it's actually also a multi family story. And also because of that, you you are not. You are not very worried about the Covid confounding issue, right? If like a totally office story that will be Covid story, totally inter inter twine. So you multi family story, so so that's good, because Covid won't be something.
+
+主持人  26:25
+ And the the other part that you should know is that local 107 actually has built into it a lot of different pathways under the policy. So it has different rules for different buildings. And so the the takeaway is really that only about a third of buildings are going to be subject to the policy as written. So that 2024 policy goes into effect for you guys, the other portion is going to be the income restricted buildings.
+
+主持人  26:55
+ So those are the ones that are. They're like government housing, For example, that's 20% and they have a delayed start so of about ten years. The rent regulated buildings, Those are the ones that are majority. They have strict rules about how they can pass through costs.
+
+主持人  27:14
+ And actually they they can't anymore. After 2019, that's about half of the the square footage. And so you might be wondering, Local 19 seven has baked into or diluted its own policy with this, with this kind of exemption for affordable housing. But it's also very clearly kind of pointing to the fact that the policymakers had to weigh these two risks. Do I meet climate goals or keep housing affordability manageable?
+
+发言人1  27:44
+ But this earlier year slide deck, it's a really good anecdote of why this question is so important.
+
+主持人  27:51
+ Yeah, okay. So I will go over some of the data that I use in this in this exercise. So.
+
+研讨会参与者  28:00
+ This explains why he spent three years.
+
+主持人  28:01
+ So the first, the first that I'll draw attention to. I don't think I did shading here, but the first is the local Law 84 benchmarking data, so this is effectively for every building for most buildings. In my sample, given a few exemptions, I can see how much electricity they use per year, as well as how much gas, how much oil by fuel type as well as other. Well, I can. I can see from year to year how that changes, and so the other component that's really important is this local Law 87 energy audits data set so effectively what that does.
+
+主持人  28:43
+ The city has a rule where they send in engineers to a building, and the engineers kind of evaluate the building and come up with a prescription of energy conservation measures. So notoriously, this type of stuff is very difficult to estimate.
+
+主持人  28:58
+ We don't have necessarily an established understanding of how much it costs to electrify a building, but this data allows me to allows me to construct that. And so this. This was really, really helpful and allows me to come up with this like building specific cost of retrofits and electrification.
+
+主持人  29:26
+ The maybe the last one that I'll These are other like standard census data sets, the well the Acs in the New York City Housing and Vacancy Survey. This is a survey of consumer finance consumer financing. This is the panel study of income dynamics.
+
+主持人  29:43
+ The last one I'll I'll introduce is this one called Infuter. What that lets me see is very crude estimates of housing demographics, so I can see where a person lives by their education and income. And so the cool thing about that is that I can merge it with the with the local Law 84 data and see, do richer people live in greener housing and have a rough approximation of how big their units are. Thank you for that so. All of those data sets together allow me to come up with four facts of the housing market prior to local 97.
+
+主持人  30:27
+ And then it gives me kind of a good idea of what my model needs to incorporate in order to be realistic. So the first is that the emissions. So if we're looking at emissions as of 2018, right? So that's the the year before the policy is implemented, It's the cleanest year, right?
+
+主持人  30:44
+ As you can see a few things, natural gas is the majority of the the buildings, heating fuel type, and about 90% of them are going to be non compliant in phase two. So that's the two. By 2030, 80% of them or sorry, 90% of gas are going to be non compliant and more generally, about 80% of buildings. So this is a big hit to buildings, net operating income, their profitability. And so, as you might also guess you can see, electricity tends to be cleaner. Oil is the dirtiest of them.
+
+发言人1  31:22
+ If you go back to the previous slide, is there a way how to express it per thousand square foot? These are very large buildings and it might give it a bit more of an idea how big the penalty is for people. It's just a very small note if that makes it easier to read.
+
+主持人  31:36
+ But emissions first work, that's what that.
+
+发言人1  31:39
+ Yes, but if you put it per thousand square foot.
+
+主持人  31:40
+ 哦 oh yeah。
+
+发言人1  31:41
+ You get a number that is like, hey, this is like ten tons of co two, and the penalty was 200 dollars for that and then.
+
+主持人  31:47
+ I think I have that's like percent above the cap or something like that, but I don't know.
+
+发言人1  31:54
+ This is this is for readability. It does the same thing and it will do the same thing. It will have exactly the same effect as yeah you're showing, but might just.
+
+主持人  32:06
+ Yeah, thank you, right? And then so using the data sets that I described before local Law 80, 407, specifically, I can see how much, how much carbon emissions any one of these investments produces, right? So if I, I can look at pre the four years prior to the announcement of Local Law 97 and I can see for the buildings that switched from oil to gas. About 14% and this switch resulted in about in a reduction of about 14% of emissions.
+
+主持人  32:45
+ Now, if you look at gas to electric, that the productivity of that investment is much larger because it reduces by about 70%. But the activity doesn't really reflect this. So I I'm showing you that it's in an emissions abatement sense. It really, it makes sense to switch. But it's not happening.
+
+主持人  33:03
+ And and the missing link is that it's really, really expensive to do this. So the takeaway is that if you compare the switching. That was happening in 2014 to 2015 to 2017 to 2018, there was already existing some conversions from oil to gas.
+
+主持人  33:20
+ So the economy was moving even without, look a lot 97. This was going to continue happening because it's just profit. It's cheap to do and it's profitable. But electrifying is much rarer. And so that's the aim of the policy to make those numbers go up, basically.
+
+研讨会参与者  33:38
+ Because yeah, as you mentioned, because the electricity is more expensive and also the capital cost will be very high.
+
+主持人  33:49
+ They require deeper retrofit.
+
+研讨会参与者  33:50
+ Yes, in quite different way. So basically you are saying the intention of the local land seven is to change reverse the creation.
+
+主持人  33:59
+ Centralize? Yeah.
+
+研讨会参与者  34:00
+ And but it didn't really achieve that goal.
+
+主持人  34:03
+ It doesn't. Yeah, that's a preview loop. So using the computer data as well as the entered user.
+
+研讨会参与者  34:10
+ I'm sorry. Maybe more convincingly for factor two is you add some numbers somewhere to give a sense of because you said, economically speaking doesn't make sense for oil to electricity and gas to electricity, because the cost is how much the benefit is how much. Right? And then, yeah, I want to reverse that relationship, but it it failed.
+
+主持人  34:38
+ Yes, Ii will have some curves that might help in a little bit, but yes, this this is exactly the takeaway. The third fact is that poor households live in more carbon intensive buildings, right? So trying to figure out the best way to display this, but basically if you normalize everything with respect to the poorest households, you can see that just kind of as you move across the the x axis.
+
+主持人  35:09
+ Here the richest households are going to live in much greener apartments, so this is emissions above the cap, so a negative number means you are below the cap. I need to figure out how to how to make this better.
+
+研讨会参与者  35:22
+ But people will say people who can live afford living in New York City, not that, so you need to give some numbers of this right how poor they are poor.
+
+主持人  35:33
+ Yeah, I mean, I kind of do that with because I control for zip code and then for other hedonics. So education and income.
+
+研讨会参与者  35:40
+ 谢谢谢！
+
+主持人  35:40
+ But yeah, so even the full spec is the full specification is immune to this. But that's that's true.
+
+发言人2  35:49
+ I think I just have a question. But what's the reason, is it because the lower income demographics live in older buildings and okay, so there are more coverage?
+
+主持人  36:00
+ Yes, yes, that's that's right. They tend to live in older, older buildings and then even high density one. That's the bigger part of it.
+
+发言人1  36:13
+ This fact, together with the fact that the local government is looking into making sure that there is like the rent control buildings, are safe or something, I'll put on slide one to say, hey, this inequality, concern that I'm measuring is prominent because most of the poor people are living in the worst buildings and even they're taking into account when trying to adjust like the rent the rent caps, so it is clear that the government is thinking about this. That is important an issue and let me show you what they never tell.
+
+主持人  36:48
+ Yes, I'm trying to weigh that against like a finance audience, but yes.
+
+发言人1  36:55
+ Your welfare.
+
+主持人  36:57
+ 也是。
+
+发言人1  36:57
+ Costs, right, like you, I think finance people are okay to accept that.
+
+主持人  37:05
+ And then the last fact is that using the assessed values, so the Department of Finance in New York City publishes kind of estimates of gross income and expenses for select campus, for select population of the building stock. And so using those data, I'm able to estimate or show that there is a green premium for apartments and so green premium for compliant apartments.
+
+主持人  37:34
+ And so this is really kind of just want you to focus on a specification of 405. So leaving all of the buildings in the premium is close to about 5%, but it's pretty steady. So it's about 5% for 405. If you just control for size of the unit, it's close to 3%, which is like common in the literature.
+
+主持人  38:04
+ So let me you know. I think before I get into the model, I'll just summarize that the the local 97 is binding for a significant portion of the building stock. It's also due to sorting patterns. The poorest of the households in the economy are going to be more exposed to both the environmental concerns around carbon emissions as well as being potentially priced out of the rental market. And then, lastly, is that there is a rent income incentive for landlords to to become compliant, or at least produce emissions that households value and in terms of being green.
+
+主持人  38:45
+ But the question is, is it enough to move the needle significantly right? So when I do my best to not show you a ton of math I, I kind of just want you to get the intuition for what I do in the model.
+
+研讨会参与者  38:55
+ I think you may yeah, as you said, you want to transition from your facts to the model, You, you say those stylized facts are those who those motivate your model, right? I think you need that transition. Otherwise, like some facts, all the facts are interesting facts and maybe already trigger some questions when you present and then then you go to the model so you need some good transition by talking and also by the slide.
+
+主持人  39:24
+ Yes, we will do that in the next version. So again, I'm gonna show you first like a visualization of the housing market and give you intuition for how the different agents will interact, right? So so, starting with households, they have the ability to choose among five different types of tenure options, right? So they can choose to live in an uncovered building. So that means they live in a building that's not covered by the policy.
+
+主持人  39:51
+ So maybe a building that's 20000sq Ft. They can own a home. So a typical, you know, like single family home or they can. What's called group quarters here just because that's what the census calls it. But they are not the head of household.
+
+主持人  40:04
+ They are not somebody who is on a lease or a mortgage. And so my covered renters here are the exact counterpart of the uncovered. They live in these policies that are touched by local 97 and so within that they can choose to live in a green building or a brown building.
+
+主持人  40:23
+ And so landlords on the other side, they own the buildings that that renters live in. And so they make decisions about how much to whether to invest, how much, if so, and then do I supply more buildings or not. And so they of course, interact through the rental market, where landlords make these supply decisions and households respond through adjusting demand. And so households are going to own the claims of the like, the profits of the landlords just to close the economy, right?
+
+主持人  40:55
+ So perhaps they invest in at least the assumption in my model is that they can save and that saving like their savings vehicle combines the maybe they own Reits or something, and the Reits own all of the the building stock. And so the the buildings that the landlords own are going to produce emissions just by operating right. Heating and cooling the buildings is going to produce carbon emissions that accumulate in the environment and they damage in a utility sense, the households well being, maybe through health effects. Maybe I just don't like thinking that we that that global warming is getting worse.
+
+主持人  41:36
+ And and things like that, it's it's a utility thing, not a financial thing, the aggregate environmental.
+
+研讨会参与者  41:43
+ That is very weak. That's why you have dash.
+
+主持人  41:48
+ Yes, and so the government here collects income taxes from households and then, if they own, they pay property taxes. And then landlords also pay the property taxes just to give you a sneak peek. Yeah.
+
+发言人1  42:03
+ I think the environment carbon stock is a bit far fetched given that you assume a closed economy with everything else.
+
+主持人  42:12
+ Yeah. I mean, yes.
+
+发言人1  42:15
+ Just one to two point.
+
+主持人  42:17
+ The externality will end up being small. I I pretty, I could delete it and my results are still strong, but I think climate people would care. I don't know.
+
+发言人1  42:30
+ Maybe put that in a italic footnote like of course, environmental accidentalities of emissions in a single city are small. My result system?
+
+主持人  42:39
+ Right? And so the government is also going to be the the force that establishes local number seven and it levies it on the landlord just as I opened up with. So the landlord is the one that's responsible for paying the penalty, but its consequences filtered through to the tenants through the market, and then I'll give you a little bit more information on the individual problems for each of the agents without again getting too into the into the weeds.
+
+主持人  43:07
+ So in addition to choosing where to live, as I mentioned, the five different options, they also choose how much space to rent and or if they're buying a home, how big of a home to buy. They also make these like non housing consumption choices, as well as the savings choices that I mentioned before and so effectively. What their trade off is is everything that affects utility, so consumption, housing, space, the type of housing and then what they will pay is rent that depends on their housing choice.
+
+主持人  43:38
+ So green, as I mentioned in the study, fact will have a higher rent than than Brown, but they also have to pay their energy bill. So whether they choose Green or Brown that the energy bill will reflect that, and yeah, they choose to to go into home ownership that that cost is also estimated.
+
+研讨会参与者  43:58
+ So you have five.
+
+主持人  44:00
+ Yes, in in my model, households are going to in order to kind of get get it as close to realistic as possible. They're going to differ in their income, wealth, education as well. But these two facts kind of together are determine whether you can own or not because they matter for, or whether you can afford to pay the down payment and maintain the the cost of housing. It's costly to switch, so if I want to switch from renting to owning, of course the down payment exists, but also going from green to brown.
+
+主持人  44:36
+ It's going to cost me money to switch over the moving costs and things like that. So the point is there. There are some housing market frictions that I model. And then for the landlords, I'm going to give you again. Kind of the the highlights of the problem, so they decide whether to hold here means do nothing or invest along building specific abatement curve, so the way that the the curve works is that the there's low hanging fruit right like like like retrofits, then there's like like a middle section and then deep retrofits.
+
+主持人  45:13
+ So that's all within your fuel type, you stay burning gas, but it's just more energy efficient. Maybe you install a new boiler or something like that? At the end of the the curve is the cost of fuel switching, so electrification, investing and becoming more energy efficient is going to result in this smaller penalty, lower energy bills and the higher rent of a green building.
+
+主持人  45:38
+ So that's higher gross income, and the trade off is what investing costs, right? So this is the upfront capital cost of the project as well as this fixed cost that I incorporate for long **s and there's also some uncertainty in in what like weather related use just to create some noise from year to year as I observe it in the data. And there's also a random project cost. So you can think of this as contractor cost permitting costs or something like that, just so that's not perfectly predictable.
+
+发言人1  46:12
+ If you ever want to do something with an empirical estimate for this, do you know if buildings are individually or jointly leased?
+
+主持人  46:27
+ No, I've tried that so many times.
+
+发言人1  46:29
+ Because you could because like.
+
+研讨会参与者  46:32
+ Several buildings need to do things together.
+
+主持人  46:35
+ Meter or yeah.
+
+发言人1  46:37
+ Cause like if you could do that, you could maybe use that thing as an instrument for the cost of adoption.
+
+主持人  46:44
+ You can at least not with any publicly available data, but you have. You can get a good sense based on their primary fuel type, so if it's electricity, it's mostly going to be individually metered. Oil is on the other extreme. It's going to be mostly master metered and natural gas is it tilts towards master metered, but it's that's that would be the interesting part, right?
+
+发言人1  47:09
+ Can you yeah, like within these groups you want a variation because obviously they're highly different? Is there? Can you for us something?
+
+主持人  47:16
+ I don't think so. I think it would be like a condition.
+
+发言人1  47:17
+ Collaborate with the ever source or.
+
+主持人  47:19
+ Yeah, it would be good to be good. Yeah, actually, I don't think I don't know. I don't think it would be.
+
+发言人1  47:25
+ It would not be easy, but like if you get the data, it'll be really cool for instrumentation.
+
+研讨会参与者  47:29
+ 被踹的时候买多少钱他没有。
+
+主持人  47:31
+ Yes, yeah, we did. We did try early on in the time and then, so for the rent regulated landlords, I try to do exactly what New York allows, so they can't necessarily directly raise rents after retrofit, so there's like almost no pass through They There's kind of two extremes.
+
+主持人  47:52
+ Either you force the rent to be held at the 2019 levels or you allow it to to be indexed to market rate. So market rate to rent regulated has an observable kind of ratio. And then, so I just freeze that over time and I assume that rent regulated rents are going to move with the market just at discount, I talked to somebody recently who said that it's probably more correct to freeze them, but this is this is detail. It's not super important. I'm just letting you know upfront that my estimates are going to be an upper bound on what happens to those, so let's go.
+
+研讨会参与者  48:27
+ But the question is so this rent regulated sector is totally separated from the market rate, right? So the the tenants, they cannot choose the tenants. If they are eligible, they can go to the public housing and if not, they are not eligible, they cannot. That one is not their option.
+
+主持人  48:45
+ That's correct.
+
+研讨会参与者  48:46
+ But how you handle this, it's like you five choices, you five options it include this. No right. It's separated, you put aside.
+
+主持人  48:52
+ No, no, yes, that's good. Yes, it's I have like a fixed. It's like a lottery, but it's very simple. I don't do what like Stein does in some of his papers, but yes, this is right so they you are kind of just plucked and put into a building.
+
+主持人  49:07
+ You don't decide to go into a run stabilized building in my model.
+
+研讨会参与者  49:09
+ No, you don't. You care about it now they're.
+
+主持人  49:10
+ So that's why I said five, three renters, three ranch choices. Well, okay, yeah, five, not including rent stable.
+
+发言人1  49:21
+ Just for my own understanding because I don't understand it yet, how do you deal with the fact that these people probably don't are not responsive to prices and don't move because their part of the market seems kind of locked up right? Okay, so you're modeling that.
+
+主持人  49:36
+ Yeah, they iso what I do. I just give some details in the Ac in the American Community Survey. This is a census data set I can see by like education and income. I can see which households live in rent regulated buildings. So I just take those rates and I impose it on my data set on my like economy. So if you are an age so I just have that fixed, it's always going to be that a household who is 68 and poor if they, if it's in the Acs, they're going to be refilled in that like static way. So there's.
+
+发言人1  50:16
+ I'm following through on that. I feel like a lot of us has asked a lot of questions about the rent regulated thing, and it's taking you a lot of time in the presentation to go over. That Is it possible to explain the story without it and have a single slide that you can go to to quickly tell what other mechanical bells and mechanics are there to not make it too big a deal, or would that be impossible to do?
+
+主持人  50:39
+ Try to do it. I try to do it in like three slides so tell me if it's effective, but I I have it. It's just a.
+
+发言人1  50:45
+ There's like stopping you, but I am stopping you in your tracks all the time about this and I think also some others.
+
+主持人  50:46
+ Yes, yeah, I think that's useful to know. If you tell me that it's helpful, then I would just defer all these questions and just tell them to wait. Okay, the last part that you need to know is that a landlord is going to be capital constrained so they don't have cheap pockets and that they, if retrofit, is going to cost 2 million dollars, they can't just finance that. They have to borrow that money for up to 10% for my 10% of the building's value. And so this creates some of this lumpiness. Even ifa landlord would like to make the investment, they can't until they can finance. And so this creates not not just timing lumpiness, but also the size of the of the retrofit, so if they can only afford a light retrofit today, they will stack the retrofits over time.
+
+主持人  51:40
+ And so this is the the figure that I was telling you about for. So this is the the abatement cost curve for these buildings. So you can see in the data the data is both the yellow circles as well as the dotted blue lines and effectively the the big takeaway is that in order to to reach zero carbon emissions, they have to go really go all the way over to the right side of the curve, but this is also very expensive so it just has a traditional shape.
+
+主持人  52:14
+ Some of this like weirdness in the curvature is just because the model is doing the best it can to to match both these. These like both extremes of the the reclip menu, so both the the light and the deep venture pens as well as incorporating all of the heterogeneity. So this is median, the the data is median and then the the model is median of my version of it.
+
+主持人  52:49
+ Okay, so as I mentioned, households, no matter where they live, as long as they are housed, will hold the buildings through their savings. Now the there are going to be four, four equilibrium prices here, the rents for all of the segments of the the rental market, as well as the home price. As a result of that, it's going to be the building values will be determined, and then the supply response will be a function of building values.
+
+主持人  53:20
+ So effectively, if it's really profitable to own a green building, then the market is going to supply more of those because it just makes sense and it's going to depend on or the response will be proportionate to the value. So.
+
+研讨会参与者  53:33
+ So the new you supply you are seeing the existing stock, but whether they graduate to the green or you also about new construction?
+
+主持人  53:41
+ Yeah, I have new construction, just it's very simplified. But yes, I do have new construction that is just determined. Based on what the value is under my model, that makes sense.
+
+研讨会参与者  53:55
+ So you housing price goes up so you are saying like housing price of the green building go up and then the more renovation and also some likelihood that's new construction.
+
+主持人  54:08
+ And the thought it can be true. So for brown buildings, the if it becomes very unprofitable, there won't be any growth in that market and then for uncovered this one.
+
+研讨会参与者  54:19
+ But you will have demand demanding.
+
+主持人  54:22
+ No, not not demolition. Okay, so now I can get into the question. So so so far I was yeah.
+
+研讨会参与者  54:30
+ Another question. So when you have the curve of the. If like this, like if you want to cut from this today, then you have a so basically. So I think that at first, at first, the cost should be like this and then we will.
+
+主持人  54:50
+ Yeah, it's just because it's a log scale, but you're right, That's what it looks like normally so.
+
+研讨会参与者  54:57
+ But but the thing is if like this, whether they can just cut half. No, whether you have the choice, they they retrofit, but they not retrofit to the extreme.
+
+主持人  55:06
+ Yes, yes. So this is a continuous choice.
+
+研讨会参与者  55:06
+ Yeah, yeah, you can. You can decide what is spending in retrofit.
+
+主持人  55:09
+ Yeah, what is the? Yes, it's not. It's not either zero or or nothing, it's a continuous choice.
+
+发言人1  55:18
+ Is there some way how you can add a second thing to this chart to kind of indicate what roughly the cost per emissions are on? On average, how much people are across the thresholds or like to give some sort of a ballpark range of what roughly is economical to do and what is even beyond where trying?
+
+发言人1  55:40
+ I know it's hard to do that because I think differs based on the buildings right, and therefore the fee is how much you?
+
+主持人  55:42
+ Yeah, yeah, that's why the that's why there's some like. That's why I just wind up perfectly. But maybe like a summary, stats or something or a table? Yeah.
+
+发言人1  55:50
+ Something like that to say, like, hey, on average, the penalty for these buildings in doing this, I know that they're far away is like five dollars or ten dollars, and you can clearly see that a lot of them are above this horizontal line that I'm now plotting on there, and a lot of them are below.
+
+发言人1  56:07
+ And for some, you would expect this to happen. For others you don't. And for those at the margin, it probably depends on like some fixed costs. Or.
+
+主持人  56:12
+ Yeah, Ii think I might have a figure like that in the paper, but I will think about how better to put it.
+
+发言人1  56:18
+ Is that pitch makes this now? It's just like some of it is virtually nothing, some of it is expensive if it's virtually nothing. Of course, the things you shifted, if not, they're not. And this allows you to just before you go into the model. And the estimation to like with summary stats showcase like hey, even if you just eyeball this plot, it's clear that some of them are not gonna cut it, hence the 40% rate rather than 90%.
+
+主持人  56:41
+ Yes, yeah, yeah, I think I know what figure I might have already have. Yes, okay, so now I can. I can get into the actual conversation. So before I do that, hopefully the the kind of the trade offs are clear, right households are going to choose how much housing to decide effectively. The most important thing is going to be how much housing to to demand and in which segment of the housing market.
+
+主持人  57:06
+ Landlords are going to supply those supply, the housing to their, to the the people who are they were injured, but the the quality or the the type of housing that they depend if it's going to be covered by the policy is subject to features of the building that it can't necessarily change. So the reason that this, what I was saying before is the reason that some of this is not perfectly aligned is because if you are an older building, you're going to have outsized costs relative to a modern building, perhaps of a baiting, or if you are a very if you have.
+
+主持人  57:43
+ Like many, many units, it's going to be very difficult to install heat pumps in all of them because you maybe heat pumps aren't the right example. But these really deep retrofits you have to wait until a tenant is out of them and so the landlord is going to make investment decisions at or like, keeping in mind the features of their buildings that they can't change.
+
+主持人  58:06
+ So this is the problem with with regulating existing buildings that were constructed in the 1940 S, for example. Okay, so now that I've talked to you about the theoretical model, the cool part about the project is making like replicating the policy or sorry the economy, so that I can show you that my experiments are, are are solid or like You can trust my experiments.
+
+主持人  58:35
+ And so in order to do that, I have to estimate a whole bunch of parameters that are not super important, but a few of them are are worth kind of discussing in more detail. But effectively I do this via simulated methods and methods of method of moments, and so these are all unobservable parameters that matter for things like utility for the investment decision, and so the ones I want to draw your attention to are.
+
+主持人  59:02
+ I don't think you can see that some of these are highlighted, but you can see that it's folded. So this Green Services is the extra utility you get from living in a green apartment, and so that matters, for in order to match moments like what I showed you in.
+
+主持人  59:19
+ In fact, number three, where richer people are living in greener apartments, the other one is this fixed cost. So I mentioned that project, whether you decide to install a boiler or whatever the retrofit cost will be, it's some part of it is unknown, and that creates some of the the lumpiness in the decisions. And so this is this first parameter is just the the maximum cost of the the randomness.
+
+主持人  59:46
+ There. Ten dollars a square foot for a building that's 25000sq ft or larger is a very large number, but reasonable in in the empirical estimates that I see. Lastly, is the like a multiplier on conversions from, or I should say, electrification rates, so that just means it's almost four times more expensive to electrify than a regular, so I won't talk too much more about that.
+
+主持人  1:00:14
+ I would say there are the if I clicked on this, it's a table that's extremely large. Those are all parameters that I estimate from my data sources that I described before, so if you're really interested, we can talk more about how like fitting the curves and how to leverage the data to come up with estimates. But this project required a lot of data work, so always happy to share the knowledge. So now I can kind of show you that the that the model replicates important features of the economy, right? So this Panel A is just the the emissions distribution.
+
+发言人1  1:00:54
+ I think you're cutting yourself short here. These charts are beautiful and I think you should give yourself some credit and pause here to let people look at them and then to tell them hey like this is how we've calibrated this thing. You know, I mean like this is this is like this is like all the heads go off and people start applauding when you get this done like this. So like get yourself some like make sure that you somehow, but the emphasis that like this is the level of details to what you've been able to.
+
+研讨会参与者  1:01:25
+ So this is the main thing, right? Because have not started. Consider the choices.
+
+主持人  1:01:28
+ Have the counterfactuals? No, not yet, but this is an important thing, right? So if if the numbers were very often, you would say like we cannot trust your model because you are not capturing the economy correctly, but yeah as.
+
+发言人1  1:01:43
+ So let me show you how these 27 parameters interact with my model. Click boom done.
+
+主持人  1:01:51
+ Kind of so the the trade off the reason? Well, maybe I'm I'm figuring out which which charts to show because this is this doesn't show like how correct if you if you see like these little dots are, both of these are untargeted. Actually, I believe the only one that's targeted is not shown.
+
+主持人  1:02:11
+ So I should change the set the the sense of plots, but the idea is to show you that that the the shapes are the same right, so this is red burden on the left hand side and the model does a decent job of matching the shape about as good as you can get in models where you know you have a handful of heterogeneity like degrees of heterogeneity.
+
+主持人  1:02:31
+ I don't have every single thing modeled, but the important stuff gives me the shape and then the right hand side is the home ownership by it does it also used to be very bad before I incorporated other aspects of. The the coolest part about this is that once you have your the baseline economy effectively modeled, then you can create these out of sample tests, right?
+
+主持人  1:03:05
+ So I've shaded in Covid, but I'm showing you that all I what I was showing you before all this stuff. This was a single point that just helped me get that one, but I can like simulate the model going forward and what I'm showing you is that it does a pretty good job. So mainly comparing the Green Line to this dotted or dashed line does a pretty good job of matching it, so not not focusing too much on Covid and like the anomaly that was like yes, Covid didn't matter for like asset values, but it mattered for energy usage because people were in their homes more than than before, right? So because of that, that number is a little hard to to estimate, especially because I was using data from pre Covid days, so the point is for, like even out of sample.
+
+研讨会参与者  1:03:58
+ How can you see? I feel visually this this big gap. Whether you should the the Y, you should start from like zero or something.
+
+主持人  1:04:06
+ Picture.
+
+研讨会参与者  1:04:08
+ The the Y axis, so because the Green Line and the dash.
+
+主持人  1:04:12
+ You're saying that I zoom in too much.
+
+研讨会参与者  1:04:15
+ He's doing too much and now the gap is so big.
+
+主持人  1:04:23
+ I mean, yeah, okay, maybe the the levels are a little bit better, rather than 86% or sorry rather than 89%. I hit the 86%,, which is I I think, very, very good because it's we're talking about a very.
+
+研讨会参与者  1:04:36
+ 对呀，这这就是。
+
+主持人  1:04:38
+ Percentage but yeah, okay. Now I will get into the the set of results, so I'll I'll first start off with telling you about local 97. So again, this is this was kind of giving you a preview of what I do. But this I'm going to start off with describing local 97 as written and in effect today and then I'll tell you about all the different counterfactuals that I did. So thanks Toc to especially, I was able to run all of this stuff in a matter of days on the Mit server.
+
+主持人  1:05:13
+ So this was all of this is very heavy on the computing resources and this was a major major help. So kind of going back to the set of results that I mentioned before admissions are going to fall far short of the required cut, so that 40% is actually comprised of a few different things, right?
+
+主持人  1:05:36
+ As I mentioned, oil buildings are going to continue converting because that's just where the market was moving and landlords have more incentive to do this. I was mentioning to Graham that they oil buildings tend to be master metered, and what that means is that the landlord is going to pay the majority of that that bill directly.
+
+主持人  1:05:57
+ But if they switch to natural gas, then most of that is going to be put onto the tenants. And certainly if they do electricity like you. Just given the technology, it makes sense to do the entire building. And then the other component is that global one 87 bakes into it.
+
+主持人  1:06:16
+ This assumption that the state of New York will decarbonize the grid by 2030. And so it's kind of a shortcut because that gives them another like 13%, just based off definitions. And I take it as given because this is implemented by the state. It's not the city's decision, but it's something to keep in mind, right? And if you're effectively discounting electricity in the future, it gives landlords incentive to to electrify. But it's also we're not totally certain it will happen, right? These investments are are uncertain.
+
+主持人  1:06:53
+ And so once we take out those things, the law itself relative to baseline is only going to really incentivize about 20% emissions reduction. That wouldn't be there otherwise. So the majority of that is also coming from the rent regulated buildings. So that's in the prescribed measures that they were allowed to allowed to allowed to incorporate without doing the the the penalty.
+
+研讨会参与者  1:07:22
+ But it's like some people are trying to.
+
+主持人  1:07:25
+ Right, rightly.
+
+研讨会参与者  1:07:26
+ 不用。
+
+主持人  1:07:26
+ Yes, it is. That's what the red stabilized, that's the red, stabilized and income restricted block. I call them regulated together. But.
+
+研讨会参与者  1:07:35
+ Yes, but when, when the household they make choices they also face, this is.
+
+主持人  1:07:41
+ No, they're. They're just put into that. But.
+
+研讨会参与者  1:07:45
+ It's not a mechanical the regulator will prescribe.
+
+主持人  1:07:51
+ Yeah, it's it's imposed on them. I guess the so a portion of them it is prescribed the other portion. That's what I was talking about with the different compliance pathways. The other one is only going to be targeted by the policy starting in 2035 so they will make investment decisions. But yes, assignment into that block will be. It's held fixed so that that block will. The only thing that will respond is the supply.
+
+主持人  1:08:18
+ Yes, so demand is health fixed supply is.
+
+研讨会参与者  1:08:25
+ There's no supply, so that's a discouraging sign all right.
+
+主持人  1:08:30
+ It will discourage, yeah, that it's part of the welfare issue is just there's very there's less, there's less affordable housing that's supplied and it affects, Yeah.
+
+研讨会参与者  1:08:45
+ And the red regulated this supply side. Why? Why they decide to run away or they must run away or they?
+
+主持人  1:08:52
+ They they, so for the majority of them, they have to implement the prescription so New York City they have to.
+
+研讨会参与者  1:09:01
+ They have to be no they. They have no choice. 手打死你开了一口大炮。
+
+主持人  1:09:05
+ Yes, that part is mechanical, but like supply decision is still a equilibrium response.
+
+研讨会参与者  1:09:11
+ Supply you mean the existing or the new.
+
+主持人  1:09:13
+ New constructions are.
+
+研讨会参与者  1:09:15
+ The existing basically mandatory you must do by this time, I think you need to be clear about.
+
+主持人  1:09:23
+ And this is just the the breakdown by the different type. So when I say covered, that includes market rate as well as rent regulated, and I'm just showing you like just because this part of the market is so much more, I told you it's like 60% of the the stock in levels, it's going to achieve higher reduction.
+
+主持人  1:09:44
+ But if maybe I should put this as a share of their emissions, because in proportion, when you account for the emissions that they are contributing, it's it's their reduction is smaller. And so that's kind of the point of what I was saying that we have exempted the most carbon intensive building. So like how how is the city going to achieve its target if we are basically letting these people not not, do these not be penalized and effectively excuse from the policy?
+
+研讨会参与者  1:10:18
+ I don't understand your point, so the rent regulated that they must do policy, that is.
+
+主持人  1:10:24
+ Yes, But it's. It's a light. It's a light prescribed package.
+
+研讨会参与者  1:10:30
+ But your your your paper, your model doesn't speak too much to that part.
+
+主持人  1:10:35
+ Because it doesn't need to. Because the policy? Yeah.
+
+研讨会参与者  1:10:37
+ Yeah, yeah, so so. You don't need to draw a conclusion for that or policy implication for that.
+
+主持人  1:10:42
+ Well, so okay. The base model doesn't. But I have a counterfactual where I take off so I make them make these investment decisions. So I that's the reason that I did this counterfactual, this experiment, where I take off that that exemption, because again they account for so much of the emissions closer to 80%.
+
+研讨会参与者  1:11:05
+ So so your logic is, say the market rate. They respond so little. And then for the rent regulated part, you just impose such a light regulation on that. So that's why the overall will be small.
+
+主持人  1:11:19
+ Yes, Yes.
+
+研讨会参与者  1:11:19
+ So you must target the regulated and the market rate. Also, you need to change the incentive to make make five bigger.
+
+主持人  1:11:27
+ Yes, yes, exactly, that's where the paper is going. I think that's the immediate next thing I want to do is come up with a counterfactual where I like model this a little bit more carefully because yeah, that's exactly right, but they are also the more they're like the poorer landlords, right?
+
+主持人  1:11:46
+ Because they can't pass on costs, and then they also have smaller margins. They have heavily discounted rents and so, but their buildings are also the most costly to abate, so there has to be some other. You can't just incorporate them under the same policy because it's too costly, it's never going to work out. Okay, I have like Total, so I'm going to quickly go through the mechanics of how this rent how like what I was talking about before. It's a little bit confusing. I think that to hear that rents go up.
+
+发言人2  1:12:12
+ Building, right?
+
+主持人  1:12:15
+ But values go down, so I'm going to walk you through that as best as I can, so we have two components here. There's going to be covered buildings and not covered buildings. The covered is going to include market and rent regulated. So the penalty applies, the black is for market rate.
+
+主持人  1:12:31
+ It's going to have to pay a penalty above the cap. Rent regulated. It's a combination of prescribed measures as well as delayed coverage by the policy. But for simplicity. Right now, I just pick one. So once the penalty is enacted, the profits of a building holding a building that is subject to the policy becomes less profitable because now I have to pay this penalty. If I'm not complying in response to that, supply is going to adjust, so it's less profitable.
+
+主持人  1:13:02
+ The sector is going to provide less of them because and now it doesn't make sense to construct more. So there's going to be fewer units supplied. A rent regulated is going to fall by about 7%. Market rate is going to fall by about 1%.
+
+研讨会参与者  1:13:17
+ But the supply you are saying, yes, I understand very fewer new construction, but the existing ones, they won't disappear.
+
+主持人  1:13:25
+ They won't disappear. That's right.
+
+研讨会参与者  1:13:28
+ How you can see if you were illness.
+
+主持人  1:13:29
+ Long run, long run adjustment is going to be. Relative, so in the okay, so in the in the normal this is all compared to normal market without local anxiety, so this is.
+
+研讨会参与者  1:13:45
+ Okay, you are saying in in no matter what will be, some demand, some dispute, some like a annual annual launch.
+
+主持人  1:13:55
+ What it's saying, there's no demolition, but what it's saying is okay. So we have one economy, kind of a pack without local 97. So 2050 without local local 97. That's the denominator here. The I'm not comparing it to 2018 or 2019. I'm comparing it to the long run, the long run.
+
+研讨会参与者  1:14:16
+ But you still的一个？ You will still need to allow the stock to reduce.
+
+主持人  1:14:22
+ It doesn't.
+
+研讨会参与者  1:14:25
+ But how? How the stock can disappear of a part?
+
+主持人  1:14:27
+ No, So that's what I was saying, so there's gonna be in relative to the baseline. Perhaps we start at a hundred buildings without what we want to seven and we grow to 150. What this is saying is that we're gonna survive less.
+
+研讨会参与者  1:14:40
+ So you are with less new construction, so that's basically you still have new construction, but much less than the result.
+
+主持人  1:14:46
+ Yes, yes, yes, yes, exactly. I mean, I'll clean that up. But yes, and so, because rent because there's more competition for fewer units, rents will go up until the poor households are kicked out. Basically, they're priced out of the market, and so that's that's kind of how we balance the fact that rents go up while profitability goes down.
+
+主持人  1:15:13
+ And so those those households, they they're still maybe rich, but they like relative to the rest of the country. But they cannot afford the amount of housing that they want. Maybe I have a family and I need 900sq ft, but I can't afford 900sq ft at these prices.
+
+主持人  1:15:31
+ So I move over to smaller, smaller buildings and so what that does is, it adds more renters to the uncovered section or segment of the market. And now those renters bid up the price for for the repair, Sorry for the uncovered market, and so landlord supply is going to respond.
+
+主持人  1:15:51
+ So there's going to be more new construction supply, about 1% more. And so in response to that asset, sorry, this is the the effect from bidding up the rents. And in the in the long run, what that's going to mean is that or the reason that long run values for covered buildings is negative is because the rent, the the rent that they make from becoming compliant only covers about 40% of the fine. So the fine is a hundred dollars and I only make about 40 dollars to to compensate, compensate for that added cost.
+
+研讨会参与者  1:16:37
+ A question for the for I understand the renters will move to this not cover, but the not covered sector can build much more then why. Necessarily the the the the the rent will go up.
+
+主持人  1:16:51
+ Because because of the assumption I made about how quickly they can build so I don't just let them build freely, I I use this is exactly our estimate for the supply that's in New York because it's cost as in it's costing to build and there's limited land resources.
+
+研讨会参与者  1:16:59
+ Practice. How to understand? For example, this part you will still have some new construction. But you have 20 less construction, for example, 20 units less on this side, new construction, this side why you you? You cannot increase by more than 20 units. You can increase by 30 units and then 20 householders will move to this park. But you have more units, but you cannot build more.
+
+主持人  1:17:37
+ Yeah, it's it's, it's, it's just elasticity. Yeah.
+
+研讨会参与者  1:17:38
+ It's just elasticity.
+
+主持人  1:17:41
+ But I mean, it's in theory it could adjust as much as it wants under the elasticity assumption, but this is just market clearing. So this is this is where supply goes demand at this number. So yeah, potentially trying it under a different assumption for a supply elasticity. But in the in the long run, value of non covered buildings will appreciate by close to 1.5%. So a loss of seven versus almost 2% and so I'm going to go kind of fast here.
+
+主持人  1:18:13
+ But effectively I'm just breaking it down now by the type of fuel that they burn. So this is at announcement, right? So this the number that you should keep in mind was 3.5, not the long run, just 2019. As you would expect, oil buildings are going to lose about 6% much more than electric buildings.
+
+主持人  1:18:32
+ But supply is still going to the the the impact on net operating income will still impact. That's that's where that number is coming from, just the cash flow portion. And so this is what I was saying before. It's about 15 dollars loss per square foot.
+
+主持人  1:18:53
+ And so I think I think the important part here and so this, in order to take with you into the next slide is that this reevaluation that's happening here again, households own the profits from these buildings. So that translates to about 730 dollar loss in wealth for households.
+
+主持人  1:19:15
+ It's a big consequence of a policy that was completely unintended. And so I think the other component is that the policy raises rents for everybody. The the policy is meant to target only the very large buildings. But because of these spillovers that I talked about and the bidding up of rents that happens due to shifting tenure choices, we're going to get a basically a comparable increase in the uncovered segment of the market. And so some of that is from rents, but some of it is also from energy bills and energy bills.
+
+主持人  1:19:49
+ Don't really change in in any consequential manner is just that the the buildings, the the brown buildings that remain are going to be the ones that are most costly in terms of energy bills, the Browners are going to exist basically.
+
+研讨会参与者  1:20:04
+ But but the green ones, the energy bill will go down.
+
+主持人  1:20:08
+ 也是。
+
+研讨会参与者  1:20:09
+ And then which one the go down and the run go up, which one dominant the run and then the brown energy bill will be the same.
+
+主持人  1:20:19
+ Brown because it's just the segment that gets left, so the ones that convert are going to be the ones that are really that are like really close to compliant. 不等我在这儿来。
+
+研讨会参与者  1:20:28
+ That's the that's the composition effect. I. I think you need to make clear it's a composition effect. It's not like a fixed building and energy build will go up.
+
+主持人  1:20:36
+ Yes, yeah, I should. I should make that, and so.
+
+发言人1  1:20:41
+ Can I ask how surprising is this?
+
+主持人  1:20:46
+ I How how did the Bloomberg? Yeah.
+
+研讨会参与者  1:20:50
+ 我这已经。
+
+主持人  1:20:51
+ I think I'm pretty. I mean, I think some degree is expected, right? Like we, we know that there's.
+
+发言人1  1:20:59
+ The markets are pretty fluid, then everything should increase in price kind of.
+
+主持人  1:21:04
+ Yes, but I think the the fact that it's almost the same is kind of it was the surprising part for me I would expect. I don't know like I was when I first ran this. I was expecting maybe half to a quarter of the surprising that.
+
+发言人1  1:21:21
+ But then it's only the case because there is like a big substitution effect going on between the landlords and tenants, right? So, that one step parameter, that is probably.
+
+主持人  1:21:32
+ Sure, but the reason I said that is because there's no. There's no Noi is like there's they are free riders. Basically in this economy, they they don't have to now spend on the seven at all or make the retrofits, but they get to claim so the uncovered the the small buildings. So I mean, that's the reason I didn't think it was going to be one like almost one for one. But okay, in my last 5min, I will just go into welfare, so welfare here.
+
+研讨会参与者  1:22:01
+ Okay. Last 5min, no question.
+
+主持人  1:22:03
+ Yeah, well, here's gonna be measured. And.
+
+研讨会参与者  1:22:05
+ 阿拉。
+
+主持人  1:22:06
+ I'm gonna try to go pretty fast, so welfare is just in a utility sense. Maybe that's that's all I need to say. It's percent change in consumption and housing services. So there's two channels that brought this up before environment is going to be a very.
+
+发言人2  1:22:16
+ 是。
+
+主持人  1:22:21
+ Very small component of it, but consumption and housing are going to be the biggest parts of it. So this was what C Two was saying before. So the the burden is regressive in that it's going to, the the cost is mostly going to be held by the poor households and the the connection I was making before is that this is essentially a transfer from the renters to the owners, and part of the reason that this appreciates is because of a housing price appreciation, so I showed you that there's still over to uncovered. But it's also true for the really wealthy on the other side of the income distribution, because rents go up now makes sense for me to pay a little bit more to own a home and then so I did a lot of different counterfactuals.
+
+主持人  1:23:06
+ Maybe I'll just show you or I'll emphasize this means, tested one. So what I, one of the assumptions I made in the baseline is that what what does the city do with the money that it collects from the penalty right? There's lots. There's a lot of debate around this, and New York City was actually sued because they didn't specify what they're going to do with it.
+
+主持人  1:23:29
+ They can either kind of reinvest it into the economy or they can keep it and use it for something else. We don't know what they're going to do, so you can read the green, and the blue is kind of brackets around. What a true effect might be depending on what the city does.
+
+主持人  1:23:45
+ The point I want to make is that if I make the assumption that we're going to redistribute it to households or reinvest it into the economy kind of with no rules, then welfare losses are really large, right? The green, and we can save a little bit in welfare damages enough to make the the the loss significantly smaller. Maybe the the charge don't do it justice, but we can save a little bit more by just directing those dividends to the poorest household. So that's just if we give it to the the households that make 80% less than the the average or the median.
+
+研讨会参与者  1:24:22
+ 所以乱吃。
+
+主持人  1:24:24
+ Yeah, yeah, exactly. And so the second to last point I want to make in the last minute is that I also did cap and trade program, so I defined it a little bit at the beginning. But this is just credits that the we kind of take out the city as a middleman, as the agent that's directing how how the money is is dealt with, and we let landlords trade with each other and so effectively what the finding is is basically compare these two numbers.
+
+主持人  1:24:51
+ It's like we we save a lot in welfare losses if we just let the landlords kind of figure it out on their own and trade these these allowances between themselves compared to when the city is, is actively participating and at a much less much smaller rate or penalty rate.
+
+研讨会参与者  1:25:10
+ This can be a new paper, I think.
+
+主持人  1:25:13
+ Yeah, I know it was really exciting to to think about, but okay, there's a lot if you look at the paper. It's on Ssrn now for anybody who's interested. But there's a lot of counterfactuals in there, and I just had to choose a few for the talk. But effectively, the the penalty is kind of it's significant and it's binding, but it doesn't induce much investment, right? So this is the 40% number that I've been talking about.
+
+主持人  1:25:38
+ The city really wants to get to 100%. This policy, as it's written, is not going to get them there. It what I show is that it the penalty is priced into the covered buildings, but it also gets passed through to rents. And it it reaches all the buildings or all these segments of the housing market, that's not touched by the policy.
+
+主持人  1:26:01
+ As I mentioned, the burden is regressive and ranchers are going to lose. The most poor ranchers are going to lose. The most part of that is the fact that they have to make substitutions away from green. Some of it is that they have to rent smaller units, and some of it is just that they don't have the wealth that other other households have to absorb the cost of papers.
+
+主持人  1:26:22
+ And the last is that there are questions that I think policymakers need to to explore around the design of their policy and some existing experiment or some existing designs are promising, at least from from what I can explore and I'm I'm thinking about additional counterfactuals that have to weigh what I'm able to do, but that's pretty much it. I think the the takeaway from this policy and from this paper is that a carbon carbon price that affects housing is also housing policies. Thank you so much for having brought it. Thank you.
+
+研讨会参与者  1:26:57
+ I think anyone can stay here and continue a conversation and just want to to further say that you can see this is a job market paper that can lead to good jobs.
+
+主持人  1:27:09
+ 超可爱！
+
+研讨会参与者  1:27:10
+ Yeah, Hopefully okay.
+
+主持人  1:27:12
+ Thank you.
+
+研讨会参与者  1:27:13
+ 嗯，玻玻璃饭也不少。
+
+发言人2  1:27:13
+ Yeah, I have a quick question because if the lower income groups are priced out, you can probably just go to a nearby city like Jersey City or New York City, because like the housing market is not like a closed system in a geographical sense, right? And will we see any like Crave in terms of the rental prices in the future, right? Because maybe there'll be more supply over there?
+
+研讨会参与者  1:27:35
+ Discontinuity, like Rrd, started like a New Jersey.
+
+主持人  1:27:40
+ I think that's one of the. Yeah算出来。
+
+研讨会参与者  1:27:42
+郑龙也算人不对。
+
+主持人  1:27:44
+The data necessarily to estimate that but I I think that what you're talking about is I get I get this question all the time but I think that this would be an up or down on maybe the because yeah you're right we can just take some co买的 co这也有 co当年是 mit跟哈佛一起的。
+
+发言人2  1:28:10
+ 你们的父母？
+
+主持人  1:28:11
+Yeah, i mean旁边有, the results will hold this is still going to be true. ？ It's just the magnitude that, but yeah, this is something I'm I'm not going to.
+
+发言人2  1:28:25
+ So so what are the policy implications for those when regulated buildings, right? Because I think, like policymakers, they also have this dilemma, because they want to keep housing prices affordable, right? So they cannot improve, but they are the ones that are contributing most to the implication. So, and you say that this is not a banget policy, it should not be a banget policy. Yeah. So in terms of the policy, so what what sort of amendment do you sort of propose?
+
+主持人  1:28:52
+ Yeah, I think I. I can really only speculate at this point because I'm working on exactly what you're talking about. But I I think that what makes the most sense to me would be like a like, a heavily subsidized loan program for these buildings to make it effect like to get rid of all of the financing country because as I mentioned, these are the not only are they the oldest, most carbon intensive buildings, but they're also the least valuable properties, and they are the ones that need to be disrupted, as I mentioned.
+
+主持人  1:29:29
+ So I think the only way to to do this is to use public funds. So maybe that's that's what I.
+
+发言人2  1:29:33
+ Yeah, that was what I was thinking. Also, they are collecting all this money, so why not use it to subsidize like retrofitting for the old buildings since there's a debate in terms of what street should they do with the money?
+
+主持人  1:29:44
+ But I think the other thing is also what if I think the like real estate finance people would say what if we give them tax abatement so rather than?
+

@@ -1,0 +1,916 @@
+# Seminar Note #002
+
+## Basic Information
+
+**Date:** September 18, 2026  
+**Time:** 2:30–4:00 PM  
+**Location:** W41-3101, MIT Metropolitan Warehouse  
+**Institution:** Massachusetts Institute of Technology  
+**Meeting Series:** SUL Internal Research Meeting  
+**Host:** Professor Siqi Zheng  
+**Presenter:** Ganmin  
+**Presentation Type:** Internal research presentation / work in progress  
+
+**Research Areas:**  
+Urban Economics; Urban Planning; Labor; Mobility; Consumption; Mental Health; Transportation; Spatial Data; Social Media Data; Policy Simulation
+
+---
+
+## One-Sentence Takeaway
+
+The most valuable part of this meeting for me was not simply the empirical relationship between overwork, long commuting, consumption, and mental health, but the opportunity to critically evaluate how a large urban-policy story is constructed from imperfect observational data—and to think carefully about where descriptive evidence ends and causal policy inference should begin.
+
+---
+
+# 1. Research Question and Motivation
+
+The project asks a broad and policy-relevant question:
+
+> What are the consequences of overwork and long commuting for urban residents, particularly in terms of consumption and mental health?
+
+The motivation is closely connected to the current Chinese economic context.
+
+Long working hours and lengthy commuting are common in many major Chinese cities, especially among younger workers. From a production perspective, longer working hours may increase labor input and urban output.
+
+However, there is another side of the story.
+
+People have only 24 hours per day.
+
+If more time is devoted to:
+
+- work,
+- commuting,
+- and basic needs such as sleep,
+
+then less **discretionary time** remains for:
+
+- rest,
+- leisure,
+- social activities,
+- dining,
+- shopping,
+- and other forms of consumption.
+
+This creates a potentially important urban-policy trade-off:
+
+> A city may generate high output through intensive work, while at the same time reducing residents' available time for consumption and well-being.
+
+This question is particularly relevant in China, where policymakers are currently placing greater emphasis on domestic demand and household consumption.
+
+---
+
+# 2. A Simple Conceptual Framework: The Time Budget
+
+One useful way to understand the paper is through a very simple time-allocation identity:
+
+**24 hours  
+− working time  
+− commuting time  
+− sleep  
+= discretionary time**
+
+The term **discretionary time** refers to time that individuals can allocate according to their own preferences—for example to leisure, socializing, eating out, shopping, entertainment, or rest.
+
+This framework is conceptually simple, but powerful.
+
+The paper essentially treats overwork and long commuting as two forces that compress discretionary time.
+
+The central empirical question is then:
+
+> What happens to consumption behavior and mental well-being when discretionary time becomes scarce?
+
+---
+
+# 3. Data: Rich Mobility Information, but Important Limitations
+
+The project uses aggregated mobility and trajectory data from a major Chinese mapping platform.
+
+The dataset covers approximately 11 major Chinese cities, including cities such as:
+
+- Beijing,
+- Shanghai,
+- Shenzhen,
+- Guangzhou,
+- Chengdu,
+- Chongqing,
+- Tianjin,
+- and others.
+
+The mobility data can reveal patterns in:
+
+- commuting time,
+- working time,
+- travel behavior,
+- and spatial mobility.
+
+The researcher can therefore construct measures of:
+
+- overwork,
+- long commuting,
+- and discretionary time.
+
+The data are spatially detailed and can be analyzed at a relatively fine geographic level.
+
+However, one important limitation is that the available dataset is aggregated rather than fully individual-level.
+
+The underlying platform may observe highly detailed mobility trajectories, but the researcher does not observe every individual's complete demographic, occupational, and behavioral profile.
+
+This makes it difficult to study individual heterogeneity and also limits causal identification.
+
+---
+
+# 4. Finding I: A U-Shaped Relationship between Income and Discretionary Time
+
+One visually interesting result was a cross-city scatter plot relating:
+
+- **average income** on the x-axis;
+- **average discretionary time** on the y-axis.
+
+Across the 11 cities, the pattern appears approximately U-shaped.
+
+### Lower-income cities
+
+Cities such as Chengdu and Chongqing appear on the left side of the curve.
+
+They have relatively lower income levels but comparatively more discretionary time.
+
+One possible interpretation is that these cities have fewer extremely demanding jobs and lower average work intensity.
+
+### Middle of the curve
+
+Some rapidly growing and highly competitive cities appear to have particularly limited discretionary time.
+
+### High-income cities
+
+Beijing and Shanghai appear toward the right side of the curve, with both relatively high income and relatively high discretionary time.
+
+The proposed interpretation was that, at sufficiently high income levels, people may begin to place greater value on time and choose to preserve more leisure.
+
+This U-shaped pattern was visually appealing and generated substantial discussion.
+
+---
+
+# 5. My First Major Concern: Less Time Does Not Necessarily Mean Less Consumption
+
+This was the first point where I actively joined the discussion.
+
+The paper's broader narrative suggests that reduced discretionary time may suppress household consumption.
+
+But I raised a concern:
+
+> In modern Chinese cities, having less free time does not necessarily imply consuming less.
+
+Digital platforms can substantially **compress the time cost of consumption**.
+
+For example, young professionals may not have enough time to:
+
+- go to a restaurant,
+- visit a supermarket,
+- or shop in person.
+
+But they can still consume through:
+
+- food delivery,
+- grocery delivery,
+- e-commerce,
+- and other platform-based services.
+
+A worker may spend less time physically engaging in consumption while still maintaining—or even increasing—the monetary value of consumption.
+
+Therefore:
+
+> **Time spent consuming is not the same thing as the amount consumed.**
+
+This distinction may weaken the assumed link between:
+
+**less discretionary time → lower consumption.**
+
+The rise of platform-mediated consumption may make that relationship increasingly weak over time.
+
+The presenter agreed that this is an important limitation.
+
+---
+
+# 6. The Platform Economy Changes the Meaning of Time Scarcity
+
+This discussion led to a broader point.
+
+The rapid expansion of delivery platforms in China is itself evidence that consumption behavior has adapted to time scarcity.
+
+There are increasingly large numbers of:
+
+- food-delivery workers,
+- grocery-delivery workers,
+- e-commerce couriers,
+- and other gig-economy workers.
+
+This means that some consumers effectively **outsource the time-intensive part of consumption** to others.
+
+For example:
+
+A consumer no longer needs to spend one hour traveling to a supermarket, shopping, and returning home.
+
+Instead, another worker performs those activities on the consumer's behalf.
+
+The consumption still takes place.
+
+What changes is who bears the time cost.
+
+This suggests that a modern urban time-budget framework should explicitly consider the role of:
+
+- digital platforms,
+- service outsourcing,
+- and the gig economy.
+
+---
+
+# 7. Another Data Issue: Informal and Gig-Economy Workers
+
+The discussion also raised a related measurement issue.
+
+If the mobility dataset is primarily constructed around conventional commuting or work patterns, it may have difficulty capturing workers in:
+
+- delivery,
+- gig work,
+- informal employment,
+- and other non-standard labor arrangements.
+
+These workers are especially important because their presence is partly driven by the same transformation in urban consumption behavior that the paper seeks to study.
+
+Therefore, platform-mediated consumption may create both:
+
+1. a behavioral challenge to the paper's interpretation;
+2. a measurement challenge in the mobility data.
+
+---
+
+# 8. My Second Major Concern: City Culture as a Confounder
+
+The U-shaped cross-city pattern may also reflect differences in local culture and lifestyle rather than only economic development.
+
+For example, Chengdu is widely known for a relatively relaxed urban lifestyle.
+
+People may place relatively greater value on:
+
+- leisure,
+- social life,
+- food,
+- and a slower pace of work.
+
+Tianjin may exhibit similar cultural characteristics in a different way.
+
+These cultural differences could affect:
+
+- work intensity,
+- discretionary time,
+- commuting choices,
+- consumption,
+- and subjective well-being.
+
+Therefore, city culture may be an important omitted variable.
+
+This made me cautious about interpreting the U-shaped relationship as a simple development-stage story.
+
+---
+
+# 9. My Third Concern: Industrial Structure
+
+Industrial composition may be another important confounder.
+
+Shenzhen is especially interesting.
+
+Compared with Beijing or Shanghai, Shenzhen has a distinctive economic structure, with a strong concentration in:
+
+- technology,
+- IT,
+- electronics,
+- innovation,
+- and rapidly growing firms.
+
+Many workers move to Shenzhen specifically for demanding but high-opportunity jobs.
+
+This can generate a very different relationship between:
+
+- income,
+- working hours,
+- commuting,
+- and discretionary time.
+
+Therefore, differences across cities may partly reflect **sectoral composition** rather than a universal income–time relationship.
+
+This is another reason why cross-city correlations should be interpreted carefully.
+
+---
+
+# 10. Finding II: Overwork, Long Commutes, and Mental Health
+
+The second major outcome is mental health.
+
+The project links mobility measures with social-media-based sentiment indicators.
+
+Professor Zheng's research group has previously developed methods using Sina Weibo posts to measure emotional or mental-health conditions across space.
+
+This project uses similar sentiment information to construct a local mental-health index.
+
+At a relatively fine spatial resolution, the researcher can therefore combine:
+
+- working-time data;
+- commuting-time data;
+- discretionary-time measures;
+- and social-media-based sentiment indicators.
+
+The empirical relationship is intuitive.
+
+On weekdays:
+
+> areas with longer working hours and longer commuting tend to exhibit worse mental-health or sentiment outcomes.
+
+The relationship appears weaker or statistically insignificant on weekends.
+
+This weekday–weekend contrast is interesting because it is consistent with the hypothesis that work and commuting pressure matter for well-being.
+
+---
+
+# 11. Correlation versus Causality
+
+Although the relationship is intuitive, I remained cautious about causal interpretation.
+
+The project currently provides strong descriptive associations.
+
+But many variables may simultaneously affect:
+
+- working hours,
+- commuting,
+- residential location,
+- occupational choices,
+- and mental health.
+
+Without a convincing source of exogenous variation, we should be careful about statements such as:
+
+> overwork causes depression
+
+or
+
+> long commuting causes lower mental health.
+
+The safer interpretation is:
+
+> overwork and long commuting are systematically associated with worse mental-health outcomes.
+
+This distinction matters greatly for policy.
+
+If the purpose is only to describe urban conditions, correlation can be very valuable.
+
+But if policymakers want to intervene—for example by regulating working hours or redesigning transportation systems—then a stronger causal understanding becomes much more important.
+
+---
+
+# 12. An Effective Narrative: “The City Pays Twice”
+
+One framing device from the presentation was particularly memorable.
+
+The researcher described the consequences of overwork and long commuting as a situation in which:
+
+> **the city pays twice.**
+
+The first cost is potentially lower consumption.
+
+The second cost is poorer mental well-being.
+
+Even though I remain cautious about causal interpretation, I thought this was a very effective way to communicate the broader story.
+
+It reminded me that presenting research well requires not only technical evidence, but also a clear conceptual narrative.
+
+---
+
+# 13. Finding III: Discretionary Time and Urban Amenities
+
+The third part of the project connects discretionary time with **Points of Interest (POIs)**.
+
+The intuition is:
+
+If people living or working in a neighborhood have very little free time, they may be less likely to visit:
+
+- restaurants,
+- shops,
+- entertainment venues,
+- and other local amenities.
+
+Over time, this could reduce demand for such establishments and potentially reshape the local urban environment.
+
+The researcher therefore examines the relationship between:
+
+- overwork / commuting / discretionary time;
+- and the number or distribution of POIs.
+
+The empirical relationship appears consistent with the hypothesis that areas with lower discretionary time tend to have fewer local consumption-oriented amenities.
+
+---
+
+# 14. My Concern: Reverse Causality
+
+This relationship raises an especially obvious causal concern.
+
+The proposed story is:
+
+> less discretionary time → less local consumption → fewer POIs.
+
+But the reverse story is also plausible:
+
+> fewer POIs → less opportunity for local consumption → different consumption habits and mobility patterns.
+
+There may also be a third process:
+
+> growth of online consumption → fewer physical POIs and different time-use behavior.
+
+Therefore, this relationship may be fundamentally bi-directional.
+
+This was a useful reminder of why economists are often so cautious about observational correlations.
+
+A correlation may be interesting, but it does not automatically reveal which variable should be targeted by policy.
+
+---
+
+# 15. Why Causality Matters for Policy
+
+This discussion reinforced something important for me.
+
+Suppose we observe:
+
+> long commuting ↔ poor mental health
+
+or
+
+> low discretionary time ↔ fewer POIs.
+
+If the goal is descriptive research, these relationships are already informative.
+
+But if the goal is policy intervention, we need to know more.
+
+For example:
+
+Would reducing commuting time actually improve mental health?
+
+Would limiting overtime increase household consumption?
+
+Would improving neighborhood amenities change time-use patterns?
+
+Without identifying causal mechanisms, it is difficult to predict the effect of intervention.
+
+This is why causal inference is not simply a methodological preference in economics.
+
+It directly affects whether research can support credible policy design.
+
+---
+
+# 16. Finding IV: Ex-Ante Policy Simulation
+
+The final part of the project was especially interesting because it moved beyond descriptive analysis.
+
+The researcher used the estimated relationships to conduct simulations of potential transportation or urban-policy changes.
+
+The goal was to ask:
+
+> If transportation conditions or commuting patterns changed, what might happen to consumption and mental health?
+
+This reminded me strongly of the environmental economics seminar I attended the previous day.
+
+In that paper, the researcher also moved from:
+
+**ex-post empirical estimation**
+
+toward:
+
+**forward-looking policy analysis.**
+
+I am beginning to notice a broader pattern in current applied research:
+
+> Papers increasingly do not stop with estimating historical relationships. They use those estimates to simulate future policies, scenarios, or counterfactual outcomes.
+
+This may partly explain why modern applied papers often become very long and multi-layered.
+
+A typical structure can now include:
+
+**Measurement → Empirical relationship → Mechanism → Economic valuation → Policy simulation**
+
+I think this is an important trend to follow.
+
+---
+
+# 17. A Comparison with Yesterday's Environmental Economics Seminar
+
+This internal meeting was very different from yesterday's formal Harvard–MIT Environmental Economics Seminar.
+
+Yesterday's paper emphasized:
+
+- novel physical measurement;
+- causal identification;
+- externality valuation;
+- and policy trade-offs.
+
+Today's presentation was more exploratory and interdisciplinary.
+
+It relied more heavily on:
+
+- descriptive evidence;
+- spatial correlations;
+- mobility data;
+- social-media indicators;
+- visualization;
+- and urban-planning interpretation.
+
+The contrast was useful.
+
+It showed me how different disciplines can approach similar policy questions with different standards and research traditions.
+
+As someone trained in economics, my instinct was repeatedly to ask:
+
+> What is the source of identification?
+
+> Is this correlation or causality?
+
+> What intervention can actually be justified by the evidence?
+
+This difference in disciplinary perspective made the meeting particularly valuable.
+
+---
+
+# 18. My Experience Participating in the Discussion
+
+This was also different from yesterday because it was an internal research meeting rather than a public seminar.
+
+I felt more comfortable participating in the discussion.
+
+Normally, I do not frequently raise questions during seminars.
+
+But today I actively contributed several comments, particularly about:
+
+- time scarcity versus actual consumption;
+- platform-mediated consumption;
+- the role of city culture;
+- industrial structure;
+- reverse causality;
+- and the limits of policy interpretation without causal evidence.
+
+I was particularly happy that my comment about delivery platforms and time compression generated discussion and was recognized by the presenter as an important limitation.
+
+This experience reminded me that attending seminars should not only be about absorbing information.
+
+As a fourth-year Ph.D. student, I should increasingly approach research as an evaluator:
+
+- identify assumptions;
+- question interpretations;
+- consider alternative mechanisms;
+- look for omitted variables;
+- distinguish correlation from causality;
+- and think about whether the evidence really supports the proposed policy conclusion.
+
+Developing this habit is important not only for academic research, but also for the type of policy-oriented work I hope to do in international organizations.
+
+---
+
+# 19. Future Research Idea I: Physical and Institutional Networks for AI and Data
+
+After the main presentation, the presenter discussed two possible future projects.
+
+The first concerns the global infrastructure underlying AI and data flows.
+
+The idea is that international data exchange depends on at least two different types of networks.
+
+### Physical networks
+
+For example:
+
+- submarine cables;
+- digital infrastructure;
+- data centers;
+- telecommunications systems.
+
+### Institutional networks
+
+For example:
+
+- data-governance rules;
+- national regulation;
+- privacy regimes;
+- geopolitical restrictions;
+- institutional differences between countries.
+
+The United States and China, for example, may be physically connected through global digital infrastructure while still facing substantial institutional barriers to data exchange.
+
+This suggests an interesting framework:
+
+> Global AI development depends simultaneously on physical connectivity and institutional compatibility.
+
+I found this idea promising because the physical network is highly measurable, while the institutional network is more abstract and difficult to quantify.
+
+The challenge is therefore not only conceptual but also one of measurement.
+
+---
+
+# 20. Future Research Idea II: Anticipatory Urban Resilience
+
+The second research idea concerns **urban resilience**.
+
+The presenter is interested in using mobility data and modern computational methods to construct forward-looking measures of resilience.
+
+Most resilience studies are ex-post.
+
+A shock occurs—for example:
+
+- a flood,
+- an extreme-weather event,
+- a transportation disruption,
+- or another urban crisis.
+
+Researchers then compare:
+
+**before the shock → during the shock → after the shock**
+
+and measure how quickly a city or population recovers.
+
+The proposed idea is different.
+
+The goal would be to build an **anticipatory or forward-looking measure of resilience** using mobility patterns and advanced modeling methods.
+
+The exact model name mentioned in the meeting was not recorded clearly in my notes, but the general idea involved using modern agent-based or large-model approaches with mobility trajectory data.
+
+The aim would be to predict resilience before a shock actually occurs.
+
+This is conceptually very interesting because it shifts resilience research from:
+
+**ex-post measurement**
+
+to:
+
+**ex-ante prediction.**
+
+---
+
+# 21. My Main Question about Resilience: What Exactly Are We Measuring?
+
+I found the resilience idea exciting, but my first concern was conceptual.
+
+**Resilience is an extremely broad term.**
+
+Different disciplines define it differently.
+
+For example:
+
+- ecology has ecological resilience;
+- economics may discuss economic resilience;
+- urban planning has its own concepts of urban resilience;
+- consumption research may define household or consumption resilience differently.
+
+Therefore, before developing a sophisticated prediction model, the research first needs a precise answer to:
+
+> What exactly is resilience?
+
+and:
+
+> What observable outcome constitutes resilience?
+
+Without a clear definition, it is difficult to know what the model should predict.
+
+---
+
+# 22. Resilience versus Adaptation
+
+I also raised a related distinction between **adaptation** and **resilience**.
+
+One possible conceptual framework is:
+
+> **Adaptation = behavior or mechanism**
+
+while
+
+> **Resilience = outcome or capacity revealed after adaptation**
+
+For example, after a shock:
+
+- people may change travel routes;
+- work remotely;
+- relocate activities;
+- change consumption;
+- or modify daily routines.
+
+These are adaptation behaviors.
+
+The extent to which the city continues to function or recovers may then be interpreted as resilience.
+
+This suggests that studying adaptation mechanisms may be essential for understanding resilience.
+
+Rather than treating resilience as a single black-box index, it may be more informative to ask:
+
+> Through what behavioral adaptations does resilience emerge?
+
+I think this mechanism-based perspective could be important for future resilience research.
+
+---
+
+# 23. Broader Reflection: Descriptive Evidence versus Policy Evidence
+
+Today's meeting helped clarify an important distinction for me.
+
+There is nothing inherently wrong with descriptive research.
+
+High-quality descriptive evidence can:
+
+- reveal new patterns;
+- document phenomena that were previously invisible;
+- generate hypotheses;
+- and motivate future research.
+
+However, we should distinguish:
+
+### Descriptive question
+
+> What patterns exist in the data?
+
+from
+
+### Causal question
+
+> What happens if we intervene?
+
+and from
+
+### Policy question
+
+> What intervention should policymakers implement?
+
+These are three different levels of evidence.
+
+Moving from one level to the next requires additional assumptions and research design.
+
+This distinction is especially important when research seeks to make strong policy claims.
+
+---
+
+# 24. Broader Reflection: Research Is Becoming More Forward-Looking
+
+A second takeaway, especially after attending seminars on two consecutive days, is that applied research increasingly combines:
+
+**ex-post analysis + ex-ante simulation.**
+
+Researchers first use historical data to learn about relationships or causal effects.
+
+They then use these results to ask:
+
+> What would happen under a different policy?
+
+> What would happen under a future scenario?
+
+> Can we predict the distribution of outcomes before the intervention occurs?
+
+This combination of:
+
+- causal inference,
+- machine learning,
+- simulation,
+- and policy analysis
+
+may become increasingly important in applied economics.
+
+This is something I want to pay more attention to during my year at Harvard and MIT.
+
+---
+
+# 25. What I Learned from the Internal Meeting Format
+
+This meeting was very different from a formal seminar.
+
+Because it was an internal lab meeting:
+
+- the work was more preliminary;
+- the presenter openly discussed limitations;
+- participants suggested alternative mechanisms;
+- future research ideas were discussed;
+- and the atmosphere was more collaborative.
+
+This made it easier to see research **before it becomes a polished paper**.
+
+That is particularly valuable because many of the most important research decisions happen at this stage:
+
+- how to frame the question;
+- what not to claim;
+- how to improve measurement;
+- what additional data are needed;
+- and whether a finding can support a policy conclusion.
+
+I think regularly attending these meetings will be highly valuable during my visiting year.
+
+---
+
+# 26. My Main Takeaways
+
+### 1. Time scarcity does not automatically imply lower consumption.
+
+Digital platforms can compress the time required for consumption.
+
+### 2. Consumption behavior must be understood in the context of the platform economy.
+
+Food delivery, grocery delivery, e-commerce, and gig work fundamentally change the relationship between time use and consumption.
+
+### 3. Cross-city comparisons require careful attention to omitted variables.
+
+Culture, industrial structure, occupational composition, and development stage may all shape observed patterns.
+
+### 4. Correlation can be interesting without being causal.
+
+But causal interpretation becomes crucial when research is used to justify policy intervention.
+
+### 5. Reverse causality is especially important in urban systems.
+
+People shape cities, but cities simultaneously shape people's behavior.
+
+### 6. Good framing matters.
+
+“The city pays twice” was a strong example of how to communicate a complex empirical story clearly.
+
+### 7. Applied research increasingly combines ex-post evidence with ex-ante policy simulation.
+
+This is a trend I noticed in both this meeting and yesterday's environmental economics seminar.
+
+### 8. Internal research meetings are valuable because they reveal the research process rather than only the final product.
+
+### 9. As a fourth-year Ph.D. student, I should participate more actively in academic discussion.
+
+My role should increasingly shift from simply understanding research to critically evaluating assumptions, mechanisms, identification, and policy interpretation.
+
+---
+
+# 27. Ideas Triggered by the Meeting
+
+- How should urban economists measure consumption when platforms substantially reduce the time cost of consuming?
+- Could delivery-platform transaction data be combined with mobility data to distinguish physical consumption activity from actual expenditure?
+- How much of cross-city variation in discretionary time is explained by industrial structure rather than income?
+- Can city culture be measured systematically rather than treated as an unobserved fixed characteristic?
+- What research design could identify the causal effect of commuting time on mental health?
+- Could transportation disruptions or infrastructure openings provide quasi-experimental variation?
+- How should physical and institutional networks be jointly modeled in research on global AI infrastructure?
+- What is a rigorous economic definition of urban resilience?
+- Should resilience be modeled as an outcome, while adaptation is modeled as the mechanism?
+- Can mobility data be used to predict resilience before a shock occurs rather than only measure recovery afterward?
+
+---
+
+# 28. Relevance to My Research Development
+
+The specific topic is not directly part of my dissertation.
+
+However, the meeting was highly relevant to my development as an applied economist.
+
+It strengthened several habits I want to cultivate:
+
+- distinguishing correlation from causality;
+- questioning the mapping from variables to concepts;
+- considering alternative mechanisms;
+- identifying omitted variables;
+- thinking about reverse causality;
+- separating empirical evidence from policy claims;
+- and evaluating whether a narrative is stronger than the underlying identification.
+
+These skills are particularly important for the type of research-oriented career I hope to pursue in international organizations and policy institutions.
+
+---
+
+# 29. Personal Reflection
+
+Yesterday's seminar taught me a great deal about how a polished empirical paper can move from:
+
+**measurement → identification → valuation → policy trade-off → public data product.**
+
+Today's meeting taught me something different:
+
+> How to critically evaluate a promising but still evolving research project before its argument has been fully stabilized.
+
+Both experiences were useful, but in different ways.
+
+The public seminar showed me how excellent research is presented.
+
+The internal meeting showed me how research is questioned, revised, and improved.
+
+I want to experience both repeatedly during this year.
+
+---
+
+## Personal Rating
+
+**Overall interest:** High  
+**Direct overlap with my own research:** Moderate  
+**Value for methodological thinking:** High  
+**Value for critical-thinking practice:** Very high  
+**Policy relevance:** High, but currently limited by causal identification  
+**Value of internal discussion:** Very high  
+
+**Would I attend this research group again?** Definitely yes.
+
+---
+
+## Short Version for Homepage
+
+**SUL Internal Research Meeting — Ganmin**  
+MIT · September 18, 2026
+
+A work-in-progress study on how overwork and long commuting relate to discretionary time, consumption, mental health, and urban amenities in major Chinese cities. My main takeaway was methodological: rich mobility and spatial data can reveal powerful urban patterns, but descriptive correlations should not automatically be translated into causal policy claims. The meeting was also valuable because I actively joined the discussion, raising questions about platform-mediated consumption, city culture, industrial structure, and reverse causality.

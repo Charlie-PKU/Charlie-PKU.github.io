@@ -1,0 +1,407 @@
+---
+title: "AI, Automation, and Repression: Political Economy Notes from Daron Acemoglu's Harvard Seminar"
+date: 2026-11-09
+type: seminar-notes
+tags: [Harvard, Political Economy, Artificial Intelligence, Automation, Inequality, Democracy, Research Notes]
+draft: true
+---
+
+# AI, Automation, and Repression: Political Economy Notes from Daron Acemoglu's Harvard Seminar
+
+**AI、自动化与镇压的政治经济学：哈佛讲座笔记**
+
+> **Seminar:** Harvard, Law and Economics seminar series (series name as recalled by the attendee; verify against event listing before publication)  
+> **Speaker:** Daron Acemoglu  
+> **Date:** November 9, 2026  
+> **Basis:** Personal notes prepared from the approximately 92-minute presentation and audience Q&A, supplemented by interpretation and discussion. The underlying paper's exact title and coauthor spelling should be verified against the slides/paper before publication.  
+> **Status:** *Research-in-progress; scenario analysis rather than a prediction.*
+
+## At a glance
+
+The most striking proposition in the talk was not that artificial intelligence necessarily produces dictatorship. Rather, **automation can change the incentives of powerful economic actors and the state in ways that make repression relatively more attractive than redistribution**. As AI-oriented capital accumulates and more jobs/tasks become automatable, the private benefits of automation may increase while the political costs—especially discontent over the distribution of income—become harder to manage through redistribution. A state aligned with AI capitalists may then prefer to pay the cost of coercive institutions and permit more extensive automation. A dynamic extension produces a possible transition from an economy with redistribution to one with repression; an extension beginning with electoral democracy yields a related possibility of political capture.
+
+**Essential caveat:** Acemoglu repeatedly described this exercise as **scenario planning**. Its political assumptions deliberately isolate a mechanism; they are not a forecast that AI will cause mass unemployment, a political takeover, or repression in the United States.
+
+---
+
+## 1. Why this question? AI is an economic *and* political technology (00:01:55–00:13:06)
+
+The familiar economic debate asks whether AI raises productivity, displaces labor, and alters the distribution of income. Acemoglu's talk began one step further downstream: **what will governments and owners of AI capital want to do if technological change provokes sustained social opposition?**
+
+He pointed to several interacting channels:
+
+- **Economic disruption:** AI adoption may eliminate or transform tasks, weaken labor's relative bargaining position, and raise capital's share of national income. How large the eventual effects will be remains unsettled.
+- **Collective reactions:** Workers, unions, civil society organizations, and local communities may resist data centers or AI deployment, potentially creating political instability.
+- **New capacities of the state:** AI can strengthen surveillance, targeting, propaganda, and other tools potentially usable for repression.
+- **New capacities of opposition:** Dissidents and activists may also gain tools for organization, information, and computation. The net political consequence is not technologically predetermined.
+
+The presenter referred to contemporary discussion about a “technological republic,” a book-level framing of technological development, state security, and a new social contract. The speech-to-text transcript garbles some proper names: **do not publish the transcript's guessed names without verification**.
+
+The motivating question becomes: *When economic elites benefit from automation but fear unrest, which combination of regulation, redistribution, and repression will they favor?*
+
+Acemoglu emphasized two deliberate choices of scope. First, the model takes automation's distributional implications as the focal mechanism; it does not claim to measure future AI unemployment. Second, the starting political environment treats the state as a potential coordinator of AI-capital interests—an assumption later relaxed in a democracy extension.
+
+### The headline mechanism
+
+A compact representation of the argument is:
+
+**More AI capital → more desired automation → lower labor income share → greater revolutionary risk → higher costs of accommodating discontent → relatively stronger incentives for repression.**
+
+This is a statement about **endogenous political incentives**, not a universal technological law.
+
+---
+
+## 2. The economic block: a task-based model of automation (00:26:24–00:32:11; 00:45:44–00:48:43)
+
+### 2.1 Production from a continuum of tasks
+
+Output is produced from a continuum of tasks normalized to a unit interval. The services of tasks are aggregated using a CES technology. A generic illustrative representation is:
+
+\[
+Y = \left[\int_0^1 y(i)^{\frac{\sigma-1}{\sigma}}\,di\right]^{\frac{\sigma}{\sigma-1}},
+\]
+
+where \(\sigma\) denotes substitution elasticity between task services. **This displayed expression is a standard illustrative CES representation, not a transcription of the exact equation on Acemoglu's slide**; verify normalizations in the working paper.
+
+The speaker likened production to building a car: engines, brakes, tires, electronics, and other components all need to be provided. Tasks may be strongly complementary, with \(\sigma\) plausibly below one, though the main result does not require a strong empirical stand on the exact elasticity.
+
+Each task can be performed either by labor or capital. An automation frontier, often denoted \(I\), indicates which share/range of tasks is assigned to capital. Pre-AI technology automates a restricted subset; sufficiently developed AI combined with flexible robotics could potentially perform a much wider range. **Technological feasibility does not imply universal adoption**: capital scarcity and profit maximization matter.
+
+### 2.2 Distribution, not necessarily falling wages
+
+The robust comparative static used in the talk is:
+
+\[
+\frac{\partial s_L}{\partial I}<0, \qquad
+\frac{\partial s_K}{\partial I}>0,
+\]
+
+with \(s_L\) and \(s_K\) the labor and capital shares of output.
+
+By contrast, the effect of automation on the **level of wages** is ambiguous: productivity improvements may raise absolute wages even as labor receives a smaller fraction of total income. This distinction is central. The political component is tied to relative economic distribution, so "automation makes wages fall" would **misstate** the presentation.
+
+In an illustrative Cobb–Douglas limit of the stylized task economy, the speaker described labor and capital income shares as \(1-I\) and \(I\), respectively:
+
+\[
+wL=(1-I)Y, \qquad rK=IY.
+\]
+
+This is an illustration of the mechanism, not a universal accounting identity for real AI economies.
+
+### 2.3 Exogenous labor, initially exogenous capital
+
+Labor supply \(L\) is fixed and fully employed in the baseline, in order to isolate functional income distribution rather than unemployment. The capital stock \(K\)—interpretable in this context as compute-intensive capital—is initially fixed, and becomes endogenous in the dynamic section. The assumption is deliberately restrictive: allowing unemployment or heterogeneity among workers could add further channels of discontent.
+
+---
+
+## 3. The political block: revolution risk as a global game (00:32:11–00:45:44)
+
+### 3.1 Collective action and regime strength
+
+A small group of activists drawn from workers decide whether to participate in a revolt. Keeping activists a small share of labor prevents their participation decisions from mechanically moving aggregate labor supply and wages.
+
+A revolt succeeds if the number/mass of participants exceeds a threshold \(\theta\). The threshold represents the regime's strength. Individual participants do not observe \(\theta\) directly. Instead they receive noisy private signals, as in the global-games tradition associated with Morris and Shin:
+
+\[
+x_j=\theta+\rho\varepsilon_j.
+\]
+
+A high signal indicates a potentially stronger regime and makes success less likely, other things equal. The relevant participation equilibrium is a **threshold strategy**: an activist joins when the signal indicates a sufficiently weak regime. (One sentence in the automated transcript appears to reverse the inequality sign for the cutoff; the economic intuition and model discussion point in the opposite direction. Check the original slide before writing an exact cutoff condition.)
+
+The global-game structure solves the coordination problem: whether one joins depends on beliefs about regime strength **and** whether enough others will join.
+
+### 3.2 Why rebel?
+
+Not rebelling yields wages, with any relevant transfers under redistribution. Rebelling imposes individual participation cost \(C\), and successful revolt brings an additional benefit \(B\). This benefit may embody economic gains, ideological rewards, or what the speaker called the **pleasure of agency**—value from taking part in a successful collective action.
+
+An audience question highlighted a subtlety: after a successful revolt, who receives ownership of capital? The speaker gave two interpretations. In one, assets are confiscated and redistributed; in another, capitalists suffer a loss but workers' motivation is predominantly ideological or expressive. These are not observationally equivalent in every model, and the precise welfare meaning of \(B\) would matter for normative analysis.
+
+### 3.3 From inequality to political fragility
+
+The resulting equilibrium generates a regime-survival probability that increases with the labor share relative to capital income. In a special case mentioned in the talk (\(C\leq 0\)), the speaker described a labor-share-to-capital-share expression. **Do not treat a bare ratio as a globally valid probability formula**: parameter restrictions, truncation to \([0,1]\), and the exact slide formula need checking.
+
+Qualitatively, more automation raises capital's income share and increases political risk under the assumed revolution-benefit structure. The probability of revolt is smooth rather than a deterministic on/off threshold. The distinction enables the state to trade off marginal changes in automation against incremental political risk.
+
+---
+
+## 4. Why private AI firms do not solve the political problem (00:43:50–00:51:53)
+
+A major intellectual step is the **coordination externality**. Individual firms choose whether to automate based on their private technology and costs, while treating aggregate political risk as given. No single firm captures the gain from restraining its own automation to preserve the regime. Consequently, decentralized choices may generate excessive political risk from the standpoint of AI capitalists *collectively*.
+
+This is not a claim that all firms consciously favor repression. It is an equilibrium statement: individually rational behavior need not minimize a system-wide political hazard.
+
+Acemoglu contrasted three automation choices, schematically:
+
+\[
+I_{\text{workers}} < I_{\text{output-max}}=I_{\text{decentralized}} < I_{\text{capitalists}},
+\]
+
+under his competitive baseline and the maintained assumptions. Workers dislike the reduction in labor's share; a competitive decentralized market chooses the output-maximizing automation level when political risk is ignored; capital owners prefer yet more automation, because they also value a larger share of total output.
+
+This immediately creates a possible rationale for state action—even for a state allied with capital owners. Starting at a private, output-maximizing interior point, a **small reduction in automation has only second-order effects on output but can have first-order effects on political risk**. Political regulation can therefore have a privately valuable insurance role for capitalists.
+
+An audience member asked about a world with one gigantic AI producer. The speaker replied that if a single actor truly internalized aggregate political risk, the *coordination rationale* for automation regulation would disappear. Redistributive or coercive state powers would still not be automatically available to that firm. This is why multiple AI firms are important to this particular externality.
+
+---
+
+## 5. The state's choice: regulation, redistribution, repression (00:08:34–00:12:19; 00:50:14–01:08:46)
+
+Three levers are defined:
+
+| Instrument | Meaning in the model | Economic/political cost | Key effect |
+|---|---|---|---|
+| **Regulation** | Slow the rate or extent of AI automation | Forgone automation-related output/profit opportunities | Reduces inequality and political risk before they arise |
+| **Redistribution** | Tax and transfer income/benefits to workers | Transfers and an increasingly burdensome marginal response to discontent | Raises the payoff to remaining in the existing system |
+| **Repression** | Pay for coercive capacity—military, surveillance, security structures | Largely fixed cost in the baseline | Reduces probability that revolt succeeds, allowing more automation |
+
+### 5.1 Regulation alone
+
+A government coordinated with AI capitalists chooses automation to maximize an expression of the form:
+
+\[
+\max_I \; S(I)\,r(I)K,
+\]
+
+where \(S(I)\) represents regime survival and \(r(I)K\) capital income. The government chooses less automation than the unregulated decentralized outcome, because it internalizes political risk ignored by firms.
+
+### 5.2 Adding redistribution
+
+With taxes and transfers, the state can partially purchase political stability while allowing a different automation level. But redistribution becomes less attractive as the underlying distributional pressure intensifies. An important audience exchange challenged the intuition for the alleged convex cost. The speaker explained that transfers increase the non-revolt payoff, without symmetrically reducing the benefits associated with successful revolt. He also noted that the broad qualitative results did not strictly require every strong convexity assumption as initially phrased.
+
+**Interpretive caution:** The seminar's “convex redistribution cost” is a property of the political-economy mechanism as modeled; it is not simply a documented empirical claim that real-world taxes always display this cost function.
+
+### 5.3 Repression as a relatively fixed-cost substitute
+
+In the baseline, paying an upfront cost \(R\) reduces successful-revolt risk by a specified amount/factor, regardless of the underlying level of discontent. A surveillance or coercive infrastructure may be expensive to establish but does not have to scale one-for-one with discontent in this stylized setup.
+
+That assumption yields two linked benefits for capital owners:
+
+1. They avoid costly redistribution.
+2. They can choose an automation level nearer the capitalists' privately favored level, without needing to accommodate the income-distribution consequences as strongly.
+
+Thus **automation and repression are complements in the capitalists' political objective**.
+
+In the baseline equilibrium, redistribution and repression are **not employed together**. They are substitutes for addressing revolt risk, and the fixed-cost intervention dominates once chosen. Several participants stressed that actual governments might mix transfers, targeted restrictions, propaganda, surveillance, and coercive power. The speaker acknowledged that, in more general models, interior mixtures and an intensive-margin shift toward repression could arise. The clean either/or choice should therefore not be presented as a universal fact of governance.
+
+### 5.4 Comparative statics
+
+The speaker's regime diagram places capital stock \(K\) on one axis and a parameter governing the benefit or threat of revolt on the other. Higher potential revolutionary threat favors repression under the assumed cost comparison. So does a larger stock of compute capital: capital becomes less scarce, the desired automation frontier shifts outward, and foregoing automation or compensating the displaced share becomes increasingly costly for capital owners.
+
+The key comparative-static message is:
+
+\[
+\text{Higher desired automation or greater }K
+\quad\Longrightarrow\quad
+\text{stronger relative incentive for repression},
+\]
+
+**within the stated model**.
+
+The speaker additionally noted that AI-enhanced surveillance could lower the cost of coercion as automation advances, making the predicted complementarity even stronger in an extension. Conversely, costly, ineffective, or backlash-inducing repression could challenge this result; those possibilities were raised in the Q&A.
+
+---
+
+## 6. Dynamic extension: accumulating compute capital and regime switching (01:12:03–01:17:27)
+
+The static model asks which policy regime is preferable at a given capital stock. The dynamic extension asks **how the answer evolves as AI capital accumulates**.
+
+Capital owners have logarithmic/bequest-motivated preferences and save a constant fraction of relevant resources; workers are treated as hand-to-mouth consumers. Under each policy regime, available investment resources depend on profits and costs, including the resources absorbed by repression. The talk described a capital-accumulation equation of the standard form:
+
+\[
+\dot K = \text{savings out of net capital income}-\delta K,
+\]
+
+where \(\delta\) is depreciation. This is schematic; precise functional forms depend on the presentation's preferences and normalization.
+
+When capital is scarce, many tasks remain uneconomical to automate and political accommodation through redistribution is relatively more attractive. As computing capacity accumulates, automation becomes more profitable. Beyond an endogenous capital threshold \(\widetilde K\), the political strategy preferred by capital owners switches:
+
+\[
+\underbrace{\text{Regulation + Redistribution}}_{K<\widetilde K}
+\quad\longrightarrow\quad
+\underbrace{\text{Repression + More Automation}}_{K>\widetilde K}.
+\]
+
+The regime switch can lower the subsequent rate of capital growth because resources are devoted to coercive institutions rather than productive investment. Nonetheless, growth may continue. Accumulation then reinforces the preference for maintaining the repressive regime—an illustrative **path-dependent political transition**.
+
+A particularly memorable verbal image was an initially accommodating AI economy, where capitalists appear willing to share the gains, followed by a point at which they “harden” and prefer to stop redistributing. This is a possible equilibrium path, **not a timeline forecast**.
+
+---
+
+## 7. Extension I: AI creates new tasks rather than only automating old ones (01:18:12–01:21:19)
+
+A common objection to pure automation models is that new technologies also create activities in which human labor has a comparative advantage. Acemoglu explicitly considered this possibility.
+
+The model allows the measure of tasks \(N\) to be endogenous. New tasks raise productive opportunities and make labor essential to additional parts of production. Because they raise labor's relative contribution, private capital owners do not fully internalize their social benefit and **underinvest in new tasks** in the model's decentralized equilibrium.
+
+The hypothetical capital-aligned state may regulate the automation frontier and subsidize new task creation. That can restore an appropriate level of new-task formation without eliminating the original political trade-off. The qualitative ranking of political regimes survives so long as automation remains an important margin.
+
+This is a useful nuance for AI economics: **automation and labor-complementing innovation are distinct technology directions**, and their incentives differ even when they occur within the same broad AI sector.
+
+---
+
+## 8. Extension II: from democracy to AI-capital control (01:21:19–01:31:23)
+
+In the baseline, the state is assumed to coordinate the interests of AI capitalists. The final extension instead starts with **democracy**, where workers are the majority and the median voter determines taxation and redistribution.
+
+AI capitalists initially have ordinary electoral influence but can pay a fixed organizational cost to gain political control. The speaker deliberately left the takeover mechanism abstract: lobbying, campaign finance, backstage deals, or more direct coercive control were treated as possibilities rather than established descriptions of a particular country.
+
+Capital owners compare their payoff under the median-voter democratic tax system with their payoff under political control combined with repression. When compute capital grows sufficiently large, the model may cross a threshold at which the latter becomes privately preferable:
+
+\[
+\text{Democracy + Redistribution}
+\quad\longrightarrow\quad
+\text{AI-capital Control + Repression}.
+\]
+
+One audience member pressed a particularly important question: why should the United States, with its longstanding democratic institutions, suddenly become susceptible to this type of capture? Acemoglu emphasized that the mechanism does not establish such a prediction. AI may change parameters by reducing the cost of organizing capital, increasing its economic stakes, or making surveillance cheaper—but institutional counterforces and historical contingencies remain outside the simple extension.
+
+The political economy claim is therefore conditional: **greater AI capital raises the incentive for capture in the specified game**. It does not prove capture will be feasible, successful, or inevitable.
+
+---
+
+## 9. What the audience challenged—and why those challenges matter
+
+The approximately 90-minute session was unusually interactive. The questions were not peripheral: they revealed which assumptions do the most work.
+
+### 9.1 Is repression really less costly as discontent rises? (00:13:37–00:17:31; 00:57:56–00:59:39; 01:17:10)
+
+Several discussants argued that severe discontent may force a state to spend more on troops, loyalty, monitoring, or enforcement. The presenter accepted this point. The extension needs a **relative cost-sensitivity condition**, not necessarily literally zero marginal cost of repression. If its cost increases less with discontent than the relevant accommodation mechanism, the qualitative preference shift can survive. But different shapes could yield a mix of repression and redistribution.
+
+### 9.2 What if repression creates more resistance? (00:20:54–00:21:51; 01:04:35)
+
+Repression can alter people's beliefs, create backlash, and affect the loyalties of security personnel. These effects are not fully modeled. They matter because the theoretical policy intervention is assumed to *reduce* successful revolt risk; if the opposite occurred, the comparison could reverse.
+
+### 9.3 Does a welfare-maximizing government ever repress? (00:17:38–00:20:15)
+
+The speaker answered that repression is ordinarily wasteful in this setup. A **social welfare maximizer** would not choose it simply because it raises the owners' profits. A participant raised a complicating issue: if revolution destroys productive capital and imposes major welfare losses, a planner might also seek to prevent violent conflict. The speaker acknowledged that the welfare evaluation depends on the meaning of revolution benefits, asset destruction, and the effectiveness of policy instruments. Political incentives and social welfare must not be conflated.
+
+### 9.4 Is revolt the only democratic response? (00:21:59–00:23:20)
+
+A participant suggested electoral opposition—an overwhelming election result—as a nonviolent equivalent of a popular revolt. The speaker agreed a two-party or electoral-choice model would be an important variation, with potentially different implications. The current model is **not** a complete theory of democratic contestation.
+
+### 9.5 Who owns capital after revolution, and who free-rides? (00:34:43–00:39:17)
+
+Audience questions examined whether confiscation benefits all workers, not just participants. That raises a free-rider issue: if an individual expects the revolution to succeed without them, why pay the cost of participation? The model accommodates ideological/agency benefits partly to generate an incentive to take part. But different allocations of post-revolution assets alter the precise payoff interpretation.
+
+### 9.6 Could universal ownership of AI firms solve the problem? (01:08:46–01:12:03)
+
+Participants proposed distributing shares of AI companies broadly, perhaps to everyone. This could blur the capitalist-worker divide and align interests. Acemoglu replied that the answer depends on **innovation incentives, profit incentives, and control rights**. Shared financial ownership need not equal shared governance, and the paper does not model the innovation response to mass equity redistribution. A public-ownership counterfactual would require an explicit firm-governance model.
+
+### 9.7 Are the political transitions too sudden? (00:25:48–00:26:24)
+
+A threshold switch produces a sharp transition, whereas real coercive institutions take time to build and political coalitions evolve. The speaker acknowledged that dynamic buildup and discontinuities are first-order modeling issues abstracted from for tractability. Readers should distinguish **comparative-static preference changes** from the realized historical sequence of institutional change.
+
+### 9.8 How should we interpret U.S. historical experience? (00:23:28–00:24:49; 01:25:37–01:28:30)
+
+A participant objected that the United States had repeatedly endured labor-capital conflicts without a nationwide transition to authoritarian rule. Acemoglu noted examples of targeted repression, including the Palmer Raids, but stressed that the argument concerns a **possible new parameter regime**, not a simple extrapolation from history. The democracy extension hinges on the ability and incentives of capital owners to organize and gain control—an assumption deserving its own evidence.
+
+### 9.9 Could AI itself make coercion more effective? (01:03:23–01:04:35; 01:27:50–01:28:30)
+
+Yes, under an extension where AI lowers the cost of surveillance or targeted enforcement, the incentive toward repression could increase further. But it is also possible for AI to empower citizens, journalists, and opposition groups. These competing channels were noted in the opening and were not jointly quantified in the model.
+
+---
+
+## 10. My synthesis: what makes the paper interesting to an economist?
+
+The contribution is not simply the normative assertion that inequality is dangerous. It is a **structural political-economy mechanism with endogenous instrument choice**.
+
+The model connects five usually separate elements:
+
+**Task allocation → factor-income distribution → collective-action equilibrium → state policy choice → accumulation and political institutions.**
+
+Three conceptual points stood out.
+
+**First, the private and collective interests of AI capital are not identical.** Even a state sympathetic to AI producers may initially restrict automation because decentralized firms fail to internalize political risk. Regulation is not necessarily anti-capital; it may protect capital's longer-run interests.
+
+**Second, policy tools are endogenous substitutes.** Redistribution and repression do not simply sit alongside automation as exogenous institutions. Their costs and ability to protect incumbent interests depend on the level of automation and the size of capital stock. Crucially, the relative incentive for one intervention changes as the economy develops.
+
+**Third, technological change has a possible political-institutional feedback.** Capital accumulation alters not only prices and wages but the attractiveness of particular political arrangements. In the democracy extension, the relevant margin becomes political organization and potential capture.
+
+The strength of this framework is its clarity. Its weakness—acknowledged repeatedly in the room—is how much of the outcome depends on deliberately stark assumptions about state objectives, coercive technology, coordination, and the success of collective action.
+
+---
+
+## 11. Connections to my own research interests (personal reflection, not the speaker's findings)
+
+As an applied economist working on energy infrastructure, structural trade models, and development, I found the talk useful less for any direct prediction about AI and more for its modeling strategy.
+
+### 11.1 A lesson for infrastructure and energy political economy
+
+In electricity transmission, a privately efficient investment can produce spatially unequal gains. In this talk, a privately efficient automation choice may increase political risk unaccounted for by individual firms. Both remind us to ask: **which externality is ignored by the decentralized agent, and which institution—if any—internalizes it?** The objects differ (electricity-network congestion versus political instability), so this is an analogy, not a claim that the two models are formally equivalent.
+
+### 11.2 Why the institutional objective matters
+
+A planner's optimization problem is not the same as an elected government's, a regulated utility's, or a state captured by a narrow interest. An appealing theoretical exercise is to contrast an unconstrained social planner, a capital-aligned coordinator, and a median-voter government while holding technology fixed. Changing the **objective function** may change the sign of the preferred policy.
+
+### 11.3 Methodological takeaway: make the friction explicit
+
+The talk offered a reminder for structural work: explaining "automation increases inequality" alone is insufficient. The interesting research question emerges with **strategic interaction**, **coordination failure**, **fixed versus variable policy costs**, and an **institutional transition**. This is also a useful standard for assessing whether a simplified toy model genuinely motivates a larger quantitative framework.
+
+### 11.4 Open questions worth pursuing
+
+- How would AI-driven gains for low-income workers, or the creation of complementary tasks, change political discontent when absolute incomes rise but relative shares fall?
+- Can electoral competition, fiscal capacity, and federalism create robust checks on a state-capital coalition?
+- What happens if repression is endogenous, slow to build, subject to leakage/corruption, or politically counterproductive?
+- Does broad AI ownership change political incentives more through income distribution or through voting/control rights?
+- What evidence could distinguish benign security investment, targeted political repression, and ordinary social insurance?
+
+These are **research prompts arising from the seminar**, not claims already established by the presenter.
+
+---
+
+## 12. Key terms and concepts
+
+| Term | Plain-English meaning | 中文 |
+|---|---|---|
+| **Task-based model** | Production modeled as different tasks performed by labor or capital | 任务模型 |
+| **Automation frontier** | Set/share of tasks economically assigned to machines | 自动化边界 |
+| **Functional income distribution** | Division of output between labor and capital | 要素收入分配 |
+| **Labor share / capital share** | Fraction of output paid to labor / capital | 劳动份额 / 资本份额 |
+| **Revolution constraint** | Political feasibility depends on the possibility of a successful revolt | 革命约束 |
+| **Global game** | Coordination game with noisy private signals about common fundamentals | 全球博弈 |
+| **Regime-survival probability** | Chance an incumbent political regime stays in power | 政权存续概率 |
+| **Coordination externality** | Each firm's action affects an aggregate risk it does not internalize | 协调外部性 |
+| **Redistribution** | Taxes/transfers that shift resources toward workers | 再分配 |
+| **Repression** | Coercive measures reducing successful opposition | 镇压 / 政治压制 |
+| **Convex costs** | Marginal cost increases with policy intensity | 凸性成本 |
+| **Scenario planning** | Conditional exploration of plausible mechanisms, not prediction | 情景规划 |
+| **Median voter** | Voter whose ideal point determines the election outcome in a simple model | 中位选民 |
+| **Political capture** | Concentrated interests gain control or disproportionate influence over policy | 政治俘获 |
+| **Comparative statics** | How an equilibrium changes as a parameter varies | 比较静态 |
+| **Bequest motive** | Desire to pass resources to descendants | 遗赠动机 |
+| **Hand-to-mouth workers** | Workers consume current income without significant saving | 当期收入当期消费的工人 |
+
+---
+
+## 13. Seminar timeline / listening guide
+
+| Recording time | Topic |
+|---|---|
+| 01:55–13:06 | Motivation, scenario planning, policy tools, headline mechanism |
+| 13:37–26:24 | Audience critique: repression costs, welfare, historical analogies, political assumptions |
+| 26:24–32:11 | CES task economy, automation, labor share, capital share |
+| 32:11–45:44 | Revolution/global-games block, information, equilibrium survival probability |
+| 45:44–51:53 | Automation equilibrium, capitalist/worker preferences, coordination externality |
+| 51:53–01:08:46 | Redistribution, repression, policy rankings, fixed-cost logic and comparative statics |
+| 01:08:46–01:12:03 | Universal share ownership and incentives discussion |
+| 01:12:03–01:17:27 | Capital accumulation and dynamic switch in political regime |
+| 01:18:12–01:21:19 | New tasks, human-complementing innovation |
+| 01:21:19–01:31:23 | Democracy, capitalists' organization, threshold for capture |
+| 01:31:23–01:32:00 | Conclusion: warning, not prediction |
+
+## 14. Accuracy and editorial checklist (remove this section for public publication)
+
+1. **Verify the exact paper title and coauthor(s).** The automatic transcription renders the coauthor unreliably; this note intentionally does not guess.
+2. **Confirm the seminar series title and event venue** from the official calendar before posting. “Law and Economics” is based on attendee recall.
+3. **Check the global-game signal cutoff.** Higher \(x_j\) corresponds to greater regime strength; the transcript contains an apparent direction error.
+4. **Check the special-case regime-survival equation.** Transcript states a labor-to-capital share ratio under \(C\leq 0\), but it does not provide enough information to responsibly reproduce an exact unrestricted probability formula.
+5. **Check all equations against the paper.** The CES formula and simplified accumulation expression above are intentionally labeled schematic. Do not present them as the speaker's exact notation.
+6. **Proper nouns and book references** are garbled in the automatic transcript. In particular, verify the book and author's name before quoting.
+7. **Preserve conditional phrasing:** this is a political-economy model and scenario, not an empirical prediction about a specific country.
+8. **Do not equate all repression with authoritarian transition.** The model distinguishes policy tools from full political control; the democracy-capture extension is additional.
+9. **Distinguish speaker's conclusions and author's reflections.** Section 11 is explicitly personal synthesis.
+10. **Note the transcript is approximately 92 minutes of presentation/Q&A**, with unrelated post-seminar conversation after that. The listening guide excludes the latter.
+
+---
+
+**One-sentence takeaway:** *Artificial intelligence may matter for political institutions not only through what it can do, but through how automation reshapes the distribution of economic gains—and thereby changes the relative incentives for compensation, restraint, and coercion.*

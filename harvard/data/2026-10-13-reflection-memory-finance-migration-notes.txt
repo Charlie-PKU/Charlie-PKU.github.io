@@ -1,0 +1,1035 @@
+# Harvard Development Economics Workshop Note
+## Reflection, Memory, Financial Decisions, and a Preliminary Migration Project
+
+**Date:** October 13, 2026  
+**Venue:** Harvard / HKS Development Economics Workshop  
+**Format:** Graduate Student / Visiting Researcher Workshop  
+**Broad field:** Development Economics / Behavioral Economics / Household Finance / Migration / Field Experiments
+
+---
+
+# 1. Overall impression
+
+Today’s development economics workshop contained two preliminary research presentations.
+
+Both were interesting, but in very different ways.
+
+The first paper was a field experiment in Tanzania studying:
+
+> **how reflection, memory retrieval, and planning affect financial decisions among small business owners.**
+
+The second paper, presented by a second-year Harvard Economics PhD student from India, was about:
+
+> **human capital, profitability, and migration in India**
+
+and used a creative new data source to capture migration.
+
+The second paper was more closely aligned with my substantive interests because I also work on migration, especially Syrian refugee return from Jordan to Syria.
+
+However, the first paper was still useful for thinking about:
+
+- RCT design;
+- behavioral biases;
+- memory and planning;
+- microfinance;
+- field data collection;
+- pilot design;
+- how preliminary results are interpreted.
+
+---
+
+# Part I. Reflection, Memory, and Financial Behavior
+
+## 2. Presenter and project status
+
+The first presenter was a visiting researcher from the University of Zurich who is at Harvard this semester.
+
+This project is part of her job-market research agenda, but the paper is still at a relatively preliminary stage.
+
+The presentation focused on:
+
+- motivation;
+- conceptual framework;
+- experimental design;
+- pilot evidence;
+- implementation issues;
+- plans for future rounds.
+
+At least two pilot rounds had already been conducted, while further interventions were still underway.
+
+This made the workshop useful because the audience was not only evaluating final results, but also actively discussing how the project should evolve.
+
+---
+
+## 3. Basic research question
+
+The central question is:
+
+> **What is the effect of reflection on financial behavior?**
+
+More specifically:
+
+> Can prompting people to retrieve past expenditure information or think carefully about future financial needs improve borrowing decisions?
+
+The broader behavioral idea is:
+
+\[
+Past\ information
++
+Future\ expectations
+\rightarrow
+Current\ decision
+\]
+
+But if:
+
+\[
+Past\ information
+\]
+
+is imperfectly recalled, or:
+
+\[
+Future\ expectations
+\]
+
+are biased, then:
+
+\[
+Decision
+\]
+
+may also be biased.
+
+So the paper studies whether structured reflection or memory retrieval can improve financial decision-making.
+
+---
+
+## 4. Behavioral intuition
+
+People do not always fully use information they already possess.
+
+For example, suppose someone is asked:
+
+> How much do you spend each month?
+
+They may immediately say:
+
+\[
+\$500
+\]
+
+But if asked separately:
+
+- rent?
+- utilities?
+- food?
+- transport?
+- school fees?
+- business expenses?
+- irregular costs?
+
+they may calculate:
+
+\[
+\$650
+\]
+
+The difference does not come from receiving new external information.
+
+It comes from:
+
+> **retrieving information that was already stored in memory but was not initially salient.**
+
+This is the key behavioral mechanism.
+
+---
+
+# 5. Experimental setting
+
+The experiment takes place in:
+
+> **Dar es Salaam, Tanzania**
+
+Important clarification:
+
+Dar es Salaam is Tanzania’s largest city and major commercial / financial center.
+
+The official capital of Tanzania is:
+
+> **Dodoma**
+
+The sample focuses on small business owners.
+
+Many participants operate businesses such as:
+
+- beauty parlors;
+- small shops;
+- food stalls;
+- other microenterprises.
+
+This makes the setting highly relevant to development economics and microfinance.
+
+---
+
+# 6. Microfinance setting
+
+Participants apply for loans through a:
+
+> **microfinance institution (MFI)**
+
+The experiment is embedded directly into the loan application process.
+
+The basic sequence is:
+
+\[
+Loan\ application
+\]
+
+\[
+\downarrow
+\]
+
+\[
+Behavioral\ treatment
+\]
+
+\[
+\downarrow
+\]
+
+\[
+Opportunity\ to\ revise\ or\ withdraw\ application
+\]
+
+\[
+\downarrow
+\]
+
+\[
+Loan\ assessment
+\]
+
+\[
+\downarrow
+\]
+
+\[
+Disbursement
+\]
+
+\[
+\downarrow
+\]
+
+\[
+Repayment
+\]
+
+\[
+\downarrow
+\]
+
+\[
+Endline\ survey
+\]
+
+This is appealing because the treatment occurs at a real financial decision point.
+
+---
+
+# 7. Why the loan setting matters
+
+The decision is not hypothetical.
+
+Participants are deciding:
+
+- whether to borrow;
+- how much to borrow;
+- whether to revise the amount;
+- whether to withdraw the application.
+
+Therefore, inaccurate memory or poor planning may directly affect:
+
+\[
+Loan\ demand
+\]
+
+and later:
+
+\[
+Repayment
+\]
+
+The study therefore links a cognitive mechanism to a real financial outcome.
+
+---
+
+# 8. Main outcomes
+
+The dependent variables include:
+
+- loan take-up;
+- loan amount;
+- repayment amount;
+- changes to the loan application;
+- withdrawal of the application;
+- subjective business outcomes;
+- subjective well-being.
+
+These combine administrative financial outcomes with survey-based outcomes.
+
+---
+
+# 9. Reflection exercise
+
+A very simple exercise illustrates the treatment mechanism.
+
+First, a participant may be asked:
+
+> What is your total monthly spending?
+
+This generates an:
+
+> **aggregate estimate**
+
+Then the participant is asked to think through separate expenditure categories.
+
+For example:
+
+- rent;
+- utilities;
+- food;
+- transport;
+- business inputs;
+- other costs.
+
+These are then added together.
+
+This generates a:
+
+> **category-based estimate**
+
+The two numbers may differ.
+
+The discrepancy reveals potential:
+
+> **retrieval failure / memory bias**
+
+because the participant initially failed to recall some relevant expenses.
+
+---
+
+# 10. Treatment arms
+
+The exact treatment structure evolved across pilots.
+
+## Pilot 1
+
+The first pilot had approximately:
+
+\[
+100
+\]
+
+participants.
+
+The basic comparison was:
+
+- control;
+- reflection treatment.
+
+---
+
+## Pilot 2
+
+The second pilot had approximately:
+
+\[
+300
+\]
+
+participants.
+
+The design introduced an additional treatment related more explicitly to:
+
+> **memory retrieval**
+
+The broad distinction was between:
+
+### Reflection treatment
+
+Participants are encouraged to reflect on their financial situation and borrowing needs.
+
+### Memory treatment
+
+Participants are explicitly prompted to retrieve relevant expenditure information from memory.
+
+The exact wording and treatment distinction should be checked against the final paper once available.
+
+---
+
+# 11. Timing of treatment
+
+One especially interesting feature is that the intervention occurs:
+
+> **after the initial loan application but before final loan assessment / disbursement**
+
+So the researcher observes:
+
+\[
+Initial\ loan\ request
+\]
+
+and then:
+
+\[
+Post-treatment\ revised\ request
+\]
+
+This makes it possible to measure whether reflection causes people to:
+
+- increase the requested amount;
+- decrease it;
+- or withdraw entirely.
+
+This is a particularly clean behavioral margin.
+
+---
+
+# 12. Preliminary result: many borrowers underestimate expenses
+
+A general pattern from the pilot evidence is that many business owners:
+
+> **underestimate their monthly expenditure**
+
+when initially asked for an aggregate number.
+
+After being prompted to think through categories, their estimate often changes.
+
+This is consistent with a memory-retrieval mechanism.
+
+---
+
+# 13. Preliminary result: loan applications change
+
+One memorable preliminary result was:
+
+\[
+\boxed{24\%}
+\]
+
+of business owners changed the amount of their loan application after the intervention.
+
+This is a substantial share.
+
+It suggests that a very simple reflection / retrieval intervention can materially affect borrowing decisions.
+
+Because the results are still preliminary, the exact magnitude should not be treated as final.
+
+---
+
+# 14. Possible mechanisms
+
+The project also asks participants why their loan decision changed.
+
+Possible explanations include:
+
+- they had not previously calculated carefully;
+- they forgot certain expenditure categories;
+- they had no written notes;
+- they underestimated irregular expenses;
+- the treatment made overlooked costs more salient.
+
+These responses can help distinguish:
+
+\[
+Memory\ failure
+\]
+
+from:
+
+\[
+General\ inattention
+\]
+
+or:
+
+\[
+Pure\ planning\ failure
+\]
+
+---
+
+# 15. Conceptual framework
+
+The presenter also introduced a simple theoretical framework.
+
+A business owner has an internal perception of expected costs.
+
+Total perceived cost can be thought of as:
+
+\[
+C
+=
+C_{fixed}
++
+C_{variable}
+\]
+
+or more generally:
+
+\[
+C
+=
+\sum_j p_j q_j
+\]
+
+across expenditure categories \(j\).
+
+The key issue is that perceived cost may differ from actual expected cost because some expenditure items are not retrieved from memory.
+
+So:
+
+\[
+\hat C
+\neq
+C
+\]
+
+where:
+
+- \(C\) is actual expected cost;
+- \(\hat C\) is perceived / remembered cost.
+
+This bias may affect optimal borrowing.
+
+For example:
+
+\[
+Underestimated\ cost
+\rightarrow
+Incorrect\ loan\ size
+\]
+
+which may later affect:
+
+\[
+Repayment
+\]
+
+and:
+
+\[
+Business\ outcomes
+\]
+
+The theoretical framework therefore connects:
+
+> memory → perceived financial need → loan choice → repayment.
+
+---
+
+# 16. Fixed versus variable costs
+
+The model also distinguishes between:
+
+- fixed costs;
+- variable costs.
+
+This may matter because different types of expenditure are remembered differently.
+
+For example:
+
+### Fixed costs
+
+- rent;
+- regular fees.
+
+These may be more salient and easier to recall.
+
+### Variable / irregular costs
+
+- repairs;
+- unexpected purchases;
+- fluctuating inputs.
+
+These may be easier to forget.
+
+This distinction connects naturally to the broader memory-retrieval literature.
+
+---
+
+# 17. Relation to the retrieval-failure literature
+
+A very relevant paper discussed by the audience was:
+
+> **Ned Augenblick, B. Kelsey Jack, Supreet Kaur, Felix Masiye, and Nicholas Swanson, “Retrieval Failures and Consumption Smoothing: A Field Experiment on Seasonal Poverty.”**
+
+That paper studies farmers in Zambia.
+
+The central finding is that people may fail to retrieve known future expenses when making current spending decisions.
+
+The authors show that Zambian farmers substantially underestimate future expenditures.
+
+A category-based memory prompt causes participants to recall additional expenses and alters saving / spending behavior.
+
+The paper was published in the *Quarterly Journal of Economics* in 2026.
+
+---
+
+# 18. One-sentence comparison with the QJE paper
+
+The simplest distinction is:
+
+> **The QJE paper studies how retrieval failures affect consumption smoothing and savings among Zambian farmers, while today’s project applies a related memory mechanism to loan-size decisions and repayment among Tanzanian small-business owners.**
+
+So the two papers study different:
+
+- populations;
+- decisions;
+- financial contexts.
+
+### QJE paper
+
+\[
+Memory
+\rightarrow
+Savings / Consumption
+\]
+
+### Tanzania project
+
+\[
+Memory / Reflection
+\rightarrow
+Borrowing / Repayment
+\]
+
+This helps define the potential marginal contribution of the new project.
+
+---
+
+# 19. Relation to planning fallacy
+
+Another relevant literature is:
+
+> **planning fallacy**
+
+The planning fallacy refers to people systematically underestimating:
+
+- time;
+- costs;
+- resources
+
+required for future tasks.
+
+The current project may connect memory retrieval and planning biases.
+
+For example:
+
+\[
+Forgotten\ expenses
+\rightarrow
+Underestimated\ future\ financial\ needs
+\]
+
+which resembles a financial version of planning fallacy.
+
+However, the precise distinction between:
+
+- retrieval failure;
+- planning failure;
+- optimism;
+- general inattention
+
+is theoretically important.
+
+---
+
+# 20. Pilot comparability problem
+
+A very important methodological issue discussed in the workshop was:
+
+> Can results from Pilot 1 and Pilot 2 be directly compared?
+
+Ideally, if the purpose is to compare experimental arms across pilots, all other features should remain constant.
+
+But several things changed.
+
+---
+
+# 21. Longer questionnaire in Pilot 2
+
+The second pilot used a longer questionnaire.
+
+This creates a concern that the questionnaire itself may:
+
+> **dilute the treatment**
+
+For example, participants may:
+
+- become tired;
+- spend more time thinking about finances even in the control group;
+- receive indirect reflection prompts from unrelated survey questions.
+
+Therefore:
+
+\[
+Treatment\ contrast
+\]
+
+may become weaker.
+
+This is a useful general RCT lesson:
+
+> measurement itself can become an intervention.
+
+---
+
+# 22. Control-group contamination
+
+There may also be:
+
+> **contamination**
+
+between treatment and control.
+
+Control participants may indirectly receive some aspects of the treatment if:
+
+- questions themselves encourage reflection;
+- enumerators interact differently;
+- participants communicate with each other;
+- the loan process naturally causes additional thought.
+
+This can reduce the observed treatment-control difference.
+
+---
+
+# 23. Political changes between pilots
+
+Another major concern is that political conditions changed between the two rounds.
+
+The presenter mentioned political turbulence around:
+
+> **2025**
+
+between the pilots.
+
+This creates another source of non-comparability.
+
+If the economic or political environment changes, then:
+
+\[
+Pilot\ 1
+\]
+
+and:
+
+\[
+Pilot\ 2
+\]
+
+are not simply two replications under identical conditions.
+
+This matters for interpreting changes in treatment effects.
+
+---
+
+# 24. Compensation versus incentivization
+
+One workshop detail I found conceptually interesting was the statement that participants’ time was:
+
+> **compensated but not incentivized**
+
+These are related but different ideas.
+
+### Compensation
+
+Payment intended to reimburse or recognize:
+
+- time;
+- travel;
+- inconvenience;
+- opportunity cost.
+
+The goal is not to change the substantive decision being studied.
+
+### Incentive
+
+Payment designed to change behavior or effort.
+
+For example:
+
+\[
+Payment
+\rightarrow
+Higher\ effort
+\]
+
+or:
+
+\[
+Payment
+\rightarrow
+Different\ financial\ choice
+\]
+
+There is no universal dollar threshold separating compensation from incentive.
+
+The distinction depends on:
+
+- payment structure;
+- local income;
+- purpose;
+- whether payment is contingent on behavior.
+
+A flat payment for survey time can be compensation.
+
+A payment that depends on choosing, remembering, or completing something is more clearly an incentive.
+
+---
+
+# 25. Why this matters in an RCT
+
+If compensation is too large relative to local income, even an apparently neutral payment could affect behavior.
+
+Researchers therefore need to think about whether:
+
+\[
+Participation\ payment
+\]
+
+changes the decision environment they are trying to study.
+
+This is especially important in low-income settings.
+
+---
+
+# 26. My assessment of the paper
+
+Substantively, this is not the development-economics topic I personally find most exciting.
+
+However, I found the research process valuable.
+
+The paper provides a useful example of:
+
+- designing an RCT;
+- piloting treatments;
+- revising treatment arms;
+- diagnosing contamination;
+- connecting theory and experiment;
+- using qualitative responses to identify mechanisms;
+- dealing with field implementation.
+
+Because the paper is still preliminary, these design discussions were arguably more interesting than the current point estimates.
+
+---
+
+# 27. Broader reflection: why fieldwork matters in the AI era
+
+One broader takeaway I had from this paper concerns the future of empirical research.
+
+AI tools are increasingly capable of helping researchers with:
+
+- coding;
+- data cleaning;
+- text processing;
+- statistical analysis;
+- visualization.
+
+But AI cannot easily substitute for:
+
+- original field experiments;
+- institution-building;
+- survey design;
+- treatment implementation;
+- primary data collection;
+- relationships with local partners.
+
+So in an AI-intensive research environment, the comparative advantage of economists may increasingly lie in:
+
+> **creating new data and credible variation in the real world**
+
+rather than only processing existing datasets.
+
+Field experiments are one especially strong example.
+
+---
+
+# 28. Personal takeaway from Paper 1
+
+The most important lesson for me was not the specific loan result.
+
+It was:
+
+> **simple cognitive frictions can matter for real financial decisions, and well-designed field experiments can directly measure those mechanisms.**
+
+The paper also reinforced the importance of carefully separating:
+
+- memory;
+- planning;
+- attention;
+- prediction;
+- behavior.
+
+---
+
+# Part II. Human Capital, Profitability, and Migration in India
+
+## 29. Presenter
+
+The second presentation was by a:
+
+> **second-year Harvard Economics PhD student from India**
+
+The presenter was highly energetic and spoke very quickly and fluently.
+
+The project was still preliminary.
+
+---
+
+# 30. Broad topic
+
+The paper studies:
+
+> **human capital, profitability, and migration in India**
+
+The full title should be added once confirmed.
+
+The paper is particularly interesting to me because I also work on migration.
+
+My own migration project focuses on:
+
+> Syrian refugees returning from Jordan to Syria.
+
+So this paper is substantively much closer to my interests than the first RCT paper.
+
+---
+
+# 31. What made the second paper especially interesting
+
+The most intriguing feature was its:
+
+> **creative use of new data to capture migration**
+
+Rather than relying only on conventional migration surveys or census data, the presenter uses a novel data source to measure migration behavior.
+
+This immediately attracted my attention because migration is notoriously difficult to measure.
+
+Potential problems include:
+
+- migrants disappearing from origin surveys;
+- destination data not linking back to origins;
+- infrequent census measurement;
+- temporary versus permanent migration;
+- circular migration;
+- return migration.
+
+A new data source that captures movement more accurately can therefore create substantial research value.
+
+---
+
+# 32. Connection to my own work
+
+This is directly relevant to my refugee-return research.
+
+My own work also faces a fundamental measurement problem:
+
+\[
+Who\ migrates?
+\]
+
+\[
+Who\ returns?
+\]
+
+\[
+When?
+\]
+
+\[
+Where?
+\]
+
+\[
+Why?
+\]
+
+The second paper may therefore provide ideas about:
+
+- alternative mobility data;
+- migration measurement;
+- linking human capital to mobility;
+- selection into migration;
+- profitability / returns to migration.
+
+---
+
+# 33. To be completed
+
+I have not yet fully reconstructed the second paper in this conversation.
+
+The following should be added after the next discussion:
+
+- full paper title;
+- presenter name;
+- exact research question;
+- novel migration data source;
+- identification strategy;
+- definition of human capital;
+- definition of profitability;
+- main descriptive facts;
+- causal design, if any;
+- main preliminary results;
+- migration mechanism;
+- audience comments;
+- relevance to refugee return research.
+
+Do not infer or invent these details until they are discussed or the paper/slides are provided.
+
+---
+
+# 34. Overall workshop takeaway
+
+Today’s workshop reminded me why development economics is so broad.
+
+Within the same session, one paper studied:
+
+\[
+Behavioral\ bias
++
+Microfinance
++
+RCT
+\]
+
+while another studied:
+
+\[
+Human\ capital
++
+Migration
++
+Novel\ data
+\]
+
+Yet both are clearly development economics.
+
+This breadth is one reason I find the field so interesting.
+
+The field can combine:
+
+- psychology;
+- finance;
+- labor;
+- migration;
+- firms;
+- households;
+- field experiments;
+- administrative data;
+- new digital data.
+
+The common thread is:
+
+> understanding real economic decisions and constraints in developing-country contexts.

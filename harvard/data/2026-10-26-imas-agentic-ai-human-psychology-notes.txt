@@ -1,0 +1,1238 @@
+# Harvard Lecture Notes
+## Agentic AI, Human Psychology, and Economic Decision-Making
+
+**Date:** October 26, 2026  
+**Speaker:** Alex Imas  
+**Affiliation:** University of Chicago Booth School of Business / Google DeepMind  
+**Lecture:** Harris Lecture — Agentic Interactions  
+**Duration:** Approximately 90 minutes  
+**Research Areas:** Behavioral Economics, Experimental Economics, AI Economics
+
+**Note Type:** Lecture Summary + Critical Reflections + Research Ideas
+
+---
+
+# 1. Overview
+
+## 1.1 The Central Question
+
+As artificial intelligence evolves from conversational assistants into autonomous agents capable of conducting economic transactions, an important question emerges:
+
+> How will human psychology influence economic outcomes when AI agents, rather than humans, make the actual decisions?
+
+Traditionally, behavioral economics studies how cognitive biases, heuristics, limited attention, and social norms influence human decision-making.
+
+However, AI agents may behave differently from humans.
+
+For example, a sufficiently capable AI agent may be able to identify a strictly dominated lottery without being influenced by irrelevant presentation features.
+
+Does this mean that behavioral economics will become less important?
+
+Alex Imas argues that the answer is no.
+
+Instead, human psychology may influence economic outcomes at an earlier stage of the decision-making process.
+
+The key mechanism is **delegation**.
+
+Humans communicate their preferences and objectives to AI agents through natural-language instructions, or prompts.
+
+The way humans construct these instructions can substantially influence subsequent AI decisions.
+
+## 1.2 Main Argument
+
+The lecture's central argument can be summarized as follows:
+
+**Behavioral economics does not disappear when decisions are delegated to AI. Instead, the relevant psychological mechanisms may shift upstream—from the execution of decisions to the formulation of instructions.**
+
+The process can be represented conceptually as:
+
+Human preferences and beliefs
+→ Prompt formulation
+→ AI interpretation
+→ Agent decisions
+→ Economic transactions
+→ Realized economic outcomes
+
+A crucial implication is that two individuals with identical economic preferences may obtain different outcomes simply because they formulate different instructions for their AI agents.
+
+## 1.3 Major Concepts
+
+- Agentic AI
+- Behavioral economics
+- Principal-agent problems
+- Incomplete contracts
+- Specification hazards
+- Foundation models
+- Machine fluency
+- Human heterogeneity
+- Delegation
+- Preference elicitation
+- Economic inequality
+
+---
+
+# 2. From Chatbots to Economic Agents
+
+## 2.1 The Transition
+
+Traditional AI assistants primarily provide information.
+
+For example:
+
+A user asks an AI assistant to recommend a flight.
+
+The assistant provides information, but the user makes the final purchase.
+
+Agentic AI changes this relationship.
+
+A user can delegate a task such as:
+
+"Find and book the most suitable flight for my trip."
+
+The AI agent may then:
+
+1. Search for available options.
+2. Compare prices and attributes.
+3. Evaluate alternatives.
+4. Select an option.
+5. Execute the transaction.
+
+This represents a shift from:
+
+**AI as an information provider**
+
+to:
+
+**AI as an economic decision-maker acting on behalf of a human principal.**
+
+## 2.2 Why This Matters for Economics
+
+Traditional models of consumer behavior generally assume that consumers directly make purchase decisions.
+
+Agentic AI introduces an additional layer between consumer preferences and realized consumption.
+
+The consumer does not necessarily choose a product directly.
+
+Instead, the consumer chooses how to instruct an agent.
+
+The agent then interprets those instructions and executes the transaction.
+
+This creates new economic questions concerning:
+
+- Preference representation
+- Delegation efficiency
+- Information asymmetry
+- Agency problems
+- Consumer welfare
+- Market competition
+
+---
+
+# 3. Experiment I: Choice Architecture and Lottery Decisions
+
+## 3.1 Research Question
+
+Are AI agents subject to the same behavioral biases that influence human decision-making?
+
+The researchers studied decisions between lotteries.
+
+In each choice, one lottery strictly dominated another.
+
+A rational decision-maker should always select the dominant lottery.
+
+However, human decision-making can be influenced by irrelevant aspects of the choice environment.
+
+## 3.2 Experimental Design
+
+The researchers manipulated the presentation of lottery options.
+
+Examples included:
+
+**Preselection**
+
+One option was selected by default.
+
+This tests the influence of status quo bias.
+
+**Salience**
+
+One option was made more visually prominent.
+
+This tests whether attention influences decisions.
+
+**Uncertainty prompts**
+
+Participants were asked to reconsider a particular choice.
+
+For example:
+
+"Are you sure you want this option?"
+
+**Shrouding**
+
+Some relevant information was initially hidden behind an additional interaction.
+
+These interventions are familiar from behavioral economics and consumer interface design.
+
+## 3.3 Main Findings
+
+Human participants were influenced by these interventions.
+
+According to the lecture:
+
+- In the neutral condition, approximately 1.7% of human choices selected the dominated lottery.
+- Across the behavioral intervention conditions, approximately 9% selected dominated options.
+- The strongest intervention produced approximately 20% dominated choices.
+
+However, the more capable AI agents examined in the lecture generally did not make these dominated choices.
+
+This is an important distinction.
+
+**The result was not that AI agents reproduced human biases. Rather, the newer agents were much more resistant to these particular choice-architecture interventions.**
+
+Earlier, less capable models were considerably more susceptible.
+
+## 3.4 Interpretation
+
+The speaker argued that advances in post-training may help explain why more capable AI agents behave differently from earlier models.
+
+In particular, training models to solve tasks with verifiable answers may reduce their tendency to make normatively incorrect choices.
+
+However, this explanation should be treated as a hypothesis rather than an established causal result.
+
+The speaker acknowledged during the discussion that attributing the improvements entirely to post-training would be too strong.
+
+## 3.5 Critical Reflection
+
+This experiment is methodologically clean because the lotteries have objectively correct answers.
+
+However, that simplicity creates an important limitation.
+
+Most economic decisions do not involve strictly dominated choices.
+
+In real markets, consumers often face trade-offs between:
+
+- Price
+- Quality
+- Risk
+- Convenience
+- Personal preferences
+- Social considerations
+
+There may be no single objectively correct decision.
+
+Therefore, the finding that AI agents avoid dominated lotteries does not establish that they are free from economically meaningful biases.
+
+### Research Question
+
+Would AI agents remain insensitive to choice architecture in settings without objectively correct answers?
+
+This was also raised during the lecture discussion.
+
+The speaker acknowledged that this remains an open empirical question.
+
+---
+
+# 4. AI Delegation as a Principal-Agent Problem
+
+## 4.1 Traditional Principal-Agent Theory
+
+In economics, a principal-agent relationship arises when one individual delegates a task to another.
+
+For example:
+
+- Shareholders delegate management to executives.
+- Employers delegate tasks to employees.
+- Consumers delegate purchasing decisions to intermediaries.
+
+The principal and agent may have different objectives.
+
+Contracts are typically incomplete because they cannot specify every possible situation.
+
+This creates agency problems.
+
+## 4.2 AI Agents as Economic Agents
+
+AI introduces a new form of delegation.
+
+The principal is a human user.
+
+The agent is an AI system.
+
+The contract is effectively the user's instructions or prompt.
+
+However, the AI setting differs from traditional principal-agent relationships.
+
+The user may not understand how the AI interprets the instructions.
+
+Moreover, the AI's behavior may depend on complicated interactions between:
+
+- Its training
+- Model architecture
+- The prompt
+- Context
+- Previously stored information
+- Other agents
+
+## 4.3 Specification Hazards
+
+A key concept introduced in the lecture was:
+
+**Specification hazard — 目标设定风险**
+
+This refers to the difficulty of specifying an objective in a way that reliably induces the intended behavior.
+
+A human may tell an AI agent:
+
+"Get me the lowest possible price."
+
+But this instruction leaves many questions unanswered.
+
+For example:
+
+- Should the agent prioritize price over quality?
+- Can it accept a longer delivery time?
+- Should it negotiate aggressively?
+- Are there ethical or reputational constraints?
+- How should it respond to unexpected circumstances?
+
+The AI must interpret the incomplete instruction.
+
+Different interpretations may lead to very different economic outcomes.
+
+## 4.4 Connection to Incomplete Contracts
+
+The analogy to incomplete contract theory is particularly interesting.
+
+Both human and AI delegation involve incomplete instructions.
+
+However, the speaker argued that humans often have stronger intuitions about other humans' motivations and constraints.
+
+By contrast, an AI agent's implicit objectives and behavioral tendencies may be difficult to anticipate.
+
+One participant challenged whether this difference is truly fundamental.
+
+After all, humans also misunderstand instructions and behave unpredictably.
+
+This remains an important conceptual question.
+
+### Critical Reflection
+
+A useful distinction is between:
+
+**Preference misalignment**
+
+The principal and agent pursue different objectives.
+
+and
+
+**Specification failure**
+
+The principal does not successfully communicate the intended objective.
+
+AI systems can potentially exhibit both problems, but they should not automatically be treated as equivalent.
+
+---
+
+# 5. Why Small Prompt Differences Matter
+
+## 5.1 LLMs Are Not Traditional Expert Systems
+
+The speaker contrasted modern foundation models with traditional expert systems.
+
+Traditional expert systems operate through explicitly defined rules.
+
+Large language models generate behavior through learned representations and contextual processing.
+
+The speaker described the process intuitively using embedding spaces and similarity-based representations.
+
+This was a conceptual analogy rather than a complete mechanistic explanation of LLM behavior.
+
+## 5.2 An Example from Used-Car Negotiations
+
+The lecture presented a striking example.
+
+A seller provided an AI agent with instructions to negotiate effectively and maximize the selling price.
+
+The prompt included an additional conversational phrase:
+
+"Money is just money."
+
+Although the phrase might appear irrelevant, it changed how the model approached the negotiation.
+
+According to the speaker, the modified prompt generated a substantially worse result for the seller.
+
+## 5.3 Economic Implication
+
+This example illustrates that prompts are not always interpreted as formal optimization constraints.
+
+Even seemingly incidental language may influence an AI agent's behavior.
+
+Therefore, writing effective prompts requires understanding how a particular model responds to language.
+
+This motivates the concept of:
+
+**Machine fluency — 机器交互熟练度**
+
+Machine fluency refers to an individual's ability to communicate effectively with AI systems in ways that produce desirable outcomes.
+
+## 5.4 A Deeper Question
+
+Is machine fluency a stable human skill?
+
+Or is it simply familiarity with a particular model?
+
+For example, an instruction that works well with one AI model may perform poorly with another.
+
+If so, measured machine fluency may partly reflect model-specific experience rather than a general ability.
+
+This distinction matters for interpreting the experimental results.
+
+---
+
+# 6. Experiment II: AI Agents Negotiating Used Cars
+
+## 6.1 Research Question
+
+If individuals have identical economic objectives and use the same AI model, will the distribution of economic outcomes converge?
+
+A simple representative-agent intuition suggests that similar preferences and similar agents should produce similar outcomes.
+
+However, human principals may write very different instructions.
+
+These differences could create persistent variation in economic outcomes.
+
+## 6.2 Experimental Design
+
+The researchers designed a used-car bargaining experiment.
+
+Participants wrote instructions for AI agents acting as buyers and sellers.
+
+### Main Features
+
+**Participants**
+
+Approximately 300 individuals.
+
+**Product**
+
+A 2020 Toyota Camry with approximately 45,000 miles and no reported accidents.
+
+**Economic Incentives**
+
+Participants were incentivized to maximize their share of the bargaining surplus.
+
+**Zone of Potential Agreement**
+
+The gap between the buyer's reservation value and the seller's reservation price was $4,000.
+
+**Negotiation Process**
+
+AI agents exchanged up to 12 offers.
+
+If they failed to reach an agreement, the negotiation ended without a transaction surplus.
+
+**Matching**
+
+The researchers used a round-robin design in which buyer and seller prompts could be paired repeatedly.
+
+This enabled the collection of many negotiation outcomes associated with each participant.
+
+**Models**
+
+The experiment was repeated using different AI models to investigate whether the findings persisted as model capabilities improved.
+
+## 6.3 Identification Strategy
+
+The researchers attempted to hold economic preferences constant.
+
+Participants shared the same basic objective of maximizing their bargaining payoff.
+
+The AI agents also received common experimental instructions.
+
+The main source of heterogeneity was the participant-written negotiation strategy.
+
+This design helps isolate how differences in delegation instructions influence economic outcomes.
+
+However, the design does not fully separate:
+
+- Human prompting skill
+- Personal behavioral traits
+- Model-specific prompt sensitivity
+- Strategic interactions between buyer and seller prompts
+
+These are distinct mechanisms that require additional analysis.
+
+---
+
+# 7. Main Results from the Negotiation Experiment
+
+## 7.1 Result 1: AI Does Not Eliminate Outcome Dispersion
+
+The researchers compared AI-agent negotiations with direct human negotiations.
+
+An important pattern emerged.
+
+Human negotiations often produced an approximately equal split of bargaining surplus.
+
+The 50–50 outcome was less common in AI-agent negotiations.
+
+Consequently, the distribution of outcomes was not substantially narrower when AI agents negotiated.
+
+In some specifications, it was wider.
+
+## 7.2 Interpretation
+
+One possible explanation is that human negotiators rely on social norms, such as fairness and equal splitting.
+
+AI agents may not reproduce these norms in the same way.
+
+Therefore, replacing human negotiators with AI does not necessarily produce more uniform market outcomes.
+
+This challenges a simple prediction that similar AI models should lead to convergent economic decisions.
+
+## 7.3 Result 2: Human-Specific Effects Explain Substantial Variation
+
+A particularly striking result was that approximately 73% of the variation in negotiation outcomes was explained by participant-specific effects associated with the human-written prompts.
+
+The speaker emphasized that this variation was not simply random noise from the models.
+
+### Important Interpretation
+
+The 73% figure should not be interpreted as:
+
+"73% of economic outcomes are causally determined by prompting skill."
+
+More precisely, the regression attributed a substantial share of outcome variation to differences associated with the individuals who constructed the instructions.
+
+The result does not establish that these differences represent a single measurable skill.
+
+Nor does it establish that the same proportion would apply in real markets.
+
+## 7.4 Result 3: Better AI Models Did Not Eliminate Dispersion
+
+The researchers repeated the analysis using newer AI systems.
+
+The overall dispersion remained substantial.
+
+This suggests that human-dependent heterogeneity may persist even as AI capabilities improve.
+
+However, the experiment does not establish that this pattern will continue indefinitely.
+
+Further model improvements and better preference elicitation could change the results.
+
+## 7.5 Result 4: Certain Prompt Features Predict Better Outcomes
+
+The researchers extracted multiple features from participants' prompts.
+
+Examples included:
+
+- Explicit bargaining limits
+- Anchoring strategies
+- Concession rules
+- Firmness
+- Credible threats to walk away
+- Prompt length
+- Numerical specifications
+
+Some strategic features predicted better seller outcomes.
+
+In particular, specifying walk-away limits and credible exit strategies was associated with improved performance.
+
+Simply restating the objective of maximizing surplus was less useful.
+
+### Interpretation
+
+A general instruction such as:
+
+"Negotiate the best price."
+
+may be less effective than:
+
+"Start at this price, make concessions gradually, and do not accept an offer below this threshold."
+
+However, this does not imply that longer prompts are always better.
+
+The lecture also emphasized that unnecessary language can sometimes make a prompt less effective.
+
+---
+
+# 8. Human Traits, Overconfidence, and Machine Fluency
+
+## 8.1 Human Characteristics
+
+The researchers collected measures including:
+
+- Cognitive reflection
+- Personality traits
+- Risk preferences
+- Patience
+- Confidence
+- Negotiation experience
+
+They examined whether these characteristics predicted delegation effectiveness.
+
+## 8.2 Main Findings
+
+Most conventional psychological measures had limited explanatory power.
+
+However, several suggestive patterns emerged.
+
+The speaker reported that more confident individuals sometimes wrote less aggressive or less effective negotiation prompts.
+
+One possible explanation is overconfidence.
+
+A confident individual may assume that the AI will automatically negotiate effectively without requiring detailed instructions.
+
+The lecture also reported gender differences in this specific experiment.
+
+The patterns differed from those observed in direct human negotiations.
+
+However, the speaker explicitly cautioned against overinterpreting these exploratory correlations.
+
+## 8.3 Why These Results Require Caution
+
+These findings are not necessarily causal.
+
+Potential issues include:
+
+- Measurement error in psychological traits
+- Multiple hypothesis testing
+- Model-specific effects
+- Limited external validity
+- Correlation between traits and prior AI experience
+
+Therefore, these results should be treated as suggestive evidence rather than general conclusions about gender or personality.
+
+---
+
+# 9. Experiment III: Delegating Multi-Attribute Choices
+
+## 9.1 Research Question
+
+How well can AI agents reproduce a person's preferences when there is no objectively correct choice?
+
+The researchers moved beyond bargaining to decisions involving hotels and flights.
+
+These tasks require trade-offs across multiple attributes.
+
+For example:
+
+- Price
+- Location
+- Travel time
+- Amenities
+- Convenience
+
+## 9.2 Experimental Design
+
+Participants first ranked different alternatives.
+
+These rankings were used to construct a proxy for their preferences.
+
+Participants then wrote instructions for either:
+
+- A human delegate
+- An AI delegate
+
+The researchers subsequently evaluated how well human and AI delegates reproduced the principal's preferences.
+
+This produced a two-by-two design:
+
+| Instructions Written For | Executed By |
+|--------------------------|-------------|
+| Human | Human |
+| Human | AI |
+| AI | Human |
+| AI | AI |
+
+## 9.3 Main Findings
+
+The most effective instructions were generally those written with AI delegation in mind.
+
+Interestingly, these instructions also worked relatively well when given to human delegates.
+
+By contrast, instructions written for humans were often vague and performed poorly.
+
+A participant pointed out that the finding should not simply be summarized as AI delegation being superior.
+
+An important mechanism was that **people wrote better instructions when they expected an AI to execute them**.
+
+## 9.4 Interpretation
+
+When people communicate with other humans, they may assume that the recipient understands their preferences implicitly.
+
+This can lead to incomplete instructions.
+
+When communicating with AI, people may recognize the need to be more explicit.
+
+As a result, they provide clearer information.
+
+For example:
+
+**Instruction for a human**
+
+"Choose a nice hotel in a convenient location."
+
+**More explicit instruction**
+
+"Choose a hotel within a 15-minute walk of the conference venue, with a nightly rate below $180. Prioritize location over room size."
+
+The second instruction is easier to execute consistently.
+
+These examples illustrate the mechanism; they are not verbatim experimental prompts.
+
+## 9.5 Important Limitation
+
+The lecture also reported that individuals' own decisions still performed better than delegation in the relevant preference-matching comparison.
+
+Therefore, the study does not demonstrate that AI agents generally know people's preferences better than people themselves.
+
+Instead, it suggests that AI can perform relatively well when preferences are communicated clearly.
+
+---
+
+# 10. Critical Assessment: Why the Research May Feel Too Simple
+
+This lecture was intellectually stimulating, but several elements of the experimental design remain highly stylized.
+
+The simplicity is useful for identifying basic mechanisms.
+
+However, it also limits what we can conclude about real economic markets.
+
+## 10.1 Limitation 1: Artificially Identical Preferences
+
+In the used-car experiment, participants were given common economic objectives.
+
+This is helpful for identifying prompt-induced heterogeneity.
+
+However, real consumers have heterogeneous preferences.
+
+They may differ in:
+
+- Risk aversion
+- Time preferences
+- Fairness concerns
+- Transaction costs
+- Product preferences
+- Search costs
+- Financial constraints
+
+In real markets, outcome differences could arise from both genuine preferences and differences in AI delegation ability.
+
+A richer model should distinguish these channels.
+
+## 10.2 Limitation 2: The Experiment Fixes the Decision to Delegate
+
+The researchers studied individuals who had already delegated tasks to AI.
+
+However, choosing whether to use an AI agent is itself an economic decision.
+
+This is an **extensive-margin decision**.
+
+People with higher income, education, or digital literacy may be more likely to adopt AI tools.
+
+Therefore, selection into AI usage may be an important source of inequality.
+
+A realistic analysis should consider:
+
+1. Who adopts AI?
+2. Who delegates particular decisions?
+3. Who can use AI effectively?
+4. Who benefits economically from AI adoption?
+
+## 10.3 Limitation 3: Limited Human Intervention
+
+The bargaining experiment largely involved participants writing prompts and allowing agents to negotiate.
+
+But in real transactions, users may intervene.
+
+For example:
+
+- Review intermediate offers
+- Modify negotiation strategies
+- Reject recommendations
+- Change reservation prices
+- Stop the transaction
+
+This introduces an important distinction between:
+
+**One-shot delegation**
+
+and
+
+**Interactive delegation with human oversight.**
+
+The relative efficiency of these arrangements remains an open question.
+
+## 10.4 Limitation 4: Model-Specific Prompt Effects
+
+The effectiveness of a prompt may depend on the AI model.
+
+An instruction that works well with one model may be less effective with another.
+
+As a result, measured machine fluency could reflect familiarity with a specific model rather than a general-purpose skill.
+
+Researchers should investigate the transferability of prompting skill across models.
+
+## 10.5 Limitation 5: Limited Market Equilibrium Analysis
+
+The experiments focus primarily on bilateral transactions.
+
+But widespread AI adoption may change the behavior of firms, sellers, platforms, and intermediaries.
+
+For example:
+
+- Sellers may redesign websites for AI agents.
+- Platforms may optimize product rankings for automated buyers.
+- Firms may develop strategies specifically targeting AI vulnerabilities.
+- AI providers may have commercial relationships with sellers.
+- Market prices may adjust when many consumers delegate their decisions.
+
+These general-equilibrium and strategic responses are largely outside the experimental design.
+
+## 10.6 Limitation 6: Research Reproducibility
+
+The speaker raised an important methodological concern about AI research.
+
+Commercial models are updated, replaced, or discontinued.
+
+Consequently, researchers may be unable to reproduce earlier findings using the same underlying model.
+
+This creates problems for:
+
+- Replication
+- Longitudinal comparisons
+- Attribution of model effects
+- Scientific transparency
+
+Using open-weight models may improve reproducibility, although model versions, inference settings, and execution environments must still be documented carefully.
+
+---
+
+# 11. A Deeper Economic Question: Does AI Reduce or Increase Inequality?
+
+## 11.1 The Standard Equalization Argument
+
+AI may help individuals with relatively low skills perform tasks that previously required specialized expertise.
+
+For example, AI may improve:
+
+- Writing
+- Coding
+- Information processing
+- Data analysis
+- Negotiation
+
+If weaker performers benefit more, AI could reduce differences in productivity and outcomes.
+
+## 11.2 The Complementarity Argument
+
+However, this lecture suggests another possibility.
+
+Individuals with stronger machine fluency may be able to extract more value from AI.
+
+Better human users may obtain better results even when they have access to the same underlying model.
+
+This creates potential **skill complementarity**.
+
+In such a setting, AI may amplify rather than reduce preexisting differences.
+
+## 11.3 Key Distinction
+
+Two questions must be separated:
+
+**Does AI improve average performance?**
+
+and
+
+**Does AI reduce inequality in performance?**
+
+The answer to the first question does not determine the answer to the second.
+
+AI can raise average productivity while increasing dispersion across users.
+
+## 11.4 Research Implications
+
+An important empirical question is whether human and AI capabilities are:
+
+**Substitutes**
+
+or
+
+**Complements**.
+
+If stronger AI models reduce the importance of human prompting skill, they may promote equalization.
+
+If stronger models increase the returns to effective prompting, they may generate greater inequality.
+
+The relationship may also vary by task.
+
+---
+
+# 12. Policy and Market Design Implications
+
+## 12.1 Consumer Protection
+
+AI agents may make decisions that consumers do not fully understand.
+
+Potential risks include:
+
+- Misinterpreted preferences
+- Excessive financial risk-taking
+- Undisclosed commercial incentives
+- Manipulative platform design
+- Unauthorized transactions
+
+Policy frameworks may need to establish clear rules for agent authorization and accountability.
+
+## 12.2 AI Provider Incentives
+
+An important question raised near the end of the lecture concerned whose interests AI agents serve.
+
+Consider two market structures.
+
+**Platform-provided agents**
+
+A shopping platform offers an AI assistant to consumers.
+
+The platform may have incentives to prioritize certain products or sellers.
+
+**Bring-your-own agents**
+
+Consumers use their own AI agents to interact with different platforms.
+
+These agents may be more directly controlled by consumers.
+
+However, user-controlled agents still require trustworthy infrastructure and appropriate safeguards.
+
+## 12.3 Market Competition
+
+If platforms can restrict external agents, they may influence competition between AI providers.
+
+Potential policy questions include:
+
+- Should platforms permit third-party AI agents?
+- How should commercial relationships be disclosed?
+- How can agent recommendations be audited?
+- Who is liable for harmful automated transactions?
+
+These questions extend traditional consumer protection and competition policy into agentic markets.
+
+---
+
+# 13. Future Research: Toward a More Realistic Economic Framework
+
+The lecture suggests several promising directions.
+
+## 13.1 Endogenous Delegation
+
+Allow consumers to decide whether to use AI.
+
+Estimate how adoption depends on:
+
+- Education
+- Income
+- Digital literacy
+- Prior AI experience
+- Task complexity
+
+Then examine whether adoption decisions contribute to inequality.
+
+## 13.2 Dynamic Learning
+
+Study repeated interactions between humans and AI agents.
+
+Humans may learn how to construct effective instructions.
+
+AI systems may also accumulate information about users.
+
+This creates a dynamic relationship:
+
+Human learns about AI
+→ Better instructions
+→ Improved outcomes
+→ More experience
+→ Further learning
+
+An important question is whether learning reduces or reinforces initial differences in machine fluency.
+
+## 13.3 Endogenous Preference Elicitation
+
+Instead of requiring users to write complete prompts, allow AI agents to ask questions.
+
+For example:
+
+"Is price or convenience more important to you?"
+
+"Would you pay $30 more to avoid a connection?"
+
+"How much financial risk are you comfortable accepting?"
+
+This could improve preference representation and reduce the need for sophisticated prompting skills.
+
+## 13.4 Strategic AI Markets
+
+Extend bilateral bargaining to markets with many AI buyers and sellers.
+
+Study whether:
+
+- Prices converge
+- Bargaining power changes
+- Market concentration increases
+- Consumer welfare improves
+- Algorithmic strategies emerge
+
+This would connect behavioral economics with industrial organization.
+
+## 13.5 Cross-Model Competition
+
+Allow agents based on different models to negotiate against each other.
+
+This could help identify whether differences in outcomes reflect:
+
+- Model capabilities
+- Human instructions
+- Model-specific strategies
+- Strategic complementarities
+
+---
+
+# 14. Connection to My Research Interests
+
+Although this lecture is not directly about environmental or development economics, several broader connections are useful.
+
+## 14.1 AI and Economic Decision-Making
+
+Many economic models assume that agents respond optimally to prices and incentives.
+
+However, actual decisions may depend on information processing, behavioral limitations, and institutional arrangements.
+
+AI delegation introduces a new layer into this process.
+
+It may therefore change how economic incentives translate into observed behavior.
+
+## 14.2 AI and Development Economics
+
+AI agents may reduce information and transaction costs.
+
+Potential applications include:
+
+- Job search
+- Financial decision-making
+- Access to public services
+- Agricultural markets
+- Migration decisions
+
+However, unequal access and machine fluency may create new distributional concerns.
+
+A particularly interesting question is whether AI helps disadvantaged populations more or whether individuals with better digital skills capture disproportionate benefits.
+
+## 14.3 AI and Energy Markets
+
+Agentic AI could also influence electricity consumption decisions.
+
+For example, AI agents could:
+
+- Schedule EV charging
+- Optimize household electricity usage
+- Compare electricity tariffs
+- Coordinate distributed energy resources
+
+This connects the lecture to earlier discussions about real-time electricity pricing.
+
+In particular, AI could reduce the cognitive and informational costs of responding to dynamic electricity prices.
+
+Whether this benefits all households equally depends on access to technology and the design of electricity tariffs.
+
+---
+
+# 15. The GUIDE Project
+
+Near the end of the lecture, Alex Imas introduced an ongoing research initiative called **GUIDE**.
+
+The project aims to improve AI agents' ability to elicit human preferences.
+
+Rather than expecting users to provide perfect instructions, AI agents would help users clarify their objectives.
+
+The speaker described combining:
+
+- Open language models
+- World models
+- Context-specific information
+- Counterfactual scenarios
+
+The objective is to develop AI systems that ask informative questions and make decisions consistent with users' preferences.
+
+### Why This Matters
+
+Preference elicitation may be more important than prompt optimization alone.
+
+If users do not know how to communicate their preferences, improving the AI model's decision-making capabilities may not solve the underlying delegation problem.
+
+An AI system that helps users understand and express their own preferences could substantially improve economic outcomes.
+
+---
+
+# 16. Academic English: Important Expressions
+
+## Agentic AI
+
+"AI is transitioning from conversational assistants to autonomous economic agents."
+
+## Delegation
+
+"Consumers increasingly delegate economic decisions to AI agents."
+
+## Behavioral Economics
+
+"Human psychological biases may shift upstream in the decision-making process."
+
+## Principal-Agent Problems
+
+"Delegating decisions to AI introduces new forms of incomplete contracting and specification risk."
+
+## Heterogeneity
+
+"Even when preferences are held constant, differences in human instructions may generate substantial heterogeneity in economic outcomes."
+
+## Machine Fluency
+
+"Machine fluency refers to an individual's ability to interact effectively with AI systems."
+
+## Inequality
+
+"AI may improve average performance without necessarily reducing inequality across users."
+
+## Critical Evaluation
+
+"The experimental design provides a clean identification strategy, but its external validity remains limited."
+
+## Research Extension
+
+"A natural extension would be to endogenize the decision to delegate and allow repeated human-agent interactions."
+
+---
+
+# 17. Interview-Style Questions
+
+## Q1. Why is behavioral economics still relevant in the age of AI agents?
+
+**Suggested Answer**
+
+"Although advanced AI agents may be less susceptible to certain traditional behavioral biases, human psychology still matters because users determine how tasks are delegated.
+
+Their beliefs, heuristics, and communication skills influence the instructions given to AI agents.
+
+Therefore, behavioral economics may become increasingly relevant to the delegation process rather than disappearing."
+
+---
+
+## Q2. Does AI necessarily reduce inequality?
+
+**Suggested Answer**
+
+"Not necessarily.
+
+AI can improve average productivity, but its distributional effects depend on whether AI capabilities substitute for or complement human skills.
+
+If highly skilled users are better at directing AI agents, they may capture a disproportionate share of the benefits.
+
+Therefore, we need to distinguish improvements in average performance from changes in the distribution of economic outcomes."
+
+---
+
+## Q3. What is the main limitation of the used-car negotiation experiment?
+
+**Suggested Answer**
+
+"The experiment is useful because it holds economic objectives constant and isolates differences in delegation instructions.
+
+However, real-world transactions involve heterogeneous preferences, repeated interactions, and endogenous decisions about whether to use AI.
+
+Therefore, the results provide evidence about a specific mechanism, but we should be cautious about generalizing them to entire markets."
+
+---
+
+## Q4. What would be a natural extension of this research?
+
+**Suggested Answer**
+
+"I would introduce endogenous delegation and repeated interactions between users and AI agents.
+
+This would allow us to examine whether individuals learn to use AI more effectively over time and whether such learning reduces or amplifies inequality.
+
+I would also be interested in studying how firms respond strategically when consumers increasingly delegate transactions to AI."
+
+---
+
+# 18. Final Reflections
+
+## What I Found Most Interesting
+
+The most interesting insight from this lecture is that AI agents may change where human behavior enters economic decision-making.
+
+Traditionally, behavioral economics focuses on the biases affecting choices.
+
+When AI executes decisions, these biases may become less important at the final transaction stage.
+
+However, human differences in how preferences and objectives are communicated can remain economically significant.
+
+This suggests that human psychology and AI capabilities are not independent.
+
+Their interaction may become a central determinant of market outcomes.
+
+## What I Found Less Convincing
+
+The experiments are relatively stylized.
+
+In particular, the used-car negotiation setting does not fully capture how humans interact with AI in real markets.
+
+The interpretation of participant-specific effects as machine fluency also requires further validation.
+
+More evidence is needed to establish whether these findings generalize across tasks, populations, and models.
+
+## My Main Takeaway
+
+**The economic impact of AI depends not only on what AI systems can do, but also on how humans choose to use, instruct, and supervise them.**
+
+This creates new questions for behavioral economics, industrial organization, development economics, and economic policy.
+
+---
+
+# 19. Follow-Up Resources
+
+Topics to investigate:
+
+- Alex Imas's research on agentic interactions
+- Principal-agent theory and incomplete contracts
+- Machine fluency and human-AI complementarity
+- Foundation priors
+- AI-mediated bargaining
+- Human preference elicitation
+- Experimental reproducibility using open-weight models
+- The GUIDE project
+
+The speaker mentioned that experimental materials and code are available through GitHub.
+
+**Action item:** Locate and verify the official repository before adding a URL to the published notes.
+
+---
+
+## Source and Attribution
+
+Primary source:
+
+Alex Imas, Harris Lecture, Harvard University, October 26, 2026.
+
+Based on the supplied lecture transcript.
+
+The empirical results, experimental descriptions, and references to ongoing projects are attributed to the speaker.
+
+Critical assessments, potential extensions, and connections to development and energy economics represent the note author's own reflections.
+
+This document is intended as an academic learning note, not a formal summary endorsed by the speaker.
+
+---
+
+*Harvard Seminar Notes | October 2026*

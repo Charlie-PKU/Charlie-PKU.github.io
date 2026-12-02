@@ -1,0 +1,882 @@
+Quant 101: Understanding Quantitative Hedge Funds Through PDT Partners
+
+[!abstract] The whole talk in one sentence
+A research-driven quantitative hedge fund uses data and statistical models to predict small, otherwise unexplained movements in asset returns, then turns those forecasts into trades while controlling risk, trading costs, and the impact of its own activity on prices.
+
+Event: PDT Partners @ Harvard, PDT Partners & the Science of Predicting Markets, 20 October 2026
+Primary source: My approximately 61-minute English/Chinese machine-transcribed recording. Timestamps below point into that recording, not to a published PDT transcript.
+Secondary sources: PDT's public website and job ads; the original Fama–French paper and Nobel materials (linked at end).
+Reliability convention: [Talk] means the idea appears in the recording; [Explanation] means my expanded tutorial, not a claim about PDT's proprietary setup; [Verify] means the machine transcript is garbled or may be inaccurate. Public company statements and positions can change.
+
+0. Mental map: the entire quant workflow
+
+flowchart LR
+    A[Market data and alternative data] --> B[Clean and align information]
+    B --> C[Models estimate future returns or signals]
+    C --> D[Separate systematic risk factors from alpha]
+    D --> E[Position sizing and portfolio optimization]
+    E --> F[Trade execution]
+    F --> G[Realized P&L, costs, risk]
+    G --> H[Backtest / validate / learn]
+    H --> B
+
+Remember two distinct questions: (1) What is likely to happen? — prediction; and (2) What should we do about it? — decision / portfolio construction / execution. A good predictor is not necessarily a profitable strategy. [Talk 04:23, 19:07–23:09]
+
+1. What is a quantitative hedge fund?
+
+The basic vocabulary
+
+Hedge fund: an investment management vehicle with flexible strategies, often including long and short positions and derivatives; the label itself does not guarantee hedging, low risk, or high returns. Fund structure, investors, fees, and regulations vary.
+
+Quantitative (quant) investing: systematic investment decisions derived from mathematical/statistical models, coded rules, and data.
+
+Algorithmic trading: software generates and/or executes trading decisions under predefined controls; it can include both forecasting and execution.
+
+Systematic versus discretionary: systematic approaches apply repeatable rules; discretionary investing relies relatively more on individual judgment about which trades to take. Real firms can combine elements.
+
+Liquid assets: assets typically tradeable in meaningful quantities without extremely high transaction costs, e.g., actively traded equities, futures, some bonds and options. Liquidity is not constant, particularly in crises.
+
+Long / short: long gains when an asset increases in price; short typically gains when its price decreases, but short positions bring borrowing, funding and risk constraints.
+
+[Talk 00:00–04:23] PDT stands for Process Driven Trading. The group began within Morgan Stanley in 1993 and spun out as independent PDT Partners in 2013. Public PDT material attributes the original initiative to Pete Muller. The company describes quantitative research, automated trading, and close Research–Technology coordination; it trades liquid markets worldwide. Talk: approximately 280 total employees, approximately 40 researchers, offices in New York and London. These are speaker estimates as of the event, not independently audited headcounts; PDT's website has displayed a different rounded workforce figure.
+
+A simple example. A model forecasts that stock A will outperform otherwise comparable stocks by 0.08% over the next day, after accounting for common market exposures. A trader might buy A, hedge related risks, and unwind as that short-lived signal fades. The investment is worthwhile only if expected gains justify execution costs, uncertainty, and risk. The number 0.08% is invented for illustration—not a PDT result.
+
+Research roles inside a quant firm
+
+Role
+
+Primary problem
+
+Common tools
+
+Quantitative researcher
+
+Find, validate and improve predictive signals / strategies
+
+Probability, statistics, optimization, ML, experiments, Python/R/C++
+
+Quant developer / research engineer
+
+Turn research into reliable scalable systems
+
+Software engineering, data pipelines, distributed computing, profiling
+
+Execution / trading researcher
+
+Convert positions into orders under costs, constraints and market impact
+
+Optimization, market microstructure, stochastic control
+
+Risk / portfolio researcher
+
+Aggregate strategies, size exposures, measure tail risks
+
+Portfolio theory, covariance estimation, scenario analysis
+
+Operations / compliance
+
+Ensure reliable, lawful operation and controls
+
+Operational systems, market regulation, risk controls
+
+The lines are not always organizational silos. [Talk 30:14–33:50] PDT representatives stressed that their roughly 40 researchers contribute to one integrated prediction-to-trading system, rather than independent “pods” each owning a separate alpha and P&L attribution.
+
+2. Why predicting markets is hard: the random walk baseline
+
+[Talk 05:07–08:42] The presenter began with Louis Bachelier, whose 1900 work developed a mathematical model of speculation and price fluctuations. The transcriber mistakenly hears names and refers anachronistically to “Nasdaq prices” in 1900; the intended historical context is Paris financial markets, not Nasdaq.
+
+2.1 A toy random walk
+
+A simple model of log prices is
+
+$$p_{t+1}=p_t+\mu+\epsilon_{t+1}, \qquad \epsilon_{t+1}\overset{iid}{\sim}(0,\sigma^2).$$
+
+For a horizon of $h$ steps,
+
+$$p_{t+h}-p_t=h\mu+\sum_{j=1}^h\epsilon_{t+j},$$
+
+so with independent equal-variance shocks,
+
+$$\operatorname{Var}(p_{t+h}-p_t)=h\sigma^2,\qquad \operatorname{SD}(p_{t+h}-p_t)=\sigma\sqrt h.$$
+
+Translation: variance scales with time; standard deviation scales with its square root. This is the square-root-of-time rule, under restrictive assumptions. It is not a guarantee in actual markets. For an arithmetic Brownian motion of prices, a similar relationship holds for absolute price changes; for geometric Brownian motion, it is naturally stated for log-price changes.
+
+2.2 Real markets are not exactly Gaussian
+
+The talk noted that returns often show too many observations near zero and too many extreme observations in the tails compared with a simple normal curve. Important extensions include:
+
+Fat tails (厚尾): extreme price moves happen more often than simple Gaussian models imply.
+
+Volatility clustering (波动率聚集): high-volatility periods tend to be followed by high volatility; low by low.
+
+Regime shifts / nonstationarity (状态转换／非平稳性): data-generating mechanisms evolve.
+
+Dependence: serial correlation in raw returns may be weak at some horizons while predictability can exist in volatility, cross-sectional relationships, or conditional returns.
+
+Economist's bridge: Random walk is a null benchmark, not an impossibility theorem. Forecasts need to beat meaningful benchmarks out of sample and net of costs. Market efficiency is also more nuanced than “prices are literally independent random variables.”
+
+3. Factors, alpha and noise — the center of the presentation
+
+[Talk 08:42–13:27] The presenter moved from random movement toward common sources of stock returns and then proprietary prediction.
+
+3.1 Factor models
+
+[Explanation] For a stock or portfolio $i$ at time $t$, a simplified statistical decomposition is
+
+$$r_{i,t}-r_{f,t}=\beta_{i,M}(r_{M,t}-r_{f,t})+s_i,SMB_t+h_i,HML_t+\alpha_{i,t}+\epsilon_{i,t}.$$
+
+$r_{i,t}$: realized asset return; $r_{f,t}$: risk-free return.
+
+Market factor (市场因子): broad equity-market excess return; $\beta_{i,M}$ is sensitivity to it.
+
+SMB (Small Minus Big; 规模因子): return spread between small- and large-cap portfolios.
+
+HML (High Minus Low; 价值因子): return spread between high- and low-book-to-market portfolios. High book-to-market typically corresponds to relatively cheap “value” equities.
+
+Alpha (超额收益／独立预测信号): the part of expected returns a proprietary model can potentially predict beyond the common factors. Meaning varies by modeling context.
+
+Epsilon (不可预测扰动): residual surprises not predicted by the specified model.
+
+Important technical distinction: In an ordinary historical factor regression, alpha often refers to a constant intercept (abnormal average return). In the PDT talk, alpha primarily referred to a time-varying predictive opportunity or forecast. These are related but not identical uses of the word. Do not automatically equate a profitable backtested strategy with proven alpha; misspecified factors, data mining and hidden risk exposure may explain performance.
+
+3.2 Why market beta is not the same thing as alpha
+
+Imagine Tesla moves up 2% on a day the market rises 1%, while a relatively defensive stock moves up 0.5%. The raw 2% is not necessarily skill or an exploitable signal: part may simply reflect different market betas. Broad factors are widely documented and are harder to treat as unique proprietary discoveries. PDT's goal as described in the talk was to pull a small, meaningful, tradable alpha signal out of a much larger sea of residual noise.
+
+3.3 Signal-to-noise ratio (SNR)
+
+A practical forecast is $y_t=\hat{\alpha}_t+\text{unpredictable surprise}$. If expected forecast variation is tiny relative to noise, a strategy can still be useful when:
+
+the signal is genuinely reproducible,
+
+there are enough opportunities / independent bets,
+
+the signal is appropriately scaled to risk,
+
+trading costs do not consume it,
+
+it survives changing market conditions.
+
+Be careful: a model's $R^2$ may be low even when it has value for ranking stocks, but a small statistically significant coefficient may still be economically unprofitable. Prediction quality ≠ investment profitability.
+
+3.4 Corrections to the transcript
+
+The speaker's reference to “French” denotes Kenneth French and Eugene Fama, not French economists. The widely cited factor paper is Fama & French (1993), Journal of Financial Economics, not “French around 1990.” Fama received the 2013 Economics Nobel, not 2011. The speaker's approximate “90%” explanation concerned broadly diversified portfolios, and should not be applied as a universal empirical fit to individual stock returns or treated as verified for every sample.
+
+4. Where alpha might come from: inefficiencies, data and models
+
+[Talk 13:27–18:39] The speaker described forecasting as an extraordinarily large heterogeneous-data problem rather than plugging a few financial figures into OLS.
+
+Data source
+
+What it contains
+
+Example hypothesis (illustrative, not verified alpha)
+
+Historical prices and returns
+
+Past movements and trends
+
+Some price pressure may reverse after temporary shocks
+
+Trading volume
+
+How much changes hands
+
+A jump in volume changes the meaning of a price move
+
+Order book (订单簿)
+
+Current visible bids / asks at different price levels
+
+Order imbalance may predict very short-term price pressure
+
+Economic & policy news
+
+Rates, regulation, trade policy, shocks
+
+Firms differ in how sensitive they are to unexpected news
+
+Earnings calls
+
+Financial guidance, wording, speaker voice
+
+Surprise in language or tone may contain information
+
+Social media / forums
+
+Public attention and crowd behavior
+
+Bursts of attention may accompany unusual flows
+
+Cross-asset information
+
+Related securities and supply chains
+
+An event may propagate between linked assets
+
+Order-book basics: The bid is a price at which a participant is willing to buy, the ask a price at which another is willing to sell, and the bid–ask spread is the difference. At each level, the book records displayed limit orders. Displayed depth is not the entire supply-and-demand picture: hidden orders, order cancellation, and changing liquidity matter.
+
+4.1 Why there is no one best model
+
+The talk explicitly allowed classic regression, neural networks, transformers and large language models. The right choice depends on (a) target (returns, direction, rank, a proxy), (b) forecast horizon (seconds, hours, days, months), (c) available data, (d) scale / compute budget, and (e) observed robust incremental value. More complex is not always better.
+
+Basic possible modeling pipeline [Explanation]: timestamp raw data → remove look-ahead leakage → generate features → define future return target → fit on earlier data → validate on later data → estimate trading costs → simulate trades → monitor live degradation.
+
+4.2 The time-scale trade-off
+
+[Talk 35:49–37:11; 40:31–42:03] Market behavior, models, data and capacity depend on the trading horizon. The presenters said PDT is not focused on ultra-low-latency, purely technology-driven microsecond trading; the transcript otherwise mentions a range of timescales, with some garbled examples. Do not interpret this as a verified list of actual PDT strategies.
+
+Horizon
+
+Potential input
+
+Main challenge
+
+Milliseconds–seconds
+
+Order book, transactions
+
+Latency, queue position, fees, price impact
+
+Minutes–hours
+
+Order flows, intraday news
+
+Signal decay, execution, timing
+
+Days–weeks
+
+Earnings / news / price features
+
+Regime shifts, confounding risk premia
+
+Months
+
+Valuation / macro and structural variables
+
+Slow feedback, changing fundamentals, uncertainty
+
+A short-horizon prediction may be more locally precise but have limited dollar capacity; a longer-horizon idea may accommodate more capital but be much harder to forecast. This is a useful capacity-versus-predictability intuition, not a universal law.
+
+5. How a prediction becomes a profitable (or losing) trade
+
+[Talk 19:07–22:01] The speaker introduced a deliberately simplified optimization problem. Here is a pedagogical formulation—not a recovered slide equation or PDT production model:
+
+$$\max_{{h_t}};\sum_{t=1}^T\left[\alpha_t h_t-\frac{\lambda}{2}\sigma_t^2h_t^2-\frac{\eta}{2}(h_t-h_{t-1})^2\right].$$
+
+Definitions:
+
+$h_t$: desired position at time $t$ (in consistently defined units).
+
+$\alpha_t h_t$: expected incremental gain from the signal.
+
+$\frac{\lambda}{2}\sigma_t^2h_t^2$: risk penalty ($\lambda$ is risk aversion).
+
+$\frac{\eta}{2}(h_t-h_{t-1})^2$: stylized trading-friction / impact cost; actual costs can be linear, nonlinear and state-dependent.
+
+Without trading costs and with $\lambda>0$, the myopic optimal position is
+
+$$h_t^*=\frac{\alpha_t}{\lambda\sigma_t^2}.$$
+
+With trading frictions, trading immediately into every new forecast can be too expensive. The optimum tends to smooth positions, trading gradually toward a desirable exposure. If tomorrow's alpha is forecast today, it may be optimal to build a position before the peak, then unwind. The talk analogized the optimization to a forced harmonic oscillator and used a Green's function (格林函数) to express the position's response to alpha over time. This is a mathematical analogy within a simplified quadratic model, not a claim that live markets literally obey the harmonic-oscillator equation.
+
+Why a correct forecast might still lose money
+
+Suppose the predicted gross return is 8 basis points (bp) = 0.08% on notional exposure. Execution spreads and fees cost 3 bp; market impact costs 4 bp; borrow/funding and other frictions cost 2 bp. The expected net return becomes $8-3-4-2=-1$ bp. One basis point is 0.01 percentage points. Even if the signal is real, the trade should not be executed this way.
+
+Market impact (市场冲击)
+
+Your own order can push the market against you. A big buy may lift the price during execution, reducing the gain expected from an otherwise good prediction. Multiple trades can also affect each other through correlations, constraints, and shared liquidity. The presenters acknowledged that sophisticated impact modeling is important but did not disclose proprietary details. [Talk 21:30; 37:48–38:34]
+
+6. Why not use reinforcement learning to choose trades end-to-end?
+
+[Talk 22:01–23:09] The presenter asked why not map data straight to actions instead of first predicting and then optimizing.
+
+Reinforcement-learning concept
+
+Quant-trading analogy
+
+Agent
+
+Trading algorithm
+
+Environment
+
+Financial market with other traders
+
+State
+
+Current observations, positions, model features
+
+Action
+
+Buy / sell quantities or quote decisions
+
+Reward
+
+Net P&L, possibly risk-adjusted
+
+Policy
+
+Rule mapping observations to actions
+
+Why end-to-end RL is difficult:
+
+Nonstationarity: market conditions and competing strategies change.
+
+Feedback: trading changes prices, so the agent partly changes its environment.
+
+Strategic opponents: other participants react and adapt.
+
+Extremely noisy rewards: genuine edge is tiny compared with random P&L fluctuations.
+
+Offline evaluation: it is hard to learn what would have happened under a different trade without reliable counterfactuals or a realistic market simulator.
+
+Safety and constraints: real trading demands drawdown, leverage, liquidity, and compliance controls.
+
+Takeaway: Prediction-plus-optimization gives structure, diagnostics and constraints; RL might still be useful for selected components. The talk did not say “PDT never uses RL.”
+
+7. What makes PDT's research culture distinctive?
+
+The talk described a small, academically oriented, long-horizon firm, not a stereotypical shouting trading floor. These are the speakers' and recruiters' accounts, not an independent employee-culture audit.
+
+Theme
+
+What they said
+
+Why it matters
+
+Collaborative / “one research”
+
+~40 researchers work on an integrated model, with overlapping responsibilities
+
+Shared progress rather than a marketplace of separately attributed alpha pods
+
+Research rotations
+
+New researchers rotate through multiple groups; roughly 1.5–2 years to settle into broader independence
+
+Opportunity to learn forecasting, decision theory, multiple assets/horizons
+
+Objective testing
+
+Seminars, documents, internal metrics, simulations, empirical validation
+
+Weak ideas are rejected rapidly; strong claims must survive tests
+
+Radical research bets
+
+Incremental gains alone may be insufficient; innovation is necessary
+
+Supports curiosity and higher-risk long-term projects
+
+Psychological safety
+
+They argued trust and low fear help sustain difficult research
+
+Cultural rationale for collaboration
+
+Retention
+
+Recruiter mentioned roughly 98% research retention
+
+Unverified self-reported figure; timeframe / denominator not given
+
+Confidentiality
+
+Proprietary models are subject to NDA / IP protection
+
+Unlike academia, much work cannot be publicly disseminated
+
+Compensation
+
+Presenter said he was happy with compensation; incentives linked to firm outcomes
+
+No promise about any individual's pay or hours
+
+[Talk 27:33–29:58] Interpretability: Researchers distinguished (i) explaining complex ML models for its own sake from (ii) introspection/debugging that increases robustness. A theoretical reason can be important where apparent backtest gains might be data-mined; with large, fast-changing datasets, empirically validated black-box models may also be acceptable. Interpretability and predictive validation are not interchangeable.
+
+[Talk 38:34–40:10] Academic collaboration: Such collaboration is possible but limited by IP, NDA and nonpublishable research. The speaker described a transition from Stanford faculty work via consulting. Verify identities before attributing personal biographies: the automatic transcript is noisy.
+
+8. Interview and career insights
+
+What PDT explicitly emphasized [Talk 23:29–26:46; 43:13–51:21; 54:56–56:46]
+
+Excellent original research in your own discipline matters more than memorizing finance terminology.
+
+Core transferable skills: modeling noisy systems, estimation under uncertainty, rigorous experimentation, coding, communication, curiosity, and willingness to abandon a cherished hypothesis.
+
+The interview process was described as careful and lengthy, with some successful candidates meeting around 25 people/interviews across the whole process—not 25 timed brainteasers. It may involve research discussion, open-ended take-home-style questions, visits, seminars, and problem solving with coding/AI tools. Do not assume every candidate has the same format.
+
+They care about being an effective long-term colleague in a small group.
+
+Recruitment staff encouraged direct applications, which they said are reviewed by humans.
+
+A recruiter clarified that the new PhD research internship is 10 weeks, not ten months; the speaker initially misspoke.
+
+Publicly checkable opportunities (verified 21 October 2026; may change)
+
+Summer 2027 Quantitative Research Intern — PhD/Postdoctoral, New York: listed as a 10-week program, early June to mid-August. Eligibility describes current PhD/postdocs qualified for full-time roles starting 2027–2029. Job post expressly says finance knowledge is not required, and lists Python, R, Matlab, C++ as examples. The advertised salary figure is $200,000: do not assume this is cash compensation for a 10-week internship; clarify how it is annualized and paid, as the ad does not make that fully explicit.
+
+Quantitative Researcher — New York: public post seeks new/recent PhD graduates or experienced researchers from quantitative disciplines.
+
+See original employer links in References; job availability and terms can change.
+
+A bridge from my applied-economics PhD to quant research
+
+My relevant background: applied economics PhD at Tsinghua; current Harvard visiting researcher; research on energy infrastructure / power markets / hydrogen and refugee return; experience with forecasting, causal inference, simulation and applied statistical modeling, plus R/data work. My intended PhD completion is around summer 2028. These are transferable research experiences, not evidence that I already possess production quant trading expertise.
+
+What I already practice
+
+Closest quant analogue
+
+New capability to demonstrate
+
+Refugee-return forecasting + backtesting
+
+Building / calibrating a forecast and validating future observations
+
+Financial time-series forecasting, rolling backtests, economic value after costs
+
+Econometrics and causal inference
+
+Robust inference under selection, confounding, shifting mechanisms
+
+Distinguish predictive performance from causal identification
+
+Energy-infrastructure modeling
+
+Structured optimization and complex linked systems
+
+Portfolio optimization and market microstructure
+
+Research presentations / papers
+
+Defending original methodology under critical questioning
+
+Whiteboard research communication, clear ablation / diagnostics
+
+R and applied data analysis
+
+Reproducible quantitative research
+
+Python data/ML ecosystem, performance-conscious programming, possibly C++
+
+Career-fit caveat: Research culture and technical challenges could suit me, but my sustained motivation has emphasized development-policy impact, migration, energy/climate and international organizations. Quant finance optimizes investment performance, usually behind NDAs; it does not directly offer the same public-facing research or policy influence. This is an additional career track to explore, not automatically a reason to abandon WB/UN/PhD priorities. The 2027 internship potentially conflicts with the stated preference to avoid extra internships during the dissertation/Harvard year; decide deliberately rather than reflexively applying.
+
+Questions I should ask myself
+
+Do I enjoy building predictors where forecast accuracy and P&L are the primary goals, even without a policy interpretation?
+
+How do I feel about a research environment where most discoveries cannot be published?
+
+Do I want to deepen Python, optimization, probability and financial data engineering enough to be competitive?
+
+What evidence could I show of out-of-sample judgment, original contributions and robust coding?
+
+Would a summer 2027 New York internship disrupt my UHV/hydrogen dissertation, UNHCR commitments or Harvard visiting program? What are the necessary visa/work-authorization arrangements? Verify with the relevant institutional advisers; do not infer authorization from a J-1 research status.
+
+9. Mini-project: build an honest alpha-research pipeline
+
+[!important] A learning exercise, not an investment strategy or a recommendation to trade.
+
+Objective: Try to predict next-period risk-adjusted excess returns from historical features, then see whether the forecast survives strict validation and transaction costs.
+
+Project design
+
+Step A — choose a feasible data source. Start with reproducible daily adjusted prices for a fixed universe of liquid ETFs or stocks; record coverage, delistings, adjustment methodology and corporate actions. Use a simple ETF universe to reduce survivorship complications, but do not pretend this removes all biases. Public data quality/licensing can be a limitation.
+
+Step B — define target exactly. For example:
+
+$$y_{i,t}=r_{i,t\rightarrow t+1}-\hat\beta_{i,t},r_{M,t\rightarrow t+1}.$$
+
+This is an illustrative market-adjusted future return; calculate $\hat\beta$ using only past information, and be consistent about whether trades happen at open, close or next open. Using future contemporaneous market returns in a target is legitimate for ex-post training labels, but they must not leak into the feature set or live-trading decision.
+
+Step C — construct features available at decision time: lagged returns, rolling volatility, realized volume, calendar effects; optional news only if it has trustworthy point-in-time timestamps and permissions.
+
+Step D — benchmark: historical mean / zero-alpha model; then regularized linear regression; then a tree model as a stretch goal. Ask if complexity adds out-of-sample value.
+
+Step E — validation: walk-forward train–validation–test splits, with chronological ordering, a gap/embargo where overlapping labels justify it, and no leakage from future normalization, asset selection or hyperparameter tuning. Compare across subperiods.
+
+Step F — trade rule: rank forecast $\hat y$; choose constrained long/short exposures or a long-only portfolio; enforce a gross exposure budget, position caps and turnover costs. A conservative classroom simulation can use a simple flat cost-per-dollar-turnover sensitivity grid.
+
+Step G — report:
+
+Metric
+
+Meaning
+
+Frequent pitfall
+
+OOS forecast correlation / information coefficient
+
+Is signal direction/ranking informative?
+
+Reusing test data during feature engineering
+
+RMSE / MAE
+
+Point forecast error
+
+Good RMSE does not imply useful trades
+
+Gross vs net Sharpe ratio
+
+Average return relative to volatility
+
+Overstating significance under autocorrelation
+
+Maximum drawdown
+
+Largest peak-to-trough decline
+
+Short samples miss crises
+
+Turnover
+
+Amount traded relative to portfolio
+
+Ignoring substantial transaction cost
+
+Factor exposures
+
+Hidden market/size/value sensitivities
+
+Calling beta exposure “alpha”
+
+Subsample / perturbation robustness
+
+Does performance survive modest changes?
+
+Data snooping and selective reporting
+
+Crucial: avoid claiming significance from one winning backtest. Log all tried hypotheses; account for multiple testing; reserve untouched holdout periods when feasible.
+
+Pseudocode (for Codex to turn into an executable project)
+
+# 1. Load time-stamped asset prices and metadata, validate adjustment and missingness.
+# 2. Define tradable universe using information available at each date.
+# 3. Create lagged signals X_t and realized *future* target y_{t+1}.
+# 4. Run strictly chronological walk-forward splits.
+# 5. Fit baseline and regularized model in each training window.
+# 6. Produce genuinely out-of-sample predictions and frozen trade rules.
+# 7. Convert predictions to capped, risk-managed weights.
+# 8. Charge bid-ask, commissions and market-impact proxy based on turnover.
+# 9. Compute net performance, factor exposures, drawdowns and robustness.
+# 10. Save reproducible charts, parameter registry and failures as well as wins.
+
+Suggested repository layout
+
+quant-101/
+├── README.md
+├── notes/
+│   └── PDT_Quant_101_Harvard_2026-10-20.md
+├── data/                 # do not commit licensed/raw proprietary data
+├── src/
+│   ├── ingest.py
+│   ├── features.py
+│   ├── labels.py
+│   ├── walkforward.py
+│   ├── forecast.py
+│   ├── portfolio.py
+│   └── evaluate.py
+├── tests/
+│   ├── test_no_lookahead.py
+│   └── test_costs.py
+└── reports/
+
+Ready-to-use Codex task:
+
+Read notes/PDT_Quant_101_Harvard_2026-10-20.md. Implement the educational mini-project in Python. First write a short technical plan and assumptions. Use a small locally generated synthetic dataset so all tests run without paid data or network access; design an optional public-data loader interface. Include walk-forward testing, leakage checks, factor-adjusted targets, a baseline and regularized linear model, turnover-dependent trading costs, gross/net metrics, plots, and clear warning labels. Write unit tests specifically for timing alignment and train/test separation. Do not report synthetic backtests as evidence of market profitability.
+
+10. A structured learning roadmap (compatible with dissertation priorities)
+
+Stage
+
+Suggested study
+
+Deliverable
+
+1 — Quant literacy
+
+Returns, log returns, risk, bid/ask, shorting, factor models
+
+Explain beta versus alpha to a non-specialist
+
+2 — Probability and forecasting
+
+Noise, nonstationarity, prediction targets, calibration
+
+Reproduce a random walk and fat-tail comparison
+
+3 — Applied ML
+
+Regularization, feature leakage, sequential cross-validation
+
+Reproducible out-of-sample forecasts
+
+4 — Trading economics
+
+Transaction costs, impact, portfolio constraints
+
+Gross-versus-net performance comparison
+
+5 — Career exploration
+
+Research fit, interviews, compensation structure, NDA/visa considerations
+
+One-page decision memo: quantify opportunity cost
+
+Minimum viable plan: Read sections 1–6, implement one simple walk-forward baseline, and decide whether the process is intrinsically interesting. Avoid a sprawling “become a quant in 30 days” detour from current thesis and UNHCR priorities.
+
+11. Glossary / 中英术语速查
+
+English
+
+中文
+
+Meaning
+
+Quantitative hedge fund
+
+量化对冲基金
+
+Investment firm using systematic mathematical models
+
+Alpha
+
+阿尔法；超越公共风险因子的预测性收益
+
+Model-derived opportunity not trivially explained by standard factors
+
+Beta
+
+贝塔；系统性风险暴露
+
+Sensitivity to a benchmark or factor
+
+Factor
+
+风险／收益因子
+
+Shared driver of many asset returns
+
+Residual
+
+残差
+
+Unexplained realized component after specified model
+
+Signal-to-noise ratio
+
+信噪比
+
+Predictable variation relative to noise
+
+Random walk
+
+随机游走
+
+Benchmark of unpredictable innovations
+
+Heavy / fat tails
+
+厚尾分布
+
+More extreme realizations than a Gaussian reference
+
+Order book
+
+订单簿
+
+Currently posted buy and sell interest by price level
+
+Spread
+
+买卖价差
+
+Ask minus bid
+
+Slippage
+
+滑点
+
+Difference between expected and achieved execution price
+
+Market impact
+
+市场冲击
+
+Own trades change available prices / liquidity
+
+Backtest
+
+回测
+
+Simulated historical execution of a rule
+
+Out of sample (OOS)
+
+样本外
+
+Data not used to train / select the model
+
+Look-ahead bias
+
+前视偏误
+
+Accidentally using information from the future
+
+Overfitting
+
+过拟合
+
+Learning historical noise rather than durable signal
+
+Sharpe ratio
+
+夏普比率
+
+Risk-adjusted excess return per unit volatility
+
+Drawdown
+
+回撤
+
+Peak-to-trough portfolio decline
+
+Turnover
+
+换手率
+
+Trading activity as a fraction of portfolio exposure
+
+P&L
+
+盈亏
+
+Profit and loss
+
+Green's function
+
+格林函数
+
+Mathematical response kernel relating input and output
+
+Nonstationarity
+
+非平稳性
+
+Time-varying statistical properties
+
+Reinforcement learning
+
+强化学习
+
+Learning a decision policy from interactions / rewards
+
+Capacity
+
+策略容量
+
+Capital that can be deployed before returns degrade
+
+Pod structure
+
+独立策略团队／Pod 制
+
+Organizational structure with distinct teams/strategy attribution
+
+12. Knowledge check: can I explain these without notes?
+
+Why does $\sqrt{t}$ scaling not mean price movements are predictably profitable?
+
+What is the difference between a historical regression intercept and a time-varying forecast alpha?
+
+Why does a statistically accurate return predictor not guarantee positive net P&L?
+
+What exactly lives in an order book, and what is missing from it?
+
+Why are timestamps and train/test chronology especially important in finance?
+
+What happens to an optimal trading path as trading-cost penalties increase?
+
+Why is a noisy and endogenous P&L reward challenging for RL?
+
+How does PDT's “one integrated model” differ from independently attributed pods?
+
+Which of my academic strengths transfer to quant, and where am I still inexperienced?
+
+How would I balance a potentially interesting quantitative-research internship against my 2028 PhD target and policy-economist ambitions?
+
+Short answer key: 1. variance scaling describes dispersion, not a tradable conditional edge; 2. average unexplained return vs information-conditioned forecast; 3. costs, risk, instability; 4. posted limit-order interest, excluding hidden/cancelled/future orders; 5. leakage creates fictional foresight; 6. smoother/slower turnover; 7. nonstationarity, feedback, adversaries, low SNR, counterfactuals; 8. joint research system vs separate P&L teams; 9–10. require personal reflection and demonstrated work.
+
+13. Source map, factual cautions, and follow-up reading
+
+Talk anchors (timestamps approximate)
+
+00:00–04:23: PDT identity, origin, automated liquid-asset investing, research lab analogy.
+
+05:07–08:42: Bachelier, diffusion/random walk, scaling, distribution tails.
+
+08:42–13:27: Market/size/value, Fama–French, alpha vs noise.
+
+13:27–18:39: Features (prices, order books, text), model families, horizon.
+
+19:07–23:09: Optimization, position response, Green's function, RL limitations.
+
+23:29–27:03: Transferable skills, rotations, 10-week internship, interview overview.
+
+27:33–35:24: Interpretability; one-model organization; scientific metrics.
+
+35:49–43:47: Research areas, time scales, impact, academic collaboration.
+
+43:51–51:21: Interview format, ability and cultural fit.
+
+51:41–59:45: Background diversity, retention, compensation, academic-to-industry transitions.
+
+1:00:38–1:01:24: Recruiter's encouragement to apply directly.
+
+Corrections and limitations
+
+The supplied transcript alternates between fairly clear English and badly garbled automatic Chinese translations. Prefer contextually recoverable English; do not treat it as verbatim verified quotations.
+
+Historical correction: the transcript's “Fama Nobel 2011” should read 2013. Financial-history attribution is Louis Bachelier, and the factor model is Fama–French.
+
+Several passages cannot be safely resolved, including exact staff counts, a few speaker identities, precise time-scale allocations, the specific functional on the projected slide, how many interview sessions occur, and the basis for the 98% retention figure. They should not be presented as externally validated numerical facts.
+
+The optimization equation and numerical cost example above are teaching reconstructions, not reproductions of PDT slides or insider information.
+
+PDT is not an industry sample. Other quantitative managers use different strategies, research processes, hiring criteria and organizational incentives.
+
+External primary references (accessed 21 October 2026)
+
+PDT Partners — Work: organizational model, history, scientific approach.
+
+PDT Partners — Careers: hiring philosophy and current openings.
+
+PDT — Summer 2027 Quantitative Research Intern, PhD/Postdoctoral: actual job criteria, length and compensation wording.
+
+PDT — Quantitative Researcher: full-time entry criteria.
+
+Fama & French (1993), “Common risk factors in the returns on stocks and bonds,” Journal of Financial Economics: canonical factor-model paper.
+
+Nobel Prize — Eugene F. Fama (2013): award date and research context.
+
+Follow-up study suggestions (external theory, not from the PDT talk)
+
+John C. Hull, Options, Futures, and Other Derivatives — derivatives and risk basics.
+
+Ernest P. Chan, Algorithmic Trading — accessible systematic-strategy introduction; scrutinize assumptions and avoid treating backtests as investment guarantees.
+
+Marcos López de Prado, Advances in Financial Machine Learning — practical issues including information leakage and overlapping labels; evaluate individual methods critically.
+
+Richard S. Sutton and Andrew G. Barto, Reinforcement Learning: An Introduction — the RL framing and its limitations.
+
+Robert F. Engle, work on ARCH/GARCH — modeling conditional volatility.
+
+14. My one-paragraph personal takeaway
+
+This Harvard event changed my view of quantitative hedge funds from a vaguely financial “trading” industry into a scientific prediction-and-decision research environment. Its familiar ingredients are econometrics, model building, robustness, simulations and uncertainty; its unfamiliar requirements are financial microstructure, short-horizon forecasting, costs, risk and real-time deployment. I should treat it as a compelling area to understand and a possible career option, while keeping the fundamental distinction clear: academic/policy economics tries to understand causes and inform decisions, whereas quant investing primarily seeks robust predictive advantages that survive costs and risk. My next step is a small, honest technical exercise and a careful comparison—not a sudden change of career plan.

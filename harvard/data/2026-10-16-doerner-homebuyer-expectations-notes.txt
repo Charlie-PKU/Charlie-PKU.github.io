@@ -1,0 +1,1329 @@
+# 10/16 SUL Internal Research Meeting — Will Doerner Seminar Notes
+
+## Session Information
+
+**Date:** October 16, 2026  
+**Series:** SUL Bi-weekly Internal Research Meeting  
+**Host:** Siqi Zheng  
+**Guest Speaker:** Will Doerner  
+**Position:** Chief Economist, Federal Housing Finance Agency (FHFA)  
+**Main Topic:** House-price expectations, psychological profiles, belief formation, and the aggregation of individual expectations into market-level beliefs
+
+---
+
+# 1. Speaker Background and Institutional Context
+
+Will Doerner is the Chief Economist at the **Federal Housing Finance Agency (FHFA)**.
+
+FHFA is not a mortgage lender that directly lends money to ordinary households. Instead, it regulates key institutions in the U.S. housing-finance system, especially:
+
+- Fannie Mae
+- Freddie Mac
+- Federal Home Loan Bank System
+
+A useful simplified structure of the U.S. housing-finance system is:
+
+**Homebuyer → Bank / Mortgage Lender → Fannie Mae / Freddie Mac → MBS / Capital-Market Investors**
+
+The key distinction is:
+
+> **A mortgage is a liability for the borrower, but an asset for the lender.**
+
+For the household:
+- mortgage = debt / liability
+
+For the lender:
+- mortgage = claim on future principal and interest payments
+- therefore mortgage = financial asset
+
+This is why mortgages can be bought and sold.
+
+Banks originate mortgages, while Fannie Mae and Freddie Mac can purchase eligible mortgages from lenders, which gives lenders cash back and allows them to make new loans.
+
+Mortgages can then be pooled and securitized into:
+
+> **Mortgage-Backed Securities (MBS)**
+
+This means the ultimate source of housing finance is not only local bank deposits, but also national and global capital markets.
+
+A simple way to remember the role of Fannie Mae and Freddie Mac:
+
+> **Mortgage buyers + securitizers + guarantors**
+
+This institutional background is useful for understanding why Doerner works on:
+
+- housing prices
+- mortgage markets
+- appraisal
+- borrower behavior
+- forbearance
+- mortgage lock-in
+- housing expectations
+- housing-market risk
+
+---
+
+# 2. Structure of the Seminar
+
+The seminar had two main parts.
+
+## Part I — Recent Research Portfolio
+
+Doerner first gave a rapid overview of several recent projects.
+
+His research style is to use:
+
+- real-world shocks
+- policy interventions
+- market interventions
+- administrative data
+- natural experiments
+- survey data
+- machine learning
+- property-level housing data
+
+to study causal and behavioral questions.
+
+His broad research philosophy is:
+
+> Find a real institutional or market change, identify the treatment or shock, and combine it with rich housing data.
+
+---
+
+# 3. Energy Price Shock and Housing Markets
+
+The first project discussed the European energy crisis after Russia's invasion of Ukraine.
+
+The empirical setting was Norway.
+
+Because of geography and differences in grid connection, northern and southern Norway experienced different exposure to European energy-price shocks.
+
+This created a useful natural experiment.
+
+The main questions were:
+
+- How do energy-price shocks affect residential property values?
+- Are energy-efficient homes affected differently from inefficient homes?
+- Do different housing types respond differently?
+- Does the effect differ between detached housing and apartments?
+
+The research used a difference-in-differences / triple-difference style strategy.
+
+### Key takeaway
+
+A common aggregate shock can have very different local effects depending on:
+
+- energy efficiency
+- housing type
+- market structure
+- geographic exposure
+
+---
+
+# 4. Flood-Risk Disclosure and Mortgage Appraisal
+
+Another project studied **information shocks** rather than physical shocks.
+
+The setting was flood-risk disclosure in South Carolina.
+
+The important question was:
+
+> How much information disclosure is useful, and when can too much information become counterproductive?
+
+More disclosure can improve market information.
+
+But excessive disclosure may scare away buyers and make some properties difficult to market.
+
+Doerner also found important heterogeneity across appraisers.
+
+### More experienced appraisers
+
+- more willing to make independent judgments
+- more confident in giving their own valuation
+
+### Less experienced appraisers
+
+- more likely to report a value very close to the transaction contract price
+
+This is problematic from a risk-management perspective.
+
+If appraisal value simply equals the agreed transaction price, the appraisal provides little independent information about underlying collateral risk.
+
+### Key takeaway
+
+> Information regulation affects not only buyers, but also intermediaries such as appraisers.
+
+---
+
+# 5. Mortgage Rate Lock-In
+
+Another project studied **mortgage rate lock-in**.
+
+Suppose a homeowner has an old mortgage with a very low interest rate.
+
+If current mortgage rates become much higher, selling the house means:
+
+1. giving up the cheap old mortgage;
+2. buying another home;
+3. taking out a new, expensive mortgage.
+
+This creates a strong incentive not to move.
+
+So:
+
+**low existing mortgage rate  
+→ high opportunity cost of moving  
+→ lower probability of selling**
+
+The project tries to quantify:
+
+- how many housing transactions disappear because of lock-in;
+- how lock-in affects sale probability;
+- how it affects transaction prices.
+
+### Research lesson from Doerner
+
+He also used this project to make a practical point:
+
+> **If you have a good idea, do not sit on it forever.**
+
+If researchers wait too long trying to make a paper perfect, someone else may publish the idea first.
+
+---
+
+# 6. COVID Mortgage Forbearance
+
+Doerner also discussed mortgage **forbearance** during COVID.
+
+### Forbearance
+
+A temporary policy allowing borrowers to:
+
+- pause mortgage payments;
+- reduce mortgage payments;
+- avoid immediate foreclosure or default consequences.
+
+At the beginning of COVID, his research instinct was to run an experiment.
+
+For example:
+
+- give different policies to different groups;
+- observe take-up;
+- compare outcomes.
+
+But policymakers responded:
+
+> There is no time to experiment. The crisis is happening now and the policy must be made broadly available.
+
+This created an interesting contrast.
+
+## Research ideal
+
+- randomized treatment
+- causal identification
+- targeted policy
+- optimization
+
+## Crisis policymaking
+
+- immediate action
+- broad coverage
+- financial stability
+- avoid collapse
+
+The resulting research therefore became an **ex-post evaluation**.
+
+Questions included:
+
+- Who took up forbearance?
+- Why did they use it?
+- How did they exit?
+- Could we have predicted take-up ex ante?
+
+A particularly important methodological lesson:
+
+> Administrative data tell us what people did, while surveys can tell us why they did it.
+
+This helped Doerner become more interested in qualitative survey data.
+
+---
+
+# 7. Capital Purchase Program (CPP)
+
+Another policy project examined the **Capital Purchase Program**.
+
+The program injected capital into banks after the financial crisis.
+
+However, the effect depended heavily on bank size and incentives.
+
+Large banks often:
+
+- did not really want the money;
+- faced restrictions attached to it;
+- held it temporarily;
+- repaid it quickly.
+
+Smaller and community banks could potentially have stronger incentives to use the money for:
+
+- lending
+- local investment
+- supporting local communities
+
+### Key takeaway
+
+> The nominal size of a policy is not the same as its real economic effect.
+
+The effect depends on:
+
+- who receives the money;
+- whether they want it;
+- what incentives they face;
+- how they use it.
+
+---
+
+# 8. Machine Learning and Property-Level Valuation Uncertainty
+
+Another project studied machine learning and uncertainty in house-price valuation.
+
+The interesting difference is:
+
+In standard econometrics, uncertainty usually refers to:
+
+> standard errors around estimated coefficients.
+
+But in property valuation, the practical question is:
+
+> **How uncertain are we about the value of this specific house?**
+
+Possible models include:
+
+- repeat-sales models
+- hedonic models
+- deep learning
+- machine learning
+- neural networks
+
+Each model can produce:
+
+- a house valuation
+- a property-specific uncertainty measure
+
+The challenge is how to combine different models and uncertainty estimates.
+
+### Key takeaway
+
+> Prediction uncertainty can be measured at the individual property level, not only at the regression-coefficient level.
+
+---
+
+# 9. Transition to the Main Working Paper
+
+The main paper shifts from:
+
+- shocks
+- policies
+- machine learning
+- administrative data
+
+toward a much more behavioral question:
+
+> **How do homebuyers form expectations about future house prices?**
+
+The paper is particularly interested in:
+
+- subjective expectations;
+- psychological heterogeneity;
+- short-run vs. long-run expectations;
+- forecasting accuracy;
+- social belief formation;
+- aggregation from individual beliefs to city-level beliefs.
+
+---
+
+# 10. Why House-Price Expectations Matter
+
+Expectations are especially important in housing because a house is simultaneously:
+
+1. a large investment;
+2. a durable asset;
+3. a consumption good;
+4. a family and social decision;
+5. a neighborhood choice.
+
+A household does not buy a house only because it expects a financial return.
+
+Other reasons matter:
+
+- family
+- schools
+- neighborhood
+- community
+- lifestyle
+- social relationships
+- emotional attachment
+
+So housing decisions are not purely financial.
+
+Housing also has very low transaction frequency.
+
+People may stay in the same home for:
+
+- 6–7 years historically
+- sometimes 12–15 years today
+
+This means:
+
+> households get relatively few opportunities to learn from repeated housing transactions.
+
+That makes belief formation especially interesting.
+
+---
+
+# 11. The Long-Running Homebuyer Survey
+
+The main dataset comes from a long-running homebuyer survey associated with Bob.
+
+The survey has been conducted for roughly two decades.
+
+One of its biggest strengths is:
+
+> the same core questions have been asked repeatedly over many years.
+
+This allows the researchers to track expectations consistently over time.
+
+The survey covers four major metropolitan areas, including:
+
+- Boston
+- Los Angeles
+- San Francisco / Oakland
+- Milwaukee
+
+The Boston sample is mainly associated with **Middlesex County**, rather than all of Greater Boston.
+
+---
+
+# 12. What the Survey Asks
+
+The survey contains both standard housing information and unusually rich subjective information.
+
+## Standard housing characteristics
+
+- housing type
+- size
+- age
+- primary residence vs. investment property
+- other property characteristics
+
+## Information sources
+
+Respondents are asked what information they relied on when buying:
+
+- real-estate agents
+- comparable sales
+- local knowledge
+- internet
+- newspapers
+- social contacts
+
+## Current market perceptions
+
+For example:
+
+> Are local house prices rising rapidly, rising slowly, stable, falling slowly, or falling rapidly?
+
+## Expectations
+
+Two especially important questions:
+
+### Short-term expectation
+
+> What do you expect house prices to do over the next year?
+
+### Long-term expectation
+
+> What annual rate of house-price growth do you expect over the next ten years?
+
+## Social and qualitative information
+
+The survey also contains information on:
+
+- whom people talk to;
+- what people in their social circle believe;
+- reasons for buying;
+- local narratives;
+- non-pecuniary motivations.
+
+### Key advantage
+
+The dataset therefore combines:
+
+> **numerical expectations + narratives + social information + housing characteristics**
+
+---
+
+# 13. Why Survey Data Are Valuable
+
+Doerner emphasized that much of his earlier career relied on very large administrative datasets.
+
+Administrative data can tell researchers:
+
+> what happened.
+
+For example:
+
+- transaction price
+- mortgage amount
+- sale date
+- appraisal value
+
+But they often cannot tell us:
+
+> why the household made that decision.
+
+Two households may make the same observed purchase but for very different reasons.
+
+For example:
+
+- expected appreciation
+- school district
+- fear of missing out
+- family reasons
+- fear of future losses
+
+Therefore:
+
+> **Survey data and administrative data answer different questions.**
+
+A useful distinction:
+
+**Administrative data → behavior**
+
+**Survey data → beliefs, expectations, motivations**
+
+---
+
+# 14. Psychological Framework
+
+The paper borrows ideas from psychology, including the idea of different behavioral or psychological profiles.
+
+The authors construct three stylized types:
+
+1. **Firefighters**
+2. **Managers**
+3. **Exiles**
+
+These are heuristics used to describe different ways of processing information and making housing decisions.
+
+Important:
+
+> These categories are not mutually exclusive.
+
+A person can be:
+
+- partly Firefighter
+- partly Manager
+- partly Exile
+
+So they are better thought of as:
+
+> **psychological profile scores**
+
+rather than rigid categories.
+
+---
+
+# 15. Firefighters
+
+The Firefighter type focuses strongly on immediate problems.
+
+The intuition is:
+
+> A fire appears → respond quickly → solve the immediate problem.
+
+Firefighters tend to pay attention to:
+
+- recent comparable sales
+- current listings
+- immediate local changes
+- recent economic news
+- short-term market conditions
+
+They want information quickly and want to act quickly.
+
+Their mental framework is:
+
+> **What is happening now, and what should I do now?**
+
+---
+
+# 16. Managers
+
+Managers are more forward-looking.
+
+They think about:
+
+- long-term planning
+- future outcomes
+- whether buying now makes sense
+- what the housing market may look like several years later
+- avoiding panic buying
+
+Their mental framework is:
+
+> **What will this decision mean in the future?**
+
+A useful comparison:
+
+**Firefighter:**  
+“What is happening right now?”
+
+**Manager:**  
+“What will happen later?”
+
+---
+
+# 17. Exiles
+
+Exiles are highly sensitive to downside risk.
+
+They are especially concerned about:
+
+- losing money
+- housing-market crashes
+- entering homeownership at the wrong time
+- future financial problems
+- downside scenarios
+
+They can therefore overreact to negative market conditions.
+
+Their mental framework is:
+
+> **What could go wrong?**
+
+---
+
+# 18. Short-Term vs. Long-Term Expectations
+
+One of the clearest findings is:
+
+> **Psychological profiles are much more strongly related to short-term expectations than long-term expectations.**
+
+Long-run forecasting is generally poor.
+
+Many respondents do something very simple:
+
+- give a one-year growth forecast;
+- then give almost the same number for the ten-year annual growth forecast.
+
+They do not necessarily think carefully about:
+
+- compounding;
+- long-run market adjustment;
+- structural change.
+
+### Key takeaway
+
+> People are generally bad at predicting house prices ten years into the future.
+
+---
+
+# 19. Horizon Gap
+
+The paper therefore examines the:
+
+> **horizon gap**
+
+which is roughly the difference between:
+
+**10-year expectation**
+
+and:
+
+**1-year expectation**
+
+This gap itself can reveal something about psychological profiles.
+
+For Firefighters, the gap can be particularly informative because they are heavily focused on the short term.
+
+The paper studies:
+
+- short-term expectations
+- long-term expectations
+- horizon gap
+- forecast accuracy
+- directional accuracy
+- optimism bias
+
+---
+
+# 20. Forecast Accuracy, Bias, and Precision
+
+The seminar distinguishes several different ideas.
+
+## Absolute forecast error
+
+How far is the prediction from the actual outcome?
+
+## Directional accuracy
+
+Did the respondent correctly predict:
+
+- prices rising;
+- prices falling?
+
+## Systematic bias
+
+Does the respondent systematically:
+
+- overpredict;
+- underpredict;
+- remain too optimistic;
+- remain too pessimistic?
+
+These concepts are not identical.
+
+A person can:
+
+- have relatively precise predictions;
+- but still have systematic bias.
+
+Therefore:
+
+> **Less optimism does not necessarily mean greater forecasting accuracy.**
+
+---
+
+# 21. Preliminary Findings
+
+The seminar preview suggested several main findings.
+
+## Finding 1
+
+Psychological profiles matter most for:
+
+> **short-term expectations**
+
+## Finding 2
+
+Long-term house-price forecasts are generally poor.
+
+## Finding 3
+
+Exiles have:
+
+- the largest absolute forecast errors;
+- lower directional accuracy.
+
+## Finding 4
+
+Firefighters tend to do somewhat better at predicting the direction of near-term house-price movements.
+
+Their attention to recent market information may help them with short-run directional prediction.
+
+---
+
+# 22. The Contribution I Found Most Interesting
+
+The part I found most interesting is not simply:
+
+> **psychology affects individual expectations.**
+
+The deeper contribution is:
+
+> **How do heterogeneous individual expectations aggregate into market-level beliefs?**
+
+This moves the paper from behavioral household finance toward a more general market-level question.
+
+---
+
+# 23. Individual Beliefs → Aggregate Market Beliefs
+
+Most expectation research starts with the individual:
+
+> Why does person \(i\) believe house prices will rise by \(x\%\)?
+
+This paper asks a second question:
+
+> What happens when a city contains many different people with different psychological profiles?
+
+For example:
+
+### City A
+
+- many Firefighters
+- fewer Managers
+- some Exiles
+
+### City B
+
+- many Managers
+- fewer Firefighters
+- fewer Exiles
+
+Could these different psychological compositions produce different:
+
+- aggregate expectations;
+- market narratives;
+- buying behavior;
+- housing demand;
+- price dynamics?
+
+This is the part of the paper that seems particularly novel.
+
+---
+
+# 24. A Possible Belief-Aggregation Mechanism
+
+A useful way to think about the mechanism is:
+
+**Psychological profile**
+
+↓  
+
+**Individual expectation**
+
+↓  
+
+**Housing search / purchase / sale decisions**
+
+↓  
+
+**Local transaction behavior**
+
+↓  
+
+**Aggregate market conditions**
+
+↓  
+
+**Observed local house prices**
+
+↓  
+
+**New information**
+
+↓  
+
+**Updated individual expectations**
+
+This creates a possible feedback loop.
+
+So beliefs are not necessarily passive.
+
+They may affect market outcomes, and market outcomes then feed back into beliefs.
+
+---
+
+# 25. City-Level Psychological Composition
+
+The researchers look at whether some cities are relatively:
+
+- Firefighter-heavy
+- Manager-heavy
+- Exile-heavy
+
+They can then compare:
+
+> What happens when an individual's psychological profile is different from the dominant psychological composition of the city?
+
+For example:
+
+- individual = Manager
+- city = mostly Firefighters
+
+versus:
+
+- individual = Manager
+- city = mostly Managers
+
+This creates a potentially interesting interaction between:
+
+> **individual beliefs and social/market environment**
+
+---
+
+# 26. Boom vs. Bust Conditions
+
+The effect of psychological profiles may also depend on market conditions.
+
+The researchers compare:
+
+- booming housing markets;
+- declining housing markets.
+
+For example:
+
+## During a boom
+
+Firefighters may respond strongly to:
+
+- recent price growth;
+- recent comparable sales;
+- high transaction activity.
+
+## During a bust
+
+Exiles may respond especially strongly to:
+
+- falling prices;
+- downside risk;
+- negative market narratives.
+
+Therefore:
+
+> **Psychological heterogeneity may interact with the housing cycle.**
+
+---
+
+# 27. Social Component of Belief Formation
+
+The paper also has a social dimension.
+
+The survey asks respondents about:
+
+- whom they talk to;
+- what people around them believe;
+- local market narratives.
+
+This raises a deeper question:
+
+> Are individual expectations independent, or are they socially formed?
+
+Potential channels include:
+
+- friends
+- neighbors
+- family
+- real-estate agents
+- local news
+- recent comparable sales
+
+This means:
+
+> beliefs may spread through local social networks.
+
+---
+
+# 28. Profiles May Change Over Time
+
+Psychological profiles may not be perfectly fixed.
+
+Housing-market experiences may change how people perceive risk.
+
+For example:
+
+- experiencing a housing crash;
+- experiencing rapid appreciation;
+- buying near the peak;
+- suffering financial distress;
+
+could make someone more risk-sensitive later.
+
+So the possible mechanism is:
+
+**Market experience**
+
+↓  
+
+**Psychological profile / belief formation**
+
+↓  
+
+**Expectation**
+
+↓  
+
+**Housing decision**
+
+↓  
+
+**Market outcome**
+
+↓  
+
+**New experience**
+
+This creates an endogenous feedback system.
+
+---
+
+# 29. Survey Nonresponse
+
+A major empirical limitation is survey nonresponse.
+
+The response rate is only around:
+
+> **35–45%**
+
+depending on the year.
+
+This creates a potential selection problem.
+
+For example:
+
+Are people who respond systematically different from people who do not respond?
+
+Possible differences:
+
+- income
+- neighborhood
+- education
+- property type
+- psychological profile
+- interest in housing markets
+
+---
+
+# 30. The Old Physical Survey Box
+
+One of the funny but important moments in the seminar involved the historical survey records.
+
+Doerner explained that he would like to know:
+
+- who originally received the survey;
+- who did not respond;
+- what types of houses or neighborhoods are associated with nonresponse.
+
+But the processed dataset does not contain all of that information.
+
+Some historical physical survey materials may still be located in:
+
+> an old Yale office / closet / box.
+
+So one possible solution is literally:
+
+> go back and look through old paper questionnaires and mailing records.
+
+This is funny because a sophisticated behavioral-housing paper may depend partly on:
+
+> **someone searching through decades-old boxes of paper.**
+
+But it is also a serious issue:
+
+> recovering those records could help study nonresponse bias.
+
+---
+
+# 31. Geographic Limitation
+
+The survey has rich subjective information, but relatively limited geography.
+
+For the Boston sample, the survey mainly covers:
+
+> **Middlesex County**
+
+rather than detailed neighborhood-level geography across the whole Boston metro area.
+
+This limits the ability to study:
+
+- neighborhood effects;
+- hyper-local social interactions;
+- fine spatial sorting.
+
+This illustrates an important data trade-off:
+
+### Survey data
+
+Rich in:
+- beliefs
+- psychology
+- narratives
+
+But weaker in:
+- precise geography
+
+### Administrative data
+
+Rich in:
+- location
+- transaction details
+- prices
+
+But weaker in:
+- beliefs
+- motivations
+
+---
+
+# 32. Funny Household Question
+
+One participant asked a funny but meaningful question:
+
+> What if the husband is a Firefighter and the wife is a different type? Do they fight when they buy the house?
+
+The joke is based on the word:
+
+> **Firefighter → fight**
+
+But the underlying question is important.
+
+Housing is often a **joint household decision**.
+
+The survey observes only the person who completes the questionnaire.
+
+But the actual household decision may reflect:
+
+- husband
+- wife
+- partner
+- primary earner
+- financially dominant person
+- person leading the housing search
+
+So the question becomes:
+
+> **Whose belief actually determines the household decision?**
+
+This is a real identification issue in household finance.
+
+---
+
+# 33. Research Lessons from the Seminar
+
+## Lesson 1 — Do not sit on a good paper
+
+If the idea is good, finish it and send it out.
+
+Research competition matters.
+
+---
+
+## Lesson 2 — Finish your job-market paper
+
+Getting a job should not mean abandoning the job-market paper.
+
+It may remain one of the strongest papers of an early-career researcher.
+
+---
+
+## Lesson 3 — Administrative data and survey data are complements
+
+Administrative data:
+
+> **What did people do?**
+
+Survey data:
+
+> **What did people think?**
+
+Combining both can be powerful.
+
+---
+
+## Lesson 4 — Let the research question determine the method
+
+Doerner's projects use:
+
+- natural experiments
+- DID
+- triple differences
+- policy evaluation
+- surveys
+- machine learning
+- simulation models
+- administrative data
+
+There is no single preferred method.
+
+---
+
+## Lesson 5 — Long-running surveys can become unusually valuable
+
+A simple question asked consistently for 20 years can become an extremely valuable research asset.
+
+The value comes from:
+
+> **consistency over time**
+
+not necessarily sophistication of the original questionnaire.
+
+---
+
+# 34. Why This Seminar Is Relevant to My Own Research
+
+Although my current research is not mainly about housing expectations, several ideas are very relevant.
+
+## 34.1 Expectations are heterogeneous
+
+Economic agents exposed to the same environment may form very different expectations.
+
+This can apply beyond housing to:
+
+- energy investment
+- infrastructure
+- technology adoption
+- firm expectations
+- policy uncertainty
+
+---
+
+## 34.2 Individual beliefs may aggregate nonlinearly
+
+The market belief is not necessarily:
+
+> simple average of individual forecasts.
+
+Who is active in the market matters.
+
+For example:
+
+- marginal buyer
+- active investor
+- risk-sensitive participant
+- informed participant
+
+may have disproportionate effects.
+
+---
+
+## 34.3 Local composition matters
+
+A city's population composition may shape:
+
+- expectations;
+- transactions;
+- market dynamics.
+
+This creates a possible bridge between:
+
+> micro heterogeneity
+
+and:
+
+> aggregate outcomes.
+
+---
+
+## 34.4 Survey + administrative data can be powerful
+
+For many research questions, administrative data identify behavior but not motivations.
+
+Adding expectation or belief data may help explain mechanisms.
+
+---
+
+# 35. Vocabulary
+
+### Appraisal
+Independent valuation of a property.
+
+### Mortgage
+Housing loan secured by real estate.
+
+### Mortgage origination
+Creation of a new mortgage.
+
+### Secondary mortgage market
+Market where existing mortgages are bought and sold.
+
+### MBS
+Mortgage-Backed Security.
+
+### Forbearance
+Temporary pause or reduction in mortgage payments.
+
+### Mortgage lock-in
+Reluctance to move because the borrower would lose a low existing mortgage rate.
+
+### Non-pecuniary
+Not directly related to money.
+
+### Heuristic
+Simplified mental rule used for decision-making.
+
+### Belief formation
+Process through which people form expectations.
+
+### Horizon
+Forecast period.
+
+### Horizon gap
+Difference between short-term and long-term expectations.
+
+### Directional accuracy
+Whether someone correctly predicts up vs. down.
+
+### Forecast error
+Difference between predicted and realized values.
+
+### Optimism bias
+Systematic tendency to predict overly positive outcomes.
+
+### Firefighter
+Short-term, immediate-problem-oriented psychological profile.
+
+### Manager
+Long-term, planning-oriented psychological profile.
+
+### Exile
+Downside-risk-sensitive psychological profile.
+
+---
+
+# 36. My Main Takeaway
+
+The paper is not simply asking:
+
+> **Are people good at predicting house prices?**
+
+The more interesting question is:
+
+> **Why do people facing similar housing markets form different expectations, and how do those heterogeneous individual beliefs aggregate into market-level beliefs and housing-market outcomes?**
+
+The three psychological profiles provide a behavioral mechanism:
+
+**Firefighters**  
+→ focus on immediate information.
+
+**Managers**  
+→ focus on longer-term planning.
+
+**Exiles**  
+→ focus strongly on downside risk.
+
+The strongest empirical relationship appears at the short horizon.
+
+But the most interesting contribution is potentially:
+
+> **individual psychology → individual expectations → aggregate market beliefs → housing-market dynamics**
+
+---
+
+# 37. Questions I Want to Keep Thinking About
+
+1. Are Firefighter / Manager / Exile profiles stable psychological traits or endogenous to housing-market experience?
+
+2. How representative are recent homebuyers of the broader population?
+
+3. Is survey nonresponse correlated with psychological type?
+
+4. Whose expectation matters in joint household housing decisions?
+
+5. What exact mechanism aggregates individual expectations into city-level beliefs?
+
+6. Are active market participants more influential than the average resident?
+
+7. Do local social networks amplify housing-market optimism or pessimism?
+
+8. Do psychological profiles matter more during booms and busts than during normal periods?
+
+9. Can expectation heterogeneity predict:
+   - purchase timing;
+   - transaction price;
+   - leverage;
+   - mobility;
+   - listing behavior?
+
+10. Can the same framework be applied outside housing to:
+    - firms;
+    - infrastructure investment;
+    - energy markets;
+    - technology adoption;
+    - policy expectations?
+
+---
+
+# 38. One-Sentence Summary
+
+> **Doerner's seminar uses a uniquely long-running homebuyer survey to connect psychological heterogeneity with house-price expectations, with the most interesting contribution being the attempt to understand how heterogeneous individual beliefs aggregate into city-level market beliefs and housing-market dynamics.**

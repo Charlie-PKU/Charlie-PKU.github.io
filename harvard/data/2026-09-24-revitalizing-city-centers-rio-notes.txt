@@ -1,0 +1,1176 @@
+# Seminar Note #006
+
+## Basic Information
+
+**Date:** September 24, 2026  
+**Time:** 12:00–1:00 PM  
+**Location:** T-520 Allison Dining Room, Harvard Kennedy School  
+**Institution:** Harvard University  
+**Organizer:** Harvard Growth Lab  
+**Series:** Development Talks  
+**Speaker:** Washington Fajardo  
+**Affiliation:** Inter-American Development Bank (IDB), Cities Lab  
+**Title:** *Revitalizing City Centers: the Case of Rio de Janeiro*
+
+**Research / Policy Areas:**  
+Urban Development; Urban Economics; Housing; Land Use; Urban Regeneration; Transportation; Local Government; Community Engagement; Development Finance; Latin America
+
+---
+
+## One-Sentence Takeaway
+
+My main takeaway was that successful urban regeneration is not simply about building new infrastructure: it requires understanding the existing city in fine detail, redesigning regulations and incentives, engaging residents continuously, and using data, transparency, and flexible planning to reconnect housing, jobs, public space, and urban life.
+
+---
+
+# 1. Why This Talk Was Different
+
+This was not a conventional academic seminar.
+
+It was a **Development Talk**, and the value came mainly from a practitioner's long experience rather than from one identification strategy, regression, or theoretical model.
+
+Washington Fajardo presented nearly two decades of work related to urban planning and regeneration in Rio de Janeiro.
+
+He has worked across several roles:
+
+- historic preservation;
+- waterfront regeneration;
+- Olympic-era urban transformation;
+- city planning;
+- downtown housing;
+- and, more recently, urban development through the IDB Cities Lab.
+
+This made the talk especially interesting for me.
+
+Instead of asking:
+
+> “What is the causal effect of one policy?”
+
+the talk asked something closer to:
+
+> “How do you actually change a city?”
+
+---
+
+# 2. Downtown Rio as the Central Problem
+
+The focus was Rio de Janeiro's historic downtown.
+
+This area is simultaneously:
+
+- the historic core of the city;
+- an important central business district;
+- a major concentration of formal employment;
+- extremely well served by transportation;
+- rich in cultural heritage.
+
+Yet over many decades, population and residential development moved outward.
+
+This created a paradox:
+
+> jobs and infrastructure remained concentrated downtown, while new housing increasingly appeared far away.
+
+The result was a process of **hollowing out**.
+
+Downtown became highly active during business hours but much weaker as a residential and everyday urban environment.
+
+---
+
+# 3. Downtown Is Not the Same as the Metropolitan Area
+
+One concept I clarified after the talk is the distinction between:
+
+### Downtown / City Center
+
+The historic and economic core of Rio itself.
+
+### Metropolitan Area
+
+The much larger urban region surrounding Rio, including peripheral municipalities and residential areas.
+
+The central problem was therefore not that metropolitan Rio lacked population.
+
+It was that:
+
+> population growth increasingly occurred far from the historic center, even though many jobs and transport connections remained concentrated there.
+
+This creates:
+
+- long commuting distances;
+- fragmented urban expansion;
+- pressure for informal settlements;
+- environmental risk;
+- and social vulnerability.
+
+---
+
+# 4. “The Best City Is the City That Already Exists”
+
+One of Washington's most memorable ideas was:
+
+> **The best city that exists is the city that already exists.**
+
+This was almost a guiding principle throughout the talk.
+
+Urban planning often assumes that future growth requires:
+
+- new neighborhoods;
+- new infrastructure;
+- new land;
+- continued outward expansion.
+
+Washington argued that policymakers should first ask:
+
+> What resources are already present in the existing city?
+
+Downtown Rio already had:
+
+- infrastructure;
+- transportation;
+- jobs;
+- public facilities;
+- historic buildings;
+- cultural assets.
+
+The challenge was not to build another city.
+
+It was to **reuse and reactivate the city that already existed**.
+
+---
+
+# 5. Urban Regeneration as a Response to Urban Sprawl
+
+This idea is especially important because Rio's outward expansion generated large costs.
+
+Housing growth far from employment centers can create:
+
+- long commuting times;
+- transportation costs;
+- environmental pressure;
+- informal settlements;
+- social fragmentation;
+- and exposure to violence.
+
+Therefore, downtown revitalization is not simply a beautification project.
+
+It is part of a broader strategy to change the city's growth model.
+
+The policy objective becomes:
+
+> create more housing close to existing jobs, infrastructure, and transportation.
+
+---
+
+# 6. Learning the City by Walking Through It
+
+One of the most memorable parts of Washington's approach was extremely simple:
+
+> he walked through downtown.
+
+He and colleagues walked street by street.
+
+He even wore a **GoPro on his chest** to record what they encountered.
+
+They observed:
+
+- sidewalks;
+- crossings;
+- garbage;
+- kiosks;
+- building conditions;
+- public space;
+- pedestrian environments;
+- street-level activity.
+
+Importantly, they also walked downtown **at night**.
+
+Washington emphasized that:
+
+> the city also exists at night, even if government officials often do not see it.
+
+This was a powerful practical lesson.
+
+Urban planning cannot rely only on:
+
+- maps;
+- administrative data;
+- offices;
+- models.
+
+Planners also need **first-hand experience of the city**.
+
+---
+
+# 7. Breaking Government Silos
+
+Another reason for the walking exercise was organizational.
+
+Government departments often operate in silos.
+
+Different agencies are responsible for:
+
+- transportation;
+- sanitation;
+- housing;
+- heritage;
+- public space;
+- safety;
+- permits.
+
+But citizens experience all of these things simultaneously.
+
+By walking together, officials from different departments could see the same problems in the same physical space.
+
+This is a simple but powerful way to change how bureaucracies understand urban problems.
+
+---
+
+# 8. Infrastructure Transformation
+
+Washington also discussed major infrastructure changes along Rio's waterfront.
+
+One important intervention was the removal of a large elevated highway that had separated the historic city from the waterfront.
+
+The project helped:
+
+- reconnect downtown to Guanabara Bay;
+- create new public space;
+- improve pedestrian access;
+- expand cycling infrastructure;
+- introduce light rail;
+- and transform the waterfront.
+
+The interesting lesson is that infrastructure can shape urban form for decades.
+
+Bad infrastructure can fragment the city.
+
+Removing or redesigning it can fundamentally change how people use space.
+
+---
+
+# 9. But Infrastructure Alone Was Not Enough
+
+This was an important turning point in Washington's story.
+
+Rio invested heavily in:
+
+- waterfront redevelopment;
+- transportation;
+- public spaces;
+- cultural facilities;
+- Olympic-era infrastructure.
+
+But downtown still lacked enough residents.
+
+Washington eventually concluded that:
+
+> improving infrastructure was not sufficient.
+
+The next challenge was **housing**.
+
+Without people actually living downtown, the area could remain:
+
+- active during working hours;
+- empty at night;
+- vulnerable to decline.
+
+This led to a stronger focus on residential development.
+
+---
+
+# 10. Adaptive Reuse / Retrofit
+
+A central strategy was **adaptive reuse**.
+
+Instead of demolishing vacant commercial buildings and starting again, the city encouraged existing buildings to be converted into housing.
+
+Examples include:
+
+**office building → residential building**
+
+**parking area → usable residential space**
+
+**technical rooftop area → additional floors**
+
+This required regulatory flexibility.
+
+Traditional building codes often treat old buildings almost as if they were empty plots.
+
+But this creates unnecessary barriers.
+
+Washington's approach was:
+
+> an existing building should be treated as an existing building.
+
+The regulation should adapt to the physical reality of the structure.
+
+---
+
+# 11. Flexible Planning
+
+This was another major principle:
+
+> **urban planning should be flexible.**
+
+Washington argued against excessively rigid rules.
+
+For downtown adaptive reuse, reforms included ideas such as:
+
+- removing or reducing parking requirements;
+- allowing different apartment sizes;
+- permitting conversion of parking space;
+- allowing additional rooftop floors;
+- simplifying building rules.
+
+The goal was not deregulation for its own sake.
+
+It was to remove rules that made useful urban transformation unnecessarily difficult.
+
+---
+
+# 12. Permit Reform: 50 Days to 10 Days
+
+One concrete institutional reform was the building-permit process.
+
+Previously, developers might need around:
+
+> **50 days**
+
+to obtain approval.
+
+By bringing different agencies together and simplifying the process, the city reduced this to approximately:
+
+> **10 days.**
+
+This is a very practical example of development policy.
+
+No new technology was required.
+
+The intervention was essentially:
+
+> reduce administrative friction.
+
+This can change investment incentives significantly.
+
+---
+
+# 13. Land Value Capture and Development Rights
+
+Another part I found especially interesting was the use of land and development rights.
+
+The city allowed additional development in more attractive real-estate markets under certain conditions.
+
+Developers could receive additional development rights elsewhere if they also contributed to housing production or downtown regeneration.
+
+The broader logic was:
+
+> capture part of the land value created in stronger markets and use it to finance regeneration in weaker areas.
+
+This resembles a kind of **circular urban economy**.
+
+Instead of funding downtown regeneration entirely through public budgets:
+
+**value created elsewhere in the city**
+
+→ **captured through development rights / fees**
+
+→ **used to finance downtown renewal**
+
+---
+
+# 14. Development Rights as an Economic Instrument
+
+This part of the talk made me realize how economic urban planning can be.
+
+Urban regulation creates valuable rights.
+
+For example:
+
+- the right to build additional floors;
+- the right to increase density;
+- the right to change land use.
+
+These rights have economic value.
+
+The government can therefore use them strategically.
+
+This connects urban planning with:
+
+- property rights;
+- incentives;
+- land economics;
+- public finance.
+
+---
+
+# 15. Radical Transparency
+
+One of the tools Washington seemed especially proud of was surprisingly simple:
+
+a public digital platform showing what was happening downtown.
+
+The city created a **3D visualization system** through which people could see:
+
+- buildings;
+- permits;
+- development projects;
+- changes underway.
+
+Anyone could check this information from a phone.
+
+Washington described this as one of the most important things they did.
+
+Why?
+
+Because it created **trust**.
+
+Developers, NGOs, journalists, activists, and residents could all see the same information.
+
+---
+
+# 16. Transparency as Governance Infrastructure
+
+This was an important lesson for me.
+
+Transparency is not simply publishing documents.
+
+It can become a form of governance infrastructure.
+
+If people can observe:
+
+- what is approved;
+- where development is occurring;
+- what projects are underway;
+
+then uncertainty falls.
+
+That can improve trust between:
+
+- government;
+- developers;
+- communities;
+- civil society.
+
+The 3D platform therefore was not merely a visualization tool.
+
+It was an institutional tool.
+
+---
+
+# 17. Data-Driven Urban Planning
+
+Washington's team also used several forms of data.
+
+Examples included:
+
+- energy-consumption data to estimate building vacancy;
+- mapping public properties;
+- homelessness census data;
+- building permits;
+- housing production;
+- public-service satisfaction;
+- community surveys.
+
+This showed that modern urban planning increasingly combines:
+
+**physical planning + administrative data + digital data + community information.**
+
+---
+
+# 18. More Than 8,000 Residents Consulted
+
+Community engagement was another major component.
+
+The team surveyed and engaged with more than:
+
+> **8,000 people.**
+
+This revealed an important difference between the way planners imagined downtown and the way residents experienced it.
+
+Academic and planning narratives often described downtown as:
+
+- historic;
+- beautiful;
+- culturally important.
+
+But residents sometimes said:
+
+> “I like downtown, but I am not sure I want to live there.”
+
+or:
+
+> “I like walking downtown, but I am afraid to walk there at night.”
+
+This changed the policy problem.
+
+---
+
+# 19. Safety and Perception
+
+The regeneration problem was not only about buildings.
+
+It was also about perception.
+
+If people perceive downtown as:
+
+- unsafe;
+- empty;
+- uncomfortable;
+
+then simply creating housing supply may not be enough.
+
+Demand depends on whether people actually want to live there.
+
+This means urban regeneration requires both:
+
+### Supply-side policies
+
+- housing;
+- regulation;
+- permits;
+- financing.
+
+### Demand-side conditions
+
+- safety;
+- public space;
+- services;
+- trust;
+- urban experience.
+
+---
+
+# 20. Gendered Perceptions of the City
+
+One particularly important point from the Q&A concerned women.
+
+Women reported experiencing downtown differently.
+
+Some said they needed to:
+
+- plan which streets to use;
+- avoid certain streets;
+- carefully choose walking routes.
+
+Washington described this as an important realization for him as a male urban planner.
+
+This is a powerful example of why community engagement matters.
+
+A planner's personal experience may not represent:
+
+- women;
+- low-income residents;
+- homeless people;
+- minorities;
+- young people.
+
+Urban design therefore requires understanding heterogeneous experiences.
+
+---
+
+# 21. Hard-to-Reach and Vulnerable Populations
+
+The team also tried to understand groups that conventional surveys can miss.
+
+These included:
+
+- homeless residents;
+- favela residents;
+- low-income households;
+- younger people;
+- racial minorities.
+
+This is another strong development-policy lesson:
+
+> average responses are not enough.
+
+The experiences of the most vulnerable groups may be systematically different from those of the median resident.
+
+---
+
+# 22. Public-Service Ratings
+
+Washington also described asking residents to rate public services.
+
+On a scale from 1 to 10, some services received surprisingly low scores.
+
+The precise numbers mattered less than the principle:
+
+> make citizen perceptions measurable and visible.
+
+Once dissatisfaction becomes explicit data, it becomes much harder for government agencies to ignore.
+
+---
+
+# 23. Housing and Jobs
+
+Another important economic issue was the spatial mismatch between:
+
+- housing;
+- employment.
+
+Downtown Rio contains a high concentration of formal jobs.
+
+But much residential construction has occurred far away.
+
+This creates long commuting distances.
+
+Washington therefore viewed downtown housing production as partly a labor-market policy.
+
+More housing near jobs can reduce:
+
+- commuting;
+- transportation costs;
+- spatial inequality.
+
+This is where the talk connects directly with urban economics.
+
+---
+
+# 24. Transportation and Density
+
+Downtown Rio has unusually strong transportation infrastructure:
+
+- rail;
+- subway;
+- ferries;
+- airport access;
+- light rail.
+
+Therefore, requiring every new residential building downtown to provide large amounts of parking makes little sense.
+
+This illustrates how zoning rules should reflect local transportation conditions.
+
+In transit-rich areas:
+
+> mandatory parking can increase housing costs while providing little social value.
+
+---
+
+# 25. Simplifying Urban Regulation
+
+Washington also described the complexity of Rio's zoning system.
+
+The city once had many overlapping regulations and zoning codes.
+
+Part of the reform effort was to simplify these rules.
+
+The broader principle was:
+
+> planning should create a framework for urban activity, not attempt to predict every future activity.
+
+Washington was skeptical of planners trying to decide exactly where particular industries should locate.
+
+The economy often evolves in ways planners cannot forecast.
+
+---
+
+# 26. Planning Should Not Pretend to Predict Everything
+
+This was another valuable insight.
+
+Urban planning often tries to specify:
+
+- industrial zones;
+- commercial zones;
+- exact future uses.
+
+But economic geography evolves.
+
+Washington argued for a more flexible framework.
+
+Instead of trying to predict:
+
+> “Where exactly will the future economy grow?”
+
+planners should create conditions that allow productive uses to emerge.
+
+This reminded me of a broader economics lesson:
+
+> decentralized information matters.
+
+---
+
+# 27. Political Feasibility and NIMBYism
+
+Urban reform inevitably creates opposition.
+
+In wealthier neighborhoods, residents may resist additional density.
+
+This is a classic **NIMBY — Not In My Backyard** problem.
+
+Washington's strategy included:
+
+- small rather than extreme increases in density;
+- detailed simulations;
+- visual communication;
+- transparency;
+- public consultation;
+- demonstrating public benefits.
+
+The goal was to show that modest additional density could finance benefits for the whole city without destroying neighborhood quality.
+
+---
+
+# 28. Digital Participation
+
+The pandemic forced many of these conversations online.
+
+The team created a digital ecosystem where residents could:
+
+- access documents;
+- complete surveys;
+- submit comments;
+- watch meetings;
+- inspect plans.
+
+Washington interpreted this digital memory as a way of making the project credible.
+
+Again, transparency helped build trust.
+
+---
+
+# 29. Living in Downtown
+
+One detail I found especially inspiring was that Washington actually rented a place downtown and lived there for a period.
+
+This was not necessary for his formal job.
+
+He did it to experience the city directly.
+
+He described being:
+
+- on the streets;
+- in public spaces;
+- meeting residents;
+- drinking beer locally;
+- observing daily life.
+
+This reflects a very strong philosophy of practice:
+
+> if you are trying to change a place, you should experience that place yourself.
+
+---
+
+# 30. Trust Through Presence
+
+Washington did not suggest that people trusted the project simply because of him personally.
+
+But constant physical presence helped create:
+
+- trust;
+- communication;
+- collective learning.
+
+This is a very different model from planning entirely from an office.
+
+It also helps explain why he understood the city in such detail.
+
+---
+
+# 31. What Did Not Work: Social Rent
+
+An important part of the talk was that Washington was also honest about failures.
+
+He wanted to develop stronger **social rental housing**.
+
+The city mapped potential sites and developed ideas.
+
+But Brazil's housing system is heavily oriented toward subsidizing private ownership.
+
+Private developers had little incentive to support social-rental models when other federal subsidies were already attractive.
+
+Washington described this as one of his frustrations.
+
+This was a useful reminder:
+
+> even good policy ideas can fail when they conflict with existing institutions and incentives.
+
+---
+
+# 32. Retrofit and Carbon Emissions
+
+Adaptive reuse also has an environmental dimension.
+
+Reusing existing buildings avoids some of the emissions associated with:
+
+- demolition;
+- new construction;
+- new infrastructure;
+- outward urban expansion.
+
+Therefore, downtown regeneration can contribute to:
+
+- housing policy;
+- transportation policy;
+- climate policy
+
+simultaneously.
+
+This was another example of how interdisciplinary urban policy is.
+
+---
+
+# 33. The Result
+
+The housing response was significant.
+
+Washington described residential production downtown increasing substantially after the reforms.
+
+More than:
+
+> **9,000 housing units**
+
+were in production by the time discussed in the presentation.
+
+A large share involved retrofit / adaptive reuse.
+
+The program also became a recognizable public brand and received international recognition.
+
+---
+
+# 34. A Broader Lesson: Cities Are Systems
+
+The talk reinforced one very important idea:
+
+> cities are systems.
+
+Housing cannot be analyzed separately from:
+
+- transportation;
+- jobs;
+- public space;
+- crime;
+- land prices;
+- zoning;
+- infrastructure;
+- culture;
+- governance.
+
+Changing one component can affect many others.
+
+This complexity is what makes urban planning both difficult and fascinating.
+
+---
+
+# 35. Why Urban Planning Felt So Interdisciplinary to Me
+
+One reason I found the talk so interesting is that an urbanist needs to understand many fields at once.
+
+The work requires knowledge of:
+
+- economics;
+- transportation;
+- architecture;
+- engineering;
+- land markets;
+- property rights;
+- public finance;
+- social policy;
+- politics;
+- data;
+- community engagement.
+
+It is difficult to separate these areas in a real city.
+
+This is very different from solving one narrowly defined academic problem.
+
+---
+
+# 36. From Rio to the IDB
+
+Washington now works with the **Inter-American Development Bank Cities Lab**.
+
+This makes his Rio experience especially relevant.
+
+He is no longer working only on one city.
+
+He can take lessons from Rio and work with other cities across Latin America.
+
+The talk mentioned similar challenges in places such as:
+
+- São Paulo;
+- Belém;
+- Porto Alegre;
+- Buenos Aires;
+- Lima;
+- cities in Costa Rica.
+
+The objective is not to copy Rio mechanically.
+
+It is to identify transferable principles.
+
+---
+
+# 37. What Can Be Transferred?
+
+The transferable lessons seem to include:
+
+### Flexible planning
+
+Avoid excessive rigidity.
+
+### Adaptive reuse
+
+Use existing urban assets.
+
+### Data-driven governance
+
+Make urban conditions measurable.
+
+### Radical transparency
+
+Make policy implementation visible.
+
+### Community engagement
+
+Understand how different groups experience the city.
+
+### Land-value capture
+
+Use urban value creation to finance public benefits.
+
+### Housing near jobs
+
+Reduce spatial mismatch.
+
+### Local experimentation
+
+Allow cities to innovate even when national policy moves slowly.
+
+---
+
+# 38. Why This Is Relevant to International Development
+
+This part was especially important for me.
+
+IDB is a major multilateral development institution.
+
+The talk showed that development organizations do not consist only of economists.
+
+They bring together:
+
+- economists;
+- urban planners;
+- architects;
+- engineers;
+- legal experts;
+- data specialists;
+- finance specialists;
+- policy practitioners.
+
+All of these people collaborate on real development problems.
+
+This is very relevant to the kind of international-organization career I am interested in.
+
+---
+
+# 39. What I Learned About MDB Work
+
+Before this talk, I tended to think about development banks primarily through:
+
+- economic analysis;
+- lending;
+- policy reports;
+- impact evaluation.
+
+Washington's work demonstrated another dimension.
+
+MDB staff can also work on:
+
+- city-level institutional reform;
+- physical planning;
+- regulatory design;
+- urban data;
+- local implementation;
+- community engagement.
+
+This makes the work of development institutions much broader than I sometimes imagine.
+
+---
+
+# 40. Research versus Implementation
+
+This talk provided an interesting contrast with the academic seminars I have attended.
+
+In an academic paper, the researcher often asks:
+
+> What is the causal effect?
+
+Washington's work asked:
+
+> What must actually happen for change to occur?
+
+That involves:
+
+- convincing politicians;
+- negotiating with developers;
+- dealing with NIMBY opposition;
+- changing regulations;
+- collecting data;
+- creating public trust;
+- coordinating agencies;
+- walking through neighborhoods;
+- responding when plans fail.
+
+This is implementation in its full complexity.
+
+---
+
+# 41. A Personal Career Reflection
+
+This is one reason I found the event particularly valuable.
+
+My long-term goal is not simply to produce academic papers.
+
+I am interested in policy-oriented roles in international organizations.
+
+Washington's career showed a model where:
+
+**technical knowledge**
+
++ **policy design**
+
++ **institutional coordination**
+
++ **field experience**
+
+can produce visible changes in people's daily lives.
+
+That is highly appealing to me.
+
+---
+
+# 42. The Importance of First-Hand Experience
+
+One of the strongest personal lessons for me was Washington's insistence on being physically present.
+
+He:
+
+- walked the streets;
+- recorded them;
+- visited them at night;
+- lived downtown;
+- talked to residents;
+- listened to vulnerable populations.
+
+This is a reminder that data alone cannot fully describe a policy problem.
+
+For policy researchers, quantitative analysis should sometimes be complemented by direct observation.
+
+---
+
+# 43. “Our Inner Cities Hold the Answer for the Future”
+
+Washington ended with another memorable idea:
+
+> **Let's recycle our cities, because our inner cities hold the answer for the future.**
+
+This brings the whole presentation together.
+
+Instead of continuously expanding outward:
+
+> reuse existing buildings.
+
+Instead of abandoning old infrastructure:
+
+> reconnect and adapt it.
+
+Instead of treating downtown as obsolete:
+
+> recognize the economic, cultural, and environmental value already embedded there.
+
+Urban regeneration becomes a form of **urban recycling**.
+
+---
+
+# 44. My Main Takeaways
+
+### 1. The existing city is an asset.
+
+Urban development does not always require expansion.
+
+### 2. Infrastructure alone cannot revive downtown.
+
+Housing and everyday urban life are essential.
+
+### 3. Adaptive reuse is a powerful planning tool.
+
+Existing buildings can be converted rather than replaced.
+
+### 4. Regulation can either enable or block housing supply.
+
+Permit reform and flexible zoning matter.
+
+### 5. Development rights have economic value.
+
+They can be used to finance public benefits.
+
+### 6. Transparency builds trust.
+
+The 3D permit platform was a governance tool, not just a visualization tool.
+
+### 7. Community participation reveals information planners cannot see.
+
+Women and vulnerable groups experience cities differently.
+
+### 8. First-hand observation matters.
+
+Walking through the city can reveal problems that administrative data miss.
+
+### 9. Housing and jobs must be considered spatially.
+
+Urban sprawl creates real economic and social costs.
+
+### 10. Good planning requires interdisciplinarity.
+
+Economics, transportation, architecture, regulation, politics, and community engagement all interact.
+
+### 11. Implementation is fundamentally collaborative.
+
+Local government, private developers, communities, and international institutions must work together.
+
+### 12. Not every good idea succeeds.
+
+Social-rental housing remained difficult because of institutional and political constraints.
+
+---
+
+# 45. Ideas Triggered by the Talk
+
+- How can land-value capture be evaluated empirically?
+- What is the causal effect of adaptive-reuse reforms on housing supply?
+- How does downtown housing production affect commuting and labor-market access?
+- Can transparent permit platforms increase investment?
+- How do women and men perceive urban safety differently?
+- Can energy-consumption data be used systematically to detect vacant buildings?
+- What is the carbon benefit of retrofit relative to new construction?
+- How should urban planning incorporate hard-to-reach populations?
+- Why do some cities successfully overcome NIMBY opposition while others do not?
+- How transferable are Rio's reforms to Chinese cities?
+- Could similar adaptive-reuse policies help Chinese cities facing old industrial or commercial districts?
+- How do MDBs evaluate whether an urban pilot should be scaled to another city?
+
+---
+
+## Personal Rating
+
+**Overall interest:** Very high  
+**Academic / technical content:** Moderate  
+**Practical policy value:** Extremely high  
+**Urban economics relevance:** High  
+**Development relevance:** Very high  
+**International-organization career relevance:** Extremely high  
+**Interdisciplinary value:** Extremely high  
+**Value for understanding implementation:** Extremely high  
+
+**Would I attend another Growth Lab Development Talk with an IDB / World Bank practitioner?** Definitely yes.
+
+---
+
+## Short Version for Homepage
+
+**Washington Fajardo — *Revitalizing City Centers: the Case of Rio de Janeiro***  
+Harvard Growth Lab Development Talks · September 24, 2026
+
+A practitioner-focused discussion by Washington Fajardo of the IDB Cities Lab on nearly two decades of efforts to revive downtown Rio de Janeiro. Rather than treating urban regeneration as a single infrastructure project, Fajardo described a system of adaptive reuse, flexible zoning, land-value capture, faster permitting, radical transparency, community engagement, and direct street-level observation. Two ideas stayed with me most: **“the best city is the city that already exists”** and the need to experience a place firsthand—he walked downtown with a GoPro, visited it at night, and even lived there while working on the program. The talk also gave me a much clearer sense of how multilateral development banks work in practice: not only through economists and financing, but through interdisciplinary teams combining planning, data, regulation, infrastructure, and community engagement to solve concrete development problems.

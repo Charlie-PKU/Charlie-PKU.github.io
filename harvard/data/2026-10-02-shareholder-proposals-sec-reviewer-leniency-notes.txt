@@ -1,0 +1,1038 @@
+# MIT Siqi Zheng Group Internal Meeting Note
+## Shareholder Proposals, SEC Reviewer Leniency, and the Value of Investor Control Rights
+
+**Date:** 2026-10-02/03  
+**Setting:** Internal research meeting of Prof. Siqi Zheng's group at MIT  
+**Presenter:** Brian (postdoc in Siqi Zheng's group; currently on the academic job market)  
+**Paper type:** Job Market Paper  
+**Broad field:** Corporate Finance / Corporate Governance / Empirical Finance  
+**My purpose for attending:** Broaden exposure beyond my own research fields and, especially, learn how a strong job-market paper is framed, identified, and presented.
+
+> Note: This note is reconstructed from my seminar recollection and subsequent discussion with ChatGPT. Some exact variable definitions, sample restrictions, coefficient magnitudes, and institutional details should be checked against Brian's latest JMP before being cited formally.
+
+---
+
+# 1. Overall impression
+
+This paper is relatively far from my own research interests in development, migration, environment, and applied micro, since the substantive topic is corporate finance and corporate governance.
+
+However, I learned a great deal from it in three dimensions:
+
+1. **Identification:** how to exploit quasi-random assignment and reviewer leniency as an IV.
+2. **Data construction:** how to turn a huge amount of unstructured proposal text into a research dataset.
+3. **Research presentation:** how to explain an abstract identification strategy to a broad audience using simple analogies, and how to frame a research question neutrally rather than presuming the sign of the result.
+
+For me, the third point was probably the most transferable lesson.
+
+---
+
+# 2. Institutional background: shareholder proposals
+
+The basic institutional setting is shareholder proposals in publicly listed U.S. firms.
+
+Shareholders — including institutional investors and individual investors — may submit proposals to firms. These proposals often concern environmental, social, or governance issues.
+
+Typical examples include:
+
+- **Environmental (E):**
+  - requiring disclosure of emissions;
+  - requesting climate-related reports;
+  - changing environmentally harmful business practices.
+
+- **Social (S):**
+  - employment practices;
+  - diversity or disability-related policies;
+  - other stakeholder-related issues.
+
+- **Governance (G):**
+  - executive compensation;
+  - board structure;
+  - senior management accountability;
+  - other corporate-governance arrangements.
+
+A proposal can eventually lead to several outcomes.
+
+Very roughly, the firm and the shareholder may agree, the proposal may be withdrawn or otherwise resolved, or there may be a dispute over whether the proposal should appear on the shareholder ballot.
+
+The paper focuses on the **contested proposals** for which management seeks to exclude the proposal and the SEC becomes involved in the process.
+
+An important institutional clarification:
+
+> The SEC reviewer is not literally a "judge" in the court sense.
+
+The useful intuition is nevertheless similar to a judge or reviewer. SEC staff review contested cases and determine whether the company may exclude the proposal from the proxy materials.
+
+Therefore, the economically relevant outcome is roughly whether a contested proposal is allowed to continue toward the shareholder voting process rather than being excluded.
+
+The exact legal terminology and treatment definition should be checked in the paper.
+
+---
+
+# 3. Core research question
+
+My initial recollection of the question was:
+
+> Do shareholder proposals improve firm value at the margin of investors' control rights?
+
+But Prof. Siqi Zheng raised an important framing issue with the word **"improve."**
+
+Using "improve" already implicitly assumes that shareholder proposals should increase firm value.
+
+Yet there are two theoretically plausible forces:
+
+- shareholder proposals may improve governance, discipline management, or correct agency problems;
+- but they may also impose costly constraints, managerial distraction, implementation costs, or non-financial objectives that reduce short-run shareholder value.
+
+Therefore, a more neutral framing is something like:
+
+> **What is the financial value of shareholder proposals?**
+
+or:
+
+> **What is the causal effect of marginal shareholder control rights on firm value?**
+
+This was one of the most useful presentation lessons from the meeting.
+
+### Key principle
+
+Do not build the desired result into the wording of the research question.
+
+Instead of:
+
+> Do shareholder proposals improve firm value?
+
+use:
+
+> What is the effect of shareholder proposals on firm value?
+
+The empirical result should determine the sign.
+
+---
+
+# 4. Outcome: short-run firm value
+
+The main outcome is the firm's short-run stock-market response.
+
+Conceptually:
+
+\[
+Y = \text{short-run abnormal stock return / change in firm value}
+\]
+
+and the treatment is whether the contested shareholder proposal is allowed to proceed / reaches the relevant voting stage because of the SEC decision.
+
+The paper therefore asks whether obtaining an additional marginal degree of shareholder control has an immediate effect on shareholder value.
+
+This is a classic empirical-finance setup because the stock market provides a high-frequency measure of changes in expected firm value.
+
+---
+
+# 5. Why a simple OLS is biased
+
+The naive regression would look roughly like:
+
+\[
+FirmValue_i = \alpha + \beta ProposalOutcome_i + X_i'\gamma + \epsilon_i
+\]
+
+But whether a proposal proceeds is **not random**.
+
+Some proposals are intrinsically:
+
+- stronger,
+- more relevant,
+- more costly,
+- more controversial,
+- more likely to receive investor support,
+- or targeted at firms with particular governance problems.
+
+These proposal and firm characteristics can simultaneously affect both:
+
+1. the probability that the proposal proceeds; and
+2. the firm's stock-market response.
+
+Therefore:
+
+\[
+E[\epsilon_i \mid ProposalOutcome_i] \neq 0
+\]
+
+and OLS suffers from endogeneity / selection bias.
+
+This is the central empirical problem of the paper.
+
+---
+
+# 6. Identification strategy: SEC reviewer leniency as an IV
+
+The clever identification idea is based on differences in the **leniency of SEC reviewers**.
+
+Different SEC reviewers appear to have systematically different propensities to allow contested shareholder proposals to proceed.
+
+At the same time, contested proposals are assigned to reviewers in a way that is approximately random / plausibly exogenous.
+
+This generates quasi-random variation in whether a proposal proceeds.
+
+The basic IV logic is:
+
+\[
+Reviewer\ Leniency
+\rightarrow
+Probability\ Proposal\ Proceeds
+\rightarrow
+Firm\ Value
+\]
+
+where reviewer leniency affects firm value only through its effect on the proposal decision.
+
+So:
+
+### First stage
+
+\[
+ProposalOutcome_i
+=
+\pi ReviewerLeniency_j
++
+X_i'\delta
++
+u_i
+\]
+
+### Second stage
+
+\[
+FirmValue_i
+=
+\beta \widehat{ProposalOutcome}_i
++
+X_i'\gamma
++
+\epsilon_i
+\]
+
+The identifying variation comes from proposals that would receive different outcomes depending on whether they happened to be assigned to a relatively lenient or relatively strict reviewer.
+
+This means the IV estimate should be interpreted as a **local causal effect** for marginal proposals — proposals whose outcomes are changed by reviewer leniency.
+
+It is not necessarily the average effect of every shareholder proposal.
+
+---
+
+# 7. The grader analogy: the most effective explanation of the IV
+
+Prof. Siqi Zheng gave an extremely effective analogy.
+
+Suppose there are two professors:
+
+- Professor A is a **lenient grader**.
+- Professor B is a **strict grader**.
+
+Student 1 receives a **B+** from Professor A.
+
+Student 2 receives a **C** from Professor B.
+
+Can we conclude that Student 1 performed better than Student 2?
+
+Not necessarily.
+
+Observed grades depend on two things:
+
+\[
+Observed\ Grade
+=
+Student\ Performance
++
+Professor\ Leniency
+\]
+
+Similarly:
+
+\[
+Observed\ Proposal\ Decision
+=
+Proposal\ Characteristics
++
+Reviewer\ Leniency
+\]
+
+Therefore, raw outcomes cannot be interpreted directly without accounting for reviewer-specific grading tendencies.
+
+Brian uses reviewers' historical decisions to recover their tendency to be more or less lenient.
+
+This simple professor-grading analogy immediately makes an otherwise abstract identification strategy understandable.
+
+---
+
+# 8. How reviewer leniency is constructed
+
+There is no directly observed "leniency score" for an SEC reviewer.
+
+Brian therefore needs to estimate it from historical cases.
+
+Conceptually, for reviewer \(j\):
+
+\[
+Leniency_j
+=
+P(\text{proposal allowed to proceed} \mid \text{historical cases handled by } j)
+\]
+
+The actual construction is more sophisticated than a simple raw approval rate.
+
+My recollection is that Brian uses a prediction / machine-learning procedure together with a **leave-one-out** idea so that the focal proposal does not mechanically determine the leniency measure used as its own instrument.
+
+In intuitive terms:
+
+> Use the reviewer's decisions in other cases to predict how lenient that reviewer is, and then use that historical tendency as an instrument for the decision in the focal case.
+
+This is preferable to saying that Brian uses "backward induction."
+
+**Backward induction** is a game-theory term for solving a sequential game from the final stage backward.
+
+Better expressions here are:
+
+- **infer reviewer leniency from historical decisions**
+- **recover a reviewer-specific leniency measure**
+- **construct a leave-one-out reviewer leniency index**
+- **estimate reviewer tendencies from past cases**
+
+---
+
+# 9. My seminar question: is reviewer leniency stable over time?
+
+One concern immediately came to my mind.
+
+A reviewer might not have a fixed level of leniency throughout their career.
+
+For example:
+
+\[
+Leniency_{j,t}
+\neq
+Leniency_{j,t+5}
+\]
+
+A reviewer could become more permissive or more restrictive because of:
+
+- experience;
+- changes in SEC policy;
+- political environment;
+- different types of cases;
+- learning over time.
+
+So I asked whether reviewer leniency is stable across time.
+
+Brian responded very positively and said that they had explicitly examined this issue.
+
+My recollection is that the paper presents evidence that reviewer tendencies are reasonably stable across years.
+
+This was personally encouraging because Brian said it was a very good question, and it showed me that I was identifying a genuine empirical-identification concern rather than asking about a superficial detail.
+
+### General lesson
+
+Whenever an IV is based on a persistent characteristic of an individual decision-maker — judge leniency, doctor prescribing style, inspector strictness, etc. — ask:
+
+> Is that characteristic stable over time?
+
+---
+
+# 10. Monotonicity
+
+Another IV issue discussed was **monotonicity**.
+
+Pronunciation / terminology:
+
+- noun: **monotonicity**
+- adjective: **monotone**
+
+In this setting, the intuition is:
+
+> A more lenient reviewer should weakly increase the probability that a proposal proceeds.
+
+A problematic case would be if a reviewer who is "more lenient" overall systematically makes some proposals less likely to proceed than a stricter reviewer in ways that violate the ordering required for the IV interpretation.
+
+The paper provides evidence intended to support the monotonicity assumption.
+
+This matters because the IV estimator is naturally interpreted as a **LATE — Local Average Treatment Effect** for compliers / marginal proposals.
+
+---
+
+# 11. OLS versus IV results
+
+One of the striking empirical results is the difference between OLS and IV.
+
+My recollection from the seminar:
+
+### OLS
+
+The naive OLS relationship between proposal passage/progression and firm value is relatively small and statistically insignificant.
+
+### IV
+
+Once reviewer leniency is used as the instrument, the estimated causal effect becomes substantially more negative.
+
+The negative effect appears particularly important for:
+
+- **Environmental proposals**
+- **Social proposals**
+
+Governance proposals appear different, although the exact subgroup coefficients should be verified from the paper.
+
+Conceptually:
+
+\[
+\hat{\beta}_{OLS} \approx 0
+\]
+
+while
+
+\[
+\hat{\beta}_{IV} < 0
+\]
+
+for at least important subsets of proposals.
+
+This large OLS-IV difference shows why identification is the heart of the paper.
+
+It also suggests that the marginal proposals pushed across the threshold by relatively lenient reviewers may reduce short-run shareholder value.
+
+However, this finding should **not** be interpreted as:
+
+> ESG is bad.
+
+The correct interpretation is much narrower:
+
+> Among marginal contested proposals whose treatment status is affected by reviewer leniency, the paper finds a negative short-run market-value effect, particularly for some environmental and social proposals.
+
+This is a local and short-run causal statement.
+
+---
+
+# 12. FF5 factors + momentum
+
+One term that initially confused me was:
+
+> **FF5 factors + momentum**
+
+This is not a machine-learning or text-analysis technique.
+
+It refers to standard empirical-finance asset-pricing controls.
+
+**FF5 = Fama-French Five-Factor Model.**
+
+The five factors are broadly:
+
+1. market risk;
+2. size;
+3. value;
+4. profitability;
+5. investment.
+
+Researchers often add a **momentum factor** to account for the tendency of stocks with strong recent performance to continue outperforming over short horizons.
+
+In this paper, these factors are relevant for constructing / adjusting abnormal stock returns so that the measured stock-price response is less contaminated by common market movements.
+
+For me, this was a useful reminder that terminology that seems highly technical may simply be standard knowledge in another field.
+
+---
+
+# 13. Extremely labor-intensive data construction
+
+Another impressive feature of the paper is the amount of data construction behind what eventually looks like a simple causal regression.
+
+The raw source consists in large part of shareholder proposal texts and related SEC documents.
+
+These texts can be very long and highly heterogeneous.
+
+Brian mentioned a memorable comparison: the total amount of text processed was on the scale of multiple times the length of *The Lord of the Rings* — my recollection is around **2.7×**, although this exact figure should be verified.
+
+The project reportedly involved around **19 research assistants**.
+
+Again, the exact number should be checked before formal citation.
+
+---
+
+# 14. Human + AI text classification pipeline
+
+One particularly interesting part was the construction of proposal categories.
+
+My recollection of the workflow is roughly:
+
+### Stage 1: Inductive human coding
+
+Several RAs — I remember approximately six — independently read a sample of proposals.
+
+Rather than receiving an existing taxonomy, they were asked to generate their own categories / labels based on the content.
+
+This is important because the classification system was therefore partly **inductive** rather than imposed completely ex ante.
+
+### Stage 2: Combine labels using an LLM
+
+The human-generated candidate categories were then supplied to **Gemini 2.0**.
+
+The model helped consolidate / organize the different human classification systems.
+
+### Stage 3: Validation by a second set of human coders
+
+Another group of RAs classified proposals using the candidate labels produced by the first-stage human coding and the AI-assisted consolidation.
+
+### Stage 4: Final taxonomy
+
+The final system contained approximately **44 labels**.
+
+This taxonomy was then used to characterize the content of the proposal corpus.
+
+The exact number of RAs, sample size per RA, and 44-label construction should be verified against the paper/slides.
+
+---
+
+# 15. Lesson from the data work
+
+The apparently simple final regression:
+
+\[
+Proposal\ Outcome \rightarrow Firm\ Value
+\]
+
+rests on an enormous amount of invisible research infrastructure:
+
+- digitizing SEC documents;
+- extracting proposal text;
+- OCR / text processing;
+- linking proposals to firms;
+- linking firms to financial datasets;
+- categorizing proposal content;
+- constructing reviewer histories;
+- estimating reviewer leniency;
+- building abnormal-return measures;
+- validating the IV assumptions.
+
+This reinforced an important lesson:
+
+> A clean table in a paper may represent one or two years of data-engineering work.
+
+The intellectual contribution of an empirical paper often lies not only in the final regression but in constructing the dataset that makes the regression possible.
+
+---
+
+# 16. Mechanisms
+
+After the baseline IV results, Brian examines mechanisms.
+
+I do not clearly remember the first mechanism.
+
+The second mechanism concerned **managerial entrenchment**.
+
+---
+
+# 17. What is managerial entrenchment?
+
+In corporate finance / governance, **managerial entrenchment** refers to the degree to which managers are insulated from external discipline and difficult to remove or challenge.
+
+A highly entrenched manager has:
+
+- greater job security;
+- greater protection from shareholders;
+- weaker exposure to takeover / board / voting pressure;
+- more discretion to pursue personal objectives.
+
+A less entrenched manager faces stronger external discipline.
+
+A useful intuitive translation is:
+
+> **How protected is management from shareholder pressure?**
+
+Possible Chinese translations include:
+
+- 管理层固化
+- 管理层壕沟效应
+- 管理层固守
+- 管理层防御程度
+
+For my own notes, **管理层固化程度** is probably the easiest phrase to remember.
+
+---
+
+# 18. Tenure analogy for entrenchment
+
+A very simple analogy helped me understand this concept.
+
+Imagine two professors.
+
+### Professor A: tenured
+
+A tenured professor has strong job protection.
+
+One student complaint is unlikely to threaten the professor's employment.
+
+This professor is relatively **entrenched**.
+
+### Professor B: non-tenured
+
+A junior, non-tenured professor faces much greater career uncertainty.
+
+Student evaluations, departmental reactions, and senior faculty opinions may matter substantially.
+
+This professor is less entrenched.
+
+Now imagine both receive the same negative student complaint.
+
+The non-tenured professor may respond much more strongly because the complaint carries greater consequences.
+
+Similarly, a shareholder proposal may impose much greater pressure on managers when management is less entrenched.
+
+---
+
+# 19. Entrenchment mechanism in the paper
+
+Brian splits the sample by an entrenchment measure / entrenchment index.
+
+My recollection is roughly:
+
+### More entrenched management
+
+\[
+Effect \approx 0
+\]
+
+or at least statistically weaker / insignificant.
+
+### Less entrenched management
+
+\[
+Effect < 0
+\]
+
+with a stronger and statistically significant negative effect on firm value.
+
+The intuition is:
+
+> If managers are strongly insulated from shareholder pressure, an additional shareholder proposal does not substantially change managerial behavior.
+
+But:
+
+> If managers are vulnerable to shareholder discipline, increasing shareholder control can meaningfully constrain management and generate larger real consequences.
+
+This heterogeneity supports an interpretation based on **control rights** rather than the proposal merely being symbolic information.
+
+The exact sign split and entrenchment index used should be verified from the paper.
+
+---
+
+# 20. Why "control rights" matter
+
+Initially, the phrase:
+
+> **at the margin of investors' control rights**
+
+felt abstract to me.
+
+The easiest way to understand it is:
+
+> Investors already have some ability to influence the company. A shareholder proposal that is allowed to proceed gives them a little more effective influence over management.
+
+So the paper is not asking:
+
+> What happens if shareholders completely control the company?
+
+Instead, it asks:
+
+> What is the value effect of a marginal increase in shareholders' ability to constrain or influence management?
+
+This is why the paper can be interpreted through the framework of corporate **control rights**.
+
+---
+
+# 21. One of Siqi Zheng's most important comments: do not pre-assume the answer
+
+A particularly useful comment concerned how Brian framed the paper.
+
+If the opening question is:
+
+> Do shareholder proposals **improve** firm value?
+
+then the word "improve" already embeds a normative / directional assumption.
+
+But the empirical result may be negative.
+
+A better framing is:
+
+> What is the **financial value** of shareholder proposals?
+
+or:
+
+> What are the firm-value consequences of expanding shareholders' control rights?
+
+This lets the data determine whether the effect is positive or negative.
+
+### Generalizable presentation principle
+
+Do not say:
+
+> Does X improve Y?
+
+unless theory very clearly predicts improvement.
+
+Prefer:
+
+> What is the effect of X on Y?
+
+This is more neutral, more credible, and often intellectually stronger.
+
+---
+
+# 22. "There is no free lunch"
+
+A useful way to interpret the paper's result is:
+
+> Shareholder control rights are not a free lunch.
+
+Giving investors additional influence may correct agency problems, but those interventions can also have costs.
+
+In particular, environmental or social objectives may generate benefits that do not immediately appear in short-run shareholder value, while simultaneously imposing direct costs on firms.
+
+Therefore, the paper is trying to **quantify the financial value / cost of marginal shareholder control** rather than presuming that more shareholder influence is always beneficial.
+
+Again, the stock-price outcome only measures market-valued financial consequences, not total social welfare.
+
+This distinction is especially important for E and S proposals.
+
+A negative stock-market effect does not imply that an environmental or social proposal has negative social welfare.
+
+---
+
+# 23. Presentation lesson #1: analogy
+
+The most memorable methodological lesson from today's meeting was the power of an **analogy**.
+
+Pronunciation:
+
+> analogy = /əˈnælədʒi/  
+> roughly: **uh-NAL-uh-jee**
+
+A good analogy allows an audience to understand an abstract statistical idea before seeing the equations.
+
+For example:
+
+### Abstract version
+
+> We construct a leave-one-out measure of SEC reviewer leniency and exploit quasi-random assignment to reviewers as an instrument for proposal treatment.
+
+### Intuitive version
+
+> Imagine comparing grades from a lenient professor and a strict professor.
+
+The second sentence lets almost everyone understand the core identification idea immediately.
+
+Then the presenter can return to the technical implementation.
+
+---
+
+# 24. Presentation lesson #2: make a complicated paper followable
+
+For a job-market talk, being technically correct is not enough.
+
+The audience needs to:
+
+1. understand the economic question;
+2. understand why the naive answer is biased;
+3. understand where the identifying variation comes from;
+4. believe the identification;
+5. remember the main result.
+
+A presenter therefore needs to be **persuasive**, not merely technically sophisticated.
+
+Persuasive does not mean exaggerating results.
+
+It means constructing a logical and intuitive sequence so that the audience can follow the argument:
+
+\[
+Question
+\rightarrow
+Problem
+\rightarrow
+Identification
+\rightarrow
+Result
+\rightarrow
+Mechanism
+\rightarrow
+Interpretation
+\]
+
+The professor-grading analogy is a good example of how to keep a broad audience with you.
+
+---
+
+# 25. Presentation lesson #3: explain the intuition before the machinery
+
+An identification strategy can involve:
+
+- leave-one-out measures;
+- machine learning;
+- reviewer fixed tendencies;
+- random assignment tests;
+- monotonicity;
+- first-stage regressions;
+- robustness checks.
+
+But beginning with all of those details would likely lose much of the audience.
+
+A much better order is:
+
+> Different reviewers are like different professors: some are systematically stricter than others.
+
+Then:
+
+> Assignment to reviewers gives us quasi-random variation.
+
+Only after that should the presenter explain the exact estimator.
+
+This is particularly important for interdisciplinary seminars.
+
+---
+
+# 26. Presentation lesson #4: robustness questions can strengthen the talk
+
+My question about whether reviewer leniency changes over time is an example.
+
+The presenter did not treat the question as an attack.
+
+Instead, Brian said they had considered it and showed evidence addressing the issue.
+
+This is a useful model for academic presentations:
+
+> A good question gives the speaker an opportunity to make the identification more credible.
+
+For my own future presentations, I should anticipate the most natural threats to identification and ideally have:
+
+- a slide;
+- an appendix figure;
+- or a concise intuitive answer
+
+ready for each one.
+
+---
+
+# 27. Presentation lesson #5: field-specific jargon needs translation
+
+Examples from this seminar include:
+
+- FF5 + momentum;
+- managerial entrenchment;
+- control rights;
+- monotonicity;
+- leniency instrument.
+
+For someone trained in finance, these may be standard.
+
+For an applied micro / environmental / development audience, they are not.
+
+A strong job-market presenter should therefore translate field-specific terminology into ordinary economic intuition.
+
+For example:
+
+> Managerial entrenchment = how protected managers are from shareholder pressure.
+
+This one sentence makes the mechanism much easier to understand.
+
+---
+
+# 28. What I learned about Siqi Zheng's research group
+
+Before regularly attending these meetings, I primarily associated Prof. Siqi Zheng with:
+
+- urban economics;
+- real estate;
+- environmental / climate issues;
+- spatial economics.
+
+Today's meeting made me realize that her research group is considerably more interdisciplinary.
+
+Members work on topics including:
+
+- corporate finance;
+- real estate finance;
+- real estate economics;
+- insurance;
+- climate finance;
+- urban economics;
+- spatial economics;
+- urban planning.
+
+This explains why the internal meeting can expose me to methods and fields well outside my own dissertation topics.
+
+Siqi also mentioned that this year's academic job market appears relatively strong in areas such as:
+
+- real estate;
+- insurance;
+- finance.
+
+She encouraged PhD students and postdocs in the group about their job-market prospects.
+
+---
+
+# 29. Personal assessment of relevance
+
+## Direct research relevance: moderate to low
+
+The substantive question is not closely related to my current research.
+
+I am unlikely to work directly on corporate shareholder proposals or corporate governance.
+
+## Methodological relevance: high
+
+The paper is useful for thinking about:
+
+- judge / reviewer leniency designs;
+- quasi-random assignment;
+- LATE interpretation;
+- IV assumptions;
+- heterogeneous effects;
+- large-scale administrative text data.
+
+These ideas can potentially transfer to applied microeconomic research.
+
+## Presentation relevance: very high
+
+The strongest lessons for me were:
+
+- explain identification with an analogy;
+- use neutral research-question framing;
+- make jargon accessible;
+- anticipate identification threats;
+- separate causal interpretation from normative interpretation;
+- communicate the local nature of IV estimates.
+
+---
+
+# 30. Transferable template for my own future presentations
+
+For future papers / job talks / seminars, I can use the following structure.
+
+### Step 1 — One-sentence real-world problem
+
+Explain why anyone outside the narrow field should care.
+
+### Step 2 — One-sentence research question
+
+Avoid directional or normative assumptions.
+
+### Step 3 — Explain why a naive regression fails
+
+State the endogeneity problem in plain English.
+
+### Step 4 — Give an analogy for the identification
+
+Before showing formal equations.
+
+### Step 5 — State the identifying assumption clearly
+
+What must be true for the design to work?
+
+### Step 6 — Show the first-stage intuition
+
+Why does the instrument actually move treatment?
+
+### Step 7 — Show the causal result
+
+OLS versus IV can be especially persuasive if they differ substantially.
+
+### Step 8 — Clarify the estimand
+
+For IV:
+
+> Who are the compliers / marginal observations?
+
+### Step 9 — Mechanism
+
+Use heterogeneity that maps directly onto the theory.
+
+### Step 10 — Interpretation
+
+Do not overgeneralize beyond:
+
+- the sample;
+- the margin identified;
+- the outcome measured;
+- the time horizon.
+
+---
+
+# 31. Vocabulary learned
+
+### analogy
+An explanation of one difficult idea using another, more familiar situation.
+
+Example:
+
+> Siqi used an analogy between SEC reviewers and professors with different grading standards.
+
+### persuasive
+Able to convince people through a clear and credible argument.
+
+Example:
+
+> A good job-market talk needs to be both rigorous and persuasive.
+
+### leniency
+The tendency to be less strict.
+
+Example:
+
+> The paper exploits variation in SEC reviewer leniency.
+
+### monotonicity
+An IV assumption requiring the instrument to move treatment in a consistent direction.
+
+### monotone
+Adjective form of monotonicity.
+
+### entrenchment
+The degree to which management is protected from external discipline or removal.
+
+Example:
+
+> The effect is weaker when management is more entrenched.
+
+### managerial entrenchment
+管理层固化 / 管理层壕沟效应 / 管理层固守程度.
+
+### control rights
+Rights that allow investors to influence or constrain corporate decisions.
+
+### abnormal return
+The part of a stock return not explained by normal market / factor movements.
+
+### Fama-French Five Factors (FF5)
+Standard asset-pricing factors used to explain expected stock returns.
+
+### momentum
+The tendency of stocks with high recent returns to continue performing differently from stocks with weak recent returns.
+
+### leave-one-out measure
+A measure constructed using all relevant observations except the focal observation itself, often used to avoid mechanical correlation.
+
+---
+
+# 32. My final takeaway
+
+The content of this paper is not particularly close to my own substantive research agenda, but attending the meeting was still valuable.
+
+The biggest takeaway was not a specific result about shareholder proposals.
+
+It was a lesson about **how to communicate empirical economics**.
+
+A technically sophisticated paper can still be explained through a very simple story:
+
+> Some professors grade more generously than others.  
+> Some SEC reviewers are more lenient than others.  
+> Random assignment to those reviewers gives us variation in whether a proposal proceeds.  
+> That variation allows us to estimate the causal financial effect of marginal shareholder control.
+
+This is the kind of explanation that allows a broad audience to follow a complicated paper.
+
+For my own future research presentations, I should aim for the same combination:
+
+> **rigorous identification + simple intuition + neutral framing + persuasive storytelling.**

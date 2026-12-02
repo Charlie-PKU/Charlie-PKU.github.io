@@ -1,0 +1,1455 @@
+主讲人Santo  00:35
+
+ Hello, hey everyone. I'm Santo. I'm ag three and today I'll be presenting this project, which is joint work with the who you all know, probably.
+
+
+
+发言人5  00:43
+
+ 嗯嗯！
+
+
+
+主讲人Santo  00:44
+
+ And this is title consumption and saving with lumpy pay, and you see the painless subtitle we're trying for this to be a paper of the kind of micro evidence and macro implications So let's see, maybe you think, do you think that could indeed be the case?
+
+
+
+主讲人Santo  01:00
+
+ So I want to start with the observation that in many countries of the world, annual pay does not arrive in twelve equal monthly installments. And here I'm not going to be talking about earnings volatility. I'm talking about predictable pay for employees to earn a typical stable salary. Many countries have lost an institutionalized what is commonly called a 13th salary.
+
+
+
+主讲人Santo  01:22
+
+ How does this work in practice? Suppose your regular paycheck is a thousand dollars per month? Then in a specific month of the year, you receive 2000. So you're effectively getting double wages in some month and you can see that it is practically widespread across the world.
+
+
+
+主讲人Santo  01:37
+
+ It is basically mandatory by law in all that America. It's either mandatory or customary in Asia, Southeast Asia as well, and you in parts of southern Europe. I don't have data for Africa right now, but I would like to complete this map soon.
+
+
+
+主讲人Santo  01:50
+
+ And if you're in a country like Peru, which is the one that we're going to be talking about today, because that's where the data we have come from sometimes go even further and they even have a 14th salary, which means that you're getting this 13th salary twice a year, namely in July, which is the Independence holiday month.
+
+
+
+主讲人Santo  02:09
+
+ And in December, which is Christmas and indeed 14 is not all, not all that in common. Our gift email also has 14 salaries, so there's just like a flavor of ways how you can like retim wage payments. The Us has no mandate, but I guess we know that. So the way I want to frame this type of policy today is, I want you to think.
+
+
+
+发言人3  02:28
+
+ 可以，明天。
+
+
+
+主讲人Santo  02:30
+
+ About this type of lumpy pay is a short term forced savings mechanism, and what do I mean by that? So suppose you live in a country like Peru, your your paycheck would look like the Y part in here. You would be earning your regular monthly paycheck like every month and then suddenly, when July arrives, you get double the wages in that month.
+
+
+
+主讲人Santo  02:50
+
+ Then you go back to one x and then in December it rises again. However, if you were to live in, like in the Us or in any other country that doesn't have these lows and you take the same annual pay in net present value terms, you, your annual pay would look like here in the red bars, right where it would be 60% higher in these months and lower and higher and lower. So in the sense that, like households are being forced to not receive this 16% here, and they're getting it all in bulk in some months, that's why I'm calling it short term forced savings. So most countries have decided that as a society, we want to force people to save for retirement, right?
+
+
+
+主讲人Santo  03:29
+
+ Most countries have Social Security and some sort of type of retirement benefits. So it is an open question whether these type of policies were forcing people to save for the time of six months can actually be beneficial or not.
+
+
+
+发言人1  03:41
+
+ I guess the flip point of this would be it's also like incentivizing consumption when you receive like you can see it the other way, right of like here's a bunch of cash for the holidays so that you consume that it's not really for saving.
+
+
+
+发言人1  03:54
+
+ That's incentivizing big purchases.
+
+
+
+主讲人Santo  03:56
+
+ Right? So it's that's totally right. I mean, that's always the flip side of saving consumption. But like I would like to think of, it is for savings precisely for these months where expenses are typically higher. So then it is an open question, whether people are actually spending all that full amount or they did keep some of it, and then that could indeed be your buffer of saving for later months.
+
+
+
+主讲人Santo  04:15
+
+ And that's a part of the discussion that I would like to have today because that's a bit of what we see in the data.
+
+
+
+发言人1  04:19
+
+ So you mean short term savings, not like long term savings?
+
+
+
+主讲人Santo  04:21
+
+ Exactly. It's like it's how you build a buffer.
+
+
+
+发言人1  04:25
+
+ I think that might be worth clarifying, otherwise people think of saving for like longer, you know, Horizon.
+
+
+
+发言人6  04:32
+
+ I think the pensions also got me confused. If you don't mention the pensions and just explain this, it will be useful.
+
+
+
+主讲人Santo  04:37
+
+ Perfect, Okay, thank you, so that's it. Okay, so, and of course, this is just purely timing of labor income. Nobody's earning more money because of this, and these type of policies would be neutral in equilibrium if both income streams have the same Npv as the example here, and if households can borrow and save at the same interest rate. Of course, we know reality is not like this neutral benchmark, so there are reasons to believe that these types of policies could be welfare improving. Maybe, particularly if households are behavioral, that is, they are person bias.
+
+
+
+主讲人Santo  05:07
+
+ They are in a sense or be tempted more by small sums than by large ones. And we do have plenty of evidence from the field. And in developing countries, there is demand for lumpy or deferred pay, even at a cost. However, this type of policy, if it's mandatory and applied to everyone, can also be welfare decreasing.
+
+
+
+主讲人Santo  05:26
+
+ If households want to fully consume the consumption and they cannot borrow against the coming payment or they can only borrow at a very high interest rate. Of course, this may also lead to overconsumption. If people are present bias, and what do I mean?
+
+
+
+主讲人Santo  05:39
+
+ By this? Suppose I mean, we probably would not want to pay people their annual all in pay all in January, right? And people would have nothing left by December. So maybe giving them two Weds in some months is too much, and it should be somewhat smaller, more according to what are the typical expenses. Of course, in practice is it better? Is it good or bad? It's going to be ambiguous and even more so, and you know what behavioral and others, and this can vary. So the types of questions that we have in mind and we would like to answer in this paper is that these types of policies that are common across the world are indeed welfare improving or not.
+
+
+
+主讲人Santo  06:15
+
+ And once we answer that, we would like to sort of do like a public econ type of exercise of thinking, what is the optimal pay schedule and then who wins and who loses when houses are they're doing this?
+
+
+
+发言人1  06:26
+
+ In in in the welfare discussion, do you want to mention prices or because if price adjusts when there is a lot of cash and bucket is out there as well, but do you want to pump that that's like something different?
+
+
+
+主讲人Santo  06:38
+
+ So I think the price is very important. Ii will think of that as like I would first want to do is like that of vectors that just in partial equilibrium, assuming that prices don't change, and at least anecdotally, and I'm trying to get collect some data for that. We do see that prices tend to fall in the months of spikes, which is somewhat like counterintuitive. If you think there's higher demand, prices will go up and like I'll talk about that later. But I think that's an important mechanism for, like fully describing the complete picture.
+
+
+
+发言人2  07:09
+
+ Do you know if, like the share of permanent jobs versus like temporary six month contracts say, gets changed when you have these sorts of policies, because I know in some other countries you have huge numbers of people on like six month contracts only as opposed to getting permanent positions, which is a way businesses can dodge this?
+
+
+
+主讲人Santo  07:30
+
+ Yes, so I'll have something to say about businesses sort of strategizing around this type of policy. I'll try to argue that's not the case, but I haven't looked exactly at this thing that you say about the duration of the contract. I don't know. Maybe we could just check all right? So we're gonna do this paper is we're gonna be using new data from a major Peruvian bank to estimate household behavior around these predictable bonds by comparing people who have them with people who don't. And I'm gonna totally review how we find that variation and the plan. So I'm not show it to you today.
+
+
+
+主讲人Santo  08:03
+
+ But the plan would be to use those observed responses, together with other moments in the data to distinguish among consumption models with different mechanisms. We'll try to see if these responses are consistent with a model of different behavioral types or the critical constraints or fully rational agents.
+
+
+
+主讲人Santo  08:18
+
+ We would want to propose a model that is consistent with the data and estimate it and then use it to do two types of exercise. And this is where the micro to macro part comes in. We're interested first in noting these micro counterfactuals in partial equilibrium holding prices fixed according to what Alison was saying, and we would like to predict the effects and welfare implications of alternative pay schedules, all of them with the same Mpv.
+
+
+
+主讲人Santo  08:39
+
+ That is, we would want to vary the degree of lumpiness, right? Do we want two x or like a smaller lump, do we want to change the pay frequency, Perhaps should it be monthly or biweekly payments, or do we maybe want to make this opt in or mandatory, right? This can matter if people are behavioral and some are sophisticated about it or not, and then we would perhaps sort of like embed this model into a bigger macro model to try to see how lumpy affect output, seasonality and prices in general equilibrium because, of course, if firms know that the demand is going to be concentrated in specific months of the year.
+
+
+
+主讲人Santo  09:12
+
+ They can also respond, and then you can think of the multipliers effect on. So that's sort of like the broader view that we have. And in terms of methods, what we're gonna be using is, first, a natural experiment where we will use institutional variation in the size of these bonus, which varies across firms, and we will use it to measure spending and balance sheet responses. We're going to be looking at marginal propensities for expenditure after the clumps and how it changes debt and saving of households. And we're going to be using doing also trigenity and mechanism analysis to try to tease out these different competing hypotheses for household catering.
+
+
+
+发言人3  09:50
+
+ So when people get paid you, you see data from a bank. So are these like? There are direct deposits into the bank in per.
+
+
+
+主讲人Santo  09:58
+
+ Yes, exactly. That's exactly the the data we're.
+
+
+
+发言人3  10:00
+
+ And can people choose to put it into a savings account by default, like automatically 20% or something goes to savings account?
+
+
+
+主讲人Santo  10:08
+
+ What do you mean by a savings to?
+
+
+
+发言人3  10:09
+
+ I guess like when Harvard pays me some money, goes into a savings account and then some goes into like a spending account, I'm wondering.
+
+
+
+主讲人Santo  10:16
+
+ The checking savings? Yeah, that's not a distinction in as you simply you just have like A.
+
+
+
+发言人3  10:20
+
+ 这个是通过这个下。
+
+
+
+主讲人Santo  10:20
+
+ Like a single account, there's more distinction of if you have it in like local or foreign currency here. I'm not gonna be tackling that dimension, but it's just like all of it, like a joint checking plus savings account, yes.
+
+
+
+发言人5  10:35
+
+ So you've been referring to household you're thinking of a unitary household setting here, because with these payment methods and settings that there can be a lot going on in terms of income also.
+
+
+
+主讲人Santo  10:48
+
+ Yes, I I'm saying how so, but I should more specifically say individuals in this case, Yeah, that's.
+
+
+
+发言人5  10:54
+
+ You will be.
+
+
+
+主讲人Santo  10:55
+
+ I was looking at individual persons. Yeah, that's an important value. And then the other method we're going to be using is a field experiment where we are partnering with this bank that also shared their data, and we randomize the offer of a new loan product.
+
+
+
+主讲人Santo  11:12
+
+ And we would like to use this experiment to learn about what do the workers' choices reveal about their preferences, who borrows and who doesn't, and also a study their post borrowing behavior, which effectively will be undoing this loan that is arriving later in the year.
+
+
+
+主讲人Santo  11:29
+
+ So why care? I would say on one hand, we could care about these policies because they're widespread, and I mean many countries have them. But I would like to argue this also speaks to broader debates in development economics, mainly about how to optimally design cash transfers right?
+
+
+
+主讲人Santo  11:48
+
+ Because there's plenty of discussion about whether cash transfers should be monthly or in lumps, they should be flexible or rigid. And if we can use these types of changes in pay schedules and credit estimate amount of consumption, we could learn something about this, and also from a Brother fossil finance perspective. These types of policies can be useful to study whether they help you to save for durables when saving is hard.
+
+
+
+主讲人Santo  12:11
+
+ I'm saying hard, like you say fine, you can be here due to like self control problems or just low income. Yeah, and then just from a brother macro perspective, these have to learn about Npcs, but I'm gonna I'm not gonna have to push too much on this right now, yes.
+
+
+
+发言人1  12:25
+
+ Will you say something about, like the level of income of the household you have? Because I have a bank like I could push back on, like the contribution to debt econ and timing of cash transfer because they're mostly going to be bank households, maybe middle income, high income rather than actually below poverty thresholds. And that might matter. And you know, I don't know if we want to extrapolate from our setting to how we should do cash transfers in the urc, for example.
+
+
+
+主讲人Santo  12:52
+
+ Hurt? Yes Ii will.
+
+
+
+发言人1  12:52
+
+ And so maybe you can bring it heterogeneity by income, you know, because you have like there, you are not.
+
+
+
+主讲人Santo  12:58
+
+ Yeah, I'll I'll show you that plenty of people who earn the minimum wage, which is, of course, still higher than like what people are making in your city, for example. But we we see it like a wide distribution of people like it's not just very high in commerce, but also see a lot of.
+
+
+
+发言人1  13:12
+
+ Yeah, but you might want to show some metrology if you want to prove that contribution. I think you might want to show some metrology.
+
+
+
+主讲人Santo  13:20
+
+ Yes. All right, this is the literature, which is probably two macro literatures and two moral development. And this is a roadmap. So what I'm going to do is I'm going to very quickly go through this because I would really love to learn your thoughts about how the field experiment went and how is it going. So please excuse me if I sort of breeze past the first sections.
+
+
+
+主讲人Santo  13:49
+
+ I mean, I try to focus on the main point, but I would like to reach the kitchen. So in terms of the setting, just to show you, if you look at the formal wage bill, we're not going to be looking at informal workers today. You do see that indeed the wages go up in the center and July following the law, and you have this March thing here, which is either profit sharing law that also applies to most workers. So, there's like this unexpected payment in March, but I'm not going to be focusing on that today.
+
+
+
+主讲人Santo  14:16
+
+ And if you look at debit card payments, which is a gross like a very raw measure of expenditure, you see that they also go up in these two months, right? This could also just be seasonality, right? That's the main confounder here, but it could also just be a response to the increasing liquidity in the economy.
+
+
+
+主讲人Santo  14:32
+
+ The variation in both the size that I will use today is based on your type of employer, so what I want to show you what I'll what I'll show. What I'll say is that, like most firms are in a regime where workers earn two x in these two months that I mentioned. But if firms are sufficiently small, the law exempts them of this thing so they can give. If you're a small firm, you can just give 50% extra in the July and December. And if you're a very, very small firm, like a micro firm of the little of them, you can pay flat rate every year, Yes.
+
+
+
+发言人3  15:03
+
+ Very on the last slide. Why don't you see a spending response to the profit sharing like it's still a third higher?
+
+
+
+主讲人Santo  15:10
+
+ Yeah, that's that's that's another question. The bonus is due by the 15th of each of the two bonus months and the regular pay and firms are still allowed to pay it on the day where they usually do. And then something important for today is that the Group of One x people, those who have flat pay, also include workers in the public sector, workers in agricultural firms, which are going to be indeed. I think that these a lot of these are in high data and also very high earners on annual all in pay, but this is like extremely rare in practice, so we can just see. Let's skip this.
+
+
+
+主讲人Santo  15:47
+
+ So this is the data that we have. We're gonna be looking at payroll clients of a major bank and by by payroll clients, I mean people who have their wages directly deposited by their employer in their checking plus savings account, if you wish.
+
+
+
+主讲人Santo  16:02
+
+ And we have basically this data. We're we're looking at one point 2 million people and we have 30 payroll credit transactions throughout the sample. This is basically two years with some additional months on the sides, and we will be able to see all other debit and credit card movements, their deposit balances, their credit, their credit balances and their card savings.
+
+
+
+主讲人Santo  16:23
+
+ So what we would like to argue is that for people who do most of their banking with this institution, we see their entire individual balance sheet limitations, and this is to a point. This is just account holders, not really households. We could try to do something about trying to match couples, but at least when we were looking at the the demographics, most people were single, so that could be something that helps.
+
+
+
+主讲人Santo  16:47
+
+ Of course, there's only people who have their money in this bank, not in others. And the use of cash is large, which makes it much harder to say what it's being used for, but we'll see how we can address that. So this is just a picture to illustrate how the pay schedule looks like in the data very quickly. What I'm doing here is I'm just taking worker semesters and I'm calculating the ratio of their pay in the bonus month relative to their pay in their regular months, and then I'm dividing it. So I'm just showing here the distribution of how the ratio of pay in July and December relative to their previous months looks like.
+
+
+
+主讲人Santo  17:23
+
+ And here you see that indeed, we see spikes, consistent spikes in the places that you would expect to see, given the law that I mentioned before, we see a very large spike in people who are earning exactly the same in July and December as in other months. And we see a somewhat like messier spike around people who are earning two point 25 times their annual, their regular pay. Why is two point 25 and not two? Because there's like some exemption where, like this, extra pay is not subject to your pension deduction.
+
+
+
+主讲人Santo  17:50
+
+ It's tax free, so it's just a little bit higher than the normal tax. So I'm gonna be based on this observed distribution. I'm gonna be labeling people if you, if we see that if you like, you're close to here, you're gonna go into the Orange Group. If you're around here, you're gonna go to the Blue Group, you're at Two x, and there's some mass of people that are not counting because they have like very volatile pain. So I'm gonna be focusing on people who have somewhat like predictable and smooth income throughout the year. You see the 50% group here too, if you quit, but it's a bit noisy, so I'm not gonna be talking about them today.
+
+
+
+发言人2  18:26
+
+ 对对对！
+
+
+
+主讲人Santo  18:28
+
+ And this is how things look like in the data later, right? If you label people based on your lect and you just roll it forward, you observe that you get the pattern that I was talking about. We see that for people in the Orange Group is flat, whereas people in the group that earned Double x in some months also earned Double x in December, July, December, and you'll earn once again this profit sharing thing right there. So we take this as like, like the data is consistent with what we would expect given. I'm going to go quickly here, but basically we're going to put some people, some very conservative filters on the data just to get a very narrow first class of people who are, we are really sure are under these two regimes, and we're going to start with like 35000 workers in the two entries and 3000 and hundred to one.
+
+
+
+主讲人Santo  19:26
+
+ So what we're gonna be looking at our main spending measure is the following We're gonna add debit and credit card transactions. We're gonna add bills and phone top up in the future. We're also gonna add transfer via digital wallets. This is think of like Pesa.
+
+
+
+主讲人Santo  19:42
+
+ So like the in Peru, this is like usually I mean, we cannot, like this is usually used to pay for taxes or like small grocery stores and so on. And then we're also gonna look at cash withdrawals and we're gonna pay with a bit of a lead We're gonna also call cash withdrawal consumption, even if most people do say in their bank accounts so they withdraw, it's probably gonna gonna do so.
+
+
+
+主讲人Santo  20:06
+
+ So for estimation, what we're going to be doing is like a classical event study setting where we will be looking at the path of spending for people who work in these one x firms and compare it with those who work in the two x firms. And the identifying assumption is that chicken without the bonus, these workers would have the same seasonal profile relative to the much prior.
+
+
+
+主讲人Santo  20:28
+
+ So I'm not going to go into the details and we're going to be estimating the margin of spelling out of this language. You can basically think of it as an Id estimator. We're gonna be okay. So this is how the first stage looks like here you. This is the months relative to the bonus here. We're stacking like the the four bonus events We have, July, December, July, December of 22, 23. And we see that mean pay for the two x Group. For the usual, it goes up and then for the One x Group. The one x Group is earning on average more in this sample because, as I said, I think it is mostly government employees, but I need to do some more to fully verify that.
+
+
+
+主讲人Santo  21:18
+
+ So here we have a mixture of government and small firm employees and this is more like as they average for great, and this is how the events that it looks like. It's just like subtracting those two grants.
+
+
+
+发言人1  21:29
+
+ So the bump and minus four, is it the March thing that's kind of pulling for some. 开始。
+
+
+
+主讲人Santo  21:35
+
+ So, yeah, so this is a this will be the first stage and then what we're gonna do is for the Mpx. We're gonna be doing the same thing for expenditure and then divide the sum of these coefficients by the sum of the others as we know. So where will?
+
+
+
+主讲人Santo  21:49
+
+ Where will we end up? And I'm gonna know? Quickly? Just try to go to the experiment, because this is just basically what we end up finding is that if you look at the more narrow expenditure measure, we see that households are spending like 6% out of the bonus in debit cards.
+
+
+
+主讲人Santo  22:07
+
+ If you add bills and top ups, 8% of it is spent, if you add the test, you reach 15% of the additional money is being spent and then cash withdrawals is like about 18% of that is withdrawn. So then if you add all those stuff, you obtain that about 34% of the additional money is being spent by households. And if you believe the cost interpretation, we're saying that this is basically reducing 30% 34% additional expenditure in the bonus month relative to bad thing. So there is indeed like some sensitivity of consumption to the retiming of paying.
+
+
+
+发言人5  22:43
+
+ So why do you call for the transfer by digital wallets? These could be interpersonal transfers and we don't know that they are being spent or do.
+
+
+
+主讲人Santo  22:53
+
+ That's hard. It's not like fully fully. I mean, I'm in this sort of assuming I'm calling it consumption, but so in the most narrow sense you could say I only believe in this so far, but then if you add them up, you could go for this. That's why I'm showing it like separately.
+
+
+
+主讲人Santo  23:12
+
+ But yeah, it could definitely be just like per minutes. Okay, so this is how the second stage for this measure looks like, again, we see the mean of expense and here we see the end study and we end up with like about 33% is being spent one month after. But then what's interesting is if you expand the horizon and then you accumulate the spending response, it really doesn't go up all that much.
+
+
+
+主讲人Santo  23:33
+
+ Even after a couple of months. We see that here right, most of the expanding response happens immediately and then it falls so similar to what I was saying. If we see that only 35% of the of the long is being spent, that means how 65% of it must be saved, right?
+
+
+
+主讲人Santo  23:49
+
+ So in this sense, this is encouraging additional consumption in the July and December months. But really not all of it is being spent in minute. So most of it is in its stay in the debit account for some additional months. We see that here in this composition, where we're just doing like taking the accounting identity of the budget constraint and then estimating where the marginal dollar goes, and we see that it did one month and about 49% of it remains in the household, in the individual's account. And then this is fairly stable if you extend the time, right?
+
+
+
+发言人1  24:28
+
+ But to go back to your second slide and you don't have to go back there. But to make counterfactual, yeah, to make counterfactuals, don't you need to compare what's used for the lump versus what's used when you distribute it equally in six? Like? It's not clear that this is enough for me to understand like the counterfactual is. You pay this amount in six things to the other workers, but the one that have one x they don't get or your assumption is that they get paid the extra just in all of these month or that they don't get the extra.
+
+
+
+主讲人Santo  25:01
+
+ So what I'm doing in the estimation and I sort of skip, that is, I'm adding fixed effects for annual tooling. So I'm comparing people who, throughout the entire year, are earning the same.
+
+
+
+发言人1  25:13
+
+ I see, okay, that is okay, so that that was the thing. Okay.
+
+
+
+主讲人Santo  25:15
+
+ Yes, yeah, now you have to. Yeah, that's what I'm doing, so these people are running the same. It is just they're changing when they get it and we see that in the.
+
+
+
+发言人1  25:23
+
+ We we can talk after, but it still seems like you want to understand the like. The comparison is between the lump versus the what they're doing with the extra money that they get, so it's it's not exactly to me. It sounds like it's not exactly that, but we can talk after as much as we can.
+
+
+
+主讲人Santo  25:36
+
+ Sure, okay, thank you. Okay, so let's talk about this before. So what did we do? We've been talking that there's this loan that's coming, so when we proposed to the bank, it's like it's seemingly natural to us that the bank could create a product where they would offer people the opportunity to borrow against the incoming loan. So think of payday lending people.
+
+
+
+主讲人Santo  26:02
+
+ Typically, I mean most months offer these they borrow against the incoming months, but usually very problematic because then the next month you have a hole in your budget, right? So what if, instead of borrowing against your next month's income, you just borrow against?
+
+
+
+主讲人Santo  26:14
+
+ So you're in like September and I can borrow against the December month. So in this way, I don't destabilize my immediately next coming months, and then in December, I still can have up to my normal paycheck. So this type of loan we proposed for us, we proposed it to the bank and they were actually receptive to it.
+
+
+
+主讲人Santo  26:31
+
+ So they decided to run a pilot with it, and when we did the pilot these, we randomized to a group of people who didn't have a loan before. Some of them got the offer of this new one, and some of them didn't. How was this product to the pilot?
+
+
+
+主讲人Santo  26:47
+
+ Customers were offered up to one monthly wage maximum, I guess gave you that they could borrow that about a 30% interest rate, which is a lot lower than usually. They charge on credit card, which is typically 18, 7%. It was along with six installments, which already we wanted to be just like just repay it in full. But that's what they could do, at least in terms of implementing it for the Byl.
+
+
+
+主讲人Santo  27:11
+
+ It's automatically debited and then we had a grace, period we deselected so that the first installment posts right after the December 2020 twelve. The treatment was like two components, so the treatment group got both proactive messages where they were getting advertits and where they.
+
+
+
+发言人5  27:30
+
+ So I do that clarification. So if it's payment installments, it still means that they see a bump in December, that why it seems a very bad idea, and why wouldn't they go for the full repayment who they December?
+
+
+
+主讲人Santo  27:46
+
+ So they agreed like it was aged to just do a full repayment, but like technically they were saying like because their the way their system was run like they could not like the the shortest installment loan, they would always do six months so that's sort of sort of for the pilot. We had to do this, but like ideally would we would. When they launch the whole thing, they would do the coding so they can really just charge the whole thing. But that's not ideal. That's not what we would want.
+
+
+
+发言人5  28:12
+
+ And you don't want to put the option of having it deposited in a locked saving account or something like that. Imagine that you say it's 60 installments that you have. The option of five sixths of that month goes into the saving account where you cannot take it out.
+
+
+
+发言人5  28:30
+
+ And it's only just I'm thinking of coming self.
+
+
+
+主讲人Santo  28:34
+
+ Exactly well, that would be, I think, that's sort of the type of thing we would like to sort of remember your thoughts about, which is how we can like continue experimenting with this now that the thing will be scaled, But yeah, I think that's exactly probably what we'll do.
+
+
+
+主讲人Santo  28:50
+
+ Hi, I'm sorry again. I'm disembodied. Just a question on this. Are they open to doing a line of credit instead of a loan? If we pitch it to them, they may what what do you have in mind? I just think sometimes when you do these things with the main difference, line of credit is you don't have to pay interest to on things you don't need right now.
+
+
+
+发言人3  29:14
+
+ Right? And when you think of like liquidity management or things like that, lines of credit work better than loans.
+
+
+
+发言人6  29:21
+
+ 啊！
+
+
+
+主讲人Santo  29:24
+
+ You know so because you're adding an additional cost, which is the interest you bear on something that you don't need to use immediately. Yeah, I see. Yeah, they may be. I mean, I thought you meant it more like you can have flexible repayment. So you still get all of the money when you requested, because I guess if you're requesting it, perhaps you need at that moment? Maybe not. And then you don't have to repay.
+
+
+
+主讲人Santo  29:48
+
+ You know immediately December you just like can repay flexibly, but you, you accrue interest if you take over. I thought that's maybe what you had in mind. No, I know a true line of credit. Okay, yeah, that could be worth checking with them, but yeah, I agree with how are we doing time?
+
+
+
+主讲人Santo  30:04
+
+ Okay, so I want to talk to you briefly about how things went in the pilot, and for that I want to tell you that like we had both a proactive thing like we just offered it. We don't. This usually doesn't really work like the bank has very low takeup for this, but like in their experience, things work better when you do it this way, which is suppose people your people are banking on the phone and if you open your you click to check your balance of your savings account. Once you click on it, you get a banner in your phone that takes the full screen and tells you that you are.
+
+
+
+主讲人Santo  30:36
+
+ You have been pre approved to loan where you can borrow and becoming loan if you wish to use. So this is what we're thinking is to be the main thing that is actually doing more for the lending. And this is the timeline of how the fight went the longest hour for three months between September 20, 802 weeks ago.
+
+
+
+主讲人Santo  31:00
+
+ The seller is due by 15th December and then you have to repay just two days after and then you do the consumers. Given the limitation, the repayment photos is pattern for people to see. So how these things go here? I'm showing you data for the first two weeks of the experiment I can, so you preferably have it point on later on, but it doesn't really change all that much.
+
+
+
+主讲人Santo  31:24
+
+ So there were 14000 people in the treatment group and in the first week, I'm saying first week because like there were, some 86 loans were placed and then two, one more week later, another 61 were added. We we still have, like 55% of the treatment treatment group, were reached by this message.
+
+
+
+主讲人Santo  31:48
+
+ That appears when you look at your account and then the click through rate in this message is 9%, which I think by the bank standard, they were like extremely excited. And they were like this is so cool as we normally get like two or 3%, so they put out a like. There's simply like interesting, like being able to obtain this money earlier. I'm grateful that let me this is like it's not that you always get that whenever you offer money, right? If they are offering a normal loan, which they also do with this thing, they are like much lower.
+
+
+
+主讲人Santo  32:16
+
+ So it's not just that people will always take a winner. Winner is this one seem particularly interesting for their customers. And then right, if you add all of this up. The unconditional take up rate is about 1%, which may seem low. But like if you look at it, if you subset to the people who reached the in that messages somewhat higher, of course you would not expect that, like just by random, the offering loans instead of people just don't want them. So we want to look more about this and this number. And then the average loan size is about a thousand dollars in Uspp terms, which is actually similar to the average wage for the people who got it.
+
+
+
+主讲人Santo  32:57
+
+ And then people are broadly taking most of what they're being offered, just about 82% of their monthly wage. So we take it as there was high interest. There were a couple of frictions that held take up down and this was again just by virtue of these being a pilot like for instance the bank where all was only offering this loan through the messages so there was no permanent button in the app that you could go and click.
+
+
+
+主讲人Santo  33:23
+
+ Say if you you got the message you're like, that's nice, I'll get it later like you could, you could not go and find it later, you could only get it if you picked the message and then there was no dedicated way to get the loan through the app. If you clicked on it you were transferred to the web in your phone which usually like that just creates more more. People just could not move forward in the funnel.
+
+
+
+主讲人Santo  33:45
+
+ But the bank is planning to like solve this for when they launch the thing at scale which they are already sort of interested in doing for this outcome here and now something that came up in the pilot which is a bug but could also be like an ideal experiment and it was totally like turned by accident is that the band made a coding error when they you were laughing but you they they they made a coding error so they ended up showing the message in the app to the control group as well, which would normally like no thing, but I think it was really it was also putting error because when people in the control group clicked and didn't say they want it on it, they just got an error so I'm not.
+
+
+
+主讲人Santo  34:29
+
+ That's terrible way to treat your customers. The good thing for us is that well, you do end up having people in the control group who are already revealing. That they want blown and then we can compare people in the control group who click on this thing and they got an error versus people in the treatment group who click on it and they got it so don't have to see what happens.
+
+
+
+主讲人Santo  34:53
+
+ But yeah, the five of them, they are being a bit more useful, but we really know what is happening. It was somewhere in our so this is sort of where we are right now. The bank wants to scale the product, and we're talking with them to take part in the next iteration and to align on the technical work.
+
+
+
+主讲人Santo  35:11
+
+ Because you know there was issues and we talked about. We are unlikely to get a pure control group for the full scale Rct because the bank is not happy. They know they're going to make money, so they're not going to withdraw it from anyone, but they may still be interested in randomizing aspects of the product. These were something along the lines of what I was saying, or maybe you have other ideas could come in place. We could maybe randomize the timing of the release of funds, right? Say, you say I want it now, but then you're given, not the you're given the money, not immediately. But like, say, five days later so I did.
+
+
+
+主讲人Santo  35:45
+
+ That could help people to want it for, like some type of yeah, just to help with self control issues, we may want to cap the size, change the interest rate or change the way repayment is done. And also we're thinking about the possibility of doing surveys around the bonus month.
+
+
+
+主讲人Santo  36:04
+
+ So on one hand, we think it could be interesting to do the service before the bonus month to ask people, for instance, what are they expected or planned expenses and we could then follow up and seeing the day they're actually spending accordingly, it would help us tease apart if there's like self control issues or some type of dynamic inconsistency and exposed, we would like to measure financial regret. Do people regret taking this loan? Maybe they were trying to do something with it that they didn't do? And also maybe just ask them directly what they used the bonus for just overall to get a better behavioral picture of how people are thinking around these unneeded base schedules.
+
+
+
+主讲人Santo  36:43
+
+ So, yeah, that's sort of what I have. There's some more data that we're getting, but I think that's what I wanna know.
+
+
+
+发言人7  37:16
+
+ Hi, everyone, thanks so much for listening to me present on an experimental Ai chatbot product where we offer chatbot to undergraduate students in India. We just wrapped up endline today. So I'm gonna present some of the evidence from the endline survey and try to build a complete story, including all the area that we have so far. Just to motivate the setting a little bit, why we study this so we can see that mental health distress among students in India when it comes to say symptoms of depression or anxiety are very similar to their peers and this is showing moderate to severe anxiety. Students with moderate to severe anxietyear-on-yearou can see the percentage of the kind of similar.
+
+
+
+发言人7  38:05
+
+ Maybe more students have depression. Sorry, as I do in India, but they're kind of similar. And what happens, however, is that very few of very few of the students in India actually seek professional therapy or professional care. The the gap is almost 31 percentage point.
+
+
+
+发言人7  38:20
+
+ So there's definitely a huge gap in the need of mental health services and then the eventual and ultimate use of mental health services amongst the individual population. So the paper kind of tries to get at this gap, what do we ask? We ask if access to a free private Ai companion can improve student mental health outcomes?
+
+
+
+发言人7  38:40
+
+ And how can it affect their demand for formal care? So does it act as a substitute? Does it act as a bridge or get like a gateway to formal care? So what I'm going to present now is just some information on Take Up the Short Run Survey and then the medium Run survey. So the take up of this private Ai companion tool is around 1917 to 90% and 17% actually send a message. So that's the figure that we're going to go with, and there is some heterogeneity in who takes up, so women are less likely to sign up for this Ai chatbot and students who side stigma as a barrier to professional therapy at baseline are more likely to take up or send even one message on this chatbot.
+
+
+
+发言人7  39:24
+
+ What happens to their mental health outcomes? After a short run of five weeks of use, we find that symptoms of depression and loneliness all but their willingness to pay for both therapy and for future access to the chatbot, which we call my Mitra, also falls. So they're less willing to pay for therapy, and they're less likely to want to pay for continued access to this chatbot.
+
+
+
+发言人7  39:49
+
+ However, things kind of change in the medium run, which is after three months of access. We find that depression and anxiety effects among the treatment group look very similar to the control group. The effects are zero. However, loneliness here are worse than so now. They are more lonely than the control group, and they're not more lonely compared to they're willingness to pay for mindful for now, which is, the Ai chatbot also falls by 10% and there's a similar effect for therapy. So this is this is the preview of findings. And just to give you a sense of where we can fit into the the literature and why it's important to study this.
+
+
+
+发言人7  40:26
+
+ There's a huge supply side barrier in India, where it's almost one psychiatrist for hundred thousand and the guideline says only at least 30. So this is a huge supply side constraint. But there are also demand side barriers where stigma is a huge problem in the context. There's also low mental health literacy. People don't know where to go, what to do, what constitutes as a mental health crisis versus and there's also in Russia like I've been okay for, like 18 years of my life, maybe the 19th one is bad. I don't care. I don't need help. So that's one sort of inertia. And research has shown that destigmatization messages, celebrity endorts, etc and incentives can shift willingness to seek care, but there's very little effect on actual care seeking outcomes, which is kind of also what we see.
+
+
+
+发言人7  41:12
+
+ The existing evidence comes from intensive care, so Cbt or psychotherapy these are these require you need. You need to practice certain methods that your clinic with your psychiatrist or psychotherapy will prescribe you, and they're also amongst high need groups.
+
+
+
+发言人7  41:27
+
+ It could be postpartum women, it could be highly depressed migrant workers, etc. So this is the group that most of the development literature studies and there are also other Ai tools that are, again, Cbt based, which is not what we do. We base it on narrative practices, which is more free, more talk.
+
+
+
+发言人7  41:47
+
+ We study a search free and private Ai companion, which is framed as a conversational tool to cite step stigma. So we we try to not frame it as a mental health tool at all, and we offer it to mostly subclinical population. So we're not looking at those who are highly distressed or in high mental health crisis. And again, now you might ask why college students, why do we study this population?
+
+
+
+发言人7  42:13
+
+ We find that college students are usually more distressed than the general population, and this is consistent across countries. The evidence from Uk, Poland, Us and India they're also at risk within India. So the National Mental Health Survey found that young or the educated men as highly likely to have mental health illnesses later on in their life, and they're also reachable to institutions. So colleges are like this self contained place where students go every day.
+
+
+
+发言人7  42:43
+
+ So it's like a natural delivery channel for this intervention. And there are human capital stakes here, so mental health is linked to labor market outcomes, academic academic achievement, etc. And there is some evidence that top therapy can cut the stress amongst school students, but there is no effect on educational engagement in in that paper in.
+
+
+
+发言人1  43:05
+
+ Sorry, I'm I'm still stuck on the preview of the results and on the in particular on the willingness to pay.
+
+
+
+发言人7  43:09
+
+ 嗯哼！
+
+
+
+发言人1  43:10
+
+ You is. Your is your thinking to interpret literally as demand for therapy, because another interpretation is you gave me something for free and then you ask me, do I want to pay for this? Well, no, I don't because you gave it to me for free and they're taking it away. And but then it's not a measure of willingness to pay. So is there a way to separate those?
+
+
+
+发言人7  43:30
+
+ Yes, so we have two sets of questions where we ask them their demand for therapy and we don't find it like demand for care, and we don't find any effect on that. And then willingness to pay, which is they're less likely to pay, and we are doing exactly that. So Mymisra is free so they might anchor it on the free access, and then they could also be anchoring therapy costs on the lower cost of Mymisra or other free chatbots that exist. And also they could be thinking that they don't need it because now they they might feel better off in the in the short term at least.
+
+
+
+发言人1  44:03
+
+ Yeah, I don't know if you want to lead with the willingness to pay results on on your preview because it gets a little bit complicated and as you said, one of them is a null.
+
+
+
+发言人8  44:11
+
+ 为什么？
+
+
+
+发言人1  44:11
+
+ Which could be because those two effect like they wanted more because it's effective, but they've had it for free so they don't want to pay for it. And so either I would punt on those and bring them later, or I would actually not focus just on the willingness to pay, but explain, like those two forces, because here you're really making it sound like they demand therapy That, and I think it's more complicated than that.
+
+
+
+发言人7  44:31
+
+ We don't see any changes on demand.
+
+
+
+发言人1  44:33
+
+ Exact. Exactly.
+
+
+
+发言人6  44:34
+
+ Yeah, I want your mind as well. I'm getting stuck by the short run versus the medium run effect just because you have you offer it. Some people take it, then you look at short run, but then you offer it again and a different set of people take it.
+
+
+
+发言人6  44:47
+
+ And so then the medium run is kind of like a mix between the two that we've been talking about, and so I think I'd be.
+
+
+
+发言人5  44:49
+
+ 哎呀！
+
+
+
+发言人6  44:52
+
+ A little bit careful about the language there. That's not just like short run and the long run after they don't have access to.
+
+
+
+发言人5  45:02
+
+ 把那个太阳明白了。
+
+
+
+发言人7  45:05
+
+ Yeah, so sorry, just to conclude this side. We study this high achieving, kind of relatively advantaged urban group, which are who are under concentrated academic pressure, and where we feel that low cost care at at an early stage could be really important just to give you a sense of very quickly I will go through some baseline and take up stats and just to just to set the stage on where their mental health levels are and where we are basing this intervention.
+
+
+
+发言人7  45:36
+
+ And we are working in the University of a public university in Delhi, which has a large number of undergraduate students. Enroll and admission is through an Sat style setup and more than half of the students are outside Delhi. So this is one of the top public colleges in Delhi.
+
+
+
+发言人7  45:54
+
+ And because it's a public college, it has low fees around 225 dollars in like the most prestigious colleges and then kind of goes down as you go down the ranks. What we are doing is we're working in seven colleges out of all of the 91 colleges, and we're focusing on nine majors, and they have three. It's a three year undergraduate program.
+
+
+
+发言人7  46:13
+
+ So we work with all three years. We're working in business, so commerce and economics, sciences and humanities. To get a broader range of here, I'm just going to show you baseline distress where I combine the depression and anxiety scores as measured through psychometric tests.
+
+
+
+发言人7  46:29
+
+ And we're going to divide them into four groups where they have none. Mild, moderate and severe based on where they lie in those distribution. And as you can see for men, most of them are in the none mild and some in the moderate group. And this will change kind of a little bit with when we introduce women where women kind of skews the data of that side where they're more likely to have more diversity.
+
+
+
+发言人7  46:50
+
+ I mean, mild, moderate, But some women kind of report higher distress in the setting, and now, just to give you a preview of what mind does it is. The interface is almost like Chatgpt, it has extra emergency numbers like think nine, eleven, etc. And we also say that this is a chatbot, so this is not therapy because we don't want to be therapy, we don't want to be diagnosing students, how is it kind of different from psychotherapy or general costly, so psychotherapy is costly.
+
+
+
+发言人7  47:22
+
+ There's also supply side like search costs involved, whereas chatbots are available, at least at this stage, Sigma for therapy you need to identify as unwell and be like. Okay, I need therapy because I'm distressed, whereas for chatbots and a lot of this is externalized, maybe you don't know that you're unwell and you just want to talk to. Is it different? Mental health?
+
+
+
+发言人7  47:44
+
+ Psychotherapy? Yes, obviously, general chatbots are not for mind. We kind of fine tuned existing Chatgpt model with 80000 scripts generated with local, generated by local thes. And then if there's screening and practical for both therapy and mind, we have therapy has a screening and escalation, but for mind, also, we have a lot. We have a huge safety protocol. A lot of chat reviews are happening on a daily basis and intensity like I've mentioned in the motivation, psychotherapy is high intensity. You have these techniques and methods as chatbots in mind, so kind of have light intensity is more like talk therapy.
+
+
+
+发言人7  48:25
+
+ Yeah, so that's kind of how Mina is different from General Java. What do we do to randomize students? We randomize at the classroom level, so this is at the college course, your and section level. So we randomize 60% of a group migrants versus to control, and everyone in the migrant group receives incentives. And this is just to make sure that we have a higher high power per stage. There is you have a sign up incentive, so one text gets you one dollar almost and a seven day use also gets you another dollar. On the timeline is and it kind of goes back to a training with a short and medium run so that we have a baseline survey in like fall of 2025 and then in the spring we give them access to minor for five weeks.
+
+
+
+发言人7  49:13
+
+ And then we do a midline survey. And then once they're done around exam time, they get again the second round of access and then you have the endline or medium run survey on the group of people who use minor. In both of these rounds are different. There's a there's a little overlap. Around 27% of users in the first rounds come back so that the group settles. Just for the strategy we have is a general.
+
+
+
+发言人1  49:44
+
+ But but just to clarify was like, then the what you call long run is the one that habit in round one in your survey, or are you also using the one that is wrong?
+
+
+
+发言人7  49:57
+
+ Both of these and then this is the long run so the the outcomes From this I talked as long run.
+
+
+
+发言人1  50:06
+
+ Even if they have it in round too. Yeah, that might be Ai think that would be confusing for folks, and so for me, long run would be round one. You survey them later and then short run would be round, one surveyed shortly after and round two surveyed shortly after, and so you might want to pull things. So at least I should be my home, but that to think carefully about the exact timeline.
+
+
+
+发言人7  50:32
+
+ 嗯，就这样。
+
+
+
+发言人8  50:33
+
+ You can't do that right. You have a short control, please.
+
+
+
+发言人1  50:38
+
+ 对啊！
+
+
+
+发言人8  50:39
+
+ To serve on one, but not, but that's a lesson not not treated.
+
+
+
+发言人7  50:46
+
+ So the the results from this is fairly, but just this group that uses it and then we show it. I guess it's the result from this that is confusing that I do run Ivs where it's just let me just get to the introduce explain because it's an Iv that I run, so this is the general it.
+
+
+
+发言人7  51:03
+
+ We have an Cova wherever we have baseline outcomes, we have straight up fix. We have custard the classroom level, and we also have multiple hypothesis testing for the late with the Iv, we kind of use take up and take up is if you send more than one message, at least in round one, for the midline and more than one message in round one or two for endline.
+
+
+
+发言人7  51:26
+
+ And then we add in a bunch of other Ivs, which is only take up for round one, even for the endline. So that will be those who took up here, and we're going to see how that impacts this outcome. So we have a bunch of other Ivs and the main outcome that we're looking at at Endline, which is loneliness. It's kind of robust to all different types of Ivs. And maybe once we get to the results, that makes it a bit more clear what I mean now now I just want to show you take up and this is kind of going back to where I want to run to just the.
+
+
+
+发言人3  52:01
+
+ Sorry, just conceptually, if you go into the time line like what are people talking about where you would expect that they chat for a couple weeks in March, and then in September and December.
+
+
+
+发言人7  52:10
+
+ Yes, how you look at it, I get? Yeah. So for the general round one and round two separation, few users engage. And there's also the engagement is on general short. So we have around 11% sign up in round one 9% sign up in round two, there's some overlap, but not a complete overlap around two to three day of use and they spend around.
+
+
+
+发言人7  52:36
+
+ So the engagement user is fiping around so round, one, for example. So this is happening in the middle of the semester, so round one, the spikes around Valentine's Day and also this is when the results come out. So those are the two spikes that we see now round two is happening, is exams and some of it, so this is the exam so that they're kind of loving and during exams they're talking about, feel stressed. And then in the summer summer, we see, like we use because they're back home, They're on vacation.
+
+
+
+发言人7  53:07
+
+ So this is where we try, so use it episodic like they're using it for specific things. And this is what people talk about and separated by round so you can see round one middle of the semester. They're not very stressed. They're mostly they're talking about leisure and hobbies as well as academics round two. They're not stressed about exam, so they're still talking about academics, and they're like talking about most of the.
+
+
+
+发言人3  53:34
+
+ But would you expect that? I don't know If you, if you've seen any of the conversations you're able to like, would you expect that this is something that should affect them six months later?
+
+
+
+发言人7  53:43
+
+ That's yeah, that's probably not. Yeah, but this is, like I said, it's very episodic. So maybe you don't mind the phrase? Yes, yes, yeah.
+
+
+
+发言人3  53:49
+
+ Like.5 times.
+
+
+
+发言人8  53:53
+
+ I could imagine a lot of heterogeneity among the students like you that not get you on the average. 像这个。
+
+
+
+发言人7  53:59
+
+ Do you mean on what they love?
+
+
+
+发言人8  54:01
+
+ Not not to say you use it.
+
+
+
+发言人7  54:02
+
+ Yes, so I have looked at a lot of Petri dishes, and I'm going to present some of them. So for example, women less likely to use it, both less likely to be on the app and less likely to use it the number of days that they're using it for people who cite stigma as a barrier to careline more likely to sign up, not for people in terms of use.
+
+
+
+发言人7  54:27
+
+ Lowest income students engage the most, and this can tie back to the incentive structure that we gave. So they get around two dollars for staying on that chatbot for seven days. So this is one, and then science students are more likely to generate business or humanities, so that's.
+
+
+
+发言人5  54:43
+
+ These are the main.
+
+
+
+发言人7  54:45
+
+ In data and I'm just summarizing them. So women, let's use people's cystic fibrosis more have a higher percentage points, but it doesn't survive the multiple hypothesis testing. Same for income. They're more likely to sign up, but it doesn't survive the multiple hypothesis.
+
+
+
+发言人2  55:09
+
+ Do you have any baseline data on using this general Ai already?
+
+
+
+发言人7  55:12
+
+ Yeah, 2%. Yeah, It's very well for mental health purposes.
+
+
+
+发言人6  55:19
+
+ And and what depression at Baseline, what do you find for take up? 应该我讲的。
+
+
+
+发言人7  55:27
+
+ So yes, sorry so reported reported depression as well as depression. I would add, even if it's fun, I would add it. I need to go like just see a plan.
+
+
+
+发言人8  55:39
+
+ So so use of general Ai for mental health purposes low, but the but the general use of Ai is high.
+
+
+
+发言人7  55:44
+
+ It's It's not super high. I don't have the percentage on my, but it's not that high.
+
+
+
+发言人8  55:48
+
+ So wondering, maybe sometimes when they after this they might switch to the free.
+
+
+
+发言人7  55:52
+
+ Yes, we do not find evidence of that at the midline Endline survey at this point. But yeah, maybe they they use it more when exams come up again? Yes. So now this is five weeks, so this is after around one access. So maybe the short run is not the best way to say this is what happens after around one access.
+
+
+
+发言人7  56:16
+
+ So this I'm just showing you the stress outcomes as measured through psychometric tests. So for example, the first volume, depression has four items in the Phq scale and like has four items on the gad Four scale loneliness is three items from Ucla three, so miting an aspect basically takes the individual items in each of these scales and divides them into physical symptoms so I can't sleep.
+
+
+
+发言人7  56:40
+
+ Loss of appetite that's all somatic affective is feeling, so I feel I feel nervous. So that's all affective and then combine all of them into an index so as we can see both for the late and for depression and loneliness are decreasing, and that feeds into the distress index as well, and it happens to both physical as well as feelings symptoms.
+
+
+
+发言人7  57:05
+
+ So this is just the shark. Right, sorry, in case anyone's okay and then we do a bunch of robustness checks. I'm just going to show it for one family and we do it for all the others where we look at controls we look at at inverse probability weights.
+
+
+
+发言人7  57:24
+
+ So we have a lot of attrition and we also exclude low quality surveys because we have attrition, we do bounds. Our estimates seem to be within those bounds and our attrition is actually very well balanced, thankfully, but it is highest 40% attrition.
+
+
+
+发言人7  57:43
+
+ Again, just to do a little bit of the heterogeneity stuff that we saw and take up, we find that the effects are seen in the first and third year students. It could be that the first year students are moving to Delhi for the first time, they might need a companion a bit more.
+
+
+
+发言人7  57:57
+
+ Third year students are very stressed about job market stuff, so they might also need a companion a little bit more. Here we have, after access treatment, students can value therapy less, and this is just a simple like how much would you pay? And yes, they're less likely to pay for one therapy session, and they're also less likely to pay for minute access. They are more. They do say that they want to end with the minute to access lottery, so free access lottery at a it's a positive coefficient, but it is insignificant. But so this is kind of their willingness to pay for therapy and minute.
+
+
+
+发言人7  58:34
+
+ And at this stage, it would just be that they're feeling better. That's what we're seeing at this stage. But then this persists into the longer run as well again, just to give you a just to give you a summary. We do not find differential impact amongst women amongst those who say stigma as a barrier we do see first years relative to second years are doing slightly better depression, third years are doing better relative to second, sciences are doing slightly better and anxiety. There's no impact about on income, at least all three income groups that we have and clearly find that those who are above median distress actually not the ones benefiting, but those who are not surviving the I will just line back in the.
+
+
+
+发言人7  59:23
+
+ Now, not me. Just ask just what happens. After around two of months, we find distress gains are fading, so it's the same table. We add an extra positive measure of well being, which is the Wo five, and that that's the only new thing we added. And what we find is that depression is that this kind of almost no effect, loneliness is.1 two standard deviations higher, which is higher than what the baseline games are, and everything else is not significant. And so we're really just moving forward and again, nutrition is pretty high. We have leaf as well, and we're very well balanced between.
+
+
+
+发言人2  1:00:06
+
+ These results combine like people who are already in round one and people who weren't.
+
+
+
+发言人7  1:00:10
+
+ Yes, so so. For example, the late here uses if you send even one message in round one or round two, and then I do different lates with only round one, only round two, both and this universe following message. And then I also use send more than one message. Send more than high, hey hello, etc. Send more than the median number of messages, send messages about loneliness, etc as the Iv variable and still loneliness. Still moving in the opposite direction.
+
+
+
+发言人6  1:00:44
+
+ You said so they're not more likely to use Ai after in general, don't know. Okay, so there's nothing like that that would point them like I'm using Ai more and from now more lonely or like. Are there any other variables that moves?
+
+
+
+发言人7  1:00:59
+
+ Yeah. So we move a little bit, and who they talked in terms of family is slightly positive, and they're less likely to talk to a college counselor, so that means this kind of feeds into less likely to get formal support, but college counselors are not.
+
+
+
+发言人5  1:01:11
+
+ The Great.
+
+
+
+发言人7  1:01:15
+
+ They're just like it's one per thousand, 3000 students, usually, and there's lack of privacy. Sometimes they can't tell the students' pens, etc. So maybe they find that this is a good alternative to college masters. And again, here are the Ai app. So now now it's gone up, everyone's on 5% and there's not much of a difference. So here we do the the we again do a willingness to pay exercise. Right now we ask give them two bids, so the first bid, if they accept they get a 50% higher number.
+
+
+
+发言人7  1:01:53
+
+ If they decline, they get a 40% lower number. So we have two points, and this is the interval regression, and we find that these are in dollars. What we find is that the impact of the treatment has reduced both. Obviously, the therapy one is is more loansy, but it's consistent to 10% for Myra, and they are more likely to reject both prices for both therapy and Myra.
+
+
+
+发言人7  1:02:20
+
+ So there's shown both two prices. They're more likely to reject both. And then there's also one more thing on stigma, which kind of I think feeds to demand for therapy. So we find there's a decrease in their likelihood to sign a mental health petition which basically asks that we are going to send a petition to a university to add a free counseling session for every student. Would you like to sign this petition or not? This is not really stigma. This could be more demand for therapy, or maybe they don't like they don't, they don't think they need it, so this kind of could go back to that. However, they're also less likely to assign it with their name, so this actually more.
+
+
+
+发言人7  1:03:05
+
+ 对呀！ So again, just to summarize what we have seen so far, I have usage distress at midline willingness to pay and distress at endline. So overall, we see the 7% 17% usage, and in the midline or after round one distress falls. Willingness to pay falls for both therapy and mindfulness and distress, kind of the gains that we see at midline fade by endline and loneliness instead rises amongst women, the only amongst women and those who have stigma as a barrier. The only difference we see is amongst usage so that at least none of the downstream stuff is being affected. And then for your study and field study, we see first and kind of benefiting in the in the short run.
+
+
+
+发言人7  1:03:57
+
+ And then again, sciences somewhat move, but it's it's a bit noisy again for household income. Thankfully, it's just the the usage that are being affected, and we are not differentiating back in there. So this is what we have so far, and we're trying to build a model of explaining this, and this is completely based on the Bednar paper by Gpa, so we're trying to inculcate like science. We're trying to inculcate learning about a chatbot, so these are these are the two main aspects so we're going to pick up from it. And the two things we're trying to explain is who tries my therapy like who we who do, we get on the app and what happens to them once we get them on the app.
+
+
+
+发言人7  1:04:40
+
+ So I'm just going to show you the setup because I will love some feedback on that and then the preliminary predictions because we still have to work it out based on like what the final setup will look like. Again, give you an information it builds on the Dupa paper with a free trial and the product kind of students have a pessimistic prior about the product they use it, they update their priors, so that's the setup. We kind of deviate a little bit because now students have a choice to combine therapy versus therapy when like they always have a choice of therapy.
+
+
+
+发言人7  1:05:12
+
+ However, we say that my Mindtr is a flow because we see only episodic use they're using it for smaller concerns, so we say my Mindtr only helps on the days that it is open, whereas therapy helps you build a stock of techniques to handle the stress whenever it arrives, then learning and prices. This is similar to the model to start pessimistic, learn about it and then they use it. But now they have free access that kind of anchors the zero, and then there's a one sided born and uses to explain the loneliness result that we see at end line where the use of Mindtr forms a type with the chatbot itself and that type can outlast like relief from mental health.
+
+
+
+发言人5  1:05:55
+
+ Sorry. This last point seems a little bit at odds with a very limited use in terms of number of days and sign up that you have in the script. If they were logging in every day I would buy it, but with that it doesn't seem.
+
+
+
+发言人7  1:06:09
+
+ So maybe I don't have it here, but the Iv stuff that I did. I look at those who engage more so in number of days in for engagement or those who send more than medium messages, and the loneliness coefficient on the late is much higher. So that's yeah, do you think that's sufficient?
+
+
+
+发言人5  1:06:26
+
+ It's better than that.
+
+
+
+发言人7  1:06:29
+
+ Yes, and we also have some feedback from the survey, like how they think, what do they think about man? And a lot of that? A lot of it seems positive, but they do say that they use it for small concerns. It's not a substitute for therapy and it's not judgmental, so I feel like some of that feedback can also play some of the model evidence.
+
+
+
+发言人8  1:06:49
+
+ Yes, you can do a similar exercise on willingness to pay your idea.
+
+
+
+发言人7  1:06:55
+
+ 啊啊不对。
+
+
+
+发言人8  1:06:55
+
+ And I continue to feel there there could be a lot of heterogeneity.
+
+
+
+发言人7  1:06:58
+
+ 对呀！
+
+
+
+发言人8  1:06:58
+
+ Not even within your groups like women, you know first years there could be a lot of heterogeneity among individuals who you know who use this chatbot a lot and really benefited from it.
+
+
+
+发言人7  1:07:09
+
+ Yeah, yeah.
+
+
+
+发言人8  1:07:11
+
+ And then, and they can be the outliers, driving your average not outliers, you can do a hot tap.
+
+
+
+发言人7  1:07:14
+
+ Yeah, yeah, yeah, okay, so that's great. Yeah, so yes, just to give you a setup so you have two rounds and each round the student can choose either nothing my Mitra or the and each student has need, which is a share of days that I've had and the total share is normalized to one.
+
+
+
+发言人7  1:07:34
+
+ And then they have social support, which is a share of bad days with someone to turn to like a friend or family or partner. And this will help us explain the gender difference. In our sample, women have a higher share of social networks so they can turn to so so one might want to have access is uncovered need so might want to have.
+
+
+
+发言人7  1:07:54
+
+ Effect is uncovered need, which is the share of bad days times, the share of days where no social support is there. So that's one minus sso when there's no one to turn to, they might turn to therapy or might that's the idea behind this, and then what is distress so distress is going to be uncovered.
+
+
+
+发言人7  1:08:14
+
+ Relief uncovered, need minus relief. So, and the relief here will come from either doing nothing from M Mra or therapy, so that's the setup and what and how does relief factor in so M Mra again, We assume that it helps on the days that it is spoken and that's only a share of uncovered days.
+
+
+
+发言人7  1:08:32
+
+ A share can be one to N, so you can use it only on one day. You can use it on all days of uncovered need and then therapy again in the stock, so it helps with every uncovered. The relief is going to be theta for M. Mra. Which is the relief you perceive from the from talking to M. Mra and then but therapy. You get the same relief as M. Mra, plus a little bit more so because therapy is more effective because we are not meant to be a diagnostic or therapy. So that's the reason, and then the persistence of relief is you. You're getting help now you're having a bad exam. Does this relief persist later on?
+
+
+
+发言人7  1:09:10
+
+ Most likely not because you're only worried about the exam day, so the persistence of relief of minor throat pain M is likely close to zero like it won't. It won't extend to the next period, whereas for therapy this is, it's probably going to be higher than M, and it's probably going to be a bigger.
+
+
+
+发言人7  1:09:27
+
+ This is. And then again, the function is used as episodic. Therefore the size is going to be small and the relief is going to be short lived. These are functions and then the relief here is going to be uncovered. Need times, the relief you get from minus sort of plus the the relief you get from therapy and here it's going to be so row of M why you're losing it is just going to be one but row of M T minus one so next period is going to be almost close to zero so that's the where you kind of discount the current relief for future processes and then this is a relief you find on the days that Myra is used.
+
+
+
+发言人7  1:10:09
+
+ This is one if you take up Myra and this is going to be zero if you take up therapy, so this is zero. If you don't do therapy, this is one. If you do Myra, so sorry so A and B are if you've ever used Myra or therapy so either so there's. It is there as a cost.
+
+
+
+发言人5  1:10:35
+
+ But it's so okay, fine.
+
+
+
+发言人7  1:10:39
+
+ Because there's.
+
+
+
+发言人5  1:10:39
+
+ You know you could have put a stigma associated with therapy greater than that associated with.
+
+
+
+发言人7  1:10:46
+
+ Yes.
+
+
+
+发言人5  1:10:49
+
+ When you have those trade offs.
+
+
+
+发言人7  1:10:51
+
+ Yeah, sorry, I think I should have organized. So this is whether you try minor and then there's a similar for if you try therapy and once you choose that, you get to the relief function.
+
+
+
+发言人5  1:11:01
+
+ Okay, but the cost parameter can differ between the two and model okay.
+
+
+
+发言人7  1:11:05
+
+ Yes, yeah, so so. The cost of trying for mind mostly helps internalize stigma and a little bit of search costs for therapy. The costs are much higher, which will explain why some people actually choose minister even if the expected revenue is low.
+
+
+
+发言人3  1:11:22
+
+ Is my interest supposed to help you become more self aware about your assumptions? It's just meant to provide like true things are better than you think they are always.
+
+
+
+发言人7  1:11:32
+
+ Yeah, it's it's. It doesn't really do that. It's more like you can talk to it when you're in stress and they might give you solutions. And there's also a little bit of validation going on that. Yeah, what you're feeling is rough, so it's really just like a friend.
+
+
+
+发言人3  1:11:46
+
+ Like, is there a reason why this loneliness finding could instead be people realizing that they, like truly are lonely. Part of what the app is doing is producing this knowledge of.
+
+
+
+发言人7  1:11:58
+
+ That could happen. I'm not sure that is why we say deep in the men, but again that that goes back to the different rounds were offered at different periods. So the second period is when they're at home so they can truly feel more lonely and they realize it if they don't have a human to talk to. Maybe they just have an app to talk to. And sorry, another assumption we make is that if both mindful and therapy are being used, then the relief mostly comes from therapy.
+
+
+
+发言人7  1:12:27
+
+ So just because I have my minute left, I'm gonna just go through this. So we actually do find evidence that students have pessimistic priors, which is also in the Dupa paper. So then we kind of use this as a learning map like we we kind of theorize as a learning, because 77% of people who had negative priors actually had positive priors in by the midline.
+
+
+
+发言人7  1:12:50
+
+ So we kind of say that the people were doing unless they tried, and once they tried, they kind of update their their prior and then the anchoring part, which is pre access, making an anchor price for miners around zero and they could also be actually in the sense for there are a few predictions, I will maybe just go through the go through them quickly.
+
+
+
+发言人7  1:13:17
+
+ So the trial incentives is really important because we have pessimistic priors, so that is important getting people onto the app and there's a weak, weak dependence on like so it's a need is a weak predictor of if you sign up or not, so your distress is not not that big of a predictor, and there is a positive surprise so pessimists realize upwards.
+
+
+
+发言人7  1:13:38
+
+ There is return is only going to happen if expected. Relief is big, but what we find is expected. Relief is small and therefore round two do not have. We do not have high returns, So only 27% of those leaving round one return in round two prices going to be free access lower K, which is what we see. And then what happens to Y B is the short run just just falls as that's our outcome. But there is a payout, So minus effect goes to zero. So depression and so learning is, which is what we're working about. This one side, of which I think a lot of psychology literature for social bonds.
+
+
+
+发言人7  1:14:20
+
+ So what we see is that once access ends, this fundamental bond kind of shows up as, and we're having to work on this more because we're not fully, either. But these are some of our predictions and just a quick conclusion. We find that the Ai comparison reaches a minority of students. It's very hard to get students online and onto this app.
+
+
+
+发言人7  1:14:42
+
+ And even if it can ease symptoms of depression and likely loneliness in the short run over time. These effects kind of fade and the gains do not last. Students, however, do not turn to formal therapy or formal care even if they come to value and they come to value the chatbot less. But minor only helps when it's open so it cannot be a substitute to long term care. And yeah, so that's that Ai can complement care, but they're not.

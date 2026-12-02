@@ -1,0 +1,869 @@
+# Harvard Reading Group Notes
+## Electricity Markets, Transmission Planning, and Permitting Reform
+
+**Date:** October 22, 2026  
+**Location:** Harvard Kennedy School  
+**Topic:** Renewables, Transmission, and Permitting Reform  
+**Guest:** Michael Skelly  
+**Note type:** Seminar Review + Economics Insights + Academic English Practice
+
+---
+
+## 1. Overview
+
+This note summarizes key insights from a Harvard reading group on electricity markets, transmission infrastructure, permitting reform, and electricity pricing.
+
+It also incorporates a follow-up discussion focused on interpreting the economic mechanisms, developing policy recommendations, and practicing interview-style answers in English.
+
+### Central Questions
+
+1. How does permitting uncertainty affect renewable energy investment?
+2. Who benefits from interstate transmission expansion?
+3. How should transmission costs be allocated across regions?
+4. What are the differences between major electricity pricing mechanisms?
+5. How can utilities balance economic efficiency with affordability and consumer protection?
+6. Why are electricity generation and transmission separated rather than vertically integrated?
+
+### Main Takeaway
+
+Electricity markets involve fundamental trade-offs between:
+
+- Economic efficiency and distributional equity
+- Market competition and infrastructure coordination
+- Consumer protection and price signals
+- Renewable energy expansion and transmission constraints
+- Investment incentives and regulatory uncertainty
+
+The central challenge is to design institutions that manage these trade-offs rather than pursuing a single objective in isolation.
+
+---
+
+# Part I. Economic Insights from the Seminar
+
+## 2. Permitting Reform and Investment Uncertainty
+
+### 2.1 The Economic Problem
+
+Renewable energy developers often make substantial investments before projects begin generating revenue.
+
+These expenditures may include:
+
+- Preliminary engineering
+- Environmental assessments
+- Land acquisition or leasing
+- Permitting and legal costs
+- Financing arrangements
+- Early construction
+
+Many of these costs are sunk or only partially recoverable.
+
+If the government revokes a permit after it has been granted, developers may suffer significant financial losses.
+
+### 2.2 Direct and Indirect Effects
+
+The economic consequences extend beyond the affected project.
+
+**Direct effect**
+
+A developer may lose sunk investments when an approved project is canceled.
+
+**Indirect effect**
+
+The possibility of future permit revocation increases regulatory uncertainty.
+
+Investors may require a higher expected return to compensate for this risk.
+
+**Spillover effect**
+
+Other renewable energy developers may also reduce or postpone investment because they perceive the regulatory environment as less predictable.
+
+### 2.3 Economic Mechanism
+
+Permit revocation risk
+→ Higher regulatory uncertainty
+→ Greater investment risk
+→ Higher required returns or financing costs
+→ Reduced expected project profitability
+→ Delayed or discouraged investment
+
+A further implication is the **real-options effect**: when investment is irreversible, greater uncertainty may increase the value of waiting.
+
+### 2.4 Policy Implications
+
+One proposal discussed in the seminar was to compensate developers for certain losses when previously granted permits are subsequently revoked.
+
+The economic motivation is to improve regulatory credibility and reduce uncertainty for investors.
+
+However, policymakers must also preserve legitimate authority to address environmental harms, legal violations, and other public interests.
+
+### Interview Question
+
+**Q: How does permitting uncertainty affect renewable energy investment?**
+
+**Suggested Answer:**
+
+"Permitting uncertainty can discourage renewable energy investment by increasing the risk of losing sunk costs.
+
+It may also raise financing costs and reduce expected project profitability.
+
+Importantly, these effects can spill over to other developers, weakening investment incentives across the sector."
+
+### Useful Vocabulary
+
+- Permit revocation — 许可证撤销
+- Regulatory uncertainty — 监管不确定性
+- Sunk costs — 沉没成本
+- Irreversible investment — 不可逆投资
+- Investment incentives — 投资激励
+- Spillover effects — 溢出效应
+- Required rate of return — 要求回报率
+- Real-options effect — 实物期权效应
+
+---
+
+## 3. Interstate Transmission Expansion: The Iowa–Illinois Example
+
+### 3.1 Background
+
+During the seminar, Skelly discussed a hypothetical transmission project connecting regions with relatively cheap electricity, such as wind-rich Iowa, to markets farther east.
+
+The example involved the Midcontinent Independent System Operator (MISO) and PJM Interconnection.
+
+These are separate regional electricity market operators.
+
+Iowa is within MISO, not PJM.
+
+### 3.2 Why Build New Transmission Lines?
+
+Transmission infrastructure allows electricity to move between regions with different generation costs and demand conditions.
+
+Potential benefits include:
+
+- Access to lower-cost generation
+- Reduced transmission congestion
+- Improved reliability
+- Greater renewable energy integration
+- Reduced need for local backup generation
+- Lower system-wide operating costs
+
+However, these benefits are not distributed equally.
+
+### 3.3 Effects on Electricity Prices
+
+Consider two regions:
+
+**Exporting region: Iowa**
+
+- Initially has abundant, relatively cheap electricity.
+- Transmission expansion increases access to external markets.
+- Local generators may receive higher electricity prices.
+- Local consumers may face higher wholesale energy prices.
+
+**Importing region: Illinois or eastern markets**
+
+- Initially faces relatively higher prices.
+- Transmission expansion increases access to cheaper electricity.
+- Local wholesale prices may decline.
+- Consumers may benefit from lower energy costs.
+
+This is an illustrative mechanism, not a guaranteed outcome.
+
+Actual effects depend on congestion, generation responses, network topology, demand, and market conditions.
+
+### 3.4 Welfare Analysis
+
+A key lesson from our discussion is that **changes in electricity prices are not equivalent to changes in total welfare**.
+
+We should distinguish:
+
+1. Consumer surplus
+2. Producer surplus
+3. Transmission investment costs
+4. Reliability benefits
+5. Environmental externalities
+6. Changes in generation investment
+7. Congestion rents and other market effects
+
+The total welfare effect depends on the combined changes across these components.
+
+A higher wholesale price in the exporting region does not necessarily imply that the transmission project is socially undesirable.
+
+Likewise, a lower price in the importing region does not automatically prove that the project is economically efficient.
+
+### 3.5 Cost Allocation
+
+A central institutional problem is determining who should pay for a new transmission line.
+
+Skelly discussed an illustrative approach in which costs are allocated across regions according to estimated benefits.
+
+For example:
+
+- Region A receives 20% of the estimated benefits.
+- Region B receives 80%.
+- The corresponding transmission costs are allocated accordingly.
+
+The challenge is that estimating regional benefits requires modeling multiple economic and reliability effects.
+
+**Important distinction:**
+
+The developer's regulated revenue requirement is not necessarily determined by the total economic value created by the project.
+
+Transmission cost recovery and transmission benefit assessment are related but distinct concepts.
+
+### 3.6 Connection to Braess's Paradox
+
+We also discussed **Braess's paradox**.
+
+In some networks, adding a new connection can worsen equilibrium outcomes rather than improve them.
+
+This challenges the intuition that more network capacity must always reduce costs.
+
+For electricity networks, additional transmission lines may change power flows and congestion patterns in complicated ways.
+
+Therefore, transmission expansion should be evaluated using network models rather than assuming that more connections always generate benefits.
+
+Braess-type outcomes depend on the underlying network and operating assumptions; they are not inevitable.
+
+### Interview Question
+
+**Q: Does expanding interstate transmission always reduce electricity prices and improve welfare?**
+
+**Suggested Answer:**
+
+"Not necessarily. Transmission expansion can reduce price differences between regions, but its distributional effects may differ.
+
+Exporting regions may experience higher wholesale prices, while importing regions may benefit from lower prices.
+
+To evaluate the overall welfare effect, we need to account for consumer surplus, producer surplus, infrastructure costs, reliability benefits, and network effects."
+
+### Useful Vocabulary
+
+- Interstate transmission — 州际输电
+- Wholesale electricity price — 电力批发价格
+- Transmission congestion — 输电阻塞
+- Cost allocation — 成本分摊
+- Consumer surplus — 消费者剩余
+- Producer surplus — 生产者剩余
+- Reliability benefits — 可靠性收益
+- Braess's paradox — 布雷斯悖论
+- General equilibrium effects — 一般均衡效应
+
+---
+
+# Part II. Electricity Pricing and Consumer Behavior
+
+## 4. Lifeline Electricity Tariffs
+
+### 4.1 Definition
+
+A lifeline electricity tariff provides discounted electricity for a basic level of household consumption.
+
+Its main objective is to improve the affordability of essential electricity services.
+
+### 4.2 Example
+
+Suppose households receive a lower price for their first 100 kWh of monthly consumption.
+
+Electricity consumption beyond that threshold is charged at a higher rate.
+
+The 100 kWh figure is illustrative; actual thresholds vary across utilities and jurisdictions.
+
+### 4.3 Connection to China
+
+China has a related policy mechanism:
+
+**阶梯电价 — Increasing-block electricity pricing**
+
+In an increasing-block tariff, marginal electricity prices rise as consumption crosses predefined thresholds.
+
+China also applies similar arrangements to residential water consumption.
+
+**阶梯水价 — Increasing-block water pricing**
+
+The two concepts are related, but not perfectly identical.
+
+A lifeline tariff emphasizes affordability of basic consumption.
+
+Increasing-block pricing describes the structure of marginal prices across consumption blocks.
+
+A lifeline allowance can be incorporated into an increasing-block tariff.
+
+### 4.4 Economic Advantages
+
+Such policies can:
+
+- Protect access to essential electricity
+- Offer a relatively simple affordability mechanism
+- Reduce the need for detailed household income assessments
+- Potentially encourage conservation at higher consumption levels
+
+### 4.5 Limitations
+
+Low electricity consumption is not a perfect indicator of poverty.
+
+Some low-income households may have high essential electricity needs because of household size, health requirements, or inefficient housing.
+
+Conversely, some affluent households may consume relatively little grid electricity.
+
+Therefore, lifeline tariffs are not necessarily perfectly targeted redistribution mechanisms.
+
+---
+
+## 5. Major Residential Electricity Pricing Mechanisms
+
+### 5.1 Flat-Rate Pricing
+
+A fixed electricity price per kWh, regardless of when consumption occurs.
+
+**Advantages**
+
+Predictable and easy to understand.
+
+**Disadvantages**
+
+Weak incentives to shift consumption away from periods when electricity is expensive to supply.
+
+### 5.2 Increasing-Block Pricing
+
+The marginal electricity price increases with total consumption.
+
+**Advantages**
+
+Can support affordability for basic consumption and encourage conservation.
+
+**Disadvantages**
+
+Does not directly reflect time-varying electricity supply costs.
+
+### 5.3 Time-of-Use Pricing (TOU)
+
+Electricity prices differ across predetermined periods.
+
+For example:
+
+- Off-peak
+- Mid-peak
+- Peak
+
+Some tariffs distinguish between seasons, weekdays, and weekends.
+
+**Advantages**
+
+Relatively predictable while encouraging demand shifting.
+
+**Disadvantages**
+
+Prices may not fully reflect short-term changes in wholesale market conditions.
+
+### 5.4 Real-Time Pricing (RTP)
+
+Electricity prices change frequently based on market conditions, potentially hourly or at shorter intervals.
+
+**Advantages**
+
+More closely aligns consumption decisions with the marginal cost of electricity supply.
+
+**Disadvantages**
+
+Exposes households to price volatility and may create financial risks for consumers with inflexible demand.
+
+### 5.5 California Example
+
+Participants discussed Southern California's time-of-use electricity tariffs.
+
+An important observation was that high solar generation can make electricity relatively cheap during midday, while evening periods may experience higher prices.
+
+However, specific retail tariffs vary by utility, customer class, and season.
+
+Therefore, time-of-use pricing does not necessarily mean that nighttime electricity is always the cheapest.
+
+---
+
+## 6. Real-Time Pricing: Efficiency Versus Consumer Protection
+
+### 6.1 The Economic Question
+
+Is real-time pricing always preferable to time-of-use pricing?
+
+**Short answer: No.**
+
+The answer depends on household characteristics.
+
+Three important factors are:
+
+1. Load profile
+2. Demand flexibility
+3. Risk aversion
+
+### 6.2 Load Profile
+
+A household's **load profile** describes how its electricity consumption varies over time.
+
+A household that consumes heavily during expensive hours may face high bills under real-time pricing.
+
+### 6.3 Demand Flexibility
+
+Demand flexibility refers to the ability to shift electricity consumption across time.
+
+Examples include:
+
+- EV charging
+- Laundry
+- Water heating
+- Battery charging
+- Some heating and cooling loads
+
+Greater flexibility allows households to respond to electricity price signals.
+
+### 6.4 Risk Aversion
+
+Risk-averse households may prefer stable electricity bills even when dynamic pricing offers potential savings.
+
+Price volatility can impose welfare costs on households.
+
+Therefore, a tariff that improves allocative efficiency may not be preferable for every individual consumer.
+
+### 6.5 Central Economic Insight
+
+**Efficiency does not necessarily imply that every household is better off.**
+
+A pricing reform can improve aggregate economic efficiency while imposing costs or risks on certain groups.
+
+This distinction is central to policy evaluation.
+
+### Interview Question
+
+**Q: Is real-time electricity pricing necessarily better than time-of-use pricing?**
+
+**Suggested Answer:**
+
+"Whether real-time pricing is preferable depends on a household's load profile, demand flexibility, and risk aversion.
+
+Although real-time pricing can improve allocative efficiency by reflecting marginal supply costs more accurately, it can also expose consumers to substantial price volatility.
+
+Therefore, it may be more efficient without necessarily being better for every household."
+
+---
+
+# Part III. Policy Design
+
+## 7. How Should Utilities Protect Inflexible Households?
+
+### 7.1 Interview Question
+
+**Q: If you were advising a utility, how would you protect households that cannot easily shift their electricity consumption while maintaining incentives for efficient energy use?**
+
+### 7.2 Recommended Framework
+
+The key is to distinguish household constraints from policy instruments.
+
+Some household characteristics are difficult to change directly:
+
+- Risk preferences
+- Essential electricity needs
+- Existing consumption patterns
+- Financial constraints
+
+Instead of assuming that households can easily change these characteristics, policymakers should design institutions that accommodate them.
+
+### 7.3 Policy Recommendation: Hybrid Tariff Design
+
+**First: Protect essential consumption**
+
+Maintain lifeline tariffs or equivalent affordability protections for basic electricity needs.
+
+**Second: Provide predictable default tariffs**
+
+Offer a stable default pricing plan while allowing households with flexible demand to opt into dynamic pricing.
+
+**Third: Subsidize enabling technologies**
+
+Support technologies that make electricity demand easier to shift:
+
+- Smart thermostats
+- Automated EV charging
+- Home batteries
+- Demand-response technologies
+
+These technologies can improve demand flexibility without requiring households to manually adjust their behavior.
+
+**Fourth: Consider bill protection**
+
+Utilities could offer temporary bill guarantees for consumers experimenting with alternative tariffs.
+
+This may reduce the perceived financial risks of adopting dynamic pricing.
+
+### 7.4 Distributional Concerns
+
+Higher-income households may be better able to afford flexible-demand technologies.
+
+As a result, they may capture a disproportionate share of the benefits from real-time pricing.
+
+Low-income households may be less able to respond to price signals.
+
+Policy design should therefore consider both:
+
+- Aggregate efficiency
+- Distributional equity
+
+### 7.5 The Key Distinction
+
+Policy generally cannot directly determine households' preferences toward risk.
+
+However, policy can influence:
+
+**Exposure to risk**
+
+and
+
+**Ability to respond to risk.**
+
+This distinction provides a useful framework for many economic policy questions.
+
+### Interview Answer
+
+"I would recommend a hybrid tariff system that protects basic electricity consumption while offering stable default prices.
+
+At the same time, utilities could encourage dynamic pricing among households with flexible demand and subsidize technologies such as smart thermostats and automated EV charging.
+
+This approach could improve system efficiency without exposing vulnerable consumers to excessive price volatility."
+
+### Interview Strategy
+
+Use the following sequence:
+
+**Identify constraints → Propose policy instruments → Explain economic trade-offs**
+
+This structure is broadly applicable to policy-oriented interviews.
+
+---
+
+# Part IV. Electricity Market Organization
+
+## 8. Vertical Integration and Electricity Market Restructuring
+
+### 8.1 Original Question from the Seminar
+
+At approximately 1:22:00, a participant asked:
+
+"Surely, generation and transmission decisions should be co-optimized, right? Why are they separated?"
+
+The participant then asked why utilities should not simply become vertically integrated, allowing the same company to make generation and transmission decisions.
+
+### 8.2 What Is Vertical Integration?
+
+Vertical integration occurs when a firm controls multiple stages of a production or supply chain.
+
+In electricity markets, a vertically integrated utility may own or control:
+
+- Electricity generation
+- Transmission
+- Distribution
+- Retail supply
+
+### 8.3 Advantages
+
+Vertical integration can facilitate:
+
+- Joint investment planning
+- Coordination between generation and transmission
+- Long-term infrastructure planning
+- Internalization of some coordination problems
+
+### 8.4 Disadvantages
+
+Vertical integration may also create:
+
+- Weaker competitive pressure
+- Barriers to entry
+- Incentives to protect inefficient generation assets
+- Discriminatory treatment of competing generators
+- Reduced incentives for innovation
+
+Vertical integration does not automatically imply a monopoly in every market segment, but it can create or reinforce market power.
+
+### 8.5 Why Did Electricity Markets Restructure?
+
+Skelly explained that one motivation for electricity market restructuring was to increase competition in generation.
+
+Incumbent vertically integrated utilities had incentives to preserve existing generation assets.
+
+Introducing independent generators could improve efficiency by encouraging newer and more competitive technologies.
+
+The discussion used improvements in gas-generation efficiency as an illustrative example.
+
+### 8.6 The Missing Trade-Off
+
+Another participant emphasized that restructuring produced a trade-off:
+
+**Competition improved, but coordination became more difficult.**
+
+Separating generation and transmission creates additional challenges in planning infrastructure investments.
+
+### 8.7 Why Renewables Make Coordination More Important
+
+Traditional generation could often be located relatively close to demand centers or fuel infrastructure.
+
+Renewable resources are more geographically constrained.
+
+For example:
+
+- Wind potential may be concentrated in remote regions.
+- Solar potential varies across locations.
+- Electricity demand may be concentrated far from the best renewable resources.
+
+As a result, generation and transmission investments become increasingly interdependent.
+
+A wind farm may be economically attractive but unable to deliver electricity to consumers without additional transmission capacity.
+
+### 8.8 Policy Implication
+
+The solution does not necessarily require returning to full vertical integration.
+
+Instead, policymakers can strengthen coordinated infrastructure planning while preserving competition in electricity generation.
+
+This could involve:
+
+- Regional transmission planning
+- Interregional coordination
+- Transparent grid access
+- Appropriate transmission cost allocation
+- Independent market oversight
+
+### Interview Question
+
+**Q: If vertical integration improves coordination between generation and transmission, why did electricity markets move away from it?**
+
+**Suggested Answer:**
+
+"Vertical integration can improve coordination by allowing generation and transmission investments to be planned jointly.
+
+However, it may also weaken competition and create incentives to preserve inefficient generation assets.
+
+Electricity market restructuring aimed to strengthen competition, although it also introduced coordination challenges.
+
+The policy objective should therefore be to preserve competitive generation markets while improving transmission planning."
+
+### Key Sentence
+
+"The challenge is to preserve the benefits of competition while improving coordination across different segments of the electricity sector."
+
+---
+
+# Part V. Connections to My Research
+
+## 9. Implications for China's UHV Transmission System
+
+The seminar provides several useful perspectives for research on China's ultra-high-voltage (UHV) electricity transmission infrastructure.
+
+### 9.1 Transmission as an Economic Integration Mechanism
+
+UHV transmission can connect electricity markets across provinces.
+
+This may affect:
+
+- Regional electricity prices
+- Electricity sourcing decisions
+- Generation investment
+- Regional comparative advantage
+- Industrial location
+- Economic welfare
+
+### 9.2 Distributional Effects Across Provinces
+
+An important research question is whether UHV expansion benefits electricity-exporting and electricity-importing provinces differently.
+
+Electricity-exporting provinces may experience changes in producer revenues and local electricity prices.
+
+Importing provinces may benefit from access to cheaper electricity.
+
+However, these effects depend on regulation, pricing institutions, dispatch rules, and investment responses.
+
+### 9.3 Transmission and Generation Co-Optimization
+
+UHV transmission construction may alter incentives for the geographical location of generation facilities.
+
+This creates a potential connection between:
+
+- Transmission investment
+- Generation location
+- Regional energy resources
+- Industrial electricity demand
+
+### 9.4 Institutional Comparison: China and the United States
+
+The United States has a relatively fragmented institutional structure with multiple regional system operators, state regulators, and federal oversight.
+
+China's institutional arrangements differ substantially.
+
+This creates an opportunity to study how governance structures affect:
+
+- Infrastructure coordination
+- Transmission investment
+- Interregional market integration
+- Investment efficiency
+
+### 9.5 Potential Research Questions
+
+**RQ1:** How does UHV transmission affect electricity prices in exporting and importing provinces?
+
+**RQ2:** How are the benefits of interprovincial transmission distributed between electricity producers and consumers?
+
+**RQ3:** Does UHV expansion encourage more efficient geographical allocation of generation investment?
+
+**RQ4:** How do institutions governing transmission planning affect the efficiency of electricity market integration?
+
+**RQ5:** Can better coordination between generation and transmission improve the utilization of existing UHV infrastructure?
+
+---
+
+# Part VI. Academic English and Interview Preparation
+
+## 10. Key Expressions
+
+### Regulatory Uncertainty
+
+"Companies may be discouraged from investing because of the risk of permit revocation."
+
+"Regulatory uncertainty may raise financing costs and weaken investment incentives."
+
+"These effects could spill over to other developers."
+
+### Welfare Analysis
+
+"We need to distinguish price effects from welfare effects."
+
+"The distributional consequences may differ across regions."
+
+"A higher electricity price does not necessarily imply a reduction in aggregate welfare."
+
+"The overall welfare effect depends on multiple channels."
+
+### Electricity Pricing
+
+"Whether real-time pricing is preferable depends on a household's load profile, flexibility, and risk aversion."
+
+"Real-time pricing may improve allocative efficiency without benefiting every household."
+
+"Policymakers should account for consumers' ability to respond to price signals."
+
+### Policy Design
+
+"Rather than expecting households to become less risk-averse, policymakers should design tariffs that accommodate different levels of risk tolerance."
+
+"I would recommend a hybrid tariff system."
+
+"This approach could improve efficiency while protecting vulnerable consumers."
+
+### Market Structure
+
+"Vertical integration allows different stages of production to be coordinated within a single firm."
+
+"However, integration may weaken competitive pressure."
+
+"The key challenge is balancing competition and coordination."
+
+---
+
+## 11. Interview Answering Framework
+
+A useful general framework developed during our discussion is:
+
+### Step 1: Identify the economic problem
+
+What is the central market failure, institutional constraint, or trade-off?
+
+### Step 2: Explain the economic mechanism
+
+Why does the problem arise?
+
+How does it affect incentives, prices, investment, or welfare?
+
+### Step 3: Propose a policy response
+
+What instruments could address the problem?
+
+### Step 4: Acknowledge trade-offs
+
+Who benefits?
+
+Who may lose?
+
+What limitations or unintended consequences might arise?
+
+### Step 5: Conclude with a clear recommendation
+
+Explain why the proposed approach is preferable under the stated assumptions.
+
+### General Interview Template
+
+"The central issue is [economic problem].
+
+This arises because [economic mechanism].
+
+I would recommend [policy response].
+
+However, policymakers also need to consider [trade-off].
+
+Overall, the objective should be to [broader economic goal]."
+
+---
+
+# Part VII. Final Takeaways
+
+## 12. Five Lessons to Remember
+
+**1. Regulatory credibility matters for investment.**
+
+Policy uncertainty can discourage investment even among firms that are not directly affected by a particular regulatory decision.
+
+**2. Infrastructure investment creates distributional effects.**
+
+Transmission expansion may benefit the overall electricity system while affecting individual regions, generators, and consumers differently.
+
+**3. Economic efficiency and individual welfare are different concepts.**
+
+Real-time pricing may improve market efficiency without making every household better off.
+
+**4. Policy design should respond to constraints.**
+
+Rather than assuming households can change their preferences or behavior easily, policymakers should provide mechanisms that improve affordability and flexibility.
+
+**5. Competition and coordination are both important.**
+
+Electricity market restructuring can improve competition, but effective infrastructure planning requires coordination across generation, transmission, and regions.
+
+---
+
+## 13. Future Study
+
+Topics worth exploring further:
+
+- Braess's paradox in electricity transmission networks
+- Benefit-based transmission cost allocation
+- Distributional effects of interregional electricity trade
+- Electricity market restructuring and vertical integration
+- Real-time electricity pricing and household welfare
+- Demand response and smart electricity technologies
+- Coordinated generation and transmission expansion planning
+- Institutional comparisons between US regional grids and China's UHV system
+
+---
+
+## Notes on Sources and Interpretation
+
+This document combines three distinct sources:
+
+1. Ideas and examples discussed in the October 22 Harvard reading group.
+2. Economic interpretation developed during the follow-up conversation.
+3. Additional potential research questions relevant to China's UHV system.
+
+Not every analytical point represents a direct statement by the guest speaker.
+
+In particular, the welfare framework, hybrid tariff recommendations, and UHV research questions are extensions developed during the follow-up discussion.
+
+Examples and numerical assumptions should be verified before being presented as empirical findings in a public article.
+
+---
+
+*Prepared from Harvard reading-group discussion and subsequent academic English practice.*

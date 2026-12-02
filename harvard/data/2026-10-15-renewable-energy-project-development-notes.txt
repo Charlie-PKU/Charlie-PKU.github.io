@@ -1,0 +1,1541 @@
+# 10/15 Reading Group — Nuts and Bolts of Renewable Energy Project Development
+
+## Session Focus
+
+This reading group was essentially a practitioner-oriented walkthrough of how renewable energy projects are developed in the United States, using Texas as the main reference point but frequently comparing Texas with New England, California, the UK, and other markets.
+
+The discussion moved across several layers of the electricity system:
+
+1. Why renewable energy expanded so rapidly, especially in Texas.
+2. How a renewable project goes from land acquisition to permitting, interconnection, PPA, financing, and operation.
+3. Why interconnection queues have become a major bottleneck.
+4. Why transmission is increasingly the binding constraint for renewable deployment.
+5. How PPAs, wholesale prices, negative prices, curtailment, transmission, and batteries interact.
+6. Why retail electricity bills remain high even when wholesale prices can be zero or negative.
+7. Why smart meters and demand response have not yet produced strong household price responses.
+8. How different regulatory and commercial models allocate transmission investment risk.
+9. What Texas, New England, and the UK can teach us about electricity-market design.
+
+---
+
+# 1. A Mental Map of the Electricity System
+
+The basic physical chain is:
+
+**Generator → Transmission Grid → Substation → Distribution Network → Customer**
+
+### Generator
+Produces electricity:
+- wind farm
+- solar farm
+- natural-gas plant
+- nuclear plant
+- etc.
+
+### Transmission
+High-voltage, long-distance electricity transport.
+
+A useful analogy:
+
+> **Transmission = interstate highway**
+
+It moves large quantities of electricity from generation-rich areas to population/load centers.
+
+### Substation
+Physical infrastructure that:
+- changes voltage,
+- routes electricity,
+- connects transmission and distribution systems.
+
+Important distinction:
+
+> **A substation is an asset, not a utility.**
+
+The substation is normally owned/operated by a utility or transmission owner.
+
+### Distribution
+Lower-voltage local network delivering electricity from substations to homes and businesses.
+
+Analogy:
+
+> **Distribution = local streets**
+
+### Utility
+A company or regulated organization that owns and/or operates parts of the electricity system.
+
+Depending on the market structure, a utility may:
+- own distribution infrastructure,
+- operate substations,
+- own transmission,
+- procure electricity,
+- bill customers,
+- or perform only some of these functions.
+
+In restructured markets, generation, transmission, distribution, and retail supply can be separated.
+
+---
+
+# 2. Why Texas Became a Renewable-Energy Pioneer
+
+One of the main themes of the seminar was that Texas did not become a renewable-energy leader for only one reason.
+
+Several complementary factors reinforced each other.
+
+## 2.1 Excellent renewable resources
+
+Texas has:
+- very strong wind resources,
+- increasingly strong solar resources,
+- large amounts of available land.
+
+This creates a strong underlying resource advantage.
+
+---
+
+## 2.2 Early Renewable Portfolio Standard
+
+Texas adopted an early **Renewable Portfolio Standard (RPS)**.
+
+The initial target discussed in the session was relatively modest, around 3%, but Texas reached it quickly.
+
+The important point was not simply the percentage itself.
+
+It acted as an initial policy push that helped:
+- create a market,
+- attract developers,
+- establish supply chains,
+- build experience,
+- reduce perceived investment risk.
+
+After that, renewable deployment continued well beyond the original mandate.
+
+---
+
+## 2.3 Texas largely operates its own grid
+
+Texas's ERCOT system is only weakly interconnected with the rest of the United States.
+
+This matters institutionally.
+
+In most U.S. regions, interstate electricity transmission involves:
+- multiple states,
+- multiple utilities,
+- federal regulation,
+- FERC,
+- more complicated coordination.
+
+Texas can often make decisions internally much faster.
+
+Skelly's point was basically:
+
+> Texas sometimes makes very smart decisions and sometimes very bad decisions — but either way, it can make decisions faster.
+
+That institutional speed has helped renewable deployment.
+
+---
+
+## 2.4 Very low permitting barriers
+
+This was one of the funniest descriptions in the seminar.
+
+For many Texas counties, Skelly summarized the permitting process almost as:
+
+> Do you own the land?  
+> Did the rancher say yes?  
+> Okay — go build it.
+
+This was deliberately exaggerated, but the serious point is that local permitting can be dramatically easier in Texas than in states where projects face:
+- county approval,
+- state approval,
+- environmental reviews,
+- wetlands regulation,
+- federal-land procedures,
+- litigation,
+- community opposition.
+
+There are still requirements, e.g. FAA restrictions near airports, but the overall threshold is relatively low.
+
+---
+
+## 2.5 “Connect and manage”
+
+Texas also uses a relatively permissive interconnection philosophy.
+
+The basic idea is:
+
+> **Connect first, then take your chances in the market.**
+
+A project still needs technical studies to make sure that connecting it will not destabilize the grid.
+
+But it does not necessarily need to demonstrate perfect long-term “deliverability” before entering the system.
+
+Instead:
+
+- the project connects,
+- it receives the nodal/local market price,
+- if the grid becomes congested,
+- the developer bears much of that commercial risk.
+
+This makes entry easier.
+
+But it creates another problem:
+
+> Too many developers may build in the same location.
+
+That leads to congestion and price cannibalization.
+
+---
+
+# 3. The Interconnection Queue Problem
+
+This was one of the most important parts for my own transmission research.
+
+## 3.1 Why do we have an interconnection queue?
+
+A renewable project cannot simply connect itself to the grid.
+
+The grid operator needs to determine:
+- whether the project is technically compatible,
+- whether the substation has capacity,
+- whether transmission upgrades are required,
+- who should pay for upgrades,
+- how different projects interact with one another.
+
+Projects therefore enter an **interconnection queue**.
+
+---
+
+# 4. An Institutional Problem: Rules Designed for “Bespoke” Power Plants
+
+A very useful point from the discussion:
+
+> The interconnection system was originally designed for large **bespoke** power plants.
+
+### Bespoke
+= custom-made / project-specific.
+
+Historically, generation investment looked more like:
+
+**one giant coal / gas / nuclear plant  
+→ highly project-specific engineering  
+→ detailed individual study  
+→ approval**
+
+Each plant could have:
+- unique technical characteristics,
+- unique equipment,
+- large system effects,
+- large transmission requirements.
+
+Therefore, it made sense to study every project separately.
+
+---
+
+## Renewable technology changed, but institutions did not change as quickly
+
+Modern wind, solar, and battery projects are much more:
+
+- modular,
+- repeatable,
+- standardized,
+- numerous.
+
+Instead of a few huge plants, grid operators may receive hundreds or thousands of applications.
+
+Yet the institutional process still partly treats them like unique bespoke projects.
+
+This creates:
+
+- very long queues,
+- repeated engineering studies,
+- years of delay,
+- uncertainty over upgrade costs,
+- repeated restudies when other projects enter or leave the queue.
+
+### Key insight
+
+> **Technology changed faster than the institution governing grid access.**
+
+This is a very useful general research idea.
+
+The bottleneck may not come from the engineering technology itself.
+
+It can come from:
+
+> **legacy institutions designed for a previous technological regime.**
+
+---
+
+# 5. Cluster Studies as a Reform
+
+One reform discussed was **cluster studies**.
+
+Instead of:
+
+Project A → individual study  
+Project B → individual study  
+Project C → individual study
+
+the system can study:
+
+**A + B + C + D → one regional / cluster assessment**
+
+This makes sense when many projects:
+- are geographically close,
+- use similar technologies,
+- affect similar substations and transmission lines.
+
+The idea is to reduce duplicated analysis and better understand shared grid-upgrade needs.
+
+---
+
+# 6. But Queue Reform Does NOT Solve Everything
+
+This was where Skelly gave one of the best short answers of the whole session.
+
+When asked what the biggest obstacle really is, he said:
+
+> **“Wires in the air.”**
+
+This distinction is extremely important.
+
+There are two separate bottlenecks.
+
+### Bottleneck 1 — Institutional / procedural
+
+Can the system:
+- study projects,
+- process applications,
+- allocate upgrade costs,
+- clear the queue efficiently?
+
+Queue reform helps here.
+
+### Bottleneck 2 — Physical
+
+Even if all applications were approved immediately:
+
+> Is there actually enough transmission capacity?
+
+Suppose a substation can handle 1 GW.
+
+Developers propose 3 GW of solar around it.
+
+Even perfect queue management cannot create the missing 2 GW of capacity.
+
+You need:
+- larger substations,
+- new transmission lines,
+- upgraded transmission lines,
+- new corridors.
+
+Hence:
+
+> **Queue reform solves paperwork. Transmission investment solves physics.**
+
+---
+
+# 7. Transmission as the Scarce Complement to Cheap Renewables
+
+This gave me a very useful way to think about renewable-energy economics.
+
+Solar and wind generation have become:
+- cheap,
+- scalable,
+- technologically mature.
+
+But their value depends increasingly on complementary infrastructure:
+
+> **Renewable generation + transmission + storage + flexible demand**
+
+Without transmission, cheap generation can become almost worthless locally.
+
+This shifts the policy question from:
+
+> “How can we build more renewable generation?”
+
+toward:
+
+> **“How can we integrate renewable generation into the system?”**
+
+For my own transmission research, this may be one of the most important takeaways.
+
+---
+
+# 8. Endogenous Congestion and Renewable Cannibalization
+
+Texas's permissive system creates an interesting game-theoretic problem.
+
+Imagine many developers in West Texas.
+
+Each developer independently forecasts:
+
+> My electricity will be worth roughly **$40/MWh**.
+
+Each observes:
+- good wind/solar resource,
+- easy land access,
+- easy permitting,
+- accessible interconnection.
+
+So everybody builds.
+
+But once everybody builds:
+
+- local generation becomes abundant,
+- the transmission network becomes congested,
+- the nodal price collapses.
+
+The electricity that everyone expected to sell for $40/MWh might eventually be worth only $5/MWh — or occasionally even negative.
+
+### Important mechanism
+
+Investment decisions themselves change future market prices.
+
+Therefore:
+
+> **Expected value is endogenous to everybody else's investment.**
+
+This is particularly relevant to transmission economics.
+
+Transmission constraints create strategic interaction among renewable projects.
+
+---
+
+# 9. Consumers and Developers May Have Opposite Welfare Effects
+
+Skelly jokingly described the Texas model as something like:
+
+> We let you connect and take your chances.  
+> Maybe you lose all your money.  
+> But consumers get very cheap electricity.
+
+This highlights an important welfare question.
+
+A market outcome may be:
+
+### Bad for developers
+- low nodal prices,
+- congestion,
+- weak project returns.
+
+### Good for consumers
+- cheap electricity.
+
+Therefore, when evaluating market design, we cannot simply ask:
+
+> “Was the project profitable?”
+
+We need to ask:
+
+> **Whose welfare are we evaluating?**
+
+Possible groups:
+- renewable developers,
+- transmission developers,
+- utilities,
+- households,
+- industrial customers,
+- taxpayers,
+- regulators.
+
+---
+
+# 10. PPA — Power Purchase Agreement
+
+A **Power Purchase Agreement (PPA)** is a long-term contract between an electricity generator and a buyer.
+
+The buyer might be:
+- a utility,
+- a corporation,
+- a data center,
+- another electricity purchaser.
+
+Typical logic:
+
+> Generator commits to supply electricity  
+> Buyer commits to purchase it under predetermined terms.
+
+---
+
+## Why PPAs matter
+
+Renewable projects require large upfront investment.
+
+A bank wants to know:
+
+> Who will buy this electricity for the next 10–20 years?
+
+A long-term PPA provides predictable future revenue.
+
+That makes the project more:
+
+- **bankable**
+- **financeable**
+
+This is one reason PPAs became especially important with renewable-energy development.
+
+---
+
+## Does a PPA specify quantity and price?
+
+There is no single universal structure.
+
+Possible structures include:
+- fixed prices,
+- inflation-indexed prices,
+- escalating prices,
+- contracts tied to actual generation,
+- contracts with minimum or maximum quantities,
+- financial/virtual PPAs.
+
+The central economic role is still:
+
+> **reduce revenue uncertainty and support financing.**
+
+---
+
+# 11. Why Can Wholesale Electricity Prices Become Negative?
+
+Wind and solar have very low marginal operating costs.
+
+When:
+- wind is very strong,
+- solar production is very high,
+- demand is relatively low,
+- transmission is congested,
+- storage is insufficient,
+
+supply may exceed what the local grid can economically absorb.
+
+Wholesale prices can fall to:
+
+- $0/MWh
+- or below $0/MWh.
+
+In the session, they observed roughly:
+
+> **–$36/MWh**
+
+during the middle of the day.
+
+---
+
+## Why would a generator accept a negative price?
+
+Possible reasons discussed:
+
+- PPA revenues may protect the generator.
+- Renewable subsidies/credits may make continued generation worthwhile.
+- Shutting down may have operational costs.
+- Wind turbines may face mechanical considerations.
+- The market signal reflects severe local oversupply/congestion.
+
+---
+
+# 12. “Move Electricity in Space” vs. “Move Electricity in Time”
+
+This was one of the cleanest frameworks in the seminar.
+
+When electricity is abundant in one place and one moment, there are two broad solutions.
+
+## Move electricity in space
+
+→ **Transmission**
+
+Build a larger grid so electricity can move:
+
+from:
+- low-price,
+- renewable-abundant regions
+
+to:
+- higher-price,
+- demand-rich regions.
+
+---
+
+## Move electricity in time
+
+→ **Storage**
+
+Charge batteries when electricity is:
+- abundant,
+- cheap,
+- zero-priced,
+- negative-priced.
+
+Discharge when:
+- solar falls,
+- demand rises,
+- prices increase.
+
+### Simple framework
+
+**Transmission = spatial arbitrage**
+
+**Battery = temporal arbitrage**
+
+This is a useful conceptual framing for my transmission research.
+
+---
+
+# 13. Batteries and the Self-Cannibalization Problem
+
+Batteries profit from price spreads.
+
+Example:
+
+Buy electricity at:
+
+$0/MWh
+
+Sell later at:
+
+$60/MWh.
+
+But as more batteries enter:
+
+- they buy more during low-price hours,
+- pushing low prices upward;
+
+and:
+
+- they sell more during high-price hours,
+- pushing high prices downward.
+
+Therefore the spread shrinks.
+
+So battery deployment:
+
+> **destroys part of the arbitrage opportunity that made batteries profitable.**
+
+This creates a self-cannibalization mechanism.
+
+A similar idea applies to transmission:
+
+More transmission reduces congestion.
+
+But reduced congestion also lowers congestion rents and changes the economics of building the next line.
+
+---
+
+# 14. Electricity Bills in Massachusetts / New England
+
+One participant looked directly at a residential electricity bill.
+
+Approximate example:
+
+| Component | Approximate charge |
+|---|---:|
+| Generation | ~16¢/kWh |
+| Distribution | ~18–19¢/kWh |
+| Transmission | ~4.6¢/kWh |
+| Policy/program-related charges | ~4.8¢/kWh |
+| Total | low-40¢/kWh range |
+
+Important:
+
+> This was one participant's bill, **not a universal Massachusetts electricity price**.
+
+---
+
+# 15. Wholesale Price ≠ Retail Electricity Bill
+
+This explains an apparent paradox.
+
+At noon:
+
+Wholesale electricity might be:
+
+> $0/MWh or –$36/MWh.
+
+But households might still pay:
+
+> 30–40¢/kWh.
+
+Why?
+
+Because residential bills include much more than generation.
+
+They pay for:
+
+- generation procurement,
+- transmission,
+- distribution,
+- substations,
+- poles,
+- wires,
+- maintenance,
+- reliability,
+- policy programs,
+- long-term contracts.
+
+### Key takeaway
+
+> **Generation is only one component of the retail bill.**
+
+This also explains why negative wholesale prices do not mean households receive free electricity.
+
+---
+
+# 16. Distribution vs. Transmission
+
+### Transmission
+
+- high voltage
+- long distance
+- bulk power transfer
+
+Analogy:
+
+> interstate highway
+
+### Distribution
+
+- lower voltage
+- local delivery
+- neighborhood-level infrastructure
+
+Analogy:
+
+> local streets
+
+In the Massachusetts bill discussed in the session, distribution was much more expensive than transmission.
+
+That reminded me that:
+
+> the “last mile” of electricity delivery can be extremely expensive.
+
+---
+
+# 17. Policy Charges
+
+The bill discussion included items such as:
+
+- net metering,
+- distributed solar support,
+- renewable-energy programs,
+- energy efficiency,
+- EV/electrification programs,
+- revenue decoupling.
+
+These charges reflect policies/regulations whose costs are recovered through electricity rates.
+
+Important nuance:
+
+> Explicit “policy charges” are only part of the overall policy footprint.
+
+Some renewable-policy costs may also be embedded in:
+- generation procurement,
+- distribution costs,
+- long-term contracts.
+
+---
+
+# 18. Net Metering
+
+Net metering applies mainly to customers with distributed generation, especially rooftop solar.
+
+Example:
+
+My rooftop solar produces:
+
+30 kWh.
+
+I consume:
+
+20 kWh.
+
+I export:
+
+10 kWh.
+
+Under net metering, I receive a bill credit for the exported electricity.
+
+### Key policy question
+
+At what price should exported solar receive credit?
+
+If households receive something close to the full retail rate while the wholesale value of midday solar is very low, part of the system cost can shift toward other customers.
+
+So the controversy is not simply:
+
+> “Is rooftop solar good?”
+
+It is:
+
+> **What is the economically appropriate compensation for exported electricity?**
+
+---
+
+# 19. Smart Meters: Smart Measurement, Not Necessarily Smart Pricing
+
+Smart meters can record electricity use at much higher temporal resolution than traditional meters.
+
+Instead of only knowing:
+
+> 500 kWh this month
+
+the system may know:
+
+- when electricity was consumed,
+- daily patterns,
+- hourly or sub-hourly consumption.
+
+This technically enables:
+- time-of-use pricing,
+- dynamic pricing,
+- demand response.
+
+But the seminar emphasized an important problem:
+
+> Having smart meters does not automatically mean households face smart prices.
+
+In New England, detailed consumption information often does not translate into strong household-level financial rewards for shifting demand.
+
+This connects directly to my own experience:
+
+> My apartment was recently upgraded to smart meters, but I haven't noticed any change in my bill or seen detailed daily usage information yet.
+
+---
+
+# 20. Demand Response: “Turn It Off” vs. “Turn It On”
+
+Traditional demand response mainly developed around scarcity events.
+
+Example:
+
+Hot summer afternoon  
+→ electricity demand is extremely high  
+→ grid asks customers to reduce consumption  
+→ “turn things off.”
+
+But renewable-heavy systems increasingly face the opposite problem:
+
+Sunny noon  
+→ huge solar output  
+→ electricity price is zero/negative  
+→ system would benefit from **more consumption**.
+
+That motivates:
+
+> **“Turn it on.”**
+
+One speaker said a company he founded used:
+
+> **“Turn it on”**
+
+as its tagline.
+
+The business idea:
+
+- increase flexible load when power is cheap,
+- charge EVs,
+- heat water,
+- run appliances,
+- charge batteries.
+
+But it was difficult to monetize because retail price signals did not adequately reward this behavior.
+
+---
+
+# 21. The “Less Than Free” Joke
+
+At one point the wholesale price was about:
+
+> –$36/MWh.
+
+Skelly joked:
+
+> **“Why weren't you chumps buying power when it was less than free?”**
+
+The transcript rendered this as “less than three,” but from the context the intended phrase was almost certainly:
+
+> **less than free**
+
+= negative-priced electricity.
+
+### Vocabulary
+
+**chump**
+= noun
+
+Meaning:
+- fool,
+- sucker,
+- someone being naive/easy to exploit.
+
+So the joke means roughly:
+
+> Electricity was cheaper than free — why weren't you fools taking advantage of it?
+
+---
+
+# 22. Alexa as “the Biggest Utility in the Country”
+
+The seminar then discussed smart homes.
+
+The idea:
+
+Amazon Alexa / Google Home already sit inside millions of homes and can potentially control:
+
+- thermostats,
+- EV chargers,
+- water heaters,
+- smart appliances,
+- batteries.
+
+Imagine electricity becomes expensive at 6 p.m.
+
+Alexa automatically:
+- raises the thermostat slightly,
+- delays EV charging,
+- postpones the dishwasher.
+
+Or electricity becomes negative at noon.
+
+Alexa automatically:
+- charges the EV,
+- heats water,
+- runs flexible appliances.
+
+Across millions of homes, tiny individual adjustments could add up to gigawatts.
+
+Hence the joke:
+
+> **“Alexa becomes the biggest utility in the country.”**
+
+It is funny because Alexa is a voice assistant, not an electricity utility.
+
+But the serious point is:
+
+> digital platforms could become enormous aggregators of electricity demand.
+
+The missing piece today is that these devices generally are **not fully connected to meaningful retail price signals**.
+
+---
+
+# 23. Workaround
+
+Useful vocabulary from our discussion:
+
+**workaround**
+
+= an indirect solution used when the normal system/path does not work.
+
+Example:
+
+If retail electricity pricing does not provide households with useful real-time signals, automated control through smart devices could potentially become a workaround.
+
+---
+
+# 24. Ofgem and the “Nerd Crush”
+
+A UK participant discussed **Ofgem**, the UK energy regulator.
+
+Ofgem regulates the UK electricity and gas markets and has experimented with flexibility markets and related regulatory innovations.
+
+Skelly said something like:
+
+> **“I have a big nerd crush on Ofgem.”**
+
+and described it as:
+
+> **“unrequited.”**
+
+### Vocabulary
+
+**crush**
+= romantic attraction.
+
+**nerd crush**
+= playful expression meaning intense intellectual admiration.
+
+**unrequited**
+= not returned / not reciprocated.
+
+So:
+
+> “unrequited love”
+
+means loving someone who does not love you back.
+
+The joke:
+
+Skelly is pretending he has a romantic relationship with a government regulator.
+
+He admires Ofgem so much that he has a “crush” on it — but Ofgem obviously cannot love him back.
+
+Serious point:
+
+> He admired Ofgem's willingness to experiment with market design and demand flexibility.
+
+---
+
+# 25. Texas Retail Choice and Real-Time Price Risk
+
+Texas has a much more competitive retail electricity market than many U.S. states.
+
+Consumers may choose among electricity retailers and contract structures.
+
+A customer could choose:
+
+- stable fixed prices,
+
+or in extreme cases:
+
+- exposure to wholesale / highly variable prices.
+
+Skelly described this as:
+
+> **“ride the lightning.”**
+
+Meaning:
+
+> accept market volatility and take the risk.
+
+---
+
+# 26. The $800 Tesla Story
+
+During a major Texas winter storm, wholesale electricity prices became extremely high.
+
+The discussion referenced roughly:
+
+> **$9/kWh**
+
+at one point.
+
+Skelly's wife was about to plug in their Tesla.
+
+He calculated the cost and realized that charging the car could cost roughly:
+
+> **$800**
+
+So he stopped her.
+
+The story is funny because:
+
+Charging your car is normally a routine household activity.
+
+But under direct wholesale-price exposure:
+
+> plugging in the Tesla temporarily became an $800 financial decision.
+
+### Serious economics
+
+Real-time pricing has symmetric risk.
+
+When prices are:
+
+**negative**
+→ customer can benefit dramatically.
+
+When prices spike:
+→ customer bears enormous downside risk.
+
+Most households therefore prefer stable retail rates.
+
+They give up some upside from cheap hours in exchange for insurance against extreme price spikes.
+
+---
+
+# 27. Energy Ogre: A Retail-Market Intermediary
+
+The seminar also discussed **Energy Ogre**.
+
+The idea is that consumers often:
+
+- sign a cheap electricity plan,
+- forget about it,
+- then face higher renewal rates.
+
+Energy Ogre acts as an agent/broker that:
+- monitors available electricity plans,
+- searches for cheaper contracts,
+- switches customers when economically beneficial.
+
+This highlights another market-design issue:
+
+> retail competition only works well if consumers actively search.
+
+When consumers are inattentive, intermediaries can emerge to reduce search costs.
+
+---
+
+# 28. UK Transmission Innovation and Risk Sharing
+
+One of the most relevant sections for my transmission research came near the end.
+
+The discussion moved from:
+
+> engineering
+
+toward:
+
+> **institutional design, financing, and risk sharing.**
+
+The core issue:
+
+Transmission projects are:
+- extremely capital intensive,
+- long-lived,
+- exposed to large regulatory uncertainty,
+- exposed to uncertain future congestion/revenue.
+
+Therefore:
+
+> **who bears the downside risk matters enormously for financing costs.**
+
+---
+
+# 29. Cap-and-Floor Model
+
+In our post-session discussion, we clarified the UK **cap-and-floor** concept.
+
+This should be distinguished from the ElecLink merchant project.
+
+Conceptually, a cap-and-floor regime works like:
+
+### Floor
+
+If project revenues fall below a certain threshold:
+
+→ consumers/regulatory mechanism provide downside protection.
+
+This lowers investor risk.
+
+### Cap
+
+If revenues become extremely high:
+
+→ revenues above the cap are returned/shared with consumers.
+
+### Middle
+
+Within the band:
+
+→ investor bears normal commercial risk.
+
+Economic logic:
+
+> Give investors enough downside protection to finance very capital-intensive transmission assets, while preventing unlimited monopoly-type upside.
+
+Reducing downside risk can lower:
+- required equity returns,
+- debt costs,
+- overall cost of capital.
+
+Since transmission projects are so capital-intensive:
+
+> lower financing costs can substantially reduce total project costs.
+
+---
+
+# 30. ElecLink and the Channel Tunnel — Important Clarification
+
+This is a **post-session clarification from our discussion**, rather than something fully spelled out in the transcript.
+
+### Channel Tunnel
+
+The Channel Tunnel is the railway tunnel under the English Channel connecting:
+
+**Britain ↔ France**
+
+It is not itself an electricity cable.
+
+### ElecLink
+
+ElecLink is an electricity interconnector that runs through the Channel Tunnel.
+
+So:
+
+**Channel Tunnel = physical corridor**
+
+**ElecLink = electricity transmission project using the corridor**
+
+Important distinction:
+
+> ElecLink is primarily a **merchant interconnector**, not simply an example of the UK cap-and-floor regime.
+
+So these should not be collapsed into one model.
+
+---
+
+# 31. Two Different Innovation Dimensions
+
+The Channel Tunnel / cap-and-floor discussion helped me distinguish three layers of transmission innovation.
+
+## Layer 1 — Physical / engineering design
+
+Example:
+
+Use an existing railway tunnel as the corridor for an electricity interconnector.
+
+Question:
+
+> Can we build the infrastructure in a cheaper or more creative way?
+
+---
+
+## Layer 2 — Revenue model
+
+Examples:
+
+- merchant transmission,
+- regulated transmission,
+- cap-and-floor arrangements.
+
+Question:
+
+> How does the project earn money?
+
+---
+
+## Layer 3 — Risk allocation
+
+Question:
+
+> Who bears the risk if revenues are too low?
+
+Possible risk bearers:
+- private developer,
+- consumers,
+- utility,
+- government,
+- regulated rate base.
+
+This distinction is highly relevant to my transmission research.
+
+---
+
+# 32. The FERC-Chair Story
+
+Skelly said he had discussed the UK-type transmission investment idea with around:
+
+> **five current or former FERC chairs**
+
+and asked the room to guess their reaction.
+
+The funny answer:
+
+> **They had never heard of it.**
+
+According to Skelly, something similar had already existed abroad for many years.
+
+When he explained the idea, the reaction was roughly:
+
+> “It sounds too complicated.”
+
+His response was effectively:
+
+> I just explained it to everybody in this room and you all understood it. It isn't that complicated.
+
+### Why this is funny
+
+Contrast:
+
+**seminar audience**
+→ understands the basic mechanism.
+
+**top U.S. electricity regulators**
+→ “never heard of it / too complicated.”
+
+### Serious research point
+
+Transmission barriers are not purely technological.
+
+They can arise from:
+
+- institutional conservatism,
+- regulatory path dependence,
+- limited policy learning,
+- lack of international policy diffusion,
+- unfamiliarity with alternative commercial models.
+
+This is perhaps one of the most important insights for my research.
+
+---
+
+# 33. Key Conceptual Distinction for My Research
+
+One way to organize the transmission problem is:
+
+## Engineering constraint
+
+> Can we physically build the line?
+
+## Permitting constraint
+
+> Can we legally obtain approval?
+
+## Interconnection constraint
+
+> Can generators connect to the system?
+
+## Financing constraint
+
+> Can the project attract capital at an acceptable cost?
+
+## Revenue-model constraint
+
+> How will investors recover costs?
+
+## Risk-allocation constraint
+
+> Who bears demand, congestion, price, construction, and regulatory risk?
+
+## Institutional constraint
+
+> Are regulators willing and able to adopt alternative models?
+
+These constraints interact.
+
+Transmission expansion is therefore not simply:
+
+> build more wires.
+
+It is:
+
+> **engineering + economics + market design + institutions + risk allocation.**
+
+---
+
+# 34. My Main Research Reflections
+
+## Reflection 1 — Transmission is becoming the scarce complement
+
+Renewable generation has become relatively cheap.
+
+The limiting factor increasingly becomes:
+
+> transmission and integration infrastructure.
+
+This suggests transmission should not simply be modeled as passive infrastructure.
+
+It can shape:
+- renewable location,
+- generation profitability,
+- congestion,
+- electricity prices,
+- regional investment,
+- carbon reductions.
+
+---
+
+## Reflection 2 — Institutional design can become technologically obsolete
+
+The interconnection queue provides a very clean example.
+
+An institution designed for:
+
+> a few bespoke conventional plants
+
+may perform poorly in a world of:
+
+> thousands of modular renewable projects.
+
+This suggests a general research question:
+
+> **How should institutions adapt when technology changes the scale and composition of infrastructure investment?**
+
+---
+
+## Reflection 3 — Transmission congestion is endogenous
+
+Developers respond to:
+- resource quality,
+- interconnection availability,
+- expected nodal prices.
+
+Their collective investment then changes:
+- congestion,
+- nodal prices,
+- expected revenues.
+
+Hence transmission planning and generation investment should be thought about jointly.
+
+---
+
+## Reflection 4 — Risk sharing affects infrastructure costs
+
+For capital-intensive infrastructure:
+
+> cost of capital matters enormously.
+
+Institutional arrangements that reduce uncertainty may lower financing costs even without changing physical construction costs.
+
+Potential dimensions:
+- regulated cost recovery,
+- merchant risk,
+- cap-and-floor,
+- government guarantees,
+- long-term contracts.
+
+This could be particularly relevant for comparing transmission development models across countries.
+
+---
+
+## Reflection 5 — Market design creates distributional consequences
+
+A design can simultaneously produce:
+
+- cheap electricity for consumers,
+- weak returns for generators,
+- congestion rents for transmission owners,
+- stranded investment for some developers.
+
+Therefore transmission reform should be evaluated using:
+
+> **distribution of welfare**, not only aggregate efficiency.
+
+---
+
+## Reflection 6 — Infrastructure can cannibalize its own scarcity value
+
+Batteries reduce price spreads.
+
+Transmission reduces congestion.
+
+Renewable generation reduces renewable capture prices.
+
+Therefore infrastructure investment is inherently dynamic:
+
+> Today's profitable scarcity encourages investment that destroys tomorrow's scarcity rent.
+
+This is a potentially powerful mechanism for infrastructure economics.
+
+---
+
+# 35. Memorable Quotes / Funny Moments
+
+### “Why weren't you chumps buying power when it was less than free?”
+
+→ negative wholesale prices.
+
+### “Turn it on.”
+
+→ reverse demand response: consume more when electricity is abundant.
+
+### “Alexa becomes the biggest utility in the country.”
+
+→ automated aggregation of millions of household loads.
+
+### “I have a big nerd crush on Ofgem.”
+
+→ admiration for UK regulatory experimentation.
+
+### “It's unrequited.”
+
+→ the regulator does not “love him back.”
+
+### “Ride the lightning.”
+
+→ voluntarily accept volatile market electricity prices.
+
+### ~$800 Tesla charge
+
+→ extreme price risk under direct wholesale exposure.
+
+### “Wires in the air.”
+
+→ after all the sophisticated discussion, the binding constraint is still physical transmission.
+
+### FERC chairs had “never heard of it.”
+
+→ institutional knowledge and policy diffusion may themselves be infrastructure barriers.
+
+---
+
+# 36. Vocabulary
+
+**bespoke**
+- custom-made
+- individually designed
+
+**chump**
+- noun
+- fool / sucker / naive person
+
+**sucker**
+- someone easy to fool or exploit
+
+**gullible**
+- adjective
+- easily persuaded or deceived
+
+**workaround**
+- an indirect solution when the normal system does not work
+
+**unrequited**
+- not returned / not reciprocated
+
+**infatuated with**
+- strongly fascinated or attracted to something/someone
+
+**nerd crush**
+- humorous expression for intense intellectual admiration
+
+**take your chances**
+- accept the risk and see what happens
+
+**ride the lightning**
+- humorously: expose yourself directly to extreme volatility/risk
+
+**last woman standing**
+- the remaining competitor after others have dropped out
+
+**wires in the air**
+- informal shorthand for actual physical transmission infrastructure
+
+**bankable**
+- credible enough financially that lenders are willing to finance it
+
+**curtailment**
+- intentionally reducing electricity generation because the grid cannot economically/physically absorb it
+
+**interconnection queue**
+- process/list through which proposed generators seek permission to connect to the grid
+
+**cluster study**
+- studying multiple proposed projects together rather than one-by-one
+
+---
+
+# 37. One-Sentence Takeaway
+
+> **The U.S. renewable transition is moving from a generation problem to an integration problem: wind and solar are increasingly easy to build, while transmission capacity, interconnection institutions, market design, financing, demand flexibility, and risk allocation are becoming the central constraints.**
+
+---
+
+# 38. Questions I Want to Keep Thinking About
+
+1. How much renewable investment is delayed by **queue procedures** versus genuine **physical transmission scarcity**?
+
+2. How should grid-upgrade costs be allocated across renewable projects when projects enter and exit the queue dynamically?
+
+3. Can cluster-based interconnection studies reduce delay without creating new strategic behavior?
+
+4. When should transmission be:
+   - merchant,
+   - regulated,
+   - competitively procured,
+   - or supported through cap-and-floor type mechanisms?
+
+5. How does transmission expansion affect:
+   - nodal prices,
+   - renewable capture prices,
+   - congestion rents,
+   - renewable investment location?
+
+6. Who should bear the risk of large transmission projects:
+   - developers,
+   - consumers,
+   - governments,
+   - utilities?
+
+7. Can experience from the UK provide useful institutional lessons for U.S. transmission reform?
+
+8. More broadly:
+   > **Are current U.S. transmission institutions designed for the electricity system we had, rather than the electricity system we are building?**

@@ -1,0 +1,544 @@
+00:00
+He served as Executive Vice President, Operations and the chief operating officer of Pgne, responsible for the utilities operation, including gas, electric and generation, as well as the safety, vegetation management, wildfire and emergency operation. Before this, it was Evp and the chief risk officer and the chief safety officer overseeing the Company's integrated workforce, Alf and safety strategy, its safety, culture and management of both operational risks, such as wildfire, nuclear dense natural gas, natural disaster and non. 
+他曾担任PG&E的执行副总裁兼首席运营官，负责公用事业运营，包括燃气、电力和发电业务，以及安全、植被管理、野火防控和应急运营工作。在此之前，他担任执行副总裁、首席风险官兼首席安全官，负责统筹公司整体员工队伍、ALF与安全战略、安全文化建设，以及野火、核设施、天然气、自然灾害等运营风险和非运营风险的管理工作。
+
+00:40
+Operational risks such as cybersecurity, pandemic and others samit, it's a real pleasure to have you here. Thank you for getting up this early Good morning, Nicola. It's my sincere privilege and honor to be joining you and everyone from the Harvard community and family I apologize for. 
+运营风险，比如网络安全、疫情以及其他类似风险。很高兴你能来到这里。感谢你这么早起床。早上好，尼古拉。能加入你们以及哈佛社区和家庭的每一位成员，是我真诚的荣幸。对此我深表歉意。
+
+00:58
+Not being able to make it out to Boston in person, I was really looking forward to engaging with everyone, but I definitely plan to do that in the future. So thank you for giving me the grace and the ability to be able to engage in this forum. 
+由于无法亲自前往波士顿，我原本非常期待与大家交流，但我肯定计划在未来实现这一愿望。因此，感谢你们给予我宽容和机会，让我能够参与此次论坛。
+
+01:11
+You're always welcome, so let's start, and so we're going to have a virtual fireside chat. And then please send your question in the Q and A or in the chat, and we'll get to them at the end of the fireside chat. So? 
+欢迎大家的到来，我们开始吧。接下来我们将进行一场线上炉边谈话。请大家将问题发送到问答区或聊天框，我们会在谈话结束后统一解答。那么？
+
+01:35
+Let me start with the question about the changing role of utilities. You spent much of your career, well, all of your career in the utility industry, looking at the sector today, what is fundamentally changing about the role of a utility and what do you see as the most important forces shaping its future? Great question, Nicola and I think about I've had the privilege to be a part of the Pg and E family and the utility industry for nearly two and a half decades. And what I would say is that we are, you know, at an inflection point for the industry not just within California, nationally, but globally. 
+我先从公用事业角色转变这个问题谈起。你的整个职业生涯都深耕于公用事业行业，审视今天的行业现状，你认为公用事业的角色正在发生哪些根本性变化？你认为塑造其未来的最重要力量是什么？这个问题很好，尼古拉。我有幸在PG&E大家庭和公用事业行业工作了近二十五年。我想说的是，我们正处于行业的一个转折点，不仅是在加州，在全国，乃至全球都是如此。
+
+02:15
+About there's really kind of three factors that are driving this I start with growth, which obviously is on top of mind for everyone. If you look at the growth profile of the energy system, it's been fairly flat for the last two decades or so. And we're really hitting that inflection point of the growth that we have not seen since the electrification era post the World War Ii growth is not just coming from Ai data centers, which Jah, we're going to talk about. We'll explore that topic quite a bit as well. But it's also coming from the focus on decarbonization, If I think about you know where we are within California, the state of Califor? 
+推动这一趋势的主要有三个因素。我先从增长说起，这显然是所有人最关心的问题。如果观察能源系统的增长曲线，过去二十年左右一直相当平缓。而我们现在确实正处在一个拐点上，这种增长是自二战后的电气化时代以来从未见过的。增长不仅来自人工智能数据中心——是的，我们稍后会详细探讨这个话题——同时也来自对脱碳的关注。如果想想加州的情况，加州……
+
+02:56
+California, which we support, has got a decarbonization goal to get to carbon neutrality by 2045, so that means the decarbonization of transportation sector is driving that load growth. I'll give you a quick data point. I'm going to be providing a lot of different data points through our discussion today. But. 
+加利福尼亚州（我们对此表示支持）设定了到2045年实现碳中和的脱碳目标，这意味着交通领域的脱碳正在推动负荷增长。我给大家提供一个简要的数据点。在今天的讨论中，我还会提供许多不同的数据点。不过。
+
+03:16
+One in eight electric vehicles that interconnect in the Us interconnect to our grid. We've got more than a million electric vehicles within our service area. So you know we obviously are kind of tip of the spear in that space. We also are seeing load growth from building electrification from growth in manufacturing we're the produce basket of the nation when I think about the agricultural community that we have the privilege to serve, so all of that is driving a tremendous amount of growth. And if you look at our projections between now and 2045. 
+在美国，每八辆接入电网的电动汽车中就有一辆接入我们的电网。我们的服务区域内拥有超过一百万辆电动汽车。因此，显然我们在这个领域处于前沿位置。我们还看到，建筑电气化和制造业增长带来了负荷增长。我们很荣幸能为农业社区服务，我们是全国的农产品篮，因此所有这些都在推动巨大的增长。如果看看我们对现在到2045年的预测。
+
+03:50
+State of California and our service area, we're forecasting to nearly double the electric demand over the next 20 years. So give you a perspective, Our peak demand in California is about 52gw, and we're about half of that and maybe a little context for those that don't know Pg E as well. We're one of the largest integrated gas electric generation service provider in the Us. We have the privilege to serve 16 million people, all within Northern and Central California, which is about one in 21 Americans that we have the opportunity to be able to serve. We've got a significant asset base 109000mi of electric distribution lines 18000. 
+加利福尼亚州及我们的服务区域预计在未来20年内，电力需求将几乎翻倍。给大家一个直观的概念，加州的高峰需求约为52吉瓦，而我们大约占其中一半。对于不太了解PG&E的人来说，补充一些背景：我们是美国最大的综合燃气发电服务提供商之一，有幸为北加州和中加州的1600万人提供服务，也就是说，我们有幸服务大约每21个美国人中的一位。我们拥有庞大的资产基础——10.9万英里的配电线路和1.8万……
+
+04:33
+Miles of Transmission 50000mi of gas infrastructure, 7.8gw of utility owned generation. So that's the footprint, all of that is experiencing a significant growth. As we think about where we are, the second, you know, kind of driver, I would say, is really about resilience. 
+5万英里的天然气输送基础设施，以及7.8吉瓦的公用事业自有发电装机容量。这就是我们的业务版图，而这一切都在经历显著增长。当我们审视当前所处的位置时，我认为第二个驱动因素实际上关乎韧性。
+
+04:50
+You know, we know that climate change, you know, is real. We live it in California in terms of the extreme nature of the weather events. We go from drought conditions and extreme wildfire risk conditions to significant storms in a short period of time like we had in 2023. These bomb cyclones, as they're called by meteorology, anything that's named a bomb cyclone. All this makes me a little nervous. But we had more than a dozen atmospheric river events that happened over three months and a tremendous downpour of rain that happened a couple of years ago. So we see these bookends, obviously. 
+我们都知道气候变化是真实存在的。在加州，我们亲身经历着极端天气事件。短时间内，我们从干旱和极高的野火风险，转为像2023年那样的大风暴。气象学上称之为“炸弹气旋”，任何被命名为炸弹气旋的东西都让我有些紧张。但我们在三个月内经历了十几次大气河事件，以及几年前那场巨大的暴雨。所以很明显，我们看到了这些极端的两端。
+
+05:30
+The climate and weather that's driving a need for making our system more resilient. And that's not just within California, that's nationally, that's globally. The wildfire issue is not just a California issue anymore, not just a Western Us, but really a global issue. And then the third thing I would say which is exciting is the opportunities for technology, which I know we're also going to implement, not just. 
+气候与天气变化正推动我们提升系统韧性的需求。这不仅限于加州，而是全国性乃至全球性的问题。野火问题已不再只是加州或美国西部的问题，而确实是一个全球性问题。第三点我想说的是令人振奋的技术机遇，我知道我们也将加以应用，而不仅限于此。
+
+05:53
+Us being able to be a provider and enabler for Ai, but be able to leverage Ai to fundamentally change how we do work, how we engineer our system, how we construct our system. So it's exciting to be able to leverage and modernize the electric system and the energy system that was designed 4050 plus years ago, not contemplating the type of weather conditions, not contemplating the type of growth, not contemplating the type of technology that's available. So it's exciting. It's a great time to be in the industry and you know, I'm loving every moment of it. 
+我们能够成为人工智能的提供者和赋能者，同时利用人工智能从根本上改变我们的工作方式、工程系统的方式以及构建系统的方式。因此，能够利用并现代化那些四五十年前设计的电力系统和能源系统，令人振奋——这些系统当时并未考虑到如今的天气条件、增长规模以及可用的技术类型。所以这很令人兴奋。身处这个行业正值大好时机，你知道，我享受其中的每一刻。
+
+06:30
+Right? So you sort of pre empty my second question, which was about the return of electricity demand. So how the I'll just task to quick question how this demand growth changes the way utilities, planner and invest and operator And and the second one related to this one, I guess is. 
+对吧？所以你其实已经提前回答了我的第二个问题，也就是关于电力需求回升的问题。那么，我就快速问一下：这种需求增长如何改变公用事业公司的规划、投资和运营方式？第二个问题与此相关，我想是……
+
+06:51
+Is this an opportunity or does its speed and uncertainty introduces fundamentally new challenges for a utility? Yeah, not. We look at growth as. 
+这是一个机遇，还是说它的速度和不确定性给公用事业公司带来了根本性的新挑战？是的，并非如此。我们将增长视为……
+
+07:03
+A strategic opportunity and the reason why I say that is because being able to interconnect the demand that we are seeing in the right place. 
+这是一个战略机遇，我之所以这么说，是因为我们能够将所看到的需求在合适的地点实现互联互通。
+
+07:16
+In our system with the right pricing can actually help reduce costs for our customers. May sound counterintuitive, so let me kind of unpack that a little bit here. So one of the facts is if you look at the electric grid in California and for the most part, you know, across the the nation and globally, the system is designed to operate at the peak. 
+在我们的系统中，合理的定价实际上可以帮助客户降低成本。这听起来可能有悖直觉，所以让我稍微解释一下。其中一个事实是，如果你看看加利福尼亚的电网，而且在大多数情况下，你知道，全国乃至全球都是如此，这个系统是按峰值运行来设计的。
+
+07:43
+And we don't see the peak demand every day. We'll typically see it once or twice a year, so on average, our electric grid is only utilized 40 to 45%. 
+而且我们并非每天都会遇到用电高峰，通常一年只会出现一两次。因此，平均而言，我们的电网利用率仅为40%到45%。
+
+07:55
+From a utilization perspective, you know I'm an engineer at heart, and that's, you know, been my training as well. I think about a A system that's 40 to 45% engineered, that's sub optimized and there's opportunities for us to be able to help improve the utilization. And that's one big way of how we are working with some of the data centers and large load that's coming into our system to be able to help match the places where we can further increase the utilization of our electric system. Because that not only drives the speed for interconnection, which is a big focus area, it drives a greater level of reliability, which is a big part of the focus, obviously, for the Ai data centers and it also helps enable. 
+从利用率的角度来看，我本质上是一名工程师，这也是我所受的训练。我认为一个利用率只有40%到45%的系统是次优的，我们有空间帮助提升利用率。这是我们与一些数据中心以及接入系统的大负荷合作的重要方式之一，帮助匹配那些我们可以进一步提高电力系统利用率的地方。因为这不仅能加快并网速度——这是一个重点领域——还能带来更高水平的可靠性，这显然是AI数据中心关注的重要部分，同时也有助于实现。
+
+08:36
+The interconnection at a lower cost and as we work through some of the regulatory and policy type of decisions to be able to price this new load, that's coming into our system with the right price point, we actually have the ability to be able to reduce rates for the rest of our customers, and we're forecasting for every gigawatt of load that we add to our system, we can essentially reduce our electric rates by 1% or more. And today, our electric rates fairly high in California, 35 cents. You know per kilowatt hour, we actually have the second highest rates in the nation, and we've done quite a bit of work over the last two years to reduce our rates. We've announced five rate reductions, but. 
+通过以更低的成本实现互联，并逐步解决一些监管和政策层面的决策问题，以便为进入我们系统的新增负荷定出合理的价格点，我们实际上有能力降低其他客户的费率。我们预测，每向系统新增一吉瓦的负荷，我们基本上就能将电费降低1%甚至更多。目前，加州的电价相当高，每千瓦时35美分，实际上我们的电价位居全国第二高。过去两年我们做了大量工作来降低费率，已经宣布了五次降费，但是——
+
+09:18
+More work to do in that space, and we look at growth as a key enabler to be able to help unlock that. And we've got right now, about 12gw or so of data center load in our pipeline and as I mentioned, the peak load for California is 52gw. Ours is about half of that. So about 26gw. So we basically see that 12gw in our pipeline is the right amount of demand that's coming in our system. That gives us the ability to be able to achieve the ands of enable the growth. 
+在这方面还有更多工作要做。我们将增长视为关键的推动因素，有助于释放这一潜力。目前，我们的管道中大约有12吉瓦的数据中心负荷。正如我提到的，加利福尼亚的峰值负荷是52吉瓦，而我们大约是它的一半，也就是约26吉瓦。因此，我们基本上认为管道中的这12吉瓦是进入我们系统的合理需求量。这使我们有能力实现并推动增长。
+
+09:50
+Enable the economic prosperity of residents, the state of California and do it in a way that ends up reducing rates for the rest of our customers. So that's what excites us about this opportunity. And to the point you were making about the second question on you know the fundamental dynamics, you know of how we operate from a utility perspective have completely changed. I mean, when I graduated from undergrad, you know, date myself here in 2000 and I entered, you know, the workforce right out of undergrad with Pg. 
+实现居民和加利福尼亚州的经济繁荣，并以最终降低其他客户费率的方式来实现。这就是我们对这一机遇感到兴奋的原因。回到你刚才提到的第二个问题，关于根本动态，从公用事业的角度来看，我们的运营方式已经完全改变了。我的意思是，当我2000年本科毕业时——这暴露了我的年龄——我本科一毕业就进入了PG工作。
+
+10:24
+I mean, I remember thinking, well, utilities, right? I mean, how challenging can it be? They sound, you know, a little bit boring. It's kind of, you know the the, but it's it's just expected, right when I go in and turn my shower on to get the hot water. But I mean furtherst from the truth, in terms of as I've appreciated what it takes really for us to be able to enjoy all the comforts that we have in life and at the same time now be at that precipitous. 
+说实话，我记得当时想，公用事业嘛，对吧？能有多难呢？听起来有点无聊。就是那种，你知道，理所当然的事，对吧——我走进浴室打开淋浴就有热水。但说实话，这跟事实差得远了。因为我越来越体会到，要让我们享受生活中的种种舒适，同时现在又处于这样一个紧要关头，究竟需要付出多少。
+
+10:49
+To be able to help enable the economic development, not just within California nationally, but globally, So that's what excites me, and it's fundamentally changed the talent that we end up, you know, recruiting the capabilities that we need. The technology, the innovation and the speed at which you know we are moving is completely different than you know when I joined the company about two and a half decades ago. 
+为了能够助力经济发展，不仅在加州、全国范围内，乃至全球范围内都是如此。这正是令我兴奋的地方，它也从根本上改变了我们最终招募的人才类型以及我们所需要的能力。技术、创新以及我们前进的速度，与我大约二十五年前加入公司时完全不同。
+
+11:16
+So on the on the point of A of A of infrastructure and in a way you have already answered this, but if we can address it on a more broadly perspective, so. 
+关于基础设施这一点，你其实已经回答了，但如果我们能从更宏观的角度来探讨一下这个问题的话。
+
+11:34
+You know, most people, when we think about the energy transition, they focus on generation technologies. But increasingly, the challenges appears to be the infrastructure needed to connect the supply with demand. We've seen this with idrogen. We see this with carbon capture and sequestration is the great potentially becoming a critical bottleneck of the transition. 
+大多数人在思考能源转型时，往往关注的是发电技术。但越来越明显的是，挑战似乎在于连接供需所需的基础设施。我们在氢能领域已经看到了这一点，在碳捕集与封存领域也是如此，这很可能成为转型过程中的一个关键瓶颈。
+
+12:01
+I understand that you know your point, that 35% utilization is very low, but what are your views in general? Yeah, and I think Nicola, it depends where you are in the nation, where you are, you know, within our electric grid because the answer is a little bit different, right? You know some places. 
+我明白你清楚自己的观点，即35%的利用率非常低，但总体来说你有什么看法？是的，我认为尼古拉，这取决于你所在的国家位置，以及你在我们电网中的位置，因为答案会有所不同，对吧？你知道有些地方……
+
+12:21
+There is congestion on the transmission system requiring a greater build out of the transmission infrastructure in other places. If you look at the there's these different Isos or independent system operators that exist across the nation. We operate within the California Independent system operator, there's another system operator of of Pjm that's more in the the Midwest. I mean, they have some misos, another one, you know, Michigan independent system, they've got challenges and different challenges and different in in these Isos, like Pjm's, got more of a challenge in terms of being able to help interconnect and bring supply on to be able to help match the demand. You know, in California, we've got a fairly robust process. 
+输电系统存在拥堵问题，需要在其他地区加大输电基础设施的建设力度。如果你看一下全国范围内存在的这些不同的ISO（独立系统运营商），我们是在加州独立系统运营商范围内运营的，还有另一个系统运营商PJM，更多地覆盖中西部。我的意思是，他们还有MISO，另一个是密歇根独立系统，它们面临不同的挑战，各个ISO的情况各不相同。比如PJM在帮助互联互通、引入供应以满足需求方面面临更大的挑战。而在加州，我们有一套相当完善的流程。
+
+13:05
+On being able to move forward with a what's called an integrated resource planning process that's actually led by the state of California, which is the California Energy Commission, and they involve all of the different you know state entities they involve the investor owned utilities. 
+在推进所谓的综合资源规划流程方面，该流程实际上由加利福尼亚州牵头，具体由加州能源委员会负责。他们吸纳了所有不同的州级机构参与，也包括投资者拥有的公用事业公司。
+
+13:21
+They involve all of the other utilities that participate in the energy markets for California to look at the demand to look at the supply. And overall, I think California has done a decent job of being able to bring adequate supply into our system. The challenge and the opportunity, you know, really, is where we have pockets. 
+他们涉及所有参与加州能源市场的其他公用事业公司，共同审视需求与供应。总体而言，我认为加州在向系统引入充足供应方面做得相当不错。挑战与机遇，实际上，恰恰在于我们存在一些薄弱环节。
+
+13:41
+Of congestion, we need to be able to build transmission from where the supply is to where the demand is, and that's obviously an opportunity. If you look at the typical cycle time it takes, you know, anywhere from seven to ten years to build out a new transmission line, and that's just not fast enough from our perspective. And it's not necessarily that the utilities are slow in that process, but you know, when we have to do infrastructure build, it requires permitting from multiple state entities. Sometimes it requires negotiations of land rights with individual private homeowners. It requires permitting from federal agencies. 
+关于电网拥堵问题，我们需要能够将电力从供应地输送到需求地，这显然是一个机遇。典型的建设周期大约需要七到十年才能建成一条新的输电线路，从我们的角度来看，这不够快。这并不一定是公用事业公司在这个过程中行动缓慢，而是当我们进行基础设施建设时，需要获得多个州级机构的许可，有时还需要与私人房主协商土地权利，还需要联邦机构的批准。
+
+14:22
+Of land management, Us Fish and Wildlife Services, right? So all of those you know kind of paths from a permitting perspective, do end up becoming a critical path. And you know there's quite a bit of legislation. I just was on a call with some of the F commissioners yesterday. And you know they're pushing the agenda in the federal level to be able to help drive an Nepa reform on the permitting process. It's very similar to what we're doing within the state for the Sqa process and all of those things are really going to help speed up and accelerate the cycle time to be able to help do this interconnection. And at the same time, Nicola, the thing that I'm excited about is, you know the opportunities where we have the ability. 
+土地管理、美国鱼类及野生动物管理局，对吧？所以从许可的角度来看，所有这些路径最终都会成为关键路径。而且你知道，相关的立法相当多。我昨天刚和一些F委员会的委员通了电话。他们正在联邦层面推动议程，以帮助推动《国家环境政策法》在许可流程方面的改革。这与我们在州内针对SQA流程所做的非常相似，所有这些都确实有助于加快和加速周期时间，从而帮助完成这种互联。同时，尼古拉，让我感到兴奋的是，我们有机会能够……
+
+15:02
+To improve our processes, and I'll give one example for you is, you know, with using Ai, we've really been able to dramatically reduce the amount of time it takes our transmission planning engineers to assess the capacity of the system as new demand is coming because it's important to, you know, manage supply and demand. We're leveraging Ai machine learning capabilities to be able to help process those applications. And previously, it's to take six months plus to do some of those engineering studies. And now we can do them in a matter of a week or less. 
+为了改进流程，我给大家举一个例子：通过使用人工智能，我们确实大幅缩短了输电规划工程师评估系统容量的时间，尤其是在新需求不断涌现的情况下，因为管理供需非常重要。我们正在利用人工智能的机器学习能力来帮助处理这些申请。以前，完成其中一些工程研究需要六个月以上，而现在我们可以在一周甚至更短的时间内完成。
+
+15:35
+And that speed of being able to help do that analysis, you know, dramatically gives insights to potential developers early on, where there's availability, where it's going to take longer, where there's congestion and we partner with them on opportunities to be able to help match supply and demand so that we can really focus on speed of interconnection, improve the utilization of the grid, provide the reliability, and do it at lower cost for all of our customers. Because that really is kind of a trifecta that we can help enable. 
+这种快速分析能力能在早期为潜在开发商提供重要洞察，让他们了解哪些区域有可用容量、哪些区域接入耗时更长、哪些区域存在拥堵。我们与开发商合作，帮助匹配供需，从而真正聚焦于提升并网速度、提高电网利用率、保障可靠性，并为所有客户降低成本。因为这三方面正是我们能够助力实现的关键目标。
+
+16:08
+You may laugh, because when I was doing my thesis in industrial catalysis, it took me five years to identify a catalyst and everything. And then here Howard, the Chris, organized the workshop with Shinwa, and this professor of Shinwa is using Ai to design catalyst. It can do what I did in five years, in two weeks. But anyway, amazing, right? We think about the speed at which we're able to move, and it's exciting because I think that's what's going to be needed on technology, on innovation, on some of this permitting reform to be able to help drive the speed of interconnection and take utilities out of being the bottom. 
+你可能会笑，因为我做工业催化方向的论文时，花了五年时间才鉴定出一种催化剂及其相关的一切。而在这里，Howard、Chris与信和组织了研讨会，信和的这位教授正在利用人工智能设计催化剂。它能在两周内完成我五年所做的工作。但无论如何，这很了不起，对吧？我们想想我们能够推进的速度，这令人兴奋，因为我认为这正是技术、创新以及一些许可改革所需要的，以帮助推动互联速度，并让公用事业摆脱垫底的位置。
+
+16:48
+So looking forward, where do you think that the new technologies like Ai can improve significant improve utility operation and maybe enable new services and business models? Yeah, that's something that's on top of mind, you know for us, for me, every day, I'll give you, you know, kind of two examples, you know one, I kind of touched on in terms of being able to apply Ai into our core workflow, and I'll come back to that in a minute because we've got a multitude of different examples that have really fundamentally started to change how we operate, you know in this space, but let me first talk a little bit about how we are. 
+展望未来，你认为像人工智能这样的新技术可以在哪些方面显著提升公用事业的运营效率，甚至催生新的服务和商业模式？是的，这是我们、也是我每天都在重点关注的事情。我给你举两个例子。第一个，我刚才稍微提到过，就是把人工智能应用到我们的核心工作流程中，这一点我稍后会再展开讲，因为我们有大量不同的案例，已经开始从根本上改变我们在这个领域的运营方式。不过，我先谈谈我们目前的情况。
+
+17:28
+Ai, to be able to help, you know, enhance our capabilities on situational awareness, situational intelligence about the grid. 
+AI能够帮助我们增强对电网态势感知和态势情报的能力。
+
+17:39
+About weather conditions and really enabling a predict and prevent type of a capability. And we'll talk probably a little bit about wildfire wildfire resilience, but a big part of wildfire is preparation and situational awareness. So we've got thousands of sensors on our system from Ai enabled cameras that cover more than 90% of our view shed of high fire risk areas that provide early notification if there's any indication of a potential smoke signal that can be provided to the respective fire departments, because speed of detection, speed of response is critical in this space. 
+关于天气状况，以及真正实现预测和预防类能力。我们可能还会稍微谈到野火韧性，但野火应对的一大部分在于准备工作和态势感知。我们的系统上有数千个传感器，包括人工智能摄像头，覆盖了我们高风险火灾区域90%以上的视野范围，一旦出现任何潜在烟雾信号的迹象，就能提供早期通知，并传达给相应的消防部门，因为在这个领域，检测速度和响应速度至关重要。
+
+18:19
+But that's all enabled by Ai. We have a network of more than 16 hundred weather stations in our service area that we pulse and have the ability to pulse every 30s that give us insights into temperature, humidity, wind, wind direction And those are critical to be able to create microclimate profiles of our system that we can then model to be able to help enable and drive and give us insights where on our system, you know, potentially can we, you know, predict challenges or eliminated risk conditions that then we can take operational actions to put our system. And do you know kind of fail safe conditions? We have sensors on our electric. 
+但这一切都得益于人工智能。我们的服务区域内拥有超过1600个气象站组成的网络，能够每30秒脉冲一次，为我们提供温度、湿度、风速和风向等数据。这些数据对于创建系统的微气候剖面至关重要，我们随后可以对其进行建模，从而帮助我们在系统上获得洞察，比如预测潜在挑战或消除风险条件，进而采取运营措施，使系统进入故障安全状态。我们的电力设备上还安装了传感器。
+
+18:59
+System that give us early stress signals you know where we see electrical anomalies or stresses on our electrical equipment, so that we have the ability now to be able to predict where we are going to see a issue that can result in an outage or an ignition and be able to prevent it before it happens, all of that is enabled. 
+该系统能为我们提供早期压力信号，让我们发现电气异常或电气设备承受的压力，从而有能力预测何处可能出现导致停电或起火的问题，并在问题发生前加以预防。所有这些都已实现。
+
+19:21
+We are Ai and, you know, our meteorologists and fire scientists everyday, process eight to 10 billion data points and do analysis on a hundred and 29 hour look ahead basis. 
+我们是Ai，我们的气象学家和火灾科学家每天都会处理80到100亿个数据点，并基于129小时的前瞻性分析开展工作。
+
+19:33
+And we have a 0.7 kilometer hexagon that we actually draw around and superimpose on all of our overhead electrical assets and determine where do we see elevated fire risk conditions? That can't be done. 
+我们围绕所有架空电力设施绘制了一个0.7公里的六边形区域，并将其叠加在这些设施上，以确定哪些地方存在火灾风险升高的条件。这是无法做到的。
+
+19:45
+Without Ai, so that intelligence of understanding this vast information and data sets be able to take that and convert that into actionable insight is a key part of how we're leveraging Ai. The other place is implementing Ai in our core workflow, and you know, I talk about this in a way that. 
+如果没有人工智能，理解这些海量信息和数据集，并将其转化为可执行的洞察，是我们在利用人工智能方面的关键一环。另一个方面是将人工智能应用到我们的核心工作流程中，你知道，我谈到这一点的方式是。
+
+20:09
+The focus for Ai is to amplify human brilliance, and we talk about and I talk about, you know, it's people centric enabled by Ai because I know, you know, there's this fear that Ai is going to replace jobs. Yes, there's certain skill sets that are going to evolve. I think about, you know, the knowledge revolution that we're in kind of with. The Ai capability is no different than the Industrial revolution that we've actually evolved to. And you know, I think about when you know machines started engaging, you know, to be able to do a lot of that manual labor that was required at one point by people. It sped up the ability for us to be able to do construction infrastructure, but it changed the skill set that was needed for people. 
+AI的核心目标在于放大人类的智慧。我们经常讨论，我也常提到，这是一个以人为本、由AI赋能的时代。因为我知道，人们普遍担心AI会取代工作岗位。确实，某些技能组合将会发生演变。我想到我们所处的知识革命，AI的能力与我们实际经历的工业革命并无二致。我想到当机器开始参与工作，能够承担大量曾经需要人力完成的手工劳动时，它加速了我们建设基础设施的能力，但同时也改变了人们所需的技能组合。
+
+20:54
+And it's the same that I see here and we use Ai, not just in the transmission planning space. We use it in spaces of being able to help our nuclear operators and nuclear technicians search more than 2 billion records, which they have to look at. You know, for making important decisions which used to take hours, not take seconds to be able to do. We're seeing opportunities to be able to leverage, you know, Ai chatbots as part of our call center response for our customers. Our chatbot named Peggy, if you call the 800 Pge number, and Peggy actually gets, you know, very good ratings from our customers, and we're able to help drive a lot of the. 
+我在这里看到的情况也是一样的，我们使用人工智能，不仅仅是在输电规划领域。我们还用它来帮助核电站操作员和技术人员检索超过20亿条记录，这些记录他们必须逐一查看。你知道，过去做重要决策需要花费数小时，而现在只需几秒钟就能完成。我们还看到了一些机会，可以将人工智能聊天机器人作为客户呼叫中心响应的一部分。我们的聊天机器人叫佩吉，如果你拨打800-PGE号码，佩吉实际上获得了客户很高的评价，我们能够借此推动很多方面的工作。
+
+21:34
+Service, which required a human to be able to do before and now some of our call center operators can really help our customers with some of the complex issues that Ai Chatbot is not able to address. At this point, we're working with our customers when they submit an application as a simple extension of electric service on their home or upgrade on their panel. A lot of the engineering of the systems that we're doing is leveraging Ai. 
+过去需要人工处理的服务，如今部分呼叫中心操作员已能真正帮助客户解决AI聊天机器人无法应对的复杂问题。目前，我们正与客户合作处理他们提交的申请，例如家庭电力服务的简单扩容或配电盘升级。我们所做的许多系统设计工作都在利用人工智能。
+
+21:59
+That's speeding up the cycle time for our customers from the time an application comes in to the time that we're able to serve them. So I really see Ai technology innovation being a core enabler to fundamentally changing how we design our system, our work processes and the skill set and capabilities, Frankly, that are needed because we will never replace the human judgment, accountability and ownership. 
+这加快了客户从提交申请到获得服务的周期时间。因此，我认为人工智能技术创新是核心驱动力，能够从根本上改变我们设计系统、工作流程以及所需技能和能力的方式。坦率地说，我们永远不会取代人类的判断力、责任感和主人翁意识。
+
+22:26
+With Ai, but Ai, you know, is tremendous. I use it in my daily work every single day. It's given me a tremendous amount of capacity to be able to process 200 page documents, Reports that I get every single day in my inbox, so it's, you know, been phenomenal for me personally as well. 
+有了AI，你知道，它非常强大。我每天都在日常工作中使用它。它极大地提升了我处理200页文档和每天收件箱里报告的能力，所以对我个人来说，它的表现也非常出色。
+
+22:45
+So, since we are on the topic, let me ask you couple questions that we got from the the audience. And I guess it's students, Michael. So what's killing capabilities, do you believe the next generation of energy professionals will need? And the second one is how should university adapt their teaching and programs to better prepare students for the future in the industry? 
+既然我们聊到了这个话题，我想替观众向你提几个问题，Michael，提问者应该是学生。第一个问题是：你认为下一代能源专业人士需要具备哪些关键能力？第二个问题是：大学应如何调整教学和课程设置，才能更好地帮助学生在未来行业中做好准备？
+
+23:10
+Well, I love it, both great questions, and you know the first question in terms of the shift or the evolution of capabilities for the energy system I really think about. So maybe a quick sidebar on where I started and how I started with the company so I've got a background. You know, I was a trained civil engineer coming out of Uc Berkeley and my focus when I started the company was doing design of natural gas systems. I was a natural gas pipeline engineer, Me too. Look at that. I love it, man, so I mean, that's where I got, you know, kind of cut my teeth, but. 
+这两个问题都很好，我很喜欢。关于第一个问题，也就是能源系统能力转变或演进的问题，我想先简单介绍一下我的背景以及我最初是如何加入这家公司的。我毕业于加州大学伯克利分校，是一名土木工程师，刚创办公司时，我的工作重点是天然气系统的设计。我曾是一名天然气管道工程师——我也是。你看，太巧了。我真的很喜欢这一点。可以说，我就是从那里起步、积累经验的。
+
+23:50
+Over time, you know, I've kind of charted a path where I spent time in renewable development, in finance, part of our organization, safety risk operations policy, customer. And really, I think what's going to be needed for an energy professional of the future is someone you know who really has the ability to be able to understand the technical side, the financial side, the policy side, the operational side, and be able to be well rounded in this space, because that's really what's going to be needed to be able to help drive the energy system of the future. How technology can really, you know? 
+过去一段时间，我逐步走出了一条属于自己的职业路径，先后在可再生能源开发、金融、组织安全风险运营政策以及客户等领域积累了经验。我认为，未来的能源专业人士真正需要的，是能够理解技术、金融、政策和运营等多个方面，并在这个领域做到全面发展。因为要想推动未来能源系统的变革，这正是必不可少的能力。技术究竟能发挥怎样的作用，你明白吗？
+
+24:30
+Enable a system that is safer, more resilient and more affordable for customers because affordability and cost is a topic everywhere. You know, it's a topic, you know for us, for our customers, there's not a conversation I have with a customer or a federal or a state elected official that is not talking about affordability, so that aspect of being able to help understand kind of these different dimensions and how the interconnect and you know the implications of each of these together, working in unison is really, I think what's going to be needed going forward now. We're always going to need the subject matter expertise. 
+我们需要建立一个对客户而言更安全、更有韧性、也更可负担的系统，因为可负担性和成本是各地都在讨论的话题。对我们和客户来说都是如此。我与客户或联邦、州民选官员的每一次交谈，都离不开可负担性这个话题。因此，能够帮助理解这些不同维度、它们之间的相互关联，以及它们协同作用时的各自影响，我认为这正是未来所需要的。当然，我们始终需要领域专家的专业知识。
+
+25:10
+Technical perspective about the things like system protection and and there's things that get pretty detailed on the technical engineering side. But I think over time a lot of that you know, can be streamlined visa vis Ai technology, but the the human judgment can never be replaced. And I know Nicola, you and I were talking about this before is. 
+从技术角度来看，像系统保护这类事情，在技术工程层面会涉及相当多的细节。但我认为，随着时间推移，其中很多内容可以通过AI技术来简化，不过人的判断力永远无法被取代。我知道，尼古拉，你和我之前也讨论过这一点。
+
+25:32
+That, you know, we grew up, at least I grew up in a space of actually doing the work, right? So when I get an outcome from, let's say, an Ai generated type of a system or machine learning output, there's that ability from a judgment perspective to say you know what. This doesn't look right because the output of Ai is very confident, it can be confidently right or it could be confidently wrong, right? So it's important to still understand the basic fundamentals of the energy system so we can always challenge stress, test and further enhance the capabilities of the technology and the Ai system. So that's what I would say is the capability that's going to be more and more needed because today, what I see is. 
+我们成长的环境，至少我成长的环境，是实际动手做事的环境。所以当我从某个AI生成的系统或机器学习输出中得到一个结果时，我具备一种判断能力，可以说：这看起来不对。因为AI的输出非常自信，它可能自信地正确，也可能自信地错误。因此，仍然需要理解能源系统的基本原理，这样我们才能不断质疑、压力测试并进一步增强技术和AI系统的能力。所以我要说的是，这种能力将越来越被需要，因为今天我所看到的是。
+
+26:12
+That we've got capabilities that are more niche and specific and kind of these silos and there's very few people who are able to connect these dots, and we're going to need more and more of that going forward. It's not. 
+我们拥有的能力更加细分和具体，往往形成各自的孤岛，能够将这些点连接起来的人寥寥无几，而未来我们将越来越需要这种能力。事实并非如此。
+
+26:24
+One commodity versus another like gas, geothermal, wind, solar storage hydro, it's going to require a combination of these and having the right optimized mix. So that's why you know, I make the comment about having this well rounded energy professional. And to the second question about the curriculum and the evolution, you know, for universities, I think it really needs to match and mirror that experience for the students from an education perspective. And, yes, discipline and focus on a specific discipline is important, but it's also important to be able to get the practical, hands on side of things you know, I felt when I went through Berkeley in my engineering curriculum, it was very academic, focused and not as focused on the practical. 
+一种商品与另一种商品之间的比较，比如天然气、地热能、风能、太阳能、储能、水电，将需要这些能源的组合，并拥有正确的优化组合。所以这就是为什么我提到要有一个全面发展的能源专业人士。关于课程和演变的第二个问题，对于大学来说，我认为从教育的角度来看，它确实需要匹配和反映学生的这种经历。是的，纪律和对特定学科的专注很重要，但能够获得实践、动手的一面也很重要，你知道，我觉得当我在伯克利学习工程课程时，它非常注重学术，而不那么注重实践。
+
+27:14
+So I think finding that right balance, you know, will continue to be important. 
+因此，我认为找到恰当的平衡将继续至关重要。
+
+27:22
+Great, Sorry, I'm writing another question that we go from the audience for after, so let's move back for a second about what we discussed the other the other day about balancing competing priorities. So utilities are expected to deliver affordable and reliable electricity, strengthen resilience against increasingly severe threats, such as wildfire that you mentioned, accommodate growing demand and reduce emission. And you guys have to do this all together at the same time. How do you balance these priorities when they compete, and what role should regulation and policy? 
+好的，抱歉，我这里还有一个来自观众的问题，稍后再提。我们先回到前几天讨论过的话题——如何平衡相互竞争的优先事项。公用事业公司需要提供经济可靠的电力的同时，增强对日益严重威胁的抵御能力，比如你提到的野火，满足不断增长的需求，并减少排放。这些任务需要同时推进。当这些优先事项相互冲突时，您如何平衡它们？监管和政策又应发挥什么作用？
+
+28:05
+Play in enabling long term investment? Yeah, another great question, Nicola, and you know, I would say that you know, no company and no utility has this balance perfectly optimized. But you know, what I would share is that we've made tremendous progress. You know across the board on a lot of these fronts and I'm proud of, you know, the progress we've made, but we've got a long ways to go in this space. And the place where I always start is, you know, safety is non negotiable and I think about, you know, the lived experience. 
+在促进长期投资方面发挥作用？是的，尼古拉，这又是一个很好的问题。我想说的是，没有哪家公司、哪家公用事业公司能把这种平衡做到完美优化。但我想分享的是，我们已经取得了巨大进展。在诸多方面，我们都取得了长足进步，我为已取得的进展感到自豪，但在这个领域我们还有很长的路要走。我始终首先考虑的是，安全是不可协商的，我也会思考人们的实际体验。
+
+28:41
+That, you know, we've had a watershed moment after watershed moment, not just in this company but the industry. When I think about going back to the 2010 San Bruno explosion pipeline explosion that happened that cleaned the lives of eight people and then continuing in 2017, 2018 with 2018, you know, being the campfire that cleaned the lives of 85 people and those families. 
+我们经历了一个又一个转折点，不仅是在这家公司，而是整个行业。回顾2010年圣布鲁诺管道爆炸事件，那场事故夺去了八条生命；接着是2017年、2018年，2018年的营地大火又夺去了85条生命，摧毁了那些家庭。
+
+29:07
+Have never been the same. They never will be going forward because the loss of their loved ones is something that they experience every single second, every single moment I think about as we go into the holidays and my heart's always heavy. 
+他们的生活已经永远改变了，未来也永远不会回到从前，因为失去亲人的痛苦，他们每一秒、每一刻都在经历。每当节日来临，我想到这些，心情总是很沉重。
+
+29:24
+Every day weighing, you know me down on on thinking about those families that don't have those loved ones to share those moments with. And that's you know what gives us that conviction to ensure that you know we don't let that ever happen again. You know, we have these stands, that we live by, that everyone. Everything is always safe, catastrophic wildfire shall stop. And these aren't just words, they show up in action. 
+每天称重的时候，我都会想到那些无法与亲人共享这些时刻的家庭。正是这种思念，赋予我们坚定的信念，确保这样的悲剧不再重演。我们坚守着这些原则：一切行动都必须以安全为先，灾难性的野火必须被阻止。这些不只是口号，而是体现在行动中的承诺。
+
+29:54
+For me, they show up in action for entire 30000 strong Pg family members because engaging with those families and loved ones is something I never want to do ever again. And that is something what I carry with me. 
+对我来说，他们用实际行动支持着整个三万人的P&G大家庭，因为与那些家庭和亲人打交道是我再也不想做的事情。这是我始终铭记于心的。
+
+30:07
+Every single moment, every decision that's made, every action that's taken. So where I start is that safety is a nonnegotiable and I can tell you that, you know, when we were emerging from bankruptcy and we were still challenged with wildfires being caused by our electrical equipment, we traded off. 
+每一个瞬间、每一项决策、每一个行动，都离不开安全。因此，我的出发点就是：安全是不可妥协的。我可以告诉大家，当我们刚刚走出破产困境、仍面临电气设备引发野火的挑战时，我们做出了取舍。
+
+30:26
+Reliability for safety. We made decisions on our system and how our electric system operates. You know things like doing a proactive plan shutoff during adverse wind conditions, changing settings, these smart settings we put into our system that are much more sensitive on how they operate if they detect an anomaly so that an ignition can get prevented. But that does come at a trade off for reliability. And we made that trade off because it was critically important to make sure that everyone and everything is always safe. And you know, I'm proud of what we've been able to accomplish over the last four years. We've not had a major fire caused by our electrical equipment, but. 
+为了安全而保障可靠性。我们对系统以及电力系统的运行方式做出了决策。比如在恶劣大风条件下主动实施计划性停电，调整设置，我们在系统中加入了这些智能设置，使其在检测到异常时运行更加敏感，从而防止起火。但这确实要以可靠性为代价。我们做出了这一取舍，因为确保每个人和一切事物始终安全至关重要。我为过去四年所取得的成就感到自豪。我们没有发生过由电力设备引发的重大火灾，但是——
+
+31:06
+We know that it only takes one ignition in the wrong place at the wrong time. So I come at it and we come at it from a place of safety being non negotiable now, that kind of being the foundation we've started to build on okay, the system can be safe and reliable at the same time, and we've started to make a lot of progress in that space. We've improved reliability by 30% over the last two years and it can also be affordable at the same time. I'll give you one quick example of this is, you know, we are undergrounding our electrical system in some of our highest risk locations, and we are seeing that it's driving down, you know improvements on the wildfire safety and reducing wildfire risk by 98%. It's improving the resilience from a reliability perspective by nearly 90% reduction in outages. And you know, there's avoided. 
+我们知道，只要在错误的时间、错误的地点发生一次点火，就可能酿成灾难。因此，我们从安全不可妥协这一前提出发——安全是我们一切工作的基础——系统可以同时做到安全与可靠，我们在这方面已经取得了很大进展。过去两年，我们将可靠性提升了30%，同时也能兼顾可负担性。我举一个简单的例子：我们正在一些风险最高的地区将电力系统改为地下敷设，我们发现这显著提升了野火安全，将野火风险降低了98%；从可靠性角度看，停电次数减少了近90%，韧性大幅提升。而且，这还避免了……
+
+31:55
+Education management costs, there's avoided and lower system maintenance costs, and we put forward a 5000 mile plan to your second part of the question about regulatory policy in front of our regulator, both our energy safety regulator and our state regulator. That does you know kind of the economic and cost recovery side of things? And the 5000mi is a ten year program from 2028 to 2037. And if you look at it from an Npv basis. 
+教育管理成本方面，存在可避免的成本和更低的系统维护成本。针对你关于监管政策的第二个问题，我们向监管机构提出了5000英里计划，涉及我们的能源安全监管机构和州监管机构。这涉及经济和成本回收方面的问题。5000英里计划是一个为期十年的项目，从2028年到2037年。如果从净现值的角度来看。
+
+32:23
+The cost to make that investment is about 11 billion dollars, but that results in 117 billion dollars of benefits in avoided all of them cost. 
+这项投资的成本约为110亿美元，但能带来1170亿美元的收益，这些收益来自于避免了所有相关成本。
+
+32:35
+In avoided impact to communities, think about the economic loss that happens when a community is devastated from a catastrophic wildfire, not just a loss of life, which is, you know, immeasurable from our perspective and priceless, but also the cost of property. 
+在考虑对社区避免的影响时，要想到灾难性野火摧毁社区所造成的经济损失，不仅仅是生命损失——从我们的角度看，这是不可估量且无价的——还有财产损失的成本。
+
+32:54
+Cost of insurance implications, the cost to homeowners, the cost of that community, so that's where to me. Undergrounding is a good example of a system that's safer. 
+保险成本的影响、房主的成本以及社区的成本，所以在我看来，地下化就是一个更安全系统的良好范例。
+
+33:05
+More resilient, more reliable at a lower long term cost for a customer. So all of the above can be true, and that's exactly the opportunities that we're looking for now is how do we bring these ends on being able to deliver safe and reliable and clean and affordable system? And you know, at the same time, we've actually been able to reduce our emissions to the point that you were talking about from our gas system by nearly 60% using our baseline of 2015. So all of these can be true, and you know some of these, we always feel like we got to make a big investment to move the needle. And sometimes, you know it's technology, it's innovation. It's an idea that some of our frontline coworkers have that really? 
+对客户而言，系统可以更具韧性、更可靠，同时长期成本更低。因此，以上这些目标都可以实现，而这正是我们现在所寻找的机会：如何让这些目标得以实现，交付安全、可靠、清洁且可负担的系统？与此同时，我们实际上已经能够将排放量降至你所提到的水平——以2015年为基准，我们的燃气系统排放量已减少了近60%。所以这些目标都可以实现。有时候我们总觉得必须进行大规模投资才能取得显著进展，但有时，真正起作用的其实是技术、创新，以及我们一线同事提出的某个想法。
+
+33:45
+The game changer, it's these small things that can really add up, that end up driving these tremendous improvements. Engineering practices, operational practices. That's how we've been able to drive a lot of the improvements on the reliability, part of our system and the emissions, part of the system for natural gas. And. 
+真正带来改变的是那些能够不断累积、最终推动巨大改进的细微之处，包括工程实践和运营实践。正因如此，我们才能在系统的可靠性方面以及天然气系统的排放方面实现大幅改善。
+
+34:01
+I'm proud of the work our teams are doing, but we've got a long ways to go, thank you. So talking about infrastructure and insurance, we got a question and I'm going to put it together with the wildfire risk. And by the way, Tom, I think that some of you just answered your first question about safety, So we're they're asking how is infrastructure being insured especially in fire zones and and how Pg and E is thinking about quantification of wildfire risk? 
+我为团队所做的工作感到自豪，但我们还有很长的路要走，谢谢。谈到基础设施和保险，我们有一个问题，我将把它与野火风险结合起来。顺便说一句，汤姆，我想你们中的一些人刚刚回答了关于安全的第一个问题。他们问的是基础设施如何投保，尤其是在火灾区域，以及PG&E如何考虑野火风险的量化。
+
+34:39
+Yeah, great question. So two part question in terms of insurance, insurance is a challenge in California and one big, this is a big issue that we're currently dealing with in terms of state policy and maybe a little context going back to 2019 when we basically, you know, had to file bankruptcy in 2018, when the campfire happened, we obviously didn't have. 
+好的，这个问题很好。关于保险，这其实是两个层面的问题。在加州，保险确实是个难题，也是我们目前在州政策层面正在应对的一个重大问题。或许可以稍微交代一下背景，回到2019年，基本上，你知道，2018年营地大火发生时我们不得不申请破产，而我们显然没有……
+
+35:12
+The paying capacity compared to the liabilities we incurred as a result of that catastrophic wildfire and what the state did in 2019 is create what's called a wildfire fund. 
+相较于那场灾难性野火所造成的负债，我们的支付能力如何？州政府在2019年的应对措施是设立所谓的“野火基金”。
+
+35:23
+From a liability protection perspective for the investor owned utilities, and you know, the way that that Wildfire fund was funded was 50% by customers. It was embedded into their rates over a 20 year time frame and the rest 50% by shareholders of the three investor owned utilities in California. And the proportion of the cost was based on the overhead miles that we have within elevated fire risk conditions. And you know, we've got 65% of the the miles within California and on our part of the system, so our shareholders contributed the most in that space and it had a paying capacity of 21. 
+从投资者拥有的公用事业公司的责任保护角度来看，野火基金的资金来源是50%由客户承担，这部分通过20年期间嵌入费率中收取，其余50%由加州三家投资者拥有的公用事业公司的股东承担。成本比例是根据我们在高火灾风险条件下的架空线路里程来确定的。我们在加州拥有65%的里程，属于我们系统范围内的部分，因此我们的股东在该领域出资最多，该基金的赔付能力为210亿。
+
+36:03
+And the idea was that if the utilities are prudent and that prudency is determined by an annual safety certificate that we have to get, there's a whole bunch of different provisions and criteria by which we can qualify for a safety certificate and it is overseen and reviewed and granted by the Wildfire Safety regulator, which is a state entity that was formed in the state of California as well to oversee all the wild. 
+这个设想是：如果公用事业公司运营审慎，而这种审慎性由我们每年必须取得的安全证书来认定——要获得安全证书，需要满足一系列不同的规定和标准，并由野火安全监管机构负责监督、审查和颁发。该机构是加利福尼亚州设立的一个州级实体，同样负责监管所有野火相关事务。
+
+36:31
+Safety progress improvements. We're required to file an annual wildfire mitigation plan. The regulator has to approve it that includes all the mitigations and includes the costs. It includes outcomes in terms of performance measures, goes back to your second question about how we're quantifying, you know the risk reduction, you know which is how many conditions are we having under what conditions. So those are some of the the types of measures based on the actions that we are taking within the the cost structure, but we have to be in good standing for the wildfire mitigation plan. There's an annual assessment that's done by a wildfire safety regulator to assess the culture. 
+安全进展改进方面，我们需要提交年度野火缓解计划，并须经监管机构批准。该计划涵盖所有缓解措施及相关成本，同时包含绩效指标方面的成果。这正好回应了你的第二个问题，即我们如何量化风险降低——也就是在何种条件下会出现多少种情况。这些是基于我们在成本结构内所采取行动的部分衡量指标。但我们必须确保野火缓解计划处于良好合规状态。野火安全监管机构每年会进行一次评估，以考察安全文化。
+
+37:11
+From a wildfire safety perspective, you know of our teams, of our coworkers. How do we think about wildfire safety as we make decisions as we take actions, it's a fairly intrusive process and and that's the liability construct that's been put forward in California. And now, one of the challenges that we're navigating is when the January 2025 fires happened. 
+从野火安全的角度来看，无论是我们的团队还是同事，我们在做决策和采取行动时该如何考虑野火安全？这是一个相当具有侵入性的过程，也是加州所提出的责任框架。而现在，我们正在应对的挑战之一是2025年1月火灾发生时的情形。
+
+37:32
+The Eden fire that happened has been attributed to something California Edison not related to us, and their electrical equipment has now been confirmed to have caused that fire. And the forecast and estimates are that that's going to essentially draw down this wildfire fund of 21 billion. So now, if you think about where we are, we end up being back in the same situation where we were, when we had to, you know, file for bankruptcy, and that's creating a big challenge within the state at the moment. 
+伊顿大火已被归因于加州爱迪生公司，与我们无关，他们的电气设备现已被确认是那场火灾的起因。根据预测和估算，这基本上会耗尽210亿美元的山火基金。所以，想想我们现在的处境，我们最终又回到了当初不得不申请破产时的同样境地，这在当下给州里带来了巨大的挑战。
+
+38:01
+There was this continuation fund. I won't go into all those details last year, but there needs to be policy reform that really addresses this. Why what this wildfire liability issue going forward? Because it's creating a challenge with credit agencies for us where we're not investment grade. It's driving capital of investors out of California because the risk profile of uncapped risk, which is creating a big issue in terms of affordability as well so that needs to be addressed from a wildfire liability reform. And that's one way of how you think about insurance for utilities. 
+有一个延续基金。去年我就不展开讲那些细节了，但确实需要进行政策改革来真正解决这个问题。为什么野火责任问题会持续存在？因为它给我们的信用评级机构带来了挑战，导致我们达不到投资级。它正在把投资者的资本驱离加利福尼亚，因为无上限风险的风险特征，这也给可负担性造成了很大问题，所以需要从野火责任改革的角度来解决。这就是思考公用事业保险的一种方式。
+
+38:38
+Because you know a lot of insurance providers are not going to provide insurance to the utilities and you know, we navigated this coming out of the campfire and you know the cost of insurance was just untenable. 
+因为许多保险公司不愿为公用事业公司提供保险。我们在经历山火之后应对了这一局面，保险成本实在难以承受。
+
+38:50
+As you think about the risk that they're pricing in, because it only takes one ignition to be able to really blow out their entire portfolio for utilities right from an insurance markets perspective, and then there's a challenge for homeowners. 
+当你考虑他们正在定价的风险时，因为只需要一个引爆点，就能从保险市场的角度彻底击垮整个公用事业投资组合，然后房主们也会面临挑战。
+
+39:03
+In terms of affordability, and you see that and it's heartbreaking, right? So the fire that happened in California, the second fire, which was unrelated to electrical equipment of Palisades, a lot of the the survivors don't have a way to be able to help recover those costs. Now the Eden Fire they do because they can go after civil lawsuits and liability from Socal Edison because they have capacity from the Wildfire Fund. 
+在可负担性方面，看到这种情况确实令人心碎，对吧？加州发生的那场火灾——第二场火灾，与帕利塞兹的电气设备无关——很多幸存者没有办法挽回这些损失。而伊顿火灾的受害者则可以，因为他们可以通过民事诉讼追究南加州爱迪生公司的责任，并且可以从野火基金中获得赔偿能力。
+
+39:27
+But the Palisades fire, you know, they really have to rely on their, you know, own insurance. And this is why the big conversation has shifted now in the state finally, which I've been talking about, you know for seven years that the role for wildfire mitigation is not just utilities, because utilities cause less than percent of the ignitions and 50% of the the consequence. But there's 90% of the other ignitions that have to be solved, for there's a role for the homeowner to harden their home, a role for the community to harden the community. And all of those things can really help drive affordability for homeowners, for insurance. And we've seen it we've seen. 
+但帕利塞兹大火，他们真的只能依靠自己的保险。这就是为什么现在加州终于开始讨论这个重大议题——我七年来一直在谈的——野火防控的责任不应只落在公用事业公司身上，因为公用事业公司引发的火灾不到百分之一，却造成了百分之五十的后果。但还有百分之九十的其他起火原因需要解决，房主有责任加固自己的房屋，社区有责任加固社区。所有这些措施都能切实帮助降低房主的保险负担。我们已经看到了成效。
+
+40:07
+Farm. We've seen all state. We've seen all these entities that really are willing to work with these homeowners as they start to make investments in their system from a hardening and wildfire resilience perspective. And there's some great you know things that you can do simple things replacing a wooden fence with a metal fence, changing the vents in your home. 
+农场。我们已见过所有州的情况，也见过所有这些实体，它们确实愿意与这些房主合作，帮助他们开始从加固和野火韧性角度对系统进行投资。有一些很好的做法，你知道，可以做一些简单的事情，比如把木栅栏换成金属栅栏，更换家里的通风口。
+
+40:27
+Making sure there's no vegetation in and around and proximity of your homes, right? So there's things that can be done. Same thing with communities we partner with communities now where we do fire breaks for communities we bring funding. The local fire department brings funding. The local elected officials have these different state and federal grants, and together we're working on developing a hardened community and that's going to help in the insurance space. 
+确保房屋内部及周边区域没有植被，对吧？所以是有措施可以采取的。社区层面也是如此——我们现在与社区合作，为社区开辟防火隔离带，我们提供资金，当地消防部门提供资金，当地民选官员则带来各种州和联邦拨款，大家齐心协力打造一个具有抗灾能力的社区，这将在保险方面带来帮助。
+
+40:54
+So Meet the Iii told you know I. The more I think about it, the more I believe that the green insuring is going to be more important than green financing. We we add that one of these talks with the Liberty Mutual, and it's a real problem for insurance is to define the risk profile to understand the technology. If we think about the C O Two sequestration for our longer, doesn't insurance company? Would an insurance company need to insure it? Who wants it? So it's it's. It's a very important point. 
+所以，我跟你说过，我越想越觉得，绿色保险会比绿色融资更重要。我们和利宝互助保险聊过其中一次，保险公司面临的一个真正的问题是，要界定风险状况、理解相关技术。如果我们考虑更长期的二氧化碳封存，保险公司是否需要承保？谁会想要这种保险？所以这是一个非常重要的点。
+
+41:34
+That point, we're very, you know, engaged with a lot of the the insurance providers as well. I mean, I was just having in a roundtable forum with the Ceo of State Farm, and we were having a lot of these specific types of discussions that you know they want to be able to, you know, be an insurance provider, but you know they need to also be able to be that level of risk being reduced. And you know there's more and more sophistication, right? That's being built in in terms of quantifying risk. We have, you know all these Ai models that we use to quantify, you know the wildfire risk to that's the second part of the question, but I think the ultimate litmus. 
+关于这一点，我们与许多保险提供商保持着密切沟通。我最近刚参加了一个圆桌论坛，与State Farm的CEO进行了交流，我们讨论了许多具体的议题。他们希望继续作为保险提供商发挥作用，但同时也需要将风险降低到可控水平。而且，风险量化方面正变得越来越精细复杂。我们使用各种AI模型来量化野火风险，这是问题的第二部分。但我认为最终的检验标准……
+
+42:14
+Ends up being a simple one. 
+最终结果很简单。
+
+42:18
+Have we had a major fire caused from our electrical equipment? I mean that essentially is the question that everyone wants to know the answer to, and there's some leading indicators that we could look at right ignitions that happen from our system Because electrical systems are designed where ignitions are going to happen, it's impossible to contain every ignition. You can have a squirrel, you can have a bird contact, right? So you have a lot of these different time independent threats, you know that happen but there's measure it and there's you know layers of protection that we have implemented. And you know if you're curious on how we actually do some of this I invite you to, you know, just Google Pg and e wildfire mitigation plan is a public. 
+我们是否曾因电气设备引发过重大火灾？这本质上就是所有人都想知道的答案。我们可以参考一些领先指标，比如系统引发的点火事件。因为电气系统的设计本身就允许点火发生，不可能遏制每一次点火。可能会有松鼠、鸟类接触等情况。所以存在许多不同的、时间上独立的风险，但我们已经实施了分层保护措施，并对此进行了量化。如果你对我们具体如何操作感兴趣，我邀请你去谷歌搜索PG&E野火缓解计划，这是公开的。
+
+43:01
+Document and you'll see a lot of details around layers of protection, the effectiveness and some of the calculations You know that our teams are using to be able to help determine the level of risk and how we are measuring the effectiveness of that risk as well. 
+查阅文档，你将看到大量关于多层防护、有效性以及相关计算的细节。我们团队正运用这些计算来帮助确定风险等级，并衡量风险防控的有效性。
+
+43:33
+Yeah, great. Also, we typically are not taking that risk from a technology investment and innovation perspective. 
+好的，非常棒。另外，从技术投资和创新的角度来看，我们通常不会承担那种风险。
+
+43:45
+And the reason why that is is because some of those technologies require a set of investments, and they may actually not prove out to be effective, right? And we've got a fairly regulated process by which every dollar that we spend on behalf of our customers because it comes from customer bills, there's quite a bit of oversight in that space. But what we do do is we partner with the best and brightest minds globally in this space. And you know we do have some funding that we absolutely advocate for which you know is supported by the state reg. 
+之所以如此，是因为其中一些技术需要一系列投资，而且它们可能最终被证明并不有效，对吧？我们有一套相当规范的流程，因为我们代表客户支出的每一美元都来自客户账单，所以这方面有相当多的监管。但我们确实做的是，与全球该领域最优秀、最聪明的人才合作。而且你知道，我们确实有一些资金，我们绝对会为之倡导，你知道，这些资金得到了州监管机构的支持。
+
+44:25
+You know there's this fun called the Epic Fun, but without getting at the details of that, it's really the opportunity to be able to have a R and D type of a partnership model We work. You know with a lot of the technology innovators to be able to help provide opportunities to pilot, right, to be able to help take the ideas that they're incubating. And that may be being tested in a lab on how do you apply that into an energy system? Because as you do the pilot, you start to learn a lot more in terms of you know the implications and how that can actually then scaled at a massive. 
+有一个叫Epic Fun的项目，具体细节就不展开了，但它本质上提供了一个研发型合作模式的机会。我们与许多技术创新者合作，帮助他们获得试点机会，把他们正在孵化的想法——那些可能还在实验室测试的想法——应用到能源系统中。因为在做试点的过程中，你会更深入地了解其影响，以及如何将其大规模推广。
+
+45:05
+Type of a system, I mean, I'll give you one, you know, small, quick example dating on the gas side of the house here, I've been talking about electric environment, you know, quite a bit. But in 2014 we had this startup that came to us from Silicon Valley and they said, you know, we've got this great analyzer that we use that measures, all different types of, you know, compounds that we typically have used as scientific instruments within lab environment. I think we can actually use it to be able to give you insights on methane detection. And that's important because we have a safety program leak survey our entire gas system so that we measure. 
+我举个系统类型的例子，快速说一个天然气业务方面的小例子。我之前一直在讲电气环境，讲了不少。但在2014年，有一家来自硅谷的初创公司找到我们，说他们有一款很好的分析仪，可以测量我们在实验室环境中通常作为科学仪器使用的各种化合物。他们认为可以用它来为我们提供甲烷检测方面的洞察。这一点很重要，因为我们有一个安全项目，会对整个天然气系统进行泄漏调查和测量。
+
+45:45
+The concentration of the gas volume of gas to be able to determine which are the ones that are hazardous, not to address proactively, and this sensor, you know, is a thousand times more sensitive. 
+通过气体体积的浓度，可以判断哪些气体具有危险性，从而不进行主动处理。而这款传感器，你知道的，其灵敏度要高出上千倍。
+
+45:57
+Than any other sensor that was commercially available. So they had a patent on it and it took two years because they had a great idea and then we piloted it with them and said, Ok, you know what? Let's mount this sensor on a vehicle so that we can more efficiently drive our system and be able to measure this. We tried it during daytime. Well, it didn't work because of the the Uv and the heat emissions from the pavements, but then we said Ok, let's do it at nighttime and it worked great. And we said there's limitations for wind speeds and now that sensor is something with the mobile capability that we have really was at the tip of the spear of the industry and we operationalized it in 2016 on our system. 
+这项传感器比市面上任何其他商用传感器都更胜一筹。他们为此申请了专利，整个过程花了两年时间，因为他们有一个很好的创意。随后我们与他们一起进行了试点，并说：“好，你知道吗？让我们把这个传感器安装到车辆上，这样就能更高效地驱动我们的系统并进行测量。”我们白天尝试过，但由于紫外线和路面热辐射的影响，效果并不理想。于是我们决定改在夜间进行，结果非常成功。我们还发现风速方面存在限制。如今，这个传感器结合我们所具备的移动能力，确实处于行业的最前沿。我们于2016年将其应用到我们的系统中，实现了 operational 化。
+
+46:37
+It's dramatically improved our ability to be able to have a safer system because the requirements previously were. We used to survey our system every five years. Now we can actually do it annually and we can change the settings on this sensor that only give us those hazardous leaks that we need to go after. And by the way, since then, this company's been able to deploy their technology and today. 
+这极大地提升了我们构建更安全系统的能力，因为以往的要求是每五年对系统进行一次检查。现在我们实际上可以每年检查一次，并且可以调整传感器的设置，使其只报告我们需要处理的危险泄漏。顺便说一句，自那以后，这家公司已经能够部署他们的技术，直到今天。
+
+47:00
+30% of the natural gas infrastructure globally is surveyed by this technology and that all started in Silicon Valley with us, right? So that's kind of an example where we had a great idea. We don't have what they have. 
+全球30%的天然气基础设施都采用这项技术进行检测，而这一切都始于硅谷，始于我们，对吧？这是一个很好的例子，说明我们有一个很棒的想法，尽管我们并不具备他们所拥有的条件。
+
+47:13
+But they need what we have to be able to help develop the partnership and be able to help work with them hand in glove to be able to scale this. That's the type of model that we use on the innovation side. And there's thousands of other examples I can talk about, including some advanced sensors that we're piloting today on the electric system. 
+但他们需要我们拥有的资源，才能助力发展合作伙伴关系，与我们紧密协作，共同扩大规模。这就是我们在创新方面采用的模式。我还可以举出成千上万个其他例子，包括我们目前正在电力系统上试点的一些先进传感器。
+
+47:32
+Which is going to be a game changer, not just for what we're doing, but for the industry. And we're seeing tremendous success on things like smart meters because smart meters were installed for automated reading purposes, for billing our customers. And now we've been able to use it to be able to help determine Visa V Ai machine learning early stress signals on the electric system, and we've been able to avoid 20 million customer planned outages that they never experienced an outage. I always talk about the best outages, one that a customer never experiences. We were able to avoid 30 plus ignitions, so it's really changing the dynamic of real time asset health monitoring, which has. 
+这将成为一项颠覆性的变革，不仅对我们所做的工作如此，对整个行业也是如此。我们在智能电表等方面取得了巨大成功，因为智能电表最初安装的目的是自动抄表和客户计费。如今，我们已能够利用它来帮助识别电力系统中的早期压力信号——借助AI机器学习技术——从而避免了2000万次客户计划停电，让客户从未经历停电。我常说，最好的停电就是客户从未感知到的停电。我们还成功避免了30多次起火事故。因此，这确实正在改变实时资产健康监测的格局，而这一领域已经……
+
+48:12
+In the industry and you know we're definitely, you know at the tip of the sphere of that. And we're also learning from our peers in the industry because we've got a lot to learn from others. And I love that about our industry that we don't compete utility, utility, peer to peer and we're pretty open in terms of sharing our best practices, and that helps make for a safer industry and a safer community that all of us are focused on in delivering for our customers everywhere. 
+在这个行业中，我们无疑处于前沿位置。同时，我们也在向同行学习，因为有很多东西值得从他人身上借鉴。我特别喜欢我们行业的一点是，我们并不进行恶性竞争，而是同行之间相互交流，在分享最佳实践方面相当开放。这有助于打造一个更安全的行业和更安全的社区，而我们所有人都致力于为各地的客户提供服务。
+
+48:38
+I think that that is a really important point, and it's it's also true in in in in the oil and gas industry, the big companies, Unless it's a competitive advantage, they work together, they want to have common standards, they want to have common policy. You know a joke that. 
+我认为这一点非常重要，石油和天然气行业也是如此。除非涉及竞争优势，否则大公司之间会展开合作，它们希望建立共同的标准和共同的政策。你知道，有个笑话是这么说的。
+
+49:01
+European companies have is that a bad policy is better than no policy, so I don t know about agree with that my friend, why not given the love experience we ve been having here with some of the bad policy. I guess it s later the fact that at least if you have a policy you the risk investments and operation unless the policy keep changing. 
+欧洲企业普遍认为，有糟糕的政策总比没有政策好。我不确定是否赞同这一点，我的朋友，考虑到我们在这里经历的一些糟糕政策，为什么不呢？我想关键在于，至少如果你有政策，就能降低投资和运营的风险，除非政策不断变化。
+
+49:31
+I'm a little lost because we have so many questions here and and maybe I gotta keep my answer short. Okay, let me see. 
+我有点不知所措，因为我们这里有太多问题了，也许我得把回答简短一些。好的，让我看看。
+
+49:46
+So this is a very technical one. So quickly is doing research on the design of bilateral contracts between utilities and large loads to identify ways to improve the contracting efficiency. How is Png Pgne handling these contracts and negotiation? 
+这是一个非常技术性的问题。简而言之，我们正在研究公用事业公司与大型负荷之间双边合同的设计，以找出提高合同效率的方法。Png Pgne是如何处理这些合同和谈判的？
+
+50:10
+And where would you see room for improvement? I know it's very technical, so yeah, no, no, it's Ai think it's a it's a great question and you know one of the things that. 
+您认为哪些方面还有改进的空间？我知道这涉及很多技术细节，所以——不，不，这确实是个好问题，而且您知道的，其中一点就是……
+
+50:21
+You know, we really have started to do and coming into, you know the the contracts, right? Because we do contracts in a whole bunch of different spaces, right? Large load data centers, contracts with generators as well because we obviously, you know, got 7.8gw of utility own generation. But we also rely quite a bit on power purchase agreements. You know, from a supply perspective for our contracts, the the thing that you know, we really started to do. 
+我们确实已经开始着手处理合同相关事宜了。我们在多个不同领域都有合同业务，包括大型负载数据中心，以及与发电企业签订的合同，因为我们自身拥有7.8吉瓦的公用事业自有发电装机容量。但我们在很大程度上也依赖购电协议。从合同供应的角度来看，我们真正开始做的事情是……
+
+50:50
+On the contracts for the the data center providers is especially with the large load we've created this commercial organization, and we actually hired a chief commercial officer, which is very atypical of a utility. But you know, given the shift that we are seeing, it's kind of requiring that, you know of us and the reason why I say that is it's really helping give us the opportunity to have early engagement. 
+关于数据中心供应商的合同，尤其是考虑到我们所创造的大负荷，我们成立了这个商业组织，并且实际上聘请了一位首席商务官，这在公用事业公司中是非常不常见的。但考虑到我们正在经历的转变，这可以说是形势对我们提出的要求。我这么说的原因是，这确实有助于我们获得早期接触的机会。
+
+51:19
+You know with the prologises of the world right as they're working, you know with the Metas of the world and the Googles and the Amazons as kind of their customers, and we work with them closely, and you know, as part of this we start this process. We've called this kind of process called cluster study that we do and you know that helps provide and opens up. 
+全球各大公司，比如Meta、谷歌、亚马逊等，作为他们的客户，我们与他们紧密合作。在此过程中，我们启动了一个名为“集群研究”的流程，这有助于提供信息并开拓新的机会。
+
+51:42
+An opportunity for all data center providers that are interested in the load that they want to develop in California and in our service area to be able to submit those applications early on. In the process, and then we actually go through the engineering of our system and start to match up where there's opportunities for load and demand and supply. Just kind of the way I was talking about it before, from a utilization perspective and where we can drive that speed to interconnection, and that early engagement is actually helping us drive and improve some of the cycle time of the the data center contracts because you know one of the things that we're seeing, you know, with a lot of the. 
+这是一个面向所有数据中心提供商的机会。凡是有意在加州及我们服务区域内开发用电负荷的提供商，都可以提前提交申请。之后，我们会进行系统工程的评估，开始匹配负荷需求与供电能力之间的契合点。就像我之前提到的，从利用率的角度出发，我们能够在哪些环节加快并网速度。这种早期参与实际上帮助我们缩短并改善了数据中心合同的周期时间，因为你知道，我们在很多方面都看到了……
+
+52:22
+Providers is there's obviously some sensitivity to cost, but not as much. What they really are focused on is the speed of interconnection, because that is their competitive advantage, right Is the speed of being able to get more data centers and be able to do it in a way that provides reliability for them. And the things that we've been able to do is, you know, get early engagement with things like Equinox, you know, in San Jose, we just did a 40 megawatt data center with them. The application came in in January of 2026, and within six months, we actually interconnected them. 
+供应商确实对成本有一定的敏感度，但没那么强烈。他们真正关注的是互联速度，因为这是他们的竞争优势。关键在于能否快速建成更多数据中心，并以可靠的方式实现。我们所能做的是尽早介入，比如在圣何塞与Equinix合作，我们刚和他们完成了一个40兆瓦的数据中心。申请于2026年1月提交，六个月内我们就完成了互联。
+
+52:54
+Heard of in terms of that speed, but we were able to do that with this early engagement and very clear expectations that we expect, you know, our data center providers and customers to put forward the capital. 
+听说过关于速度方面的说法，但通过早期的沟通和明确的预期，我们能够做到这一点。我们期望数据中心供应商和客户投入资金。
+
+53:08
+So that we're protecting the rest of our customers in case that data center does never gets developed, and then one that comes and once it comes online, we actually credit them, you know with the usage. So we've, you know, kind of created that standard we've been pretty clear about. 
+这样我们就能保护其他客户，以防该数据中心最终未能建成；而一旦它建成上线，我们会根据使用情况为其计入额度。因此，我们基本上已经建立了这一标准，并且对此一直表述得相当明确。
+
+53:24
+What are some of the things that you know we're going to require in the contracts and that clarity upfront creates the opportunity for the speed of being able to work through that contracting process. And like I said, not only did we have a contract in place when they initially submitted the application, but we were able to interconnect them all within six months. And that, I would say, was, you know, kind of one of the highlights that we've emulated with our teams on what is that we need to be able to replicate going forward as part of this, so more work to do in that space, but I'm encouraged by some of the progress that we're seeing on not taking a traditional approach to how we contract and engage with all of our customers and suppliers. 
+在合同中，我们会明确一些要求，提前把这些要求说清楚，就能加快整个合同流程的推进速度。正如我所说，对方最初提交申请时，我们不仅已经有了现成的合同，还能在六个月内完成所有互联。我想说，这算是我们团队借鉴的一个亮点——我们需要在今后的工作中复制这一做法。这方面还有很多工作要做，但我对目前看到的一些进展感到鼓舞，我们不再采用传统的方式来签订合同、与所有客户和供应商合作。
+
+54:05
+Me, we have all sorts of questions I guess we need to table for when you come in person, we have question about what your experience in California could be replicable in other parts of the world, A question about China, the gas pipeline sister, So we don't have time for all that. So let me finish with the very quick question, ten years from looking in the future, ten years from now, what do you think we will recognize as the most consequential change in the utility industry, one that we may know. 
+我这边有很多问题，等你亲自来了我们再逐一讨论。我们想知道你在加州的经验能否复制到世界其他地区，还有一个关于中国的问题，以及天然气管道的问题。时间有限，无法全部讨论。所以让我用一个简短的问题来收尾：展望未来十年，你认为公用事业行业最重大的变革会是什么？一个我们可能已经有所察觉的变革。
+
+54:40
+Consider today, Yeah, that's a that's a great question, Nicola. And I would say what we would contemplate is how we met this moment. 
+想想今天，是的，这是个很好的问题，尼古拉。我想说的是，我们会思考的是我们是如何走到这一刻的。
+
+54:54
+Together, and you know, I talk a lot about, you know, this concept of interdependence and unleashing our superpower of interdependence, so talk a lot about that with our teams internally, but I think about, you know where we are as a. 
+我们共同探讨，我经常谈到相互依存这一概念，以及如何释放我们相互依存的超能力。我在内部团队中多次强调这一点，同时也在思考我们所处的阶段。
+
+55:11
+Industry it's going to require the collaboration, the engagement from universities, from researchers, from academia. 
+这个行业将需要来自大学、研究人员和学术界的协作与参与。
+
+55:23
+From the best and brightest minds on startups, technology, innovation, those that have experience of three decades, plus running a energy system, engineering construction, state policy, federal policy. 
+本次讨论汇集了初创企业、科技与创新领域的顶尖人才，以及拥有三十年以上能源系统运营、工程建设、州级和联邦政策经验的专家。
+
+55:43
+Regulators, investors, customers, it's going to require all of us, communities, every fabric of the community that is, I think. 
+监管机构、投资者、客户，这需要我们所有人，包括社区，以及社区的每一个组成部分，我认为都是不可或缺的。
+
+55:56
+What I think about being in 2036, reflecting back over the last ten years that the level of coordination and. 
+回顾过去十年，我认为2036年的核心在于协同水平。
+
+56:08
+If we don't achieve that, I fundamentally fundamentally believe that we may miss this moment. Or. 
+如果我们做不到这一点，我由衷地相信，我们可能会错失这个时机。
+
+56:20
+We meet the moment, but we do it in a way that becomes unaffordable in terms of cost of energy, so this is where, you know to me it requires all of us working as this. 
+我们顺应时代，但这样做会使能源成本变得难以承受，所以在我看来，这需要我们所有人齐心协力。
+
+56:34
+One collective us, one broad community to be able to help really create this energy system of the future that we are building today. And that is, I think, going to be the undercalling from my standpoint on what it really took, which is why, you know, I love the opportunity and I'm so grateful and thankful, you know, to you, to the Harvard community, the Harvard community. I'm thankful spending this opportunity for me to engage because, you know, I love these types of opportunities. I love the curiosity and you know, I know there's a lot of questions and I could tell you I don't have all the answers, far from it, and I'd love to. 
+我们需要一个集体，一个广泛的社区，来真正帮助创建我们正在建设的未来能源系统。我认为，从我的角度来看，这就是最核心的号召，这也是为什么我很珍惜这个机会，我非常感激你们，感激哈佛社区。我很感激能有这个机会参与其中，因为我喜欢这类机会，我喜欢这种好奇心。我知道会有很多问题，我可以告诉你们，我并不掌握所有答案，远远没有，我也很乐意去探讨。
+
+57:14
+You know, engage more and you know to be the beneficiary of your ideas, what's some of the research that you're doing, what some of the thoughts and the ideas that some of the the students have you know? And and and what are you thinking about and what? What is there? Something that you? You know? You've come up with you? You haven't shared that you think would be innovative, that may actually be the next breakthrough. 
+你知道，要更积极地参与，成为自己想法的受益者。你们在做哪些研究，学生们有哪些想法和见解？你们在思考什么？有没有什么是你想到的、还没分享过的、你认为具有创新性、可能成为下一个突破的想法？
+
+57:37
+That we need in the industry, you know, would love to be kind of a sponge in the sea of knowledge. You know that you've created at Harvard as well, and that's, you know, an example of of what it's really going to take from my perspective of all of us working together in all these different spaces, which is why a big thing I do, Nicola, is really focus on how do we help connect? 
+在这个行业中，我们需要的是像海绵一样在知识的海洋中不断吸收。你们在哈佛所创造的一切就是一个很好的例子，从我的角度来看，这正体现了我们所有人需要在各个不同领域通力合作的重要性。这也是我特别注重的一点，尼古拉，就是如何帮助大家建立连接。
+
+57:57
+This ecosystem and who are the right people that we need to be able to connect, and you know this is why I've got tentacles in all these different places. I'm an advisor to this, you know, Vc called connective capital that invests in all these welfare technology space, right? So kind of trying to be intentional about how we can create some of these connected tissues. I'm engaged with, you know, Brian Chief, Brian Hennessy, who was fantasy, who was the you know fire chief in San Diego who now actually has a prominent role in Us Forest Services. So being able to help create these kind of connection points are so important from my perspective, because that's the ecosystem that we're going to need. 
+这个生态系统，以及我们需要连接哪些合适的人，这正是我在各个领域都有触角的原因。我是 connective capital 这家风投的顾问，他们投资于整个福利科技领域。所以我一直在有意识地思考如何创建这些连接组织。我与 Brian Hennessy 有合作，他曾是圣地亚哥的消防局长，现在在美国林务局担任重要职务。在我看来，帮助建立这些连接点非常重要，因为这就是我们未来所需要的生态系统。
+
+58:37
+And it's not just it's going to require all of us, right? So each of us has this ecosystem. Let's make sure we make it interconnected and be able to help create this energy system of the future together, because it's really going to take all of us to do this and something that you know, I want to be able to be proud of, I think about. 
+这需要我们所有人共同努力，对吧？我们每个人都身处这个生态系统中。让我们确保彼此互联互通，共同助力打造未来的能源体系，因为这确实需要我们所有人的参与，而且这也是我希望能够引以为豪的事情，我时常会想到这一点。
+
+58:57
+Standing here today, you know, I invite anyone to come out and visit some of our facilities and and I'll tell you if you go to one of our hydro facilities or or the facilities right where we generate power. 
+今天我站在这里，诚邀各位前来参观我们的一些设施。我想告诉你们，如果你们去参观我们的水电站，或者我们发电的那些设施，就会明白。
+
+59:08
+From water, I've marveled because the construction and engineering was done in the late 1800s, and I think about or even our nuclear plant that was developed right more than 50 years ago. That operates, you know, safely, reliably affordability, resilient. It's amazing to me. 
+从水的角度，我深感惊叹，因为这项建设和工程是在19世纪末完成的。我也会想到我们50多年前开发的核电站，它运行安全、可靠、经济且具有韧性，这让我感到非常了不起。
+
+59:27
+And I'm marveled as an engineer and I want us to be standing ten years from now, 20 years from now, the next generation Who's going to come after us? Which many of those are your students at Harvard? 
+作为一名工程师，我深感惊叹。我希望十年后、二十年后，我们依然屹立不倒，寄望于下一代——那些追随我们脚步的人，其中很多正是你们在哈佛的学生。
+
+59:38
+To be marveled at, you know what we are creating by meeting the moment, so that's what I look to and look forward to. Thank you. So before concluding, I would like to thank Daniel, Jason and Kelly for helping us to put this together. Without them, it would not be possible. Samit, there's always it's a pleasure. This has been inspiring and we really hope to see you in person soon. 
+令人惊叹的是，通过应对当下的挑战，我们正在创造的东西。这就是我所期待和展望的。谢谢。在结束之前，我想感谢Daniel、Jason和Kelly帮助我们完成了这次活动。没有他们，这一切都不可能实现。Samit，与你合作总是很愉快。这次交流令人深受启发，我们非常希望能尽快与你见面。
+
+1:00:05
+Thank you so much, so much. Thank you so much to the Harvard community. I appreciate you more than you know. Thank you, everyone for attending. 
+非常感谢，真的非常感谢。感谢哈佛社区的每一位成员，我比你们所知道的更加感激你们。谢谢大家的出席。
+
+1:00:18
+It's ok. 
+没关系。
+

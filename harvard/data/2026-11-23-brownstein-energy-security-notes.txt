@@ -1,0 +1,363 @@
+主持人Joe Aldie  00:03
+ Recording in Progress.
+
+主持人Joe Aldie  00:48
+ So welcome to the Hks Energy Policy Seminar. I'm Joe Aldie and I'll serve as the host today thrilled to have you joining us here in Rubinstein 414, as well as to our friends, alumni and colleagues who are joining us on zoom.
+
+主持人Joe Aldie  01:02
+ We're thrilled to have with us today Mark Brownstein for his talk titled Energy Security Sustainability Delivered. Mark is a senior vice president at Environmental Defense Fund. It leads Edf's global energy transition strategy, guiding efforts to rapidly decarbonize major emitting sectors, including energy and transportation, in line with the latest Ipcc science. He's widely regarded as one of the world's foremost environmental experts on methane mitigation.
+
+主持人Joe Aldie  01:29
+ A colleague who we have interacted with through the methane emission reduction cluster supported by the Slata Institute over the last few years, he has served as a key advisor to governments, industry leaders and international institutions on strategies to eliminate methane emissions waste across the energy value chain Mark Welcome to the Energy Policy Seminar. Joe, thanks very much and thanks to you.
+
+主讲人Mark Brownstein  01:51
+ Thank you all for being here and hello to you out there in the Tv land. I want to just say at the outset that I am confident that many people in this room know far more than me about much of what I'm about to talk about. Okay, and that's actually part of the reason why I was so anxious, because I think because I actually think a good advocate first and foremost listens and learns. So hopefully we'll have plenty of time for conversation. And over the course of this session, you will educate me about things that I may not know or things that you feel I could do better on. That's number one. Number two is, of course, I am senior vice president of energy transition at Environmental Defense Fund.
+
+主讲人Mark Brownstein  02:48
+ But the thoughts I'm about to share with you are very much my own thoughts to the extent that you like what you hear and you think it is really insightful, that is to the credit of Environmental Defense Fund. Okay, to the extent that you do not like what you're about to hear and think it's rubbish.
+
+主讲人Mark Brownstein  03:07
+ Okay, that's on me. Okay, so here we go. Energy security sustainably delivered. So from my perspective, I want to try to get across three points here today that one security of energy is about more than just access to energy. Two, that energy security is not a thing that you achieve. It's a process that you engage in and three, okay, you're never done.
+
+主讲人Mark Brownstein  03:43
+ You're always managing for it. And the reason why I start with these three principles is because I believe that when you work with policymakers, my experience in working with policymakers is that they tend to focus primarily on the access issue, right? There's the famous maxim, as reported in in Daniel Irving's The Prize Right, Winston Churchill, secretary of the Navy, when he makes the insightful decision to switch the fleet from coal to oil.
+
+主讲人Mark Brownstein  04:24
+ And there's great consternation in Parliament about that decision, right? We're going to move from coal, which we produce locally to oil, which is which we don't produce locally. And his view was energy security, as is is about diversity and diversity alone.
+
+主讲人Mark Brownstein  04:44
+ So in other words, his view was is that we were going to achieve energy security by making sure that we had diverse supplies from around the world, that we had no single path dependencies. But it was very much a physical thing for him. And of course the Navy was going to help ensure that those path dependencies that was part of the risk mitigation strategy, having a strong navy that could go all over the world and that worked for the Uk for the better part of a hundred years.
+
+主讲人Mark Brownstein  05:15
+ You see this even in present day, if you think about energy policy in China, where there's huge investments in energy in in oil, in oil supplies, the government maintains, the government maintains a strategic reserve, industry maintains a strategic reserve, right? And there's many reasons to think that those strategic reserves are part of the reason why the oil price shocks globally have not been as great, right? Because China had this huge amount of physical supply to draw on. But it's not just about oil in China. It's also about diversification into other modes of energy, which is the electrification strategy.
+
+主讲人Mark Brownstein  05:59
+ And again, this is a strategy that also goes back about. I don't know 20 or 30 years. You, you all know better. In all cases, right, energy security is most often thumbs up in the context of geopolitics. Great sort of nations thinking about what they need in order to have physical supplies ready, willing and able to deliver energy unfettered, but I think what we also have come to understand more recently is is that energy security is also about reliability and resiliency. Right that what we're worried about is is we're not just worried about this binary question of do we have energy or don't we have energy?
+
+主讲人Mark Brownstein  06:47
+ We're also worried about the duration of interruptions and the severity of those interruptions, and we're worried about the geographic or we're worried about energy as it goes to critical functions, defense, healthcare, food supply and the like. And then we also think about recovery and restoration, what kind of redundancy do we have in the event that we lose access to supply?
+
+主讲人Mark Brownstein  07:14
+ And how prepared are we to implement those plans when and if things happen okay? So it's about access, it's about reliability and resiliency. And I think more recently, what we've seen is that reliability and resiliency are coming to the fore, in part because of the nature of the challenges that now are affecting the energy system.
+
+主讲人Mark Brownstein  07:43
+ One of the things that we've unfortunately seen the last few years is how energy infrastructure has become a target of warfare. May be contrary to the Geneva Convention, but nonetheless, right? We have seen this now repeatedly and many nations around the world have engaged in attacks on energy infrastructure, something that.
+
+主讲人Mark Brownstein  08:10
+ I wouldn't say new, but it's it's out of the balance of normal convention. And now also we're seeing cybersecurity challenges to energy infrastructure as well. And, of course, along with and and I should say with with warfare and cybersecurity, a lot of that is is the evolution of technology, right?
+
+主讲人Mark Brownstein  08:29
+ Drone technology, for example, right, makes attacks on energy infrastructure incredibly easy to deliver. And cybersecurity, of course, is a phenomenon of the technological world that we're living in. This is not something that we would have been fundamentally thinking about 20 years ago, much less in Winston Churchill's time.
+
+主讲人Mark Brownstein  08:52
+ The other thing that's new in terms of how affecting energy security is climate. Weather has always been an issue in energy supplies. I came out of the utility business. We always plan for weather events. What we now find, of course, is that weather events are more frequent and they are more severe. And what we're also finding is is that climate change is having systemic changes. We're losing hydro, we're losing hydro capacity in the Pacific Northwest, right in France. In the summer, they no longer have enough cooling water for the nuclear power plants, right? A couple of examples, we see the effect of wildfires on transmission grids in Australia, in in in the American West.
+
+主讲人Mark Brownstein  09:58
+ And so our challenges today are not just simply about what I call kind of great power politics. You know who has the oil, who doesn't have the oil? Do I? Can I get access to oil? Do I have the right, you know, military hardware in order to be able to assure shipping lanes and that sort of stuff, right? That was classic sort of energy security today, it's a lot more nuanced picture. Again, beyond the simple question of do I have access to physical supply?
+
+主讲人Mark Brownstein  10:39
+ To achieve energy security, one of the things that we see is is that none of the energy security strategies that we employ today are necessarily good for the environment and good for the climate. As an advocate, I like to say right that and pointing to China as the model, for example, right, that strategies to achieve energy security inevitably lead you towards things like renewable energy or lead you towards towards strategies like methane emissions abate. Or you're recapturing gas that otherwise would go into the atmosphere and putting it to productive use, thus getting both a climate benefit and an energy benefit right?
+
+主讲人Mark Brownstein  11:32
+ As an advocate, I like to talk about these things. But actually, if you take a look at the facts, there's some truth to that. If you look, for example, at the World Energy Outlook that just came out last week, right, the Iea models three different scenarios associated with future energy systems in the context of the energy security debate. All of them, to some degree, trend towards electrification of of. Energy use, all of them trend towards methane abatement.
+
+主讲人Mark Brownstein  12:09
+ But none of them as a practical matter, deliver on the kind of climate emission reductions that are required to get us anything near what I'll call a climate stable environment, right? If we're supposed to be somewhere in the one and a half to two degree range in terms of temperature increase above pre industrial levels. All of these scenarios are, well, well above to approaching three. And of course, the climate models suggest that, that that that that's pretty challenging circumstances for economies under those temperature increases. So the only scenario that gets us to anything close to climate stability are the net zero scenarios where climate is explicitly factored into the decision making and and investments around energy, which means that climate, I think in terms of energy security, has to be an explicit criteria in how we think about energy security going forward.
+
+主讲人Mark Brownstein  13:17
+ Now again, that's not to say that energy diversity strategies by themselves are not beneficial for sustainability. They are. One of the other things that we know from the Iea is looking at renewable energy growth since 2010. Global fossil fuel demand in 2025 would have been about 8% higher had there not been investment in renewable energy capacity in the last 15 years. By the way, 8%, it's total that's equal to India's India's total energy demand.
+
+主讲人Mark Brownstein  13:59
+ So no small number and that renewable energy growth displaced natural gas equal to about 11% of global gas demand, right? So but we do know that strategies that are what I'll call energy security inspired can have important environment and climate effects. But again, it's by itself.
+
+主讲人Mark Brownstein  14:27
+ It's not enough. We're not going to get to where we need to be from a sustainability standpoint without explicitly incorporating sustainability into the energy security equation. And again, the reasons to do that are not simply aesthetic, that is, we like a cleaner environment or we like to mitigate climate change, right? They're risk management tools because to the extent that there are feedback loops between a change in climate and the stability and security of the energy system, every dollar that you spend on climate abatement is a part of your energy security calculus.
+
+主讲人Mark Brownstein  15:16
+ So I say that understanding that affordability always lurks in the background, and to some extent this is the salient political criteria for any conversation about energy, right? The experts like to talk about all these highfalutin things, and the you know, and the geopolitical strategists like to talk about, you know who's producing more oil and who has access to oil, but in terms of average citizens, it really comes down to cost. What we do know from that is is that there is in fact a premium that countries will pay for energy security. Sometimes when you talk to oil and gas people or when you talk to energy people, they always say that the lowest cost that's all that matters.
+
+主讲人Mark Brownstein  16:10
+ That's not entirely true if you look at actual spending across the energy landscape. We've been doing some working with a with a consulting firm, Rystad, and we estimate that there's an energy security premium of about one to 5% in the oil market if you think about what it costs to maintain the kind of strategic reserves that China and the United States maintain. As well as a four to 8% premium in the power markets for having generation and capacity in reserve. Actually, if you look at the energy market here in the well in the mid Atlantic region, in Pjm, 17% of wholesale power costs in Pjm, no more than 17% are attributable to capacity payments and ancillary services.
+
+主讲人Mark Brownstein  17:04
+ And so we do pay a premium for reliability. There is something that we're willing to spend for that. And likewise, wildfire management costs in California are 14 to 18% of average retail bill and maybe as high as 29% for inland customers, right? So we do pay a premium for for reliability. The question I put on the table is is what are we getting for that money?
+
+主讲人Mark Brownstein  17:34
+ And so part of what I argue is is that is, is that fine? We pay a premium for energy security. Let's make sure that we get our money's worth, and what that means is taking a broader view of what security is right not just having physical supply on reserve, but the totality of what it takes to to reduce the risk. Of disruption, it reduces the risk of prolonged loss of energy resource.
+
+主讲人Mark Brownstein  18:13
+ And that gets me to my second point that this is about process thinking this is not about physical supply. Because I will tell you, right that if you look at the price shocks that we're seeing today in the oil markets, okay, we actually, if you look recently, we actually have enough oil floating around in the system. What we don't have is is is that we we have, we have failures in other parts of the system. We don't have enough of the right kind of refining capacity to take that oil and turn it into the refined products, particularly the diesel fuel that we need. So we're not short oil right now.
+
+主讲人Mark Brownstein  18:54
+ We're short a A. We have a dislocation within the system itself. And and what this highlights is is that disruptions or dislocations at any point in a system can cause the whole thing to bog down or collapse. So it's not just, you know, I have enough generating capacity here or I have enough oil reserves there. It has to do with everything that's involved with delivering that potential energy to the end customer and making sure that the entire system is robust electrification, which is an increasingly. Is a strategy that we're increasingly seeing both as an energy security and response to the climate challenge?
+
+主讲人Mark Brownstein  19:51
+ Further emphasizes the importance of simply of systems thinking. With electrification comes supply chain risks, concentration of minerals and critical minerals, and processing capacity, concentration of manufacturing of key technologies and components. We see technological risks, integrations of old and new information systems. And also the risk of rapid obsolescence of systems.
+
+主讲人Mark Brownstein  20:25
+ And how do you update your systems quickly enough? You see cybersecurity risks, both networks and software. And as we increasingly move towards an integrated kind of Internet of things, this becomes all the more important. And then we have governance risks with electrification, because electricity increasingly is the lifeblood of transportation. It's the lifeblood of information, it is the driver of artificial intelligence. And all of these create profound questions about who gets to manage and operate the system and the decisions that they make at any given moment. When you get into when you get into an electrified, driverless cab, right, there are a lot of decisions that have been made for you okay and that are being made for you in the moment, and who's making those decisions and what are they optimizing for, so governance issues are no small thing in this new world.
+
+主讲人Mark Brownstein  21:29
+ And then, of course, as I said, weather and climate risks. Are incredibly profound when it comes to electrification. And so how are how are we managing for those? So again, the 20th century mind tends to think of security as a thing. Strategic petroleum reserves, home heating oil reserves, the terms firm power, peak power and typically this is what governments, policymakers and companies spend their money on, and we create regulatory models that are designed to achieve it and reward it. But the reality is is that this kind of physical approach to security doesn't work very well today, because what we end up doing is is we end up overinvesting in physical assets only to find that there are vulnerabilities elsewhere in the system that trick us up.
+
+主讲人Mark Brownstein  22:32
+ And so what I believe we need is a system that where risks and vulnerabilities are better identified and recognized, and that we move beyond the simple mentality of more stuff on standby. As the approach to the problem, you know, our solution to the transmission, our solution to the electricity problem is going to be more transmission.
+
+主讲人Mark Brownstein  22:58
+ That'll make the system more reliable, right? We're going to build more. You know, peaking generation, we're going to have firm capacity, right? These are the ways in which people are talking about this, and my thesis here is is that that is not responsive to what we need in the 21st century for a digital economy. So we need to shift from thinking of energy security as a thing to more of a risk management model where we're looking at scenarios over multiple time frames and that we're optimizing over multiple factors. The material environment, the physical climate, cybersecurity supply chain risks over the full life of the system, not just in any particular moment, but over many moments in time, and that the ultimate objective here is not the lowest nominal energy cost, but the lowest risk adjusted system across plausible futures.
+
+主讲人Mark Brownstein  24:00
+ And that's how we should be thinking about security. So what does it mean to manage that well to deliver reliable and affordable energy at the lowest risk adjusted system cost you need to account for reliability, fuel and geopolitical exposure, physical climate risk, environmental liabilities, cyber and supply chain concentration and transition risk? We're not looking for a zero risk system, but what we are looking is for is paying a reasonable preventative security premium.
+
+主讲人Mark Brownstein  24:40
+ That is, on the whole, cheaper than the expected cost of destruction and recovery. So typical principles of risk, right? But one that's holistic in how we think about the risk. And so, what this requires in practice is an honest accounting of all the risks, an honest accounting of costs of prevention versus the cost of recovery, a willing to spend resources on either side of the equation, right? So if you're going to have some residual risk and and a certain amount of disruption, you know, because that's economically efficient to do so, you have to be willing to have the money stand by so that you can actually do the recovery, because that is a you need to plan for that.
+
+主讲人Mark Brownstein  25:34
+ And importantly, you need to be alive to distributional impacts and distributional effects, right? Very important here you can't do any of this on the on the macro basis and not be aware of the fact that energy costs and energy security looks and feels differently depending on where you are on the economic spectrum or where you are on the social spectrum. And so you can't do this in a generic sense. You need to be very alive to to, to to distributional impacts.
+
+主讲人Mark Brownstein  26:12
+ And that will require a certain amount of adjusting, maybe of how you think about where and how you invest. So now what I'd like to do is transition a little bit to U. S. Power markets. Because today, the way we think about us power markets is definitely in that in that older paradigm, right, we're very much in the mode of thinking about building new transmission, of increasing reliability and increasing energy security by increasing physical assets.
+
+主讲人Mark Brownstein  26:52
+ This is what the permitting reform bill is all about, for example, largely. Right? Or, you know, building new or how how you know, do we do You have a capacity payment model to pay for new to pay for new peak generation in on the power system? And what I would argue is is that what we should be doing, instead of tinkering around the edges here, is taking a fundamental relook at the Federal Power Act. And and actually require wholesale system operators in the United States to do planning against eventual reliability contingencies, extreme weather, fuel delivery failures. Cyber and communication failures, correlated resource outages, large load disturbances, cross sector dependencies, critical equipment shortages, physical climate hazards.
+
+主讲人Mark Brownstein  27:54
+ In essence, we need a more robust modeling platform and a more robust scenario work that needs to be done around planning. It's not. It's no longer n one anymore. Okay, it's something more robust than that. And that, in turn, Ferc and Nerc would have more jurisdiction to extend how bulk system, how bulk power system entities measure, mitigate and plan for dependencies on those systems. Additionally, what we should be doing is making sure that the portfolio of capabilities that then are available to to meet the risk adjusted reliability criteria would include conventional generation storage, flexible loads, virtual power plants, firm fuel arrangements, transition transmission, interregional imports, distributed resources, long duration resources, black start capability, okay.
+
+主讲人Mark Brownstein  29:08
+ So alongside a more robust risk framework is a requirement to look at the full portfolio of options relevant, and not just when we think about this in terms of large scale transmission or large scale generation has historically been the case, and this in turn essentially would give the federal government more authority going down the distribution side of the.
+
+主讲人Mark Brownstein  29:39
+ Which is a which is a big ask, but it's a necessary ask. And importantly, here and I want to, I want to emphasize here Okay. So as an environmental advocate, I would love to tell you that we're going to solve all of this simply by renewables, or that we're going to solve all of this by virtual power plants. Or that we could have, you know, supreme energy efficiency, and we'll get to that climate stable world just with that portfolio. What I'm suggesting here is something a little radical. Maybe for an environmental advocate, because I'm not suggesting that this analysis necessarily would lead you to any single conclusion, right?
+
+主讲人Mark Brownstein  30:24
+ This analysis is not a there. There would be no preordained prioritization. Because my bet is that if you do a fair assessment of risk and you really are internalizing future climate change in how you think about the challenges to the energy system, and you really are thinking about the multiplicity of risks associated with that now are challenging our energy system that in fact, it's going to lead you to the types of technologies and to the types of things that I think actually do the best job of mitigating those risks. Which is not large Central Station coal plants, which is not large combined cycle natural gas plants, which is not dependent on.
+
+主讲人Mark Brownstein  31:21
+ You know, long line of fossil fuel supply chains, right, but instead are more locally oriented, more organically developed, and favor low carbon cleaner technologies and energy products and services around them. That's my bad. And so in that way, I guess what I'm suggesting to you is is that if you expected me to come here today and tell you that energy security and sustainability right were one at odds with each other, well, you wouldn't probably wouldn't have expected me to say that. But what you probably would have expected me to come here to say is is that energy security and sustainability, well, we have to prioritize sustainability.
+
+主讲人Mark Brownstein  32:13
+ What I'm suggesting to you is is actually when sustainability is not a thing off to the side, but instead is integrated into your risk framework and you are doing a a much better job of assessing total risk, and you're thinking expansively about the technological options that are available to us today. I think we go a long way to addressing both the security and climate risks because there are two sides of the same coin. Maybe last thing I will say because since Joe. Somewhat extensively talked about my expertise on methane. Let me just say a word about that. I mentioned that you know, methane abatement is a great example of kind of a win win strategy, and I think I think that it is.
+
+主讲人Mark Brownstein  33:19
+ In the following sense, so first of all, methane drives like a third of the warming that the planet is experiencing right now, and oil and gas industry is responsible for a significant share of that you probably know that. There is a reasonably tight correlation between reducing methane emissions in the atmosphere and slowing the rate of warming.
+
+主讲人Mark Brownstein  33:43
+ So if there's one strategy that we can deploy, that actually would make a material difference in abating some of the impacts of the changing climate that we're seeing today, the heat waves in Europe, the wildfires, the droughts and the like.
+
+主讲人Mark Brownstein  33:59
+ Probably the only thing that we have within our control right now is methane, because every unit of co two that we reduce is going to do wonderful things for our grandchildren, our great grandchildren, but will do nothing for us in the same way, right, that we are on the receiving end of decisions that our grandparents and great grandparents made okay, but methane isn't like that. Methane is more immediate in its impact. So that's 102 right? Every unit of methane that you capture as opposed to putting in the atmosphere is an energy resource. So although, as an advocate, I would tell you that a decarbonized future requires us to move towards this electrified future and take full advantage of the technologies that are available, right, there is a we will be using oil and gas for for decades and in some parts of the world, maybe longer.
+
+主讲人Mark Brownstein  34:58
+ And for as long as oil and gas, particularly gas, is in our energy system, we have an obligation to make sure that we are mitigating the loss of methane into the atmosphere because of its direct correlation with with warming. So this is one of those sort of counterintuitive things we're actually making more of the resource available. By not putting it into the atmosphere actually has a kind kind of this win win cycle that that I've been talking about.
+
+主讲人Mark Brownstein  35:34
+ It makes more energy available. Iea talks about a hundred billion cubic meters of natural gas that's lost to venting and leaks another hundred billion cubic meters that's lost to through flaring 200 billionm³. 。 I think that's something like 60% of Europe's demand that might be all of Africa's gas demand.
+
+主讲人Mark Brownstein  35:59
+ It's a huge amount of energy loss. So let's make more efficient use of the hydrocarbons that we're currently pulling out of the ground and do something for energy security in that conventional supply sense of the word. Okay, while we work on the transition through electrification that begins to move us away from the fossil fuel dependence that I think is very hard to justify when you do a full when you, when you're doing this more robust kind of risk analysis that I'm advocating for. Let me leave it there and now educate me.
+
+主持人Joe Aldie  36:42
+ And thank you, Mark. So Mike, I really appreciate this risk management frame you have and thinking more about the change in the process and how we sort of manage the energy system. There's one word you use that I want to unpack a good bit here, which is the word we so you used. I lost count.
+
+主持人Joe Aldie  37:14
+ You used the word the term we a number of times. And at one point I started to reflect on how I think about the very balkanized sort of institutional landscape that many of the considerations that you brought up and how we need to manage the risk in the energy system come into play. So whether it's how do I think about Ferc, which you mentioned, how do I think about the regional transmission organizations for some of this especially if we're thinking about the federal government getting more involved at more of the distribution level that starts to think about the institutional landscape with respect to state public utility commissions.
+
+主持人Joe Aldie  37:51
+ You made a reference to how we think about distributional considerations that makes me think about the low income home energy assistance program at Hhs. We think about how we're going to sort of respond after the fact through some disasters that brings Homeland Security and Fema into play.
+
+主持人Joe Aldie  38:06
+ I think about how we're managing forest fire risk, and that's going to bring sort of cow fire potential into play or managers of federal lands and how they're managing the fuel, you know, I can go on and on. So there's a lot here when we think about how they play a potential role in affecting the energy system, the the sort of stability of the energy system. The security that characterizes it as we're thinking about potential changes and trying to think, you know you were, you know it, it, it's at times sounded modest. But what you said was actually, I think, quite provocative when I think about political risk, so that helped me think through sort of politically, given that we've got all these kinds of entrenched ways, many of which 20th century thinking that you alluded to like this is the way we sort of do these things.
+
+主持人Joe Aldie  38:57
+ There are people who have sort of vested interests in how we do it. How do you think about the politics of trying to sort of unravel some of those vested interests and trying to reorient them towards this more risk management paradigm that you're describing?
+
+主讲人Mark Brownstein  39:10
+ Well, so first of all, you know, the right, The first step in every twelve step program is understanding that you got a problem, right? And I think that there are enough examples that one can point to at this point where it's pretty clear that our current approach to managing and planning for security and reliability are not not working anymore because of all these increased interdependencies, because of the change in climate and and what happened.
+
+主讲人Mark Brownstein  39:47
+ So I think so it starts with recognizing that that the same old, same old isn't working. And and and you see that with the governors and Pjm, right, right? They clearly know what they don't like, right? I do think it's incumbent upon folks like us to come to table with different ways of thinking about the problem, that actually can be more responsive to what they care about, which is reliability, resilience, affordability, right? And that fundamentally are less costly, or at least if they can't be less costly, they can deliver more value.
+
+主讲人Mark Brownstein  40:30
+ For the cost, they're paying right than 17%, and that's kind of my. That was kind of my point, right? Like, let's make sure I mean, ideally, you want to go to a political person and say, you know, we can do better for cheaper. But if you can't do that, at least we can do more with the money that you're spending right.
+
+主讲人Mark Brownstein  40:48
+ I happen to think that reinvigorating wholesale power markets can be a way of doing that. But reinvigoration is more than just some of the policy nostrums that I've put out here. And it's also about governance having some confidence that the decision making that is happening at the at the regional power pool level is actually inclusive, transparent and inclusive. We're doing environmental Defense fund.
+
+主讲人Mark Brownstein  41:32
+ We're doing a lot of work right now on the Western power market, because right now the West has what what is it 36 or 38 different balancing areas? Everyone knows that doesn't work on all sorts of different levels. So there's an effort underway to create a single market. And in creating a single market, we're not just thinking about, sort of the what I'll call the engineering side of this. We're thinking about the governance side of it, too.
+
+主讲人Mark Brownstein  41:58
+ How do we make sure that the decision making is representative and inclusive? So, and in that way, right, if governors feel that their constituencies, you know concerns, voices are being heard, right? Maybe that gives license to then begin to think about in a more inclusive and integrated approach to how we think about power markets, But the technology is forcing us in this, in this direction. I think you know another wedge, another, you know wedge, or you know camel's nose under the tent is is large load, intermittent policy. Where you know, the data centers are basically forcing the conversation about how you think about integrating advanced resources into a larger market.
+
+发言人3  42:56
+ Let me open it up for questions from the audience. That's this has really been an interesting series of thoughts. I wonder if we could talk a little. So I'm an economist, so I tend to think of energy security as really a question of price volatility or price stability.
+
+发言人3  43:18
+ One thing I'd be, you spoke mainly about power markets. But I think if we think about fuel markets, those are going to persist for a long time, whether it's for marine or aviation or in many places, diesel. So we're going to have that for a long period of time.
+
+发言人3  43:34
+ There's this I think this sense that we're going to have decreased volatility in those markets as a result of alternative sources of fuels like biofuels or power to liquid fuels and so forth. I think I would challenge that a little bit. These are all going to be integrated markets, the prices of the finished fuels are all going to be trading at the same thing, and they're all going to be subject to various disruptions, whether those are droughts in the biofuels or droughts and or supply disruptions in oil producing states or so forth.
+
+发言人3  44:06
+ So I guess this is sort of a long way to say that I'm not particularly optimistic that we would be seeing and especially sort of geopolitical forces as we transmate these transitions are also, I think, likely to see disruptions as we're seeing today. So I guess that makes me say, think that I'm not particularly optimistic that we'll see a reduction in price volatility in fuels markets, fuels, markets will continue to be really important. So I'm not.
+
+发言人3  44:34
+ So I guess that's a less sanguine view about about the sorts of things you mentioned, distributed energy resources and so forth is actually making a difference. In terms of my interpretation of energy security, I think this is something I don't see a big change, at least in the fuels markets over the 40 year horizon.
+
+主讲人Mark Brownstein  44:52
+ Well, a couple couple couple thoughts there, right? So first of all, I take your point. And maybe that's part of the reason why one can be reasonably bullish on electrification and the penetration of electric of electric technologies into the transport market, because the fundamental way to to manage that risk is to move away from that kind of volatility with something that that performs better and is more certain, right, assuming, assuming, assuming the electric system is managed appropriately right? See the last 45min, right? But so one and and I don't, and I and I'm firmly of the belief that we are not at the end state yet of what we know about battery technology okay.
+
+主讲人Mark Brownstein  45:50
+ And in fact, even five years ago, one would have thought it was insane to think about, you know, regional shipping routes being electrified. It's not so insane today. So we're seeing this so electrification one. Two. On the margin, you do see countries investing into alternative fuels and feedstocks because they do see it as a hedge against oil, so open question from your perspective as to whether those markets price.
+
+主讲人Mark Brownstein  46:24
+ Your assertion is as though they'll ultimately converge to a single price. I think some people are thinking that they'll continue to be distinct, that they'll continue to be distinct products, and that I might actually pay a premium for a hydrogen based fuel or a bio based fuel precisely because it helps me avoid the oil price.
+
+主讲人Mark Brownstein  46:48
+ You would know better, but the one thing I will say about both of those things is is that here again, right? Internalizing the the environmental sustainability and climate externalities is going to be incredibly important to making sure it is a fair trade right? Biofuels that are derived from plowing down, you know, rainforest in Indonesia or Brazil are no bargain, and in fact, in some ways worse than just continuing to use.
+
+主讲人Mark Brownstein  47:18
+ You know what I call dinosaur, you know, dinosaur fuel, Okay, right? And we know that hydrogen losses can also have important impacts to the climate. So how hydrogen is produced and delivered, and so on and so forth will also matter. So it requires, you know. And and the thing about both of those things is is is is particularly hydrogen, is is you're right back to the electricity question, right?
+
+主讲人Mark Brownstein  47:46
+ The interdependency of electricity makes me kind of think that again that advanced fuels will be a niche product for maybe aviation and certainly be a product for, you know, petrochemical space. But where electricity can and can that where electricity can't serve it will serve, because if you're going to, if you're going to burn the electrons, make it hydrogen so that you could put it in a ship, why not just put the electrons in the ship directly? Seems to be a more efficient thing to do if you have the technology to do it. So I think the I think the market goes there.
+
+主讲人Mark Brownstein  48:37
+ Hi Ii wanted to get your perspective on.
+
+发言人4  48:42
+ Interconnected regional power grids come from Asia. There's this initiative going on around Asean level Asean power grid, and we think that it's going to help energy security. I understand there are similar structures in the Us, but we'll talk from your perspective. I know it's also really infrastructure heavy.
+
+发言人4  49:03
+ And.
+
+主讲人Mark Brownstein  49:03
+ Capex heavy, But yeah, do you think it's going to help energy security? And how should more countries think about it if, if they should at all, there's no question it will. And again, the paradigm that I'm setting up is not one that preferences, you know, distributed resources over grid scale resources or over investment value. Right again, it's it's. It's the it's the analytics that matter and acting on what the analytics tell you. I won't pretend to know everything about how the Asean countries are thinking about this, but I can. I can, right.
+
+主讲人Mark Brownstein  49:39
+ But I can imagine that were one to do this kind of robust analysis. You would probably end up with at least some measure of regional interconnection, of the type that's that's that's being talked about. My plea here is to not just simply look at one piece of the puzzle, as or should I say, to look at things like transmission or look at large, you know, scale generation as one piece of the puzzle rather than a silver bullet when it comes to thinking about reliability and security.
+
+主讲人Mark Brownstein  50:20
+ I I'm I feel like we hear a lot within these walls about the methane situation and the potential that it could bring to slowing the rate of warming. But I don't feel that that carries over out, into certainly out into the general public or the business community even.
+
+主讲人Mark Brownstein  50:40
+ And what is the what is the opportunity for climate Ngos to kind of band together and deliver a message to the new House and Senate that we'll have that we should be urgently focusing on methane, and I feel like it's like a hopeful message and just ensuring that there is some action taken to meet what we, what we need to see here.
+
+主讲人Mark Brownstein  51:10
+ I mean, I I feel like the climate Ngos could play a role in that. So two things I think has happened over time. One is is the very poor understanding of sort of the the time value of reductions and sort of the you know the appropriate focus, but maybe the appropriate focus, but unfortunately exclusive focus on Co two without understanding that there's this other dial that we can and should be able to turn, which is about short lived climate pollutants.
+
+主讲人Mark Brownstein  51:38
+ So some of this has just been a conceptual error on our collective parts. Some of it has been that you know this within the Ngo community. To engage on the methane issue is to acknowledge that oil and gas production is a thing, and it is a thing that will likely continue for some period of time for many years. The pushback that I would get in the community is is, well, I don't understand why we have to deal with methane abatement because we're going to phase out fossil fuels in ten or 20 years. So why why are we worried about this? I thought, go went Turkey.
+
+主讲人Mark Brownstein  52:14
+ Well, that's that's well. So first of all, my answer to that was is well and and and in those next ten to 20 years, like what we just let this happen. So that was, answer one and then answer two was, yeah, okay. But when you start hanging out in parts of the world that I hang out in, okay, right? That's not going that that's not going over so well. And in fact, even in Europe, right, they're finding guess what? It's kind of hard to wean yourself, you.
+
+主讲人Mark Brownstein  52:44
+ You spent 60 years constructing an economy that was going to use natural gas, and guess what? It takes more than six years to to transition off it. Okay, so so, but I think we're kind of past that if you were at the cop in Turkey over the last two weeks, you in fact would have been very happy to see the amount of voice you know getting presented an issue. And so I'm cautiously optimistic that actually we can see some progress on you know things going forward because I think it's really important to realize that this is kind of a that this is, in fact, kind of a no brainer.
+
+主讲人Mark Brownstein  53:34
+ Can you get the climate Ngos though, to to make some, I think? Well, I think I think you're seeing I think you're seeing a number of them begin to swing in the fact that we now have a global methane hub, that you know, philanthropy funds, that is something on the order of 300 million a year, right? Is an indication that there's been some shift in, you know, thinking over the last few years. And of course, all of the satellite technology is going to make is making this you know much more apparent and will make it much more apparent as new satellites get developed and launched so. I think we're gonna be entering.
+
+主讲人Mark Brownstein  54:14
+ I'm hopeful that we're gonna be entering an age of energy. Pragmatism in the United States is distinct from what we've been seeing over the last two years and maybe even arguably over the last six. That creates some space now to have this conversation in a in a real way, but we'll but we'll see.
+
+发言人4  54:38
+ Hi, thank you so much for this. This was very informative and to do it without slides, which for the first time in months, a talk without slides. That was very nice, but I think you sort of ended your response to Joe with this question, but I'm going to push it back on you a little bit. And I would love to know your response, which is that within the ambit of people who are working in the climate space, there seems to be a large consensus on goals, but there are many different ways of achieving it.
+
+发言人4  55:05
+ You mentioned short lived time, and then there's the whole focus on carbon dioxide, there's adaptation versus mitigation, there's climate justice, global north versus global South. So what is it that you, as an organization, do to ensure that all these sort of diverse viewpoints or approaches to solve this problem are represented in sort of the decisions you make at Edf or like how you allocate resources, and then for us as people who would very much want to be in this space after you have advice on how we can think about, like the multiple moving parts in this problem?
+
+主讲人Mark Brownstein  55:41
+ Yeah, okay, so the one, so the one piece of advice I'll give you right talk to everybody. Listen to everybody. This idea that certain perspectives or certain viewpoints are out of bounds right is not the way to get things done because you can't hope to understand you can't. You can't hope to affect change, right if you're not listening to people right and and that means going out and talking to them. So I spend a tremendous amount of time and my wife can tell you this, I spend a tremendous amount of time on the road. My carbon footprint is terrible. It is okay because they fly so much.
+
+主讲人Mark Brownstein  56:33
+ It's part of the reason why I'm so passionate about sustainable aviation fuel, right? But the reason for that is is because unlike maybe some in my community, okay, I don't think the answer to that problem is not traveling okay, because in the traveling, okay, the time I spent in China, in the United Arab Emirates, in qatar, in Namibia, in South Africa, and okay, right, right?
+
+主讲人Mark Brownstein  57:02
+ That's how I learned. Okay. And and I'd like to think that what I hear and learn is reflected in how I approach and this is part of reason why I'm so passionate about the methane issue, because I do think that this is a major climate solution that actually it's the one climate solution that I've that I've been engaged with where everyone kind of gets it, and it's so meaningful.
+
+主讲人Mark Brownstein  57:35
+ So anyway, so so, so so. All right. So listen, right, learn and listen. Hi, thanks for this presentation. So in the area that you mentioned about local, develop developed sources instead of the wide scale energy markets that's been traditional, what's your take on Smrs as a local developer source? I, I, I am ruthlessly technologically agnostic.
+
+主讲人Mark Brownstein  58:15
+ You know, Smrs have yet to be sort of commercially proven, so to some extent it's sort of like, you know, it's a little bit like talking about flying cars. You know, awesome when they get here. That's happened, hasn't it? Yeah, all right? Let me say one thing about nuclear.
+
+主讲人Mark Brownstein  58:42
+ This is not necessarily specifically germane to Smrs, but I think it does okay. I think as a general rule we spend too much time thinking about the power plant and not enough time about the fuel cycle. I think the fuel cycle is where the challenges are with the technology. I mean, we wouldn't be at war with Iran right now if the fuel cycle was easy to manage right. And the simple fact of the matter is is the fuel cycle, the same fuel cycle that produces civil material for doing the legitimate purposes, the same fuel cycle that produces, you know, weapons grade material. Okay, so before I get too excited about a world of, you know, Smrs all over the place, they could be as safe as could be, and they could be as economic as it could be right?
+
+主讲人Mark Brownstein  59:38
+ I'd want to spend a little more time thinking about what that means for the fuel cycle of nuclear, and are we do we do We think that we can manage that effectively because you know it's all. It's all well and good while you know the United States and France are, you know, processing this stuff? And you know, you know well, sure, the Russians and the Chinese, right? But it's a relatively small group of people.
+
+主讲人Mark Brownstein  1:00:03
+ But when you start giving the ability to manufacture fuel freely around the world, I don't know. That seems to me to be a whole new level of risk factor that maybe needs to go into your model. Thank you, Yeah. Thanks a lot for your presentation.
+
+主讲人Mark Brownstein  1:00:28
+ I like your saying, talk to everybody, listen to everybody. I have one question about the data center. I noticed a map of the data center. The America is the second biggest one, and other countries are Jordan, Bolivia. So is that the data center's map is kind of a so I was actually participating in a discussion on data centers in South Africa.
+
+主讲人Mark Brownstein  1:01:00
+ And of course, on the African continent, there's what 600 million people that don't have access to electricity at all. And so part of the conversation was is, you know, should should should there be data centers anywhere on the African continent if they're so electricity intensive in a place where in a place that's already short of electricity and so there. But interestingly enough, the stakeholders in Africa were saying well, but without data centers, right? You are consigning the continent to be a you know, once again consigning it to be an industrial backwater.
+
+主讲人Mark Brownstein  1:01:40
+ So from their point of view, the question is, is how do you use data center development to build out the infrastructure that provides electricity, not just for the data centers? But for the surrounding communities and region, and so that's where their heads are at. And by the way, right? Maybe some of that comes from capturing some of the gas that's currently being produced in places like Nigeria but or Algeria, but that's currently being flared or vented.
+
+主讲人Mark Brownstein  1:02:12
+ And so let's capture that use it for power generation, right? So that you get electricity for community development, and for and for data center development. It's one of the things that I learned being in Africa a couple weeks ago.
+
+主持人Joe Aldie  1:02:41
+ So Mark, you are in Turkey for Cop 31. You shared a little bit of that with us. In the past week, we've had the Us Senate pass a piece of legislation intended to make it. I'll do the short version, not the 500 page version. Just make it easier to cite energy infrastructure.
+
+主持人Joe Aldie  1:03:01
+ Yep, we'll stop. We'll see what happens when it goes to the House, but there's like some people have good vibes about that. Some people have bad vibes about that. You describe that when you're in Turkey like we're having some really robust conversations about methane. The news, of course, is that at the end of the process, we don't have a formal Un decision as someone who's been to a number of cops before, and I have as well, like we have a sense of sort of like what are the deliverables we care about.
+
+主持人Joe Aldie  1:03:34
+ Coming from a cop, I think it's personally less important we get a decision out of the formal Un process now than it would have been in the past, but I'd like to hear sort of your take on like what were sort of good vibes coming out of Turkey, what were bad vibes? And how do you think going forward here in the Us positive or negative view on like where we go forward, when it comes to infrastructure, the framework and the rules that are going to govern, how we cite energy infrastructure.
+
+主讲人Mark Brownstein  1:04:01
+ So a couple of things. So you know increasingly, Joe, you've you've been to these things. So you appreciate the fact that increasingly, there's actually these cops are really two events rolled into one, right? There's sort of the official government to government conversation that happens. And then there is the you know, depending on how you want to characterize it, sort of the civil society conversation or somebody even say the circus right that goes on around it And and probably to describe it as a circus is to be a little flip, because actually it is a very valuable conversation that's happening.
+
+主讲人Mark Brownstein  1:04:37
+ And so so I kind of share your view that increasingly, the government to government stuff is less important than what's than the conversation that's happening in civil society, because so much of this is going to happen, because civil society broadly defined engages. And there I was cautiously optimistic.
+
+主讲人Mark Brownstein  1:04:57
+ Of course, it's a little bit of a self selecting crowd, right? Right? You know people who want to do something on climate change all showed up there so you you don't want to overread the significance of the room. But but you had people from around the world there, even from places like Saudi right, who were talking about, you know, advancing clean energy technologies, talking about methane abatement, yes, in some cases talking about, you know, carbon capture and storage or carbon removal.
+
+主讲人Mark Brownstein  1:05:28
+ Okay, from my point of view, it's all fair game, and and so that was very encouraging and it wasn't just policy people talking. There were people there who represented actual businesses and financing and so on and so forth. So that was all good. I would say that the room was buoyed by the fact that in rapid succession you had the elections in Brazil and then you had the Us midterm elections, both of which sort of indicated right that two major economies, well, in one case, one major economy wasn't going to suddenly shift radically in an unconstructive direction.
+
+主讲人Mark Brownstein  1:06:11
+ In the other that maybe some a new center of gravity. Let's put it like that was was beginning to emerge in the United States, and that's very consequential. I don't know what's going to happen to the permitting bill. There's some really good stuff in there, including some of the kind of stuff that I alluded to here. One could make an argument that if the permitting bill passes, some of the very stuff that I was talking about here might already be taken care of.
+
+主讲人Mark Brownstein  1:06:41
+ Maybe not as comprehensively as I would like to see, but we'd be on that path so it would beg the question. What more would you hope to do from from an energy act? But but then there's also some, some still some pretty bad stuff in there, right? There's there. As I understand, there's a provision in there that basically says that once you get a permit, that project is exempt from any effort to monkey with the terms of its performance up to and including new regulation or even new law that comes into place right, like you couldn't revise the Clean Air Act and hope to apply those pollution standards to a to a power plant that had been, you know, had this.
+
+主持人Joe Aldie  1:07:24
+ Safe Harbor.
+
+主讲人Mark Brownstein  1:07:25
+ It's not a good idea.
+
+主持人Joe Aldie  1:07:30
+ So, looking forward, we do have a dramatically different Us Congress. We have also fundamental change in political leadership in many of the state houses around the country. Climate was not a major topic of this election season. The fact that you came here, someone who's been working on one way or another on climate change for decades, and you focused your remarks on how we think about energy security, energy reliability, affordability.
+
+主持人Joe Aldie  1:08:01
+ I think, reflects the political moment we're in and signal that there are things we can do that are important that people want on those dimensions that may make some progress, but would not be, as I interpret your remarks but not be sufficient to fully address the challenge of climate change when you sort of look forward over the next couple of years, where do you see there being potential progress on any of these dimensions that will have positive spillovers when it comes to climate change?
+
+主讲人Mark Brownstein  1:08:30
+ So, on that first point, maybe maybe maybe slides would have been in order, right? Because it might make me clarify, I'm saying under under the business's usual construct, right, energy security trends us in the right direction, but won't get us anywhere close. Okay, I guess what I was suggesting is is that in a more robust risk analysis, we may not get all the way there, but I think we'll get closer. And but but how I mean, if we think we wanted?
+
+主持人Joe Aldie  1:09:01
+ Be the net zero by 2050.
+
+主讲人Mark Brownstein  1:09:02
+ I don't know. I don't know. I mean, I mean, who who here is doing modeling and wants to work with me on all right? Okay, there you go all right. I got all right. I mean, I don't. I don't, you know, I don't know, right? But but the point, but I guess the point is is that look climate is an is an is an existential issue in the same way that energy access and affordability is an existential issue. Okay, and and I guess what I'm saying is is you can't have a good understanding of energy security unless you're taking all of those existential variables okay, including cybersecurity and everything else.
+
+主讲人Mark Brownstein  1:09:51
+ And looking at them, you know together, right, the problem that we run into is is that people are making decisions about investment in energy systems, and they're either either by by misconception or cynicism. They're taking all of that climate stuff, all of that climate science stuff, and putting it on the side.
+
+主讲人Mark Brownstein  1:10:14
+ And by the way, I'm not talking about just putting a you know, a price on carbon in your model, right? I'm talking about like looking at the climate science as we understand it today and goes like, well, what really happens when the sea rises 10ft in the next? Whatever, you know, being a little flip here. But right? What happens when when these phenomena come to pass right? How is that going to affect the reliability of my system? You know you have to internalize this in some fashion, and I think that when you do right, that begins to to, to, to to to get a better set of decisions.
+
+主持人Joe Aldie  1:10:51
+ Okay, so before we wrap up, let me note, it's the last seminar of the semester. Good luck to all of our students as they undertake their exams and their end of semester writing projects and so on. I'd like to thank Liz Hanlon, Ricardo Mora, Yibi Fu for all their help throughout the semester in organizing the seminar. And finally please join me in thanking Mark Brownstein for his remarks and thank you so much.
+

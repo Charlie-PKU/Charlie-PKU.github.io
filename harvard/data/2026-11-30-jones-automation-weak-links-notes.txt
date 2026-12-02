@@ -1,0 +1,1155 @@
+经济学论文作者  00:00
+
+ Is that automation's been going on for a long, long time? It's not a new thing. It's part of the balanced growth that we've seen for hundreds of years. So humans, the horses, the ploughs, the tractors, the Gps automated, combines And in that long list of automation, Ai is, in some sense the latest version of automation, and that's that's kind of irrelevant and that it suggests maybe by looking at history, we can learn something about the future. So that's the that's the approach we're going to take in the paper.
+
+
+
+经济学论文作者  00:33
+
+ It's definitely not the only approach you can take, you say Ai is completely different from everything we've seen before, and we need to do something else, and I'm sympathetic with that view, too. But this is this is what we're doing in this paper, so we're going to write down a task based production model. Importantly, it's going to feature weak links, so this is substitution less than one. I'll make a big deal out of that.
+
+
+
+经济学论文作者  00:54
+
+ We're going to use Ba and Bls data to measure things, and then it turns out we need one more thing in order to answer this question, How much past automation and here you know it's a heroic measurement. You might call it crazy. We ask Chatgpt and Claude questions, and we let it, you know, we ask it in a way that we think we're getting something useful.
+
+
+
+经济学论文作者  01:19
+
+ And in particular, we did measure the automation rate. So each year, some fraction of stuff that's done with labor gets automated, and the right way to think about it is what fraction of labor costs get automated each year, and you know the wage is going to change so the labor share can be constant, even though you're constantly automating 2% of tasks of labor costs. So roughly what we find and you'll see the heterogeneity, something like 2% of labor costs get automated each year.
+
+
+
+经济学论文作者  01:51
+
+ You plug that number in, and it lets us answer some interesting questions. And then the second half of the paper says, Well, let's take what we learn from this history of automation and run it into the future, thinking Ai is just the latest form of automation and see what Ai implies about the future of growth. So what do we find so so?
+
+
+
+经济学论文作者  02:13
+
+ First, what is automation? Where we'll get to is that automation is replacing slowly improving humans with rapidly improving machines on an ever increasing set of tasks. In each of those you know, phrases is going to have an important thing to contribute to the story, And then when we define automation that way, the majority of growth is due to automation machines.
+
+
+
+经济学论文作者  02:40
+
+ Getting better is what's driving economic growth in our measurement exercise, and it's probably, I think for my taste, we get too much of that. I wish it were a little bit smaller, and you'll see what I mean by that in a second. But that's what the way we look at the data says.
+
+
+
+经济学论文作者  02:57
+
+ Humans are going to get better slowly. I'll say more about what I, what I mean by that later and then what about the future? So much to my surprise, in some sense, I'm I'm the straight line on a graph, you know, 150 years person. No, when we look at Ai and the future growth explodes, the explosion is coming, and it's driven by this flywheel effect. That new ideas help you automate more things and automating more things gives you new ideas. Well, how could we have had constant growth for 150 years if an explosion is coming and happening? Well, Michael Kremer's history paper when he was a graduate student here answers that question.
+
+
+
+经济学论文作者  03:39
+
+ Explosions can just be incredibly slow, and in particular, in our setup, weak links slow down the explosion. So things are exploding. They've been exploding for 150 years and explosions can be slow. Okay, I'm going to skip the literature. I will say this paper by Ben Jones and a graduate student has been very influential in in our thinking relative to the literature and say our contribution is to like measure things and put numbers on things. We got a lot of theory papers and it's time for some measurements.
+
+
+
+经济学论文作者  04:19
+
+ That's what we're trying to bring here. Okay, so let me start with a really, really simple toy model that gives you kind of half the intuition for what's going on in the paper. And the toy model is you don't need elasticity. Less than one is enough, so weak links, so producing stuff, think about Apple. Producing the next version of the iphone requires the successful completion of a bunch of tasks.
+
+
+
+经济学论文作者  04:47
+
+ And if you fail in any one of those tasks that can reduce the value a lot. Not completely zero, Maybe, but but a lot and a lot is enough, and a metaphor that shows up in a lot of my work lately that I'll carry through here is a chain is only as strong as its weakest link. And in some sense, the idea is, well, if you if you have a chain with 20 links and you make 17 of the links really strong, that's good. But it doesn't really change the last three links that are bottlenecking you, so you kind of have to.
+
+
+
+经济学论文作者  05:22
+
+ You have to strengthen all the links in the chain to really see the benefits that's going to come out pretty good. So the simplest version of one of these production functions and this is just a special case of the Ces set Sigma equal a half and you get a harmonic mean right a harmonic mean so one over y is one over x R plus one over x Easy let's start out with x R equals one and x Easy equals one right so so Y is a half.
+
+
+
+经济学论文作者  05:49
+
+ You can see a couple of things from this production function already. First of all, if you make x Easy Infinity, you don't get infinite output, production is bounded on each of its inputs, and then if x Easy, your output would just be x hard, if x Easy were infinite and then if x Easy is even less than infinity, then Y is less than x hard, so there's a really precise sense in which Y is less than the the smallest of the x.
+
+
+
+经济学论文作者  06:17
+
+ You're limited by the the ability standard Ces with Sigma less than one is going to have this property. That's what we're going to look at. And weak links, importantly, are the key source of scarcity the way we look at things, and that has really important implications, potentially for capital share, labor share. And so I'll come back to that. Okay, so so. If you hang out in Silicon Valley at all, or if you read Ai Twitter, you will have encountered the idea. Or maybe if you just use Chatgpt or Claude, you'll encounter the idea that we're in the process of automating software engineering, right?
+
+
+
+经济学论文作者  07:00
+
+ Software engineering, you know. People at Anthropic don't write code anymore. That's not quite true. Maybe 90% of code is written by Claude. You know what if we fully automate software engineering, what happens? That's too vague of a question to answer, but there's a closely related question that's actually easy to answer here, which is what if we infinitely automate software engineering on every task that software does today? How much richer would we be if you make this infinity that just becomes zero?
+
+
+
+经济学论文作者  07:35
+
+ So there's there's a way to get some some purchase on that question. And in particular, suppose S is some task's initial share of costs, and you like the share of cost tasks done by software todayear-on-yearou infinitely automate all those tasks. It turns out the factor by which output goes up is one over one minus S to some power that depends on Sigma. And if Sigma is well, if S is small, this is approximately one plus, Sigma one minus Sigma Times S. And if Sigma is a half that that you know coefficient is is one, so it's one plus. Sso in particular, software as a share of Gdp is about 2%. If we had infinite software and everything that uses software today, according to this formula, we'd be 2% richer, right?
+
+
+
+经济学论文作者  08:26
+
+ Not a ton richer. Why is that? Well, it's all the other weaklings you're limited by.
+
+
+
+发言人2  08:32
+
+ It's just Chad. Are you going to get to not automating existing things but making new stuff and new innovations because of the automation? If that software solves some problem, existing software doesn't?
+
+
+
+经济学论文作者  08:43
+
+ Yeah, yeah, yeah for sure. So so the last bullet point of what your software is to do.
+
+
+
+发言人3  08:47
+
+ Sorry, that's gonna be the pain.
+
+
+
+经济学论文作者  08:50
+
+ So so this is limited by exactly the thing Jason identified. Yeah, so so, so so that's kind of so yeah. Presumably, if software were that good, we'd start using it to do more things and that that would change this answer. And that's why we, you know, need need a lot. There's there's one more thing you can get out of this formula, which here let me put the spending share.
+
+
+
+经济学论文作者  09:15
+
+ So that's the S. And here's the factor increase from infinitely automating 25% or 50% of your costs. And I've setting the elasticity of substitution low here equal to.2 I'll talk about where that comes from in a second and you know, now you can see the formula.
+
+
+
+经济学论文作者  09:33
+
+ Yeah, you infinitely automate 2% of costs. It's like less than 1% higher output. You infinitely automate 50% of costs, only 19% higher output if Sigma is is.2. In fact, if you want to double output with infinite automation, you need to infinitely automate 94% of costs.
+
+
+
+经济学论文作者  09:56
+
+ Then the last 6% gives you infinity, right? So you can see one over one minus s. If S goes to one, this goes to infinity, but for Sigma .2 it goes to infinity incredibly slowly right now. Notice another thing, if Sigma were close to one, it's going to go faster. Actually I have it's going to go faster. In fact, if Sigma were one. It would be infinity already, right? And this is in some sense why I think Sigma is less than one, right? We don't think that having Infinite software on something that costs has a 2% cost share that would give us infinite Gdp right? Because the weak link thing is really important.
+
+
+
+经济学论文作者  10:42
+
+ So Sigma less than one, I think, is the right way to view production functions one other. One other thing you can see in this graph now suppose, let me interpret the horizontal axis is time instead of cost shares and a simple way to do it. Suppose each year we infinitely automate 1% of costs. So we start here after 25 years. We're here. After 50 years. We're here 75, a hundred right? This is a log scale. So notice for the first 50 years, maybe even for the first 60 years, right? It looks like a straight line on log scale. It's an explosion that's happening.
+
+
+
+经济学论文作者  11:23
+
+ But it can look like a straight line for a long time. And then the explosion can become quite sudden. So this is going to be in some sense. How, how the paper works now notice two important things. What's the right value of Sigma? If Sigma is.9 this curve looks very different, and how fast do we move toward automating stuff? And by the way, we're not really infinitely automating stuff, so you can see there are a bunch of loose ends. We need to tie up with the model. But loosely speaking, this is what's going on, I think.
+
+
+
+发言人2  11:55
+
+ So with another word that you put the Sigma small on the utility or on the production function. I guess on these there are a bunch of things that are priced at zero, right? A bunch of services that are priced at zero right now, and so then it's a question are are are utilities infinite? We consume a limited amount of those things, but the courage of probably comes from utility, they're not from production.
+
+
+
+经济学论文作者  12:17
+
+ Yeah, I think I'm going to make a statement that's surely not correct, but for effect, every function is bounded, everything is bounded. You see to the one minus gamma over one minus, gamma is gamma bigger than one is bounded. I think bounded functions are the way to think of more things in economics than we're used to thinking about, and that would be an example, Yeah, you can have infinite amounts of some things.
+
+
+
+经济学论文作者  12:41
+
+ The next graph, I'm going to show you, you and I have infinite computing power in our pocket. We're not infinitely productive as researchers, right? Why? Well, because all the other weak links, right? The computer can invert matrices like nobody's business. But we still have to figure out what data to put in the matrix, what theory we're trying to test, what model we're writing down, et cetera in those things are the are the weak links.
+
+
+
+发言人2  13:04
+
+ But the sigma that you put a point to is thinking about that production.
+
+
+
+经济学论文作者  13:07
+
+ Yeah, this is our production function here. Yeah, yeah, so so part of it is what fraction of.
+
+
+
+发言人3  13:18
+
+ Tasks we can be automated altogether because for some reason of it, there's a remaining 10% of tasks the human relationship sense of.
+
+
+
+经济学论文作者  13:28
+
+ Sense of belonging? That's not sorry. I'm becoming very soft, but things do exist. It's 10% of what makes our currently our utility and it's going to become 100%. Yeah, and then we plateau, so that's what you say. Yeah, so how would you get any discipline on on that a max maximum share? Is it one or is it.9 And that's a that's a you know, physical difference between the two?
+
+
+
+经济学论文作者  14:02
+
+ Yeah, let me delay that one for 45min, so that's coming toward the end. Maybe for 30min, that's definitely coming in any way to know, or how would you? Let's wait? It's better to another. Another cool fact before we get into the the full model capital share versus labor share, right?
+
+
+
+经济学论文作者  14:27
+
+ Fascinating to economists for the last decade or more. Notice within capital labor you could break it down. What's the skilled labor share versus the unskilled share college versus non college within capital? What's the equipment share versus the structure share within equipment? What's the share for information technology? What's the share of factor income paid to computers? Okay, turns out you look this up in the right spreadsheet on the Bea Web page. No manipulation of the data at all is required. What's happened to the factor share of income paid to computers?
+
+
+
+经济学论文作者  15:01
+
+ Right? Notice, there's a P Times q issue here. q is going up like crazy. Computers are everywhere. P is going down like crazy, which one dominates. So if you look at the data, it's interesting because during the 1990s, the share is rising. It peaks at just under four and a half percent in 2000, in the middle of the.com boom. And then since 2000, it's fallen by a third right? So P types q for the last 25 years, the P falling has dominated and notice this is exactly what a weak link model would say. Computers are everywhere. They're not the scarce thing. They're the plentiful thing. And so the factor share the scarce stuff is rising.
+
+
+
+经济学论文作者  15:44
+
+ The factor share, the plentiful thing is falling. That's exactly what a weak link model would say. Just 1s. One other thing. Though you want a model that can match this as well, and these task models can do it what the task models say. With elasticity of substitution less than one, as computers get really, really productive, their price falls and the price of human labor as computers take over more and more tasks.
+
+
+
+经济学论文作者  16:09
+
+ The factor share can rise, so there's a race between two forces. Computers doing more tasks causes the capital share to rise, computers getting cheap causes the capital share to fall, and at any point in time, either of those forces can dominate. Historically, it looks like they're taking more tasks first, then they getting cheap. It wouldn't surprise me if the next five years with Ai it goes up again, right?
+
+
+
+经济学论文作者  16:30
+
+ Ai is being applied to more and more things. Maybe it's going up, I don't know, but the model allows both of those things to happen market.
+
+
+
+发言人3  16:36
+
+ Was there a change in this period about how software services were were computed in the national accounts? It might change.
+
+
+
+经济学论文作者  16:46
+
+ Yeah, there is, they went backwards and fixed it in the past, so it's all consistently measured. But the question is, software and intellectual property products are those fully expensed and taken out or do those you know show up in investment, and now they show up in investment? So yeah.
+
+
+
+发言人3  17:03
+
+ So this is taking the investment part and just computing at a given interest rate a share of.
+
+
+
+经济学论文作者  17:08
+
+ It's measuring the stock rather than the flow. So it's it's, you know, measuring the K and multiplying by some R that's probably applied to all the economy.
+
+
+
+发言人4  17:16
+
+ Does it matter ifa lot of the income paid to it is some form of rent or monopoly profit or first mover advantage that seems to be omitted in your P versus q competing story?
+
+
+
+经济学论文作者  17:32
+
+ Yeah, yeah, this is just the measure, and could it be markups instead of automation? Absolutely. Maybe maybe markups are rising here and markups are falling here or markups and market power would be that's the traditional view of the capital share, I'd say more than the automation view, but here, yeah, so that could be going on for sure.
+
+
+
+经济学论文作者  17:52
+
+ I don't. Okay, all right? So so. Let me show you the measurement part of the paper, and then we'll get to the the future part. Okay, so the measurement part, this is just a standard vanilla task model from Assimov to Restrepo or whatever unit measure of tasks, elasticity of substitution. Sigma tasks can be produced with capital or labor with perfect substitutes.
+
+
+
+经济学论文作者  18:20
+
+ The the machines and the people have productivities that are idiosyncratic to the each task, and they change over time. So if we've got 400 tasks, you've got, you know 800 of these productivity terms floating around at each point in time. So there's there's a lot of stuff to measure, and we're not going to go to measure all of it, But you know we're going to make some progress.
+
+
+
+经济学论文作者  18:46
+
+ Importantly, we're going to assume Sigma is less than one, so tasks are complements. And as Ias I've played around with this model of fair, I think what gives it a lot of a lot of power is it allows an interesting interplay between complementarity and substitution, right? So you've got complements here and substitutes here.
+
+
+
+经济学论文作者  19:10
+
+ Perfect substitutes which is not that important and so you know relative to a standard Ces. If you just had Ces you can have either or complements or substitutes here we can have both and that I think is partly why the task model is is so useful. There's some amount of K that you have to allocate across the different tasks some amount of L you have to allocate, and then for now the z, the K T K L are exogenous.
+
+
+
+经济学论文作者  19:38
+
+ What is the z? The z is going to be all other sources of growth. So the sources of growth here, the K go up, the L go up, the z can go up, the z is going to be like the solar residual, We're going to calculate it to explain everything else and then ask how much of growth is due to each of these components.
+
+
+
+经济学论文作者  19:56
+
+ Historically, we think of this, this model, the way I've written it down as applying to a sector, so think about this as applying to agriculture or retail trade or software or computers. We're also going to apply to the private business sector.
+
+
+
+经济学论文作者  20:14
+
+ A question that kind of was alluded to earlier was what about the measure of tasks here? We've got a unit measure of tasks and you might say, wait, don't we think the number of tasks is growing? We didn't used to have computer repair as a task and now we do have computer repair, so there are two ways we can deal with that. Let me just say, say first of all, at a big picture level with Sigma, remember that the gains from variety in Mark's papers it's variety to the one over Sigma, minus one if, and that's love of variety. If Sigma is bigger than one, if Sigma is less than one, it's hatred of variety.
+
+
+
+经济学论文作者  20:55
+
+ You don't want to add new weak links to the production function. That would be bad, not good. And so if Sigma is less than one, you don't want to increase this, so that's why we're not allowing that to be something that increases you. You want to add new stuff wherever you have substitutes okay, and so there are two ways we can add new tasks. The way we're going to do, it is think about new procedures and new procedures are going to be it's replace this function with this right you can invent new ways of using machines or people to produce, you know agricultural services to plow the field right, you use, use the hoe and then you use the tractor and then you use the fancy Gps enabled tractor right?
+
+
+
+经济学论文作者  21:41
+
+ You can invent new of these things because this is substitutes. Varieties are good here and you'll notice that you know this function nests this one because you're only choosing the best one. So let s K I t till to be the best of these and S L I t till to be the best of those so new procedures works fine. That's the way we're going to do it.
+
+
+
+经济学论文作者  22:04
+
+ The other way we explored is you can add another Ces above this, so new varieties, right? And those varieties can have elasticity of substitution bigger than one, and then you can have logo variety, you can add new varieties, and the new varieties might be produced with new tasks that didn't exist before. If that would also be fun. We plagued with that you know it kind of works in the sense that you can get formulas, it just requires more assumptions and it's messier, so this seemed like a simpler way to go, and this is the way. Representing, I'm going to come in for a new task to essentially have like negative productivity because you always have like free disposal, you don't have to, you should be able to use whatever subset of tasks you want, you have to be careful.
+
+
+
+经济学论文作者  22:52
+
+ So so notice, like the back when Romer and you know was using Dixit Stiglitz to write down the growth model, right, you could have a variety being consumed in in zero amount because the exponent was positive here. If you said you know this goes up to N or something, and it's just initially where at n one and later, where at N two, if it's really like a zero, you would have had zero output. So these tasks are all essential, and so if you're going to add more essential things, that's actually a bad, not a good. Now, you could put a benefit term out here and say, as we add more essential things somehow that shifts the production function, but that therefore not do that Okay.
+
+
+
+经济学论文作者  23:38
+
+ Perfectly competitive sector representative firm allocate your the amount of K and L that you hire across the task, the usual formula applies. Basically use capital on the task that its productivity per dollar of cost is bigger than the productivity per dollar cost of using labor, right?
+
+
+
+经济学论文作者  23:58
+
+ Let the set of tasks that use capital be Omega K set of tasks that use labor. Omega L Beta is the measure of the set of tasks that use Capital One Minus Beta the complement. If you're, you know, indifferent, right and you automate, this is sort of a Dornbusch Fisher Samuelson type of the comparative advantage, the relative productivity is just equal to the factor price ratio.
+
+
+
+经济学论文作者  24:25
+
+ Okay, and it could be that this comparative advantage across tasks is monotone and there's a single crossing you don't need that. You can have multiple crossings and other things, and for technical reasons it's good to have that. But this is the picture to keep in mind if you want to understand the paper you know you automate. Use capital down to the point where this comparative advantage equals the factor price ratio that gives you the fraction beta on Capital One minus beta on. Okay, first result and again this is this is well known in the literature. This task model has a near Ces representation, right it's not quite Ces, even though it's tempting to call it Ces, which is when you when you allocate capital labor to different tasks.
+
+
+
+经济学论文作者  25:13
+
+ The reduced form production function is Fof B K a L where it's Ces in B K and A L on the surface B depends on the average productivity across the tasks that use Capital A is the average productivity on the tasks that use labor and the zs. I've collapsed into the A and B okay, so this is this is a relatively familiar result. It puts things in Ces space, which is nice because we know what the formulas look like, you know what the factor share formulas look like.
+
+
+
+经济学论文作者  25:43
+
+ So for example, here the factor share paid to capital is just Bk over yide to the Sigma minus one over Sigma and in particular notice because Sigma is less than one and increasing B lowers the capital share having compute be really, really plentiful and Sigma less than one lowers the compute it's not.
+
+
+
+经济学论文作者  26:06
+
+ Why is it not Ces well because if you change R over W, you change the automation sets right, so that's the way if the automation sets were held constant it would be Ces, but in reality you're going to change what you automate and that breaks the Ces.
+
+
+
+经济学论文作者  26:27
+
+ It's useful, did I define the weights yet? No, it's useful to find some weights, Omega K and Omega L. These are just what share of labor is used on each task or each capacity use on each task. These are just, you know, these first **ty capacities, The second formula is the growth rate of B and the growth rate of A so you know B. If you want the growth rate, it's going to be the growth rate is z. There's going to be a change in the step in the growth rate is like the same for a so the 4th, the growth rate of C, there's the growth rate of the average S K where it's the growth rates are averaged by the weights, and then there's the change in the set, and I'll come back to this term.
+
+
+
+经济学论文作者  27:13
+
+ In a second, A has the same thing, the growth rate of C, the average growth rate of productivities on the tasks weighted by their shares and then a set switching term notice the set switching terms are almost the same except the sign, right?
+
+
+
+经济学论文作者  27:29
+
+ So what's going on? So as you automate more things, you're using K on a larger set of tasks and using L on a smaller set of tasks. So capital per task on average goes down labor per task on average goes up, and so it's as if you have kind of yeah, labor per task going up, it's like having a higher A so that's why this term is positive capital per task going down. It's like having a lower B, and that's why this is negative. So a point that Ben and Philippe and I made in our paper is an increase in beta is simultaneously capital completing and labor augmenting this negative I'm going to come back to in a second.
+
+
+
+经济学论文作者  28:15
+
+ Okay, now let's what's the basic difference between capital and labor? So far, None, right. I just said there are these two factors you can use. They have different productivities so K is you know K is good on some things lis good on on other things. Yeah, capital could be accumulated, labor can be accumulated, They're just different factors. Automation, We're thinking of automation going in one direction again, and most general model doesn't have to could go the other way you could. You could get really good at using labor on some tasks relative to capital, and you could de automate. We're kind of ruling out that case, partly based on the data we look at.
+
+
+
+经济学论文作者  28:57
+
+ But the way to think about it in our model, we're going to find the hat is big, the hat is small, and so you switch to using capital whenever it gets cheap enough, and that's kind of the way things should. Okay. So so we're going to measure the A's and B's now data is sort of standard sectoral data 19, 87 for the present for the the Va sectoral data, and then 1950 to the present for the private business sector and agriculture.
+
+
+
+发言人3  29:36
+
+ Could this effect be potentially offset in a directed technical change environment? Because I feel like if the returns go down in the capital sector, I would direct my or like. Maybe it depends on the assistive Constitution. Direct my research effort towards, like the labor augmenting.
+
+
+
+经济学论文作者  29:53
+
+ This could potentially right? Totally, it totally could. The first half of our paper that the technology is exogenous. We're just the first half is just measurement. So I'm going to tell you what we measure in the data, which could be consistent with what you're saying at the the second half of the paper.
+
+
+
+经济学论文作者  30:12
+
+ We're going to write down a model that shuts off the effect you're talking about, but you could write down a different model that would have that effect. So that's totally a fair point. You'll see it's the spirit of what we knew we're going to push against what you say, but an interesting point to consider.
+
+
+
+经济学论文作者  30:31
+
+ Okay, Sigma Sigma, I've already told you is is very important from that first figure. How important are the weak links? If it's Cobb Douglas, you know, getting an automation of 2% of costs gives you infinite Gdp if it's Sigma is really low, very small.
+
+
+
+经济学论文作者  30:46
+
+ So if the automation set were held fixed, Sigma would be the elasticity of substitution between capital labor that people have tried to estimate in our model. Since automation can adjust, Sigma is less than the elasticity of substitution between capital labor.
+
+
+
+经济学论文作者  31:04
+
+ So whatever we measure in the literature for capital labor, Sigma is smaller. How much smaller? Who knows? So that's a weak link in our in our thinking right now, what's the estimates of capital labor elasticity in the literature? Allen, in a related paper, finds .4 to.5 There's a Meta analysis by Gersh at Al. And and their thing is, you might think Yeah, 5 is the number we commonly use the public. The published studies on average, look like.5 Gersh and say, but be careful. There's a publication bias. In other words, suppose your standard error is.2 well then if you estimate A.2 the T stat is less than two, you don't get published.
+
+
+
+经济学论文作者  31:49
+
+ If you estimate a.5 or A.6 then you get published, so when they correct for that, they say.3 is is their their guess. So we're going to pick a number less than.3 and.2 is the first significant digit less. So that's what we go with. There's a nice paper by Merk Demer and co authors that estimate the elasticity across tasks for software and find.2 So these two numbers are kind of why we like.2 but we could totally be wrong about point. Two low numbers fit the data better in some sense that I'll try to explain, but yeah, it may be wrong. It's an important number. A lot of the papers that do the task based model set it up like there's a hard automation constraint that's always binding.
+
+
+
+经济学论文作者  32:35
+
+ So you know you can't even go to the indifferent point where the fee ratio equals that. So that's a lot of the Askman and Strip papers. Do that in that world. You can still imagine that like that hard limit is growing, but you'll get that Sigma and the Lsc have labor the same in the model. Yeah, yeah, yeah, yeah. So the Adyan, Jones and Jones did it that way, too. For this paper, we realized, and I'll explain one in just a second. There is another way to do it.
+
+
+
+经济学论文作者  33:01
+
+ It's equally plausible, and we're doing it the other way here where? So the question is, beta is beta. Some exogenous thing that's driven by some other process or is beta endogenous to the psyches and the psychels here it's going to be. You saw that condition you use capital whenever it's the cheaper thing, and beta is just the endogenous outcome of that. Only you could say no. There's a separate process that determines beta like like like, like you said, a lot of the literature included in our paper did it that way. First, I actually think this is nicer and it has one really important reason for using it.
+
+
+
+经济学论文作者  33:39
+
+ They're both useful in approaches.
+
+
+
+发言人4  33:42
+
+ So human capital accumulation loads on to the size and you're just leaving for or does human capital accumulation part of the case?
+
+
+
+经济学论文作者  33:50
+
+ Human Capital, our paper is going to use Tfp data, and the human capital is in the L and it comes out of everything we do, so human capital is just outside of our paper, It's in the L. It's just kind of with the Bea when they calculate total factor productivity and I'm going to this kind of right now, but yeah, we're not.
+
+
+
+经济学论文作者  34:09
+
+ We're basically using Tfp data, so the human capital is okay. So point.2 is the number we're going to use, how do we measure things so output per efficiency unit of labor and factor shares? So the Va gives us factor shares, ignoring the markup issue.
+
+
+
+经济学论文作者  34:28
+
+ So we're setting markups to zero, and then that the factor share equation tells you how to measure the A and then the usual growth accounting formula says the growth rate of Y is the share weighted average of effective K and effective L that tells you the Tfp growth output minus capital minus labor with their weights is S K B hat s L A hat. So here we had a if we see Tfp and we see the factor shares and we see a we can get B Okay, so that's where the A's and the B's come from. You need to see the factor shares, and you need to know the elasticity, right?
+
+
+
+经济学论文作者  35:06
+
+ But once you know that you've got the A's okay. So so here's private business sector Tfp growth just over a percent per year growth a day 2% per year capital share, a third, labor share, two thirds growth in B negative. The growth in B being negative shows up a lot, right?
+
+
+
+经济学论文作者  35:31
+
+ It's in half the sectors we look at here, the growth in B is pretty small for agriculture. It appears to grow in E as big and what's going on there. We'll go back to this equation, right? The growth in B has the the solo residual thing see, it's got the machines getting better and then it's got a negative term, right?
+
+
+
+经济学论文作者  35:54
+
+ If you're automating a lot. If beta dot is big, that capital completing can cause B hat to be negative, so B hat negative is totally possible within our model. And in fact, it's what you see for the private business sector as a whole. If for retail trade and software, half the sectors have a negative B, that's a sign of automation, right? It's a sign that you're switching stuff from labor to capital a lot, potentially in the lens of our model. So Alvin Young was the one who first identified this negative B, and it's exactly what a task based model predicted notice. By the way, that relatively like Green and Herczen or papers that say computers are just a higher B, well, it would have a very hard time fitting this fact that hey B in the data is negative, the task model and it's like you're moving capital to to task which is less productive.
+
+
+
+经济学论文作者  36:48
+
+ So it's overall productivity to the way you don't need, the less productive that it is true that it's less productive, but it's just the switching means capital per task is going down. But capital is being stretched more thinly, so capital per task is going down. And that's like a lower efficiency units of capital, you might think. Is this driven by the factor? Share? No, The factor shares are pretty stable once the factor shares are stable, The 1.2 here is a weighted average of 1.9 and some number right? That number since 1.2 is less than 1.9.
+
+
+
+经济学论文作者  37:27
+
+ You know, at plausible factor shares is is going to be is going to be, so it's not. If the factor shares are stable, it's invariant to Sigma. That's what I wanted to say. It's not driven by low. Okay, this four over six I think used to be true in this one sort of sense. Okay, so that's kind of a sign that the signal less than Y the increase in beta is is is is relevant, Okay? So using Proposition two, you, I just told you, Tfp growth is the weighted average of the B's and the A's. The B's are the size, disease and an automation term that for the A's Tfp growth has four four things that are driving machines are getting better, the humans are getting better.
+
+
+
+经济学论文作者  38:13
+
+ There's everything else left out of the model could be variety growth could be rising misallocation, whatever quality improvements. And then there's the automation effect, which is the switching from using L to using K. Okay. So, to answer this question, where does growth come from? How much is automation we have to measure each of these four terms?
+
+
+
+发言人4  38:38
+
+ Just something is factor share constancy, an assumption or a result.
+
+
+
+经济学论文作者  38:43
+
+ No, no, that's it's neither. It's just measured from the data. And for the private business sector, it's pretty constant. You know. It's kind of changed a little bit recently. But as you look forward, which I think is, is this holding down the backward? This is history, right?
+
+
+
+经济学论文作者  38:57
+
+ Yeah, yeah, we haven't. We're coming to the this is just measure.
+
+
+
+发言人3  39:01
+
+ Yes, when you do it, you talk about it in the model. You're going to have this other force like this directed Innovation force is is not there. But how do you deal with that in in the data in the sense that there could have been periods of time where there could have been more capital accumulation like?
+
+
+
+经济学论文作者  39:19
+
+ Yeah, so that's a lag here. Our measurement exercise totally allows because we're just taking the site here. We're just measuring these from the data, you know, we measured this. Now. I have to tell you how we're going to measure this, but these are endogenous in the world and changing.
+
+
+
+经济学论文作者  39:34
+
+ For some reason, we're going to measure how they're changing and then.
+
+
+
+发言人3  39:37
+
+ How do you separate how much of that is the capital accumulation versus the the negative B.
+
+
+
+经济学论文作者  39:43
+
+ Well, the capital accumulation is out of the Tfp just.
+
+
+
+发言人3  39:43
+
+ So you're just taking it just as as just as.
+
+
+
+经济学论文作者  39:48
+
+ Yeah, we're just measuring Tfp and then measuring the productivities. Okay, so now we come to the point that you made about are the betas, exogenous or not. So so this is the reason why we did it. This way, we're going to assume everything changes through. Okay, so you automate exactly on the day when the cost of using capital falls to equal the cost of using labor, right? You're using labor. When labor is cheapest, capital is getting cheaper, imagine right, and at some point they cross and then you switch to using capital on the day they cross, you're indifferent.
+
+
+
+经济学论文作者  40:27
+
+ In particular, the cost of using capital and the cost of using labor are the same, and that means this automation term is zero. This is the cost of using labor, this is the cost of using capital. If you substitute in for what these equations are, it's the cost of using labor, minus the cost of using capital on the marginal task that just got automated, that's zero.
+
+
+
+经济学论文作者  40:48
+
+ So as long as everything's smooth, this works. If you thought things were discrete and jumped, this wouldn't work, but you know, yeah, the world you can look at it both ways, and this way hadn't been looked at enough. What's nice is, remember we have these four terms to measure.
+
+
+
+经济学论文作者  41:03
+
+ Well, now I can tell you this term is zero, right? So what you mean by automation is the switching Well, on every day you switch, the effect is zero and so the total of the switches is zero. So that's the first one that can't be. That's probably not what we meant by automation, right? Because I think zero in our setting and there's interesting analogies to like how much of growth is due to new entrance.
+
+
+
+经济学论文作者  41:27
+
+ Well, do the new entrance, only count on the day they enter probably zero, the new count for the first 50 years, it's probably a big number and we'll come back and look at our automation effect through the lens of that approach, too? Okay, so now that we've set that term to zero now we have three terms machines getting better, people getting better and everything else. Okay, so how much is due to the machines getting better?
+
+
+
+经济学论文作者  41:52
+
+ Let me collect those terms, right the z so S K plus s lis one so change this one to an S K plus S L and then there's an S L here and S L there. Let me rearrange this equation, I won't try to do it for you. You can rewrite the Tfp equation, you can see here's the minus S S K, so the one minus S K is there, right?
+
+
+
+经济学论文作者  42:20
+
+ You think it's Tfp growth as every task gets the z and every task gets the hat and then the tasks that are automated get this extra boost for the K hat thing about the K hat, and I'm just assuming to give it that interpretation. The K is above, but the equation holds regardless of the interpretation in our measurement, that's going to be the right. So everyone gets this part. This is the common piece and then the cost share. K gets the automation boost from the fact that machines get better, much more quickly than humans get better.
+
+
+
+经济学论文作者  42:54
+
+ And now what we're going to do is measure these two terms, and you can see we've got three variables, but I group them in a way we can measure this one and we can measure this one, and that's going to be enough. So how do we do that? We'll go back to the A hat equation. The A hat equation, remember, is z hat one over one minus sigma times a beta dot. This is the automation rate. What's the rate at which you're switching machines or switching tasks from labor to machines? That's the thing we have to measure, and this is dealing with the multiple switching. Ignore that for a second, it's just some weight times the beta die, and this has the interpretation right?
+
+
+
+经济学论文作者  43:43
+
+ This is the the total cost share of you have to get automated, and this is the flow. So this is the total rate of what you're automating, okay, and our identification is to say if we can measure x, then we can measure these two pieces. Why? Well, if we measure x, we measure a already. I know Sigma. So then I get the z hat plus the S I L hat, the common term, and once I've got the z hat plus the S I L hat and I have the factor share, I could get the excess automation, the way in which machines are. So we need that one heroic measure. We need to know what x is. And yeah, so so let me give you the short version.
+
+
+
+经济学论文作者  44:29
+
+ A hat I said was 2% x is going to be around 2%. If Sigma were zero, this would be zero. If Sigma is.2 this is like five fourths, so this is actually going to be slightly negative and this is going to be. That's how. Okay, so to measure the x, we have a slight detour, and I'm going to go through this quickly with apologies. We ask Chatgpt and Claude to tell us about x, and we do it in two steps. Actually, we say, tell us how many tasks tell us the level of automation in each, each every decade, What fraction of tasks in agriculture were automated in 1980. First we ask it for a list of tasks, then go task by task and tell us what fraction was and then tell us the labor share attached to the tasks that are automated.
+
+
+
+经济学论文作者  45:29
+
+ Well defined in every task and we divided into some tasks. Yeah, yeah, I'm skipping over the way we do it. We've got this continuum and so we can't ask for a continuum. So we divide tasks into task categories, a hundred categories that are aggregates over the little blocks, and we're careful with that. So then you can say what fraction of each block was automated, and then you can average over the blocks.
+
+
+
+发言人4  45:56
+
+ Is this very vulnerable to the assumption that the task is either labor or capital? I'm just thinking about agriculture. There's a guy with a hoe and the next thing there's a guy, there's a guy.
+
+
+
+经济学论文作者  46:09
+
+ Right by the far next, that's right, tractor exactly.
+
+
+
+发言人4  46:13
+
+ And presumably you can think of this as more automation, Yeah, But it's still one some combination.
+
+
+
+经济学论文作者  46:20
+
+ Yeah, that's fair. When we ask Chatgpt this question, It's going to average. So we're looking within a big category, say, Milking Dairy Animals, right? I grew up on a farm, and one winter we milked the cow by hand. The neighbor had this fancy milking machine and milked a lot of cows, and we were side by side, right? So, so exactly what happens. We're going to ask it.
+
+
+
+经济学论文作者  46:43
+
+ What fraction of the tasks in milking dairy animals were automated in 2000 versus 2021, and it's going to average across those things.
+
+
+
+发言人3  46:55
+
+ Is the model consistent with different definitions of time periods? When you take it to the data, you have a very precise definition with a continuous time version. But it seems like if you run the model for different intervals of time and you take it to the data, you would get different, different answers.
+
+
+
+经济学论文作者  47:15
+
+ We we, we don't do much robustness on that. In fact, I would say we we, we try to enforce that it's consistent. So the way we do it is, we ask it what fraction of milking dairy was automated in 1950, what fraction was automated in 2021. So the start and the end, and then we ask it the decades in between where it knows the start and the end, so it sort of enforces some consistency.
+
+
+
+发言人3  47:38
+
+ But then my question is if you ran your model over a longer time span would be consistent with the same data. See what I mean.
+
+
+
+经济学论文作者  47:46
+
+ We don't have.
+
+
+
+发言人3  47:50
+
+ Let's say you measure that like, say, over five year, five year intervals.
+
+
+
+经济学论文作者  47:52
+
+ 1940.
+
+
+
+发言人3  47:54
+
+ Right? And then you, you use that in your model and you say it is consistent with the measures over a ten year interval.
+
+
+
+经济学论文作者  48:02
+
+ It's a good question we have done that. I think it would be that that one I'm less. There are lots of things to be worried about. Clearly, the measurement of x is like a big, weak link, right? The the x and the segment. You know you'd like to know those things better. Here's an attempt.
+
+
+
+经济学论文作者  48:16
+
+ We did it with seven different Ai models, and we repeated a bunch of times, and we average and we look at the standard deviation. I don't think. Let me show you the here's some examples of things we get. So what are the least automated versus most automated by beta in the private business sector, crafting and running fruit trees, classroom instruction, basic mood care.
+
+
+
+经济学论文作者  48:37
+
+ These are some of the least automated sectors or tasks. We have 200 tasks for the private sector, motor vehicles, rounding and securing cables and hoses. Installing door hardware and locks versus the most automated fresh harvest harvest to drain execute interbank funds transfers. These are extraordinarily automated or cylinder heading machine extraordinarily, so seems okay. Here are the rates. What what fraction of labor costs get automated each year 2%, on the average, for the private business sector, you can see. It's kind of trending upward agriculture, three to two, trending downward all the other sectors trending up, with computers and retail trade being the sectors that had the highest automation rates, which you know, nothing enforced that we ask these questions just separately.
+
+
+
+经济学论文作者  49:32
+
+ So this seemed to us not crazy. You know, you can see our results are going to be driven by plugging in numbers like two or three, that's where you get our result. And so I think it's robust in in some sense. I don't understand how you distinguish the automation rate from how productive the kind of automation is.
+
+
+
+经济学论文作者  49:55
+
+ In your agricultural example, you might move from picking all the crops by hand to using a hoe or whatever. Yeah, is that a hundred percent automated and then you go to another form of automation? Yeah, I mean, the the model has both of those things in there, right? So it's got the kit and you switch from using labor to using machines on the day that machines are just a little bit cheaper. And initially, you know, initially they're indifferent, they're only very cheaper.
+
+
+
+经济学论文作者  50:24
+
+ But over time, what we're going to argue in the data is that the machines get better at 5% per year and the humans get better at half a percent per year, and so the switching gives you zero the gain. The real gain is not that using capital is better than using labor, because on the day you switch, it's not better. The gain is that machines get better quickly and so in the future, it's going to be much cheaper.
+
+
+
+发言人3  50:46
+
+ But that's where the time interval really matters, because that's what I was asking then it really matters. That's that's at a point in time. Then, when you take into the data, it really matters whether you're measuring that what length of time you're measuring that over you see like like. So if you add those measurements at very fine points in time, you get a very different answer over a longer period of time where you don't get that that netting out effect at the point of switching, right?
+
+
+
+经济学论文作者  51:15
+
+ Yeah, yeah, let let me say say your point in a different way.
+
+
+
+发言人3  51:15
+
+ Because then the infra marginal switches matter.
+
+
+
+经济学论文作者  51:20
+
+ I think what you're saying is if we did it at 1950 and 2025, and there were only two points in time that you'd be worried about, right? So we're doing it every decade, right? You might say, do it every year or do it every six months or do it every day, right? We're really just limited by asking Chatgpt to give us these automation rates.
+
+
+
+经济学论文作者  51:41
+
+ The final thing is totally feasible, and we could do it and see if we get different answers.
+
+
+
+发言人3  51:45
+
+ Or, like yeah, you get different answer for ten years, 20 years and then you would know like doesn't matter much.
+
+
+
+经济学论文作者  51:48
+
+ Yeah, I'd rather go go narrower, and the longer you go you wouldn't be surprised if you get different answers. For the reasons you're saying, I think that the shorter is probably the better. The shorter is what the model assumption really wants. Okay, let me skip that. Okay, so now, remember, here are two equations.
+
+
+
+经济学论文作者  52:05
+
+ Ai already told you about x is 2%. So this is going to be zero or slightly negative. This being zero. Slightly negative means this is going to account for everything. And by the way, if this has to add up to 1.2% and it's divided by three, then this has to be four, right?
+
+
+
+经济学论文作者  52:28
+
+ So this is going to be a big one, and that's what you see here, right? Private business sector growth rate of a is 1.9 automation rate 2%, so it's a little bit negative. You got to both play this by one point 25, so it's negative. z hat plus silent hat is negative.6%. That you should complain, and you're already complaining about that, but that's too bad. I wish this number were plus.3 right? It surprises me that it's negative. It's got the humans getting better and the residual. Everything else. I would have guessed the residual should be a positive number. And this should be a small, positive Institutions.
+
+
+
+经济学论文作者  53:07
+
+ Yeah, institutions, whatever. Right? So so the I'll have let me talk about that now, so the I'll have or the human capital is out right? So what we're really asking is how much better is Chad today than the equivalent of Chad 30 years ago? And inverting matrices in his head with no pencil and paper right? Because no capital, this is just labor doing the task.
+
+
+
+经济学论文作者  53:31
+
+ Yeah, I'm not that much better, right? Maybe nutrition makes me a little better, but humans by themselves are not getting better fast, so we think this number being small is actually totally plausible. I would have thought this was positive, so misoutrising misallocation could give you this, but we explore some different measurement error kind of structures to to think about this in a second.
+
+
+
+发言人3  53:51
+
+ And this labor quality adjustments in the point.
+
+
+
+经济学论文作者  53:54
+
+ Exactly, that's the human Cap.
+
+
+
+发言人3  53:55
+
+ Yeah, that might have been quite consistent with the way you want to think about it once this model is done, because you may have been trained for one world and then ended up working in another world I could give you.
+
+
+
+经济学论文作者  54:06
+
+ That that that okay, and then the automation boost, like I said, is going to be a big number because it gets multiplied by a third to give you this number and I'm sorry you do the so yeah, so what do you see? If you look at these? These are negative, four to six, right and small here, so it's only the computer segment that this number is big.
+
+
+
+经济学论文作者  54:30
+
+ So this is kind of unexplainable growth and so machines get better, way faster than humans get better and again, like retail trade 23% again, I wish that number were smaller. We can okay, but you see the general point, yeah, this is not giving you growth, this is giving you growth.
+
+
+
+经济学论文作者  54:50
+
+ So the the robustness, let me do it. I'm going to skip the robustness. You can sort of say okay, what would it take to make this zero if it's not positive? Yeah, you still get machines getting better fast, or what if Tfp wrote this mission? So change the Tfp growth so that this is zero and then these numbers are going to change so the the notion that machines are getting better, much faster than humans that seems to be robust even if the exact number you can see the retail trade number here now looks.
+
+
+
+发言人2  55:22
+
+ And this is stable decade by the hit the last column.
+
+
+
+经济学论文作者  55:25
+
+ No, I haven't we. We did. The decadeal results early on and then we just had too many numbers to stare at, so we stopped doing the decadeal results. We computed by decade with an average, so we haven't looked at the trends in a while. The trends were noisy and I think things bounced around, so this is the average over this this 1987 for these since 1987 since 19.
+
+
+
+发言人2  55:48
+
+ 101 possibility is the bigger is the share of fast standard capital right? You might not be able to sustain the 5%, so when you extrapolate you can keep that number constant.
+
+
+
+发言人4  55:56
+
+ 嗯，姐姐。
+
+
+
+经济学论文作者  55:58
+
+ That's a good. That's a good one. Yeah, we can for sure. We've got the data set. Okay, last thing on the history, and I'm going to go through this quick, This is kind of like that software example I began. You can ask how much Tfp growth could be lost if we froze the set of tasks that were automated done by machines versus labor in 1950 or 1987 at the start. So you let the machines get better on the tasks that use machines.
+
+
+
+经济学论文作者  56:29
+
+ But you don't let tasks switch from using labor to using capital. So freeze the automation, how much growth gets lost, all of it. It's just like the software example, having input and software doesn't do anything for you. It's applying machines to more and more tasks.
+
+
+
+经济学论文作者  56:43
+
+ That's where all the growth comes from, and that's what comes through here. Let me just show you the results. Yeah, like 91% for the private business sector, 61% for for agriculture. So a lot of growth is this switching, not just machines getting better because the weak link problem.
+
+
+
+经济学论文作者  57:04
+
+ You need the expanding set of tasks. Okay, So now let's switch to applying this history to Ai, and basically we're going to take everything we've done so far and build on it. So we've got what we did so far. Now we add a production function for ideas to endogenize the side Ai in the psychology. It's a lab equipment model, so automating goods goods are used to produce ideas, so automating goods effectively automates the idea. Production function as well. Again, you could do it a different way, but then you've got more measurement issues, and so this seems like within the scope of what we're doing, we calibrate the model to match the automation rates and the rates at which machines are getting better than the previous thing.
+
+
+
+经济学论文作者  57:49
+
+ And then the key ingredients here I've already emphasized there's this positive feedback as you automate you get more new ideas and that helps you automate more. That's a flywheel effect that wants growth to explode, and then you've got weakly slowing everything, Okay, so here's the model, q is the stock of ideas it's got, you know my version of an idea production function. R is the research input where now it's not labor, right? C plus I plus R equals Y so R is units of output and so as you automate the output production function, you also automate the idea production function.
+
+
+
+经济学论文作者  58:26
+
+ That's the lab equipment version. This stock of ideas translates into kit and lit in, you know, a somewhat restrictive way, so the we're going to make homogeneous. I don't think that matters very much, so lit is q T to the Theta L and Kit.
+
+
+
+经济学论文作者  58:49
+
+ We've sort of got this this factorization that there's a time effect times, a task effect, it's q T to the Theta K Times Fof. So Fof you know is basically the comparative advantage profile, and I'll show you that on the next slide, we've we've really factored things out, so we're not letting machines get better on some tasks much faster than other tasks.
+
+
+
+经济学论文作者  59:12
+
+ Right again, the way we measure things, we can only get an average rate but that, that that is an assumption that you might like to relax this comparative advantage profile has sort of a Ces like shape to it. We'll estimate it. It's got an F bar. That's a couple of things that Savier asked about capital accumulation population growth and then fixed rules for allocation. So a fixed investment rate and a fixed R and D share. Okay, here's the upper bound, so these comparative advantage profiles.
+
+
+
+经济学论文作者  59:48
+
+ We make them monotone and then start with the Green Line, the Green Line says. We hit zero before one, so this is saying there's a set of tasks. 5% of tasks can only be done by humans. Machine productivity is zero on those tasks, right? So you're gonna you know, that's gonna give you humans.
+
+
+
+经济学论文作者  1:00:10
+
+ That's gonna give you. By the way, since the elasticity of substitution is less than one, you're gonna eventually go down to here and then you have infinite machines for your bottleneck by labor, so the model is going to be an Al model. The Purple Line says you fully automate in finite time because remember, it's it's about R over W falling once R over W is below. Here you use capital on everything that's going to be a Bk model, right?
+
+
+
+经济学论文作者  1:00:39
+
+ That's going to be growing right? And so that model's going to definitely explode, and then there's a case in between, which is kind of interesting, which has hits one. It hits zero at exactly one. So it says there's always some share of tasks that have to be done by humans, but that share is vanishing to zero, so that's kind of in between.
+
+
+
+经济学论文作者  1:01:00
+
+ It's unclear what happens. Okay, so we calibrate the model to match capital share and automation rates from our historical evidence, the automation boost. Here's the private business sector. We're going to have. A the private business sector is going to go surprisingly slow. So the natural question is going to be, hey, why does it go so slowly? Can't you make it go faster? Let's make every sector machines get better like Moore's law 10% per year from the beginning, and then it's endogenous after that. So that's going to go faster so we can see what happens there. And then, yeah, humans get better half a percent per year, pretty slow.
+
+
+
+经济学论文作者  1:01:42
+
+ The z has to be negative, and then it decays to zero at some rate. Yeah, that's the calibration. So at the beginning, you mentioned.
+
+
+
+发言人3  1:01:51
+
+ Nice structure. You can add new tasks like it's actually for the so it would be that you're just like add more labor intensive tasks.
+
+
+
+经济学论文作者  1:02:02
+
+ Eventually do not converge, you know it could be that that was the original strep, it was sort of a. It's a thing that could happen. It's not obvious why it happens, why is it that you keep adding tasks that just use labor that's crappy and doesn't get better quickly? Maybe you do, but not obvious that you do. Why add such weak links?
+
+
+
+经济学论文作者  1:02:23
+
+ Why not add tasks? The machines do really well, you know, it's not obvious. I would say so okay, Here's the capital share. This is F profile. What does this thing look like We have to match? There's the fraction of tasks automated. This is beta.
+
+
+
+经济学论文作者  1:02:42
+
+ And this is the capital Share 1950 to 2023, right? This is capital share is pretty flat and then rising recently, right? The model, you can fit it in two ways. It kind of getting this flat is really hard. And then how seriously do you take the increase? This could be markups. So we're not taking the increase seriously. If you thought this was signs of automation, then the model wants to explode Pretty soon. We're not going to take that, Stan. We're gonna say it's pretty flat.
+
+
+
+经济学论文作者  1:03:15
+
+ Okay, all right, Let me show you the two sets of simulations. First, here's the capital share. What share of Gdp is paid to capital versus labor, and you see the three lines, the blue, green and purple. And if you automate everything in finite time, the capital share goes to 100%. If you say there's 5% of tasks that always have to be done by humans, the capital share goes to zero and the labor share goes to 100%. This is like that computer. And then it turns out with a power function for your Fof I, the capital share is flat, right?
+
+
+
+经济学论文作者  1:03:48
+
+ So you can have capital share labor share always one two, and that's a case that falls pretty naturally out of the model. We didn't rig it that way. I was happy to see it, but turns out it turns out pretty naturally. We noticed by the way the timeline here right, it takes a really long time for this to happen, and you can see that with the growth rates, so here's the growth rate and you can see Ak with a exploding. Yeah, the growth rate is going off to infinity. Even the constant capital share case has the growth rate going off to Infinity, but it takes you know 75 or a hundred years. And then the level here's the 2% line imagine growth didn't accelerate here.
+
+
+
+经济学论文作者  1:04:36
+
+ Growth is accelerating right from 2020 to 20, 60. Growth is accelerating, but you can barely see it and the three cases look very similar. So the three cases are going to look profoundly different in the future. But it's very hard to see that early on, right? And this is. It's kind of because we rigged it so that what happens in the future just depends on these last 5% of tasks. Is there stuff that only humans can do? Well, then you're not going to explode. If there's not stuff that only humans can do, then you're going to explode soon earlier. If you do Moore's law everywhere, you can see everything happens a lot faster, but still not Silicon Valley fast, right?
+
+
+
+经济学论文作者  1:05:21
+
+ So by the way, we kind of know we're not in this case. This, this says we should be growing at four and a half percent already because machines are getting all your fork. Cliffs are getting better like Moore's Law. The way we said the stock.
+
+
+
+经济学论文作者  1:05:34
+
+ Yeah, the acceleration comes faster, but we kind of rule out this case, and you know the Green line is interesting. It still accelerates, growth accelerates, but eventually you're limited by your.
+
+
+
+发言人4  1:05:45
+
+ Jeff, if you started the model in 1920, what would be the parameter that we said differently?
+
+
+
+经济学论文作者  1:05:48
+
+ Yeah, so so the beta. What fraction of tasks are automated, right? This is the thing that's different. So I'll talk more about why this explosion is slowed. This is what's pinning down the date.
+
+
+
+发言人4  1:06:00
+
+ Can I think of the Green Line as continually coming up with new tasks that humans have to do? As opposed to, there are some tasks today that could never be automated.
+
+
+
+经济学论文作者  1:06:14
+
+ It's it's at. Potentially that's not the model we were on the answer. I'm going to say yes, yeah, kind of for reasons like I gave to the in response to the earlier question. I think that's not the way let me say one more thing about this. I think this case is less interesting than I used to think you might say.
+
+
+
+经济学论文作者  1:06:34
+
+ Yeah, we're always gonna want to watch Taylor Swift perform live, or I'm always gonna want to hang out in a gluten free cafe with my friends and drink coffee and wine and play guitar, that is, I mean, I always am gonna want that. That's gonna be my future, I hope, but those aren't essential, right?
+
+
+
+经济学论文作者  1:06:53
+
+ It's not that I get zero Gdp if I'm not in the gluten free cafe playing my guitar right, and so I think that it's kind of like nested Ces. There's some stuff that's essential and entertainment Maybe is essential, but entertainment could be me playing guitar or me in virtual reality land with my friends, right? So I think it's I think this case as I thought more about it. I think this is more misleading, so you've got all these parameters that we've calibrated like Sigma.
+
+
+
+发言人4  1:07:22
+
+ If we vary those parameters within the background, I assume these are very sensitive pathways and the dates of explosion can happen a lot earlier.
+
+
+
+经济学论文作者  1:07:31
+
+ Yes and no, I should emphasize this more. Let me not go back because if you make the Sigma bigger, why did we not make the Sigma even bigger? It's because if you make the Sigma bigger a hat minus one over one minus Sigma x, the x is 2%,. The A hat is 2%,, the bigger you make Sigma. The more negative is C hat, so you can end up with C hat being negative 3% per year, which seems crazy.
+
+
+
+经济学论文作者  1:08:00
+
+ So it seemed like then the question is, you know, if you feed in the negative C hat and then let it decay to zero, that still drags things out. So it was. It was less sensitive than I thought, but you're still right. I'll get to that now. So let me talk about the intuition for why things are so slow, because that surprised me again.
+
+
+
+经济学论文作者  1:08:20
+
+ I should have remembered Michael's paper and then I would have understood it, but there's some issue here, so with F Bar equals zero, there's there's no tasks that are reserved only for humans. Then, with our functional form, the capital share settles down to a constant that depends on Sigma and the curvature parameter of the comparable advantage.
+
+
+
+经济学论文作者  1:08:40
+
+ There's a key measure of dynamic increasing returns. This is a semi endogenous growth model. If you look at it the right way and the measure of increasing returns, the total feedback is this big fee. It's got a Lambda over one minus V and then the Theta L and the Theta K and then capital feedback, you know one over one minus S. If this big fee is less than one, the model is semi endogenous growth. It settles down to a constant growth rate three times down in the it's what you get in lab equipment versions of the models.
+
+
+
+经济学论文作者  1:09:10
+
+ If fee is equal to one, this is the knife edge of fully endogenous growth, but with population growth, it would explode. And if fee is bigger than one, things explode. So what must be true since we're seeing these explosions is fee is bigger than one.
+
+
+
+经济学论文作者  1:09:26
+
+ Why is B bigger than one? Well, with our calibration, the private business sector is 1.4 and the Moore's law everywhere is 2.8. Why is that, well, mapping feedback to moments in the Data B is approximately equal to Psi hat. How fast are humans getting better and then one over one minus Sigma, The initial automation rate so you can see if you make weak links stronger so you decrease Sigma that decreases Psi that slows the explosion. This was Stiglitz's intuition. If you make Sigma bigger, that's going to speed up the explosion. Other things equal, so you're you're right about that. And it has these other problems that I alluded to.
+
+
+
+发言人4  1:10:06
+
+ Those are all historical problems, and your one thing that you're doing is constraining the future to be like the past.
+
+
+
+经济学论文作者  1:10:12
+
+ Yeah, yeah, Totally assumption.
+
+
+
+发言人4  1:10:12
+
+ The structural model to the assumption.
+
+
+
+经济学论文作者  1:10:14
+
+ Totally fair, faster automation rates, speed assumption. So with our parameter values, that's what we get and finally one other thing. So let me give you a one dimensional version of this differential equation, because that way we can, you know, integrate it easily. x Di equals G Bar x to the big fee, right?
+
+
+
+经济学论文作者  1:10:33
+
+ So the growth rate of x is G Bar x to the fee, minus one right? You can integrate this differential equation even though it explodes and figure out what's the date at which you're reaching 5th. When do you get the singularity? And if I set x not equal to one so that the initial growth rate is G bar, the date of the Singularity is one over fee, minus one divided by G Bar. Notice if fee is 1.2 and G Bar is 1%.
+
+
+
+经济学论文作者  1:11:00
+
+ So G Bar is 1%, One over G bar is 100, One over.2 is five. It takes 500 years to explode with fee equals 1.2 right explosions can be slow. That was the point. I should have appreciated that I missed. So you know, with the private business sector started out at 2% per year and fee is 1.4 So it explodes. But it takes a hundred years, right?
+
+
+
+经济学论文作者  1:11:27
+
+ And then for the remorse library, where it explodes faster, it's two dimensional instead of one dimensional. But the point is that you can now see what's being mapped from the data and what's giving the slow explosions.
+
+
+
+发言人5  1:11:38
+
+ 还有一点。
+
+
+
+经济学论文作者  1:11:39
+
+ You could you could disagree with this conclusion? Okay, so just to conclude two things in the paper, right? Automation seems to account for a lot of machines getting better rapidly, humans getting better slowly, and in particular the switching, you need the switching. Otherwise, it's the software example. You're just getting the weak links, and then the future does explode.
+
+
+
+经济学论文作者  1:12:02
+
+ We've been exploding for 200 years. It's just weak links, slow everything down. And so maybe it's coming, but maybe it's going to take decades to arrive. And then finally, I'll take 1min to make the last point. I thought this was actually good news because if it takes us 20 or 50 years to have Ai really transform the economy, well, then the labor market effects come slowly.
+
+
+
+经济学论文作者  1:12:27
+
+ We have time to adjust. Maybe the safety concerns come slowly. Maybe we have time to adjust. That could be good news. I think that's wrong now, and Chris and I have a new paper called The Asymmetry of Weak Links. In particular. This is back to another Michael Kramer paper, the O Ring paper, which is yeah, you have to automate all twinning links in the chain to get the explosion, but you cut one of the links today and the chain is broken, and so there's this asymmetry cyber attacks. Bio attacks are cyber attacks are here.
+
+
+
+经济学论文作者  1:12:59
+
+ Bio attacks may be coming. We're going to get those things long before we cure cancer, because curing cancer requires running the experiments in the physical world, getting the Fda approval, etc. And so unfortunately, we're in a world where the costs come soon and the benefits come slowly and if we don't deal with the costs, we don't get the benefits. So that's a part that I'm worried about and it's still worrying. Thank you.

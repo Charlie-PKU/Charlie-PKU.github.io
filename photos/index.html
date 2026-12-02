@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="每天一张旅行照片，以及它真实可核对的时间、地点和拍摄参数。" />
+    <title>每日一张 · 旅行照片档案</title>
+    <link rel="preconnect" href="https://www.openstreetmap.org" />
+    <link rel="stylesheet" href="/photos/styles.css" />
+    <script src="/photos/app.js" defer></script>
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#top"><i></i>每日一张</a>
+      <div class="nav-tools"><a href="/notes/" style="color:inherit;text-decoration:none">手记与生活</a>
+        <button class="calendar-trigger" id="calendar-open" type="button" aria-haspopup="dialog"><span>CALENDAR</span>历史日历</button>
+        <div class="drop"><span id="kicker">DAILY FRAME</span><b id="countdown">--:--:--</b><small>距离下次更新</small></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <img id="hero-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="今日旅行照片" />
+        <div class="shade"></div>
+        <div class="caption">
+          <p id="location-line">旅行照片</p>
+          <h1 id="title">每日一张</h1>
+          <div class="hero-meta"><span id="hero-date">读取中</span><span id="hero-place">读取中</span></div>
+        </div>
+        <a class="scroll" href="#archive">查看照片档案 ↓</a>
+      </section>
+
+      <section class="archive" id="archive">
+        <div class="archive-head">
+          <div><span id="archive-label">TODAY'S PHOTO · 今日照片</span><h2 id="place-heading">正在读取地点</h2></div>
+          <p id="description">正在读取这张照片的记录。</p>
+        </div>
+
+        <div class="primary-facts" aria-label="照片主要拍摄档案">
+          <article><small>DATE · 拍摄日期</small><b id="taken-date">读取中</b></article>
+          <article><small>TIME · 拍摄时间</small><b id="taken-time">读取中</b><span id="timezone"></span></article>
+          <article><small>LOCATION · 照片定位</small><b id="album-location">读取中</b><span id="location-confidence"></span></article>
+        </div>
+
+        <article class="daily-english" aria-label="每日英语">
+          <div><small>DAILY ENGLISH · 每日英语</small><span>为今日照片原创</span></div>
+          <blockquote id="english-line">A photograph is a quiet way of saying: this mattered.</blockquote>
+          <p id="line-translation">照片是一种安静的表达：这一刻很重要。</p>
+        </article>
+
+        <details class="technical-details">
+          <summary>MORE DETAILS · 更多照片信息</summary>
+          <div class="secondary-facts">
+            <article><small>CAMERA · 相机</small><b id="camera">读取中</b></article>
+            <article><small>LENS · 镜头</small><b id="lens">读取中</b></article>
+            <article><small>IMAGE · 图像规格</small><b id="resolution">读取中</b><span id="original-resolution"></span></article>
+            <article><small>FOCAL LENGTH · 焦距</small><b id="focal-length">读取中</b></article>
+            <article><small>APERTURE · 光圈</small><b id="aperture">读取中</b></article>
+            <article><small>SHUTTER · 快门</small><b id="shutter-speed">读取中</b></article>
+            <article><small>ISO</small><b id="iso">读取中</b></article>
+          </div>
+        </details>
+
+        <div class="source-note">
+          <p><span>SOURCE · 来源</span><b id="source">百度一刻相册</b></p>
+        </div>
+      </section>
+
+      <section class="maps-section">
+        <div class="maps-head">
+          <div><span>ON THE MAP · 地图位置</span><h2 id="map-place">正在读取地点</h2></div>
+          <div><p id="map-precision"></p><div class="coordinates"><b id="latitude">--</b><b id="longitude">--</b></div></div>
+        </div>
+        <div class="maps">
+          <article><div class="map-label"><span>WORLD · 世界位置</span><small>COUNTRY & REGION · 国家与区域</small></div><iframe id="world-map" title="照片在世界地图上的位置" loading="lazy"></iframe></article>
+          <article><div class="map-label"><span>NEARBY · 地点近景</span><small id="detail-label">拍摄地点附近</small></div><iframe id="detail-map" title="照片拍摄地点近景地图" loading="lazy"></iframe></article>
+        </div>
+        <p class="map-reference-note"><a id="map-reference-source" target="_blank" rel="noopener noreferrer">参考地点来源 ↗</a></p>
+      </section>
+    </main>
+
+    <dialog class="calendar-dialog" id="calendar-dialog" aria-labelledby="calendar-title">
+      <div class="calendar-shell">
+        <header class="calendar-head">
+          <div><small>PHOTO ARCHIVE · 照片回溯</small><h2 id="calendar-title">每日照片日历</h2><p id="calendar-range">读取历史记录中</p></div>
+          <button class="calendar-close" id="calendar-close" type="button" aria-label="关闭日历">×</button>
+        </header>
+        <div class="calendar-nav">
+          <button id="calendar-prev" type="button" aria-label="上个月">←</button>
+          <strong id="calendar-month">—</strong>
+          <button id="calendar-next" type="button" aria-label="下个月">→</button>
+        </div>
+        <div class="calendar-weekdays" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+        <div class="calendar-grid" id="calendar-grid" aria-label="可回溯的照片日期"></div>
+        <footer class="calendar-footer"><span><i></i>黄色日期已有照片</span><button id="calendar-today" type="button">返回今日照片</button></footer>
+      </div>
+    </dialog>
+
+    <footer><span class="brand"><i></i>每日一张</span><p>每天 23:00 自动更新</p><a href="#top">回到照片 ↑</a></footer>
+    <noscript>请启用 JavaScript，以读取今日照片的档案。</noscript>
+  </body>
+</html>
