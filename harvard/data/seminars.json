@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-02-chetty-social-capital-economic-mobility",
+    "date": "2026-12-02",
+    "time": "4:30–5:45 PM EST (scheduled)",
+    "location": "Littauer Center 301 — Hansen Mason Room, Harvard University",
+    "institution": "Harvard University",
+    "series": "Seminars in Labor Economics and Public Economics · Joint with Opportunity Insights",
+    "speaker": "Raj Chetty",
+    "speaker_affiliation": "Harvard University · Director, Opportunity Insights",
+    "coauthors": "Matthew O. Jackson (theory paper, as listed in the official announcement). The empirical evidence presented draws on a separate collaborative project.",
+    "presentation_type": "Research seminar · Partial attendance",
+    "title": "A Theory of the Formation of Social Capital and Economic Mobility",
+    "tags": [
+      "Development",
+      "Methods",
+      "Policy"
+    ],
+    "research_areas": [
+      "Social capital",
+      "Intergenerational mobility",
+      "Peer effects",
+      "Friendship networks",
+      "Instrumental variables",
+      "Endogenous sorting"
+    ],
+    "short_takeaway": "Being around affluent peers and actually befriending them are different treatments; the distinction shapes both causal identification and the design of integration policies.",
+    "summary": "Chetty asks how social relationships transmit economic opportunity across generations. The recorded portion starts with descriptive evidence linking adult outcomes to the family backgrounds of high-school friends, then presents a cohort-fluctuation design and an instrumental-variables strategy intended to separate peer exposure from friendship effects. It next introduces a model combining family resources, friends’ family resources and endogenous community choice.\n\nPARTIAL-ATTENDANCE NOTE: I left before the end. The supplied recording runs to roughly 39:10 and stops as the community-choice objective is introduced. This post covers that recorded portion only. The completed equilibrium analysis, later policy results and any final Q&A are not recorded here.",
+    "research_question": "Do children benefit merely from attending school with higher-SES peers, or specifically from forming friendships with them? How do parents’ resources and friends’ parental resources interact in shaping opportunity? How should a model of mobility account for households choosing their social environments? The recorded segment addresses the first two questions and begins the third.",
+    "data": "The speaker reports Facebook-based data for roughly 34 million US users in cohorts born around 1980–1987, covering approximately 61% of the corresponding population with the required high-school information. School and parent-child links are inferred from reported information and platform signals. These figures are from the spoken presentation, not independently checked against a matching empirical draft.\n\nIncome is not directly observed as tax-return income in this Facebook analysis. A prediction model is trained using a survey of approximately 200,000 users, drawing on observable characteristics such as education. The speaker describes benchmarking the resulting measures against administrative data and other sources. The tax-data rank-rank relationship is a descriptive benchmark; the recording does not establish that every Facebook outcome is directly linked tax income. Outcomes discussed include reported college attendance and adult income or socioeconomic rank. Friendship measures come from observed Facebook networks; their timing and their relationship to contemporaneous high-school friendships need to be checked in a full draft.",
+    "empirical_strategy": "STEP 1 — WITHIN-SCHOOL COHORT FLUCTUATIONS\n\nCompare cohorts in the same school whose peers have slightly different average parental socioeconomic status after removing school-specific linear trends. The proposed source of identifying variation is finite-sample fluctuation in who happens to enter each cohort, rather than a comparison between permanently rich and poor schools. The speaker reports that the residual variation is close to what random sampling would predict. This is a useful diagnostic, not proof of random assignment or exclusion.\n\nThe maintained identifying assumption is that these residual composition shocks are unrelated to other cohort-specific determinants of later outcomes. Sorting into cohorts, changes in school quality or boundaries, family selection and correlated cohort shocks are potential threats. The transcript does not supply the full control specification, standard-error construction or all validation tests. This first step estimates an effect of peer composition, not yet a pure friendship effect.\n\nSTEP 2 — USE HOMOPHILY TO SEPARATE EXPOSURE AND FRIENDSHIP\n\nThe outcome equation includes both average peer parental rank and average friends’ parental rank. Friends’ rank is endogenous because children choose friends. The instrument uses subgroup-specific cohort composition shocks, such as girls’ versus boys’ parental SES and, in another implementation, language groups. Homophily makes children more likely to befriend some subgroups than others. Conditional on overall cohort composition, a change in which subgroup contains the higher-SES peers therefore changes expected friends’ SES.\n\nFor a girl, higher-SES female peers produce a stronger friendship first stage than higher-SES male peers. If the corresponding outcome response tracks that difference, the IV strategy attributes it to friendship under the exclusion restriction. The required restriction is that subgroup-specific composition has no differential direct effect on her outcome beyond the modeled overall exposure and friendship channels. It is not the claim that cohort composition has no direct effect at all: an overall exposure term is included.\n\nTHE CENTRAL IDENTIFICATION CHALLENGE\n\nSame-gender role models, gender-specific competition, teacher responses or language-specific support could generate differential exposure effects without operating through observed friendships. An audience member raises exactly this concern. Stronger homophily establishes relevance of the instrument, not its exclusion restriction. The reported diagnostics involving numbers of school friends and asymmetric homophily patterns support the proposed mechanism but do not independently randomize friendships.\n\nSTEP 3 — INFORM A STRUCTURAL MODEL\n\nThe recorded model uses own education and an ability component, plus social capital aggregating own-parent and peers’ parental resources. A CES specification allows family and peer resources to substitute for one another. These are modeling and calibration choices, not parameters all independently established by the cohort experiment. The eventual model also makes community choice endogenous, but its completed formulation is outside the recording.",
+    "findings": "DESCRIPTIVE MOTIVATION\n\nThe speaker shows that friends’ parental SES predicts adult outcomes strongly, in the displayed relationship more strongly than own-parent SES. This is explicitly introduced as prediction rather than causal evidence. It should not be read as proof that friends matter more causally than parents.\n\nCOHORT COMPOSITION\n\nPositive residual shocks to peers’ parental SES predict higher college attendance and adult socioeconomic rank. The interpretation as a causal composition effect relies on the within-school cohort assumptions.\n\nFRIENDSHIP VERSUS EXPOSURE\n\nIn the presented IV specification, the friendship component is positive and substantial. The separately estimated exposure component is small and can be negative for college attendance. Chetty discusses relative-rank or “small fish in a big pond” mechanisms as a possible interpretation, not a separately proven channel. This does not mean total integration effects are negative: changing school composition generally changes both exposure and opportunities for friendship.\n\nMAGNITUDES\n\nThe spoken estimate for the friendship coefficient is approximately 0.49 adult-rank points per one-point increase in friends’ average parental rank. This is a rank-on-rank scale, not a 49% income increase or a benefit from adding one affluent friend. The roughly 0.35 own-parent rank slope introduced earlier is an association; it is not a causally equivalent benchmark. Exact units, uncertainty and specification should be verified against slides or the empirical draft.\n\nHETEROGENEITY AND THE MODEL\n\nThe recorded evidence suggests peer resources matter more for children from poorer families, while still mattering for children from richer families. This motivates imperfect substitution between own-family and peer-family resources. The presenter separates ability and social capital partly for analytical tractability and acknowledges that choice in discussion. Later equilibrium predictions are not available in the supplied recording.",
+    "discussion_themes": "00:50–05:50 — Start with a provocative predictive comparison, then distinguish descriptive evidence, causal evidence and equilibrium theory. The theory paper and the broader empirical collaboration should not be treated as a single verified author list.\n\n09:15–12:10 — Same-school cohort fluctuations isolate a narrower comparison than rich versus poor schools. A peer-composition effect still combines multiple channels.\n\n12:15–18:30 — Exposure versus friending. Homophily provides different first stages, but the exclusion restriction must rule out subgroup-specific direct exposure effects.\n\n18:40–24:10 — Positive friendship effects coexist with small or negative exposure estimates in the presented specification. Results by school-friend counts and homophily asymmetries are offered as supporting mechanism evidence. An audience member also asks whether Facebook friendship measures proxy the few relationships that actually matter.\n\n24:10–30:30 — Move from individual effects to equilibrium, with a CES aggregator of family and peer-family resources. Substitution means a child’s family background changes the value of additional social resources.\n\n30:40–38:10 — Audience questions probe the tractability assumptions and whether results in income ranks imply similar conclusions in dollar incomes. Rank gains alone do not establish aggregate income or welfare gains.\n\n38:10–39:10 — The presenter begins to endogenize parents’ community choices. The recording stops before that part of the model is developed.",
+    "policy_relevance": "The recorded evidence motivates distinguishing access to a mixed environment from actual cross-class interaction. A school-integration policy may change both, while clubs, shared activities or institutional design might change friendship formation conditional on composition. These are policy questions suggested by the framework, not evaluated interventions in this recording. Moving one child into a different environment also differs from changing the composition of many communities: peer spillovers and endogenous sorting make general-equilibrium responses relevant. The speaker announces later policy and tipping-point analysis, but its conclusions are not available in this partial record.",
+    "what_i_learned": "Learning points synthesized from the portion recorded:\n\nA treatment often combines access with actual use. Here, exposure to affluent peers and friendship with them are distinct objects. Separating them requires an additional research design, not merely another descriptive correlation.\n\nThe same feature that makes an instrument relevant can create a threat to exclusion. Gender and language predict friendship, but can also shape role models, competition and communication outside measured friendship links.\n\nEvidence on the amount of residual variation can support an as-if-random argument without proving it. Likewise, a large first stage and a large sample do not establish the exclusion restriction.\n\nA partial-equilibrium causal estimate is not a complete policy model. When a policy changes who connects to whom, it can change other people’s environments and households’ choices. Rank outcomes also need care in welfare comparisons.",
+    "personal_reaction": "I left partway through the seminar and asked for an explanation of the paper and its causal identification afterward. No more specific evaluation of the speaker or recommendation was recorded.",
+    "own_research_relevance": "Editorial connections to my UHV and electricity-market research, rather than findings established by this paper:\n\nACCESS VERSUS REALIZED EXCHANGE\n\nA UHV line’s physical presence resembles access to a potential network. Actual electricity flows, dispatch and market transactions are distinct realized-use margins. Institutions can change how much activity occurs over the same infrastructure. The analogy helps organize mechanisms, but does not make the social-capital instrument valid for an electricity setting.\n\nMECHANISM INSTRUMENTS REQUIRE THEIR OWN EXCLUSION ARGUMENT\n\nTo distinguish a line’s direct effects from effects through power trade, an instrument for flows must not independently change industrial investment, local generation, prices or reliability except through the channels explicitly included. Controlling for endogenous realized flows in an outcome regression does not automatically identify mediation.\n\nCONNECT MICRO EVIDENCE TO ENDOGENOUS SORTING\n\nUHV reduced-form results can discipline selected margins in a spatial model. Firm relocation, changes in generation investment and responses in other regions remain equilibrium objects. A local estimate is not itself the total national welfare effect.\n\nCHECK THE OUTCOME SCALE\n\nJust as income-rank changes do not directly measure aggregate income gains, regional gains in industrial activity need not equal national gains when activity relocates. Welfare calculations should distinguish creation, displacement, price incidence and environmental effects.",
+    "environment_energy_io_relevance": "The transferable lesson is to distinguish potential connectivity, actual interaction and endogenous network formation. In electricity markets these correspond loosely to infrastructure, use of transmission and dispatch, and investment or location responses. Complementarity and substitution determine who benefits from new connections; their signs and magnitudes must be identified or calibrated for electricity rather than imported from the social-capital application.",
+    "follow_up": "Obtain the matching theory draft and the separate empirical draft. When are the friendship links measured, and how are high-school relationships distinguished from links formed later? What balance and placebo tests support cohort randomness? How does the analysis address subgroup-specific teacher responses, competition or role-model channels? Are income-prediction variables allowed to share information with network measures? How sensitive are results to income measurement and Facebook coverage? How do effects differ on rank and dollar scales? What later community-choice and equilibrium results were presented after the recording ended?",
+    "recording_notes": "Partial attendance, explicitly reported by the attendee. The transcript begins at approximately 00:03 and ends at 39:10 mid-model. No later presentation or final Q&A is reconstructed. The full supplied file is preserved unchanged as source notes. Machine transcription garbles names, units and some model notation; reported magnitudes are marked provisional. Scheduled event duration is not the duration attended.",
+    "resource_notes": "Harvard’s official event page confirms the date, scheduled time, room, title and theory coauthor. Chetty’s homepage and public lecture directory are linked. A matching downloadable draft for the exact seminar title was not verified; the two 2022 social-capital papers are explicitly labeled background, not today’s paper. The 2026 public lecture on the author’s directory is related material, not a recording of this December 2 seminar. The official Harvard Economics portrait is used for identification; it is not a photograph of today’s seminar.",
+    "has_source_notes": true,
+    "links": [
+      {
+        "kind": "event",
+        "label": "Harvard — Official seminar announcement",
+        "url": "https://www.economics.harvard.edu/event/seminars-labor-economics-and-public-economics-19"
+      },
+      {
+        "kind": "speaker",
+        "label": "Raj Chetty — Personal website",
+        "url": "https://rajchetty.com/"
+      },
+      {
+        "kind": "recording",
+        "label": "Author’s lecture directory — Related public talks",
+        "url": "https://rajchetty.com/online-lectures/"
+      },
+      {
+        "kind": "paper",
+        "label": "Background (2022), not today’s draft — Social Capital I",
+        "url": "https://www.nber.org/system/files/working_papers/w30313/w30313.pdf"
+      },
+      {
+        "kind": "paper",
+        "label": "Background (2022), not today’s draft — Social Capital II",
+        "url": "https://www.nber.org/system/files/working_papers/w30314/w30314.pdf"
+      }
+    ],
+    "image": {
+      "src": "assets/images/raj-chetty-social-capital.jpg",
+      "alt": "Raj Chetty — official Harvard Economics profile portrait",
+      "caption": "Raj Chetty · Harvard Economics portrait",
+      "source_only": true,
+      "source": "https://www.economics.harvard.edu/people/raj-chetty",
+      "credit": "Harvard Department of Economics · converted to JPEG",
+      "width": 480,
+      "height": 600
+    },
+    "highlights": {
+      "what_i_learned": [
+        {
+          "lead": "Exposure is not friendship.",
+          "text": "The design separates who is around a child from whom the child actually connects with."
+        },
+        {
+          "lead": "Homophily provides a first stage, not automatic exclusion.",
+          "text": "Same-gender or same-language peer shocks might also affect outcomes through other channels."
+        },
+        {
+          "lead": "Individual effects do not finish the equilibrium analysis.",
+          "text": "Community choice and spillovers matter, but the later results were not recorded."
+        }
+      ],
+      "personal_reaction": [
+        {
+          "lead": "Partial attendance.",
+          "text": "I left before the end; these notes stop where my recording stops."
+        }
+      ],
+      "own_research_relevance": [
+        {
+          "lead": "Separate UHV access from actual electricity exchange.",
+          "text": "Infrastructure and realized use are distinct margins with different identification requirements."
+        },
+        {
+          "lead": "Mechanism identification is an extra step.",
+          "text": "An instrument for power flows needs to exclude other effects on prices, reliability and investment."
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-02-baiyun-jing-multiway-clustering",
     "date": "2026-12-02",
     "time": "12:00–1:30 PM EST (scheduled)",

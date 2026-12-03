@@ -1,0 +1,345 @@
+学术演讲者  00:03
+ Thank you so much. Thanks separately for coming. It's really a pleasure to be able to get this talk here today, and I'm especially excited to get this talk here at Harvard because I see this is very much a Harvard sort of paper inspired by ideas that have been in the halls of Wood Tower for many, many decades. Going back to work, of course, by Larry and David and Ed, who are part of our seminar as well as I'll touch on work that Claudia has done and David and then going back a couple decades, people like Tom Shelling and Glen Lowry, who are thinking about this and what I'll discuss today. So the topic I'm going to focus on is one that many of us here have been interested in recent years, I think, is of central importance for the country, which is how you can increase equality of opportunity.
+
+学术演讲者  00:51
+ Kids from low income families in particular set chances of rising up. And the angle I'm going to focus on is related to social capital, so to motivate that, let me ask you to in perspect about the following question, suppose I ask you to predict someone's income in adulthood with one of two pieces of information.
+
+学术演讲者  01:09
+ Either I can tell you what that child's parents' incomes were while they were growing up, or I can tell you what their friends' average parents' incomes were, which do you think would be a stronger predictor of people's outcomes in adulthood?
+
+学术演讲者  01:24
+ So let me start by showing you the answer to that question empirically first, with this chart here, which is familiar from prior work done with tax data showing the relationship between kids' incomes in adulthood and their parents' incomes.
+
+学术演讲者  01:39
+ So this is from earlier work we've done with federal income tax data covering the Us population. Many of you have seen this plot where we're just plotting kids' income ranks in adulthood. A scatter plot underdots one for 8% of the income distribution versus their parents' incomes.
+
+学术演讲者  01:57
+ And you can see there's a strong linear relationship here, with a slope of about .35. So if you're born to the poorest parents in the Us versus the richest parents, there's about a 35% gap gap in outcomes on average, Okay, so that's what you see in the tax data.
+
+学术演讲者  02:14
+ Now, let me replicate this chart using data from Facebook, which I'm going to use for the first part of this presentation. I'll tell you a little bit more about this data and how we construct the methods I'm using in this plot in a second.
+
+学术演讲者  02:26
+ But just first, let me point out that when you replicate this analysis for a similar set of cohorts, similar age range in the Facebook data with measures of income, I'll tell you how to construct. In a second, you get a very similar looking relationship between children's own income and the parents' income. What we do with the Facebook data, which you cannot do with the tax data, is construct this series here, which is how your income in relates to your friends' parents' mean incomes, where your friends here are defined as your high school friends as measured in Facebook. And you can see here now the answer to that question that I posed at the beginning just purely from a predictive correlational standpoint.
+
+学术演讲者  03:09
+ It is clear that actually your friend's parents' incomes are a stronger predictor of your own income in adulthood than your own parents' incomes. Now, there be many things going on there. It's not necessarily a causal relationship. Obviously, what I've established here could be about other latent factors.
+
+学术演讲者  03:24
+ There could be measurement error issues, there could be various things going on. But just as a predictive matter, there is a stronger correlation between your own outcomes and your friend's parents' incomes than your own parents' incomes, and so motivated by that descriptive fact, as well as other descriptive facts we and others have documented over the years that there's strong correlations between people's outcomes and what is going on in their social groups while they're growing up In this paper. What I want to talk about is the effects of social capital on economic mobility. Starting first with some new empirical evidence from a paper we're just completing with Matt Jackson, with whom all the work I'm discussing today is co author as well as for Johnston, our former graduate student, Teresa Kubler and Johannes at Nyu.
+
+学术演讲者  04:11
+ And Mike Bailey, who's now at Jay Fallen, was at Facebook at the time that we were doing this. So I'm going to first show you some new empirical evidence that there is in fact a strong causal link between having higher income friends while you're growing up and your long term outcomes. I'll then use that evidence, as well as other evidence that many of us have in the past few years to build an equilibrium theory of social capital and economic mobility, which can have two key elements. The first element, if you think of it as the outcome model part of this theory is that kids' outcomes are going to be a function of their peers' parents' incomes, very much in line with the empirical evidence that I will show you in line with the descriptive evidence I started out with and similar to prior work as I was mentioning, much of which was done in earlier years here at Harvard, Glen, Lowry, George for Ron and many others.
+
+学术演讲者  05:08
+ A second key element of this model where we're going to depart from that earlier strand of theoretical work is that parents' choice of social communities itself, the choice model is itself going to depend upon social capital rather than credit constraint, which is the way that it's been modeled in the prior literature. And here this is going to be similar in spirit to the work of Tom Shelling and Gran and others. And so combining those two ingredients, you're going to see you get different predictions than what prior models have suggested, and I'm going to show those to you in two steps, first describing a set of positive predictions from the theory that I think explain some important macroeconomic facts that people here and elsewhere have documented.
+
+学术演讲者  05:51
+ And then finally, I'll end by talking about some normative predictions, implications for policies to increase upward mobility going forward. So I'm going to be relatively brief on the first part, on the empirical part could spend the whole seminar on that, but I'll show you the key highlights from the empirical event so that I can then get to the to the theory part of the talk Okay, so with that, let me start by showing you some evidence on the causal effects of cross class interaction on upward mobility.
+
+学术演讲者  06:20
+ So the data I'm going to use for this is Facebook. It comes from Facebook, so here we're going to use data on us. Facebook users born between 1980 219, 87, for whom we have information on the high school they attended. So that's about 34 million kids, turns out, which covers about 61% of the census population for this set of cohorts. So not everybody is on Facebook.
+
+学术演讲者  06:47
+ But this is an age range where a very large fraction of people are on Facebook and we can figure out which high schools they went to, either because they self reported it or there are other ways to deduce from the network which high schools people went to. We then link kids to their parents based on self reports, so you can report who your parents are or based on your posts. So if you write Happy Mother's Day on somebody's Facebook, well, probably that's your mother. You know, we link you to your parent that way.
+
+学术演讲者  07:17
+ So all of this that I'm describing here is painstaking work by a number of people in the room over several years that Facebook is complicated to work with, spent a bunch of time trying to develop these links by people's high schools and so forth.
+
+学术演讲者  07:31
+ Another key element in what we use, which is used in that first strap I showed you, is that unlike in the tax data, where we directly see everybody's income, we don't see people's incomes directly in the Facebook data. So we spent some effort trying to figure out people's incomes.
+
+学术演讲者  07:48
+ And in particular, we train a machine learning model on a survey of 200000 users of Facebook where you can get sort of ground truth measures of income. And then because you can't survey everybody on Facebook, we predict people's incomes using a model where the predictors include a wide variety of things that you do see in the Facebook data like people's education, many people in college, M, etc.
+
+学术演讲者  08:22
+ I may not universally make sure I'm sure there are exceptions here.
+
+发言人2  08:26
+ 我。 One off, Very.
+
+学术演讲者  08:36
+ And then you know various other things that nucleus.
+
+发言人2  08:38
+ 流量？
+
+学术演讲者  08:40
+ Okay, we spend a lot of time, as you can imagine I'm not going to go through this in detail. We spend a lot of time in the paper and our prior work validating each of these things carefully by benchmarking relative to various administrative data sets.
+
+学术演讲者  08:54
+ You saw an example of that in the first slide where I showed you that the Facebook relationship between parent and child income was exactly the same. Basically, what you get in the tax data. It's one example of the many things we've done to assure ourselves that the measures we're seeing in Facebook data of income of friendship links, you know, they match what you see in the health survey, so forth and so on.
+
+学术演讲者  09:15
+ Okay, so that's the data. So now how are we going to identify the causal effects of friendship? So we're going to start by using a design that is very widely used, probably familiar to many of you, which is basically to exploit variation in peers, parental socioeconomic status that arises from random fluctuations across cohorts within a school.
+
+学术演讲者  09:38
+ So the logic is very simple. Suppose you and I went to the same school it so happened by chance. There were two more kids from high income families in your grade than in my grade. There's going to be a random variation across grades, right?
+
+学术演讲者  09:52
+ And the peers are, do you end up earning more in adulthood than I do? Do you end up being more like your protocol? That's the basic logic? So how do we actually implement that? So what we do is use the residual variation in mean peer parental Ses? After taking out linear trends within schools now, what I like about this sort of design is you can test whether you've actually isolated the variation of interest because we know essentially what the sampling process is, so we know how much variance there should be across cohorts if we were randomly drawing students.
+
+学术演讲者  10:28
+ And what we show is that that residual variation, once you net out linear trends, is entirely driven, essentially by finite sample fluctuations. The amount of variation you have left is exactly what you'd expect to see if there were random costs around that that linear. Okay, so using that residual variation, we can draw a plot like this, just similar to what's been done in prior work, but with an enormous sample. Now 34 million obs to get much greater precision.
+
+学术演讲者  10:54
+ So the first thing we're doing here is looking at impacts on college attendance rates just using People's self reported college that they they attended. And so we're plotting college attendance rates. Here. There's a bin scatter plot with 20 bins versus the deviation of your average peer. Parental Ses rank from the within school trend. So over on the right here you happen to be in a cohort where you had relatively more kids from high income families and on the left By chance, you had fewer kids from high income families. And you can see that there's a very clear relationship with college attendance rates.
+
+学术演讲者  11:31
+ You know with a T statistic of ten, it's absolutely clear that enough I'll come back to interpret magnitudes in a second. But no doubt there's a relationship between the peer composition in your class and your probability of college. The same is true, if we look at your own income or socioeconomic status in adulthood in five chance in a better class with more high income peers, you also have higher income in adulthood. Okay, so this shows you, in my view, that the composition of classrooms, the composition of the environment which you grow up has a significant causal effect on your long term outcomes, but it did not directly establish that friendship per se matters.
+
+学术演讲者  12:16
+ In particular, I think there are two very different reasons that peers could potentially affect your long term outcomes. One possibility is that exposure itself matters simply being in an environment with high income peers could affect kids outcomes, right? So it could be that teachers start to teach differently or their relative rank effects, or just being around people from a different background, even if you're not interacting with them, ends up changing your own outcomes related to the ideas. Going back to Chuck Mansky of you know, changes in you know different types of peer effects where there are responses directly to the people around you versus contextual changes and what the teacher is doing and so on.
+
+学术演讲者  12:58
+ So that's one class of mechanisms that it's just about exposure. A different possibility is that friending actually matters. The friending high peers might affect your outcomes by changing you know the probability of getting a job referral or changing your aspirations, changing what you yourself think about doing. I think distinguishing these two mechanisms is extremely important because it's going to matter in terms of interventions. If it's just about exposure, then simply integrating places even if people don't interact, could make a big difference.
+
+学术演讲者  13:29
+ If it's about friending, then we actually need to think about how we get people to connect with each other, and that's going to matter in how we think about the model, we write down as well. So how are we going to disentangle these two different mechanisms? This is the key. You know, innovation in this paper, in my view, conceptually relative to a prior work on peer effects, which basically emphasize the sum of these two things as opposed to disaggregating.
+
+学术演讲者  13:50
+ So what we're going to do is distinguish these two explanations by exploiting the fact that there's a lot of homophily in friendships, not just by income. Richer people tend to friend richer people, but also along many other dimensions. So to give you one example, that's quite intuitive, you see in the data that girls tend to have more female friends than male friends and conversely, for boys.
+
+学术演讲者  14:18
+ So a question that you can ask is how do shocks to male versus female peer parent socioeconomic status affect girls' outcomes? So if it's all about exposure, if all that matters is the average income levels of the people in my classroom, then it shouldn't matter if there are more high income boys or high income girls in the classroom for my own outcomes as a female student.
+
+学术演讲者  14:43
+ But if it's about friending and I'm more likely to befriend the girls than the boys, then if there are more high income girls, you would expect that that's going to have a bigger effect on my own outcomes as a girl than if there are more high income boys, so let's see how it plays out in the data. So the first thing I'm going to show you you can think of as the first stage, how does the average parental ses of your peers broken down by their gender affect the average parental ses of your own friends?。 So if you focus first on the Green series here, what this is telling you is, if you have by chance again, this is using that residual variation, the finite sample variation.
+
+学术演讲者  15:25
+ By chance, you have more girls from high income families in your class. You also have more high income. You have more high income friends, which makes sense because you befriend you know some of the people in your own class now. If they're more boys, you also have more high income friends. But the slope is shallower, which reflects the fact that you befriend fewer of the boys than the girls. So that's the first stage difference.
+
+学术演讲者  15:52
+ Now, if it was all about exposure, when I now show you the impacts on outcomes, you would expect the these two lines. When we look at outcomes to be exactly the same, the relationship to be the same. If it's about friending, you would expect the same kind of pattern that we see here.
+
+学术演讲者  16:09
+ And so here's what you actually see in the data. When I just change the Y axis from who you're befriending to your own income in adulthood, you can see that you get exactly the same pattern, that it's shallower if they're more high income boys than if they're more high income girls.
+
+学术演讲者  16:28
+ So shocks to female peer composition matter more for girls' outcomes than male peer composition.
+
+发言人2  16:34
+ I mean, this is assumed the exposure effect is neutral.
+
+学术演讲者  16:38
+ Yeah, exactly. I'm getting to that.
+
+发言人2  16:39
+ Is a girl so having high ses girls is great. Exposure effect of the environment becomes working with different generals in general, even if it wasn't operating for any events.
+
+学术演讲者  16:53
+ Yep, so I'm gonna I'm gonna come back to that in just 1s to hold that up. So think of this as you're starting to generate basically an instrument for friending relative to exposure, and one way to frame with the settler is there could be violations of the exclusion restriction.
+
+学术演讲者  17:06
+ Basically, viewed from that perspective, you know, here, we're assuming that there aren't differential effects of exposure by by. So keep that in mind. I'm going to come back to that in 1s. Okay, so just to show you now how we generalize from this one example that I gave you, we're going to identify exposure and friending effect. You're going to cast in that instrumental variables framework that I just described.
+
+学术演讲者  17:27
+ We're going to identify those two effects by regressing kids outcomes in adulthood on both the average peer rank in your class as well as the average friend rank in your high school. Now, these two things are going to be correlated, and your average friend rank is, of course, an endogenous variable.
+
+学术演讲者  17:47
+ It's a function of who you choose to be friends with, so what we're going to do is instrument for your average friend rank with the subgroup specific Parent Se and by subgroups. Here I mean by gender, so right, boys and girls that I showed you before, but you can also do other splits, for example, in the paper we do by primary language, so there's Spanish language speakers and English speakers.
+
+学术演讲者  18:09
+ Spanish language speakers are more likely to be friend other Spanish language speakers and English language speakers. Okay, so we and so you know intuitively those subgroup specific shocks are going to create variation in your friends ranks, even holding overall peer composition fixed right?
+
+学术演讲者  18:26
+ And the key exclusion restriction, as Larry pointed out, is that in order to interpret this as a pure friending effect, it has to be that there can't be subgroup specific exposure of this. Okay, so let me first show you what we find and then come back to that that key assumption, all right.
+
+学术演讲者  18:42
+ So when you estimate this Iv model, you can estimate the friending effect and you can estimate the exposure effect. What you end up finding is that the friending effect is quite substantial in magnitude, The exposure effect is very small. And if anything, we actually find somewhat negative when we look at college attendance.
+
+学术演讲者  19:01
+ So initially, we were puzzled by this. So then we started to realize that it's actually consistent with other evidence that people have documented, but there are strong relative rank effects. So for instance, our former Phd students, Fxon, as you'll remember, a number of others, Murphy and Wineheart and others have shown that if you're in a classroom with stronger peers, there can be kind of a small fish in a big pond sort of effect.
+
+学术演讲者  19:25
+ And the logic here is if you're not befriending any of those folks that you suffer from that negative exposure effect, and if you additionally interact with them, then you you know, might have a positive effect on that.
+
+发言人2  19:39
+ There's also the stuff Ferramola have doing this in the Texas data that if you have high achieving high Ses kids, they actually had a more negative effect than low achieving because they gave you the benefits of interaction with high Ses, but they outcompeted you at school.
+
+发言人2  19:59
+ It's so you actually have a negative, effectively high scoring.
+
+学术演讲者  20:04
+ So we don't see that damage part of it and be consistent with that sort of absolute Okay. So it appears that the friending effect is extremely important for father and is the same is true for socioeconomic status in adulthood. And let me just you know now interpret this magnitude that we get for the friending effect of .4 nine. What this is means that a one increase in the mean in the rank of your friends while you were growing up, Your parental rank of your friends while you're growing up leads to a .49 increase in your own income rank in adulthood. Remember that the very first graph that I showed you from the tax data implied that the one rank increase in your own parents.
+
+学术演讲者  20:45
+ Income increases your own income rank in adulthood by .3, 5%. So if anything, this causal effect is as larger, perhaps even larger than the causal effect of increasing your own, well than the association with your own parents income. Okay, last point I want to make on this, coming back to the question about can we truly interpret this as a friending effect?
+
+学术演讲者  21:05
+ So we do a couple of things in the paper on this. Let me show you one of them in this plot here, so I think it's quite intuitive. People vary in sort of how social they are with people in their own high school. Some people have lots of friends in their high school, other people have many fewer friends in their high school, either because they're friends in other communities or because they're sort of loners and don't have.
+
+学术演讲者  21:29
+ And so what we're doing here is cutting the data by the number of friends you have in your own cold, and we're looking at the exact same shocks that I showed you before the overall peer composition shock and asking what impact does that have on your own outcomes in adulthood?
+
+学术演讲者  21:46
+ In this case, college attendance? And what you can see here is if you're on the left side of the distribution and you have very few friends, if you're not interacting with people in your own high school, then you get that negative effect consistent with the negative exposure effect that I showed you.
+
+学术演讲者  22:03
+ And if you're over on the far right and you're interacting a lot with the people in your high school, you get the strong positive effect of these, your composition shocks, and you have more time computers. So this evidence area, I think, is, you know, consistent with the idea that friending itself actually matters. You know if it was simply about differential exposure of the subgroup, I really get that plot.
+
+学术演讲者  22:23
+ We also show some other evidence, you know, which I'll skip here in the interest of time that there are asymmetries across different subgroups and the extent to which they exhibit homophily. So you know how many friends do you have in the other group versus your own group varies across these subgroups. And the effects of these shocks correlate with that, whereas if it was just about exposure, you wouldn't expect that sort of correlation.
+
+学术演讲者  22:48
+ So all of that leads us to think that friending is really central, and who you're interacting with in particular, while you're growing up, plays a central role in shaping. Okay, yes.
+
+发言人3  23:00
+ The magnitude on the prior one back to the one so you almost could think about like another first stage here, which is like to what extent are you actually close enough friends to have your aspirations or like job referral impacted? And if you think like only about half or maybe just a Facebook friends are so close ties, then how would you like the prior?。
+
+学术演讲者  23:28
+ Generally, what you find Betty is you're remembering is that if you restrictive close friends, Facebook has various ways to figure out who's close to whom. Some of the work anyway you, you find that you get very similar results. And the way I think about it intuitively is that if I take your five closest friends and tell you what their parental income is, it's extremely highly correlated with your 200 friends on Facebook.
+
+学术演讲者  23:55
+ So it's not that that hundred friends are mattering is that it's giving you a signal of what's happening with your closest friends.
+
+发言人3  24:01
+ Swapped out t here for Ses. Rank of five or ten closest friends.
+
+学术演讲者  24:06
+ Yeah, you get a very similar. On the empirical stuff, okay, so that's what the motivating evidence now are, the motivating evidence that I now want to use to think about this equilibrium model of economic mobility. So what we're going to do next, and this work we've been doing with that is build a model of economic mobility that is informed by the evidence that I just showed you, as well as various other strands of empirical evidence from people in this room and others that I'll touch on a second, all of which are partial equilibrium results, right? And so my goal in coming back to the theory here is several years I've been doing work in the space of some of this, as you know, I want to come back to the theory and think about what it means from an equilibrium point of view for two reasons.
+
+学术演讲者  24:59
+ First, to predict what happens at sort of a macro level as the economy changes. Where you don't just have individual level interventions, but things may change more globally and second, to inform policies to increase economic mobility in equilibrium. Now, obviously, in economics in general, we think it's important to think about equilibrium, I think particularly in a context with social spillovers like this, as we know.
+
+学术演讲者  25:23
+ Going back to the famous work of shelling, you know, because of potential tipping points, equilibrium phenomena can be extremely important, and I'll I'll touch on that toward the talk, which I think that's absolutely in this case. Okay. So, to set the stage for how we're going to think about this, and we first start with the canonical model of economic mobility going back to Gary Becker and Nigel Tomes, which did not have social effects in the sense that it thought about an individual parent individual affecting their own child.
+
+学术演讲者  25:57
+ In in the Becker Tones model, the key thing that leads to the intergenerational persistence of income, even though abilities are not persistent, there's no fundamental persistence in endowments or abilities is that there are liquidity constraints, so lower income people have less money.
+
+学术演讲者  26:13
+ By definition, it costs money to invest in education. Education has a payoff to kids, and that's going to generate a persistence of income across generations. Now we are going to depart from the Becker Tones model by thinking about it like this, consistent with the evidence that I just showed you, it's not just your own parents who influences your outcome in adulthood.
+
+学术演讲者  26:36
+ It's your social community very much along the lines that sociologists have been thinking about these issues for some time and the way we're going to model that is as follows. So I'm going to think about the kids payoff function as having the following elements. First, with Probability, P. You're basically in the classic economics world, Becker, and tones where your earnings are determined by your wage rate, which I'm going to take as some fixed rate wage rate w your own ability, data I, which is a random draw from a distribution from a generation and then the level of education you have that I'm going to call M, Okay, So that's the traditional way of thinking about it.
+
+学术演讲者  27:21
+ But you know we were looking at it with probability. P. You end up in that economic world with probability, one minus P. You end up in a situation where your earnings are determined by your social capital so same structure, but instead of data, what matters is the level of social capital that you have in the neighborhood in which you're growing up.
+
+学术演讲者  27:42
+ Now, what is your social capital in the neighborhood in which you're growing up? We're going to model it in the following way as a Ces aggregate of your own parents' education, as well as the average education of the peers of the parents of the peers, You're growing up okay, so this is just a standard constant elasticity of substitution. This term corresponds to your own parent. This term corresponds to your friends' parents. Now, as you all know, in a Ces function, there are two key parameters. The first parameter is the relative weight on these two terms. Lambda, how important are your own parents relative to your peers' parents?
+
+学术演讲者  28:20
+ I showed you in the data that the effect of changes in your peers' parents' incomes was as important, if not a little bit more important than your own parents' incomes for the long term outcomes. So we're going to take Lambda to be a half okay. The second key parameter that matters in a Ces function is the the beta parameter, which governs the elasticity of substitution between the two inputs, in this case, the parents and the friends. And to give some intuition, this beta parameter is going to be critical for everything we're going to show to give some intuition on why it matters and how we're going to pin it down.
+
+学术演讲者  28:58
+ Let me just walk through a few cases so beta is one that's the case. Just coming back to this first, I beta is one. This function is linear, right? And so if we now plot how kids expected incomes vary with the share of educated or high income parents in their neighborhood, that's going to be essentially two parallel lines for kids whose own parents are high income in the green or own parents of low level in the low two parallel lines because there's no substitutability or complementarity between the two.
+
+学术演讲者  29:33
+ So being in a higher, more important matter equal for kids in low and high income beta is 2.5. So if we increase beta, it's going to start to happen. Is that the peer parents education matters more for kids from low income families, but for kids from high income families, it starts to matter less. Basically, they start to become substitutes, there are substitutes in that Ces function, and if you go to the limit where beta is infinity, that function becomes the max operator and what matters is the max of the two. So the intuition here is your social capital is basically determined by the better of your own parents, education and the average education of your peers, parents.
+
+学术演讲者  30:13
+ If your parents are educated, then in this version it's irrelevant. What's going on near you. If your parents are not educated, then matters a great deal. What's happening with your peers, parents, right? So these three structures are going to have very different implications for what the equilibrium looks like, what kinds of policies matter, etc.
+
+学术演讲者  30:32
+ So it matters where we are empirically, how substitutable your own parents with the peers' parents, so we can now go back to the Facebook data, and yeah, this is this.
+
+发言人2  30:44
+ Going back to the slide? Yeah, in the sporulations.
+
+发言人3  30:49
+ What's the rationale for the P and one minus P as opposed to just saying there's yeah.
+
+发言人2  30:57
+ Effective education is vital to your own parents and your friends' parents, so they all could get input in the E, or there are two separate things, like in your parental education and the friends' education that affected our own wife. Obviously it's a trick of some type, but what is the reason for this?。 Probably P.
+
+发言人2  31:19
+ Get 101 minus P the other as a function of just being one function.
+
+学术演讲者  31:23
+ As opposed to just having this term, you mean?。
+
+发言人2  31:27
+Yeah, yeah, you can have that term and say effective education depends on your investments, your parents and your friends' parents. What what? What is?。
+
+学术演讲者  31:37
+ Is the Ces is the only thing? The data is a third thing within the Ces, you could have the data and the C that's going to create additional multiplication you'll see, and it makes everything messier if you have the data and the Ces as well where there's basically a complementarity between your own ability and the social capital. So that's the reason to separate the two that your own ability matters, but in a way that doesn't multiply the social capital because it creates an extra quadratic term that messed up things up and I don't think it.
+
+发言人2  32:04
+ So the so separating the two is own ability is interacting with.
+
+学术演讲者  32:08
+ Exactly. That's what it's.
+
+发言人2  32:10
+ E here, but it's not interacting with the social capital part and that's the way you get it.
+
+学术演讲者  32:13
+ Yes, yes, it's gonna. It's gonna make it analytically tractable. I don't. I don't think there's a deep reason to think that data should not. This slide was friends for the neighborhood America. Do you think of the choice that I'm gonna get to? That's going to be the key part of paying out about that? Next? How do you end up in that sort of? But for now, just take that as a given you grew up in some neighborhoods, you have some kind of friends. You can tell you I can have to model the choice. I think that's absolutely simple. Okay, so you see how the beta matters, Okay, so which case are we in empirically if we essentially replicate the plot in the Spacebook data and get it to level?。
+
+学术演讲者  32:53
+ So what we're doing here first, this is just observationally get the same kind of thing. We use a design based approach. I'll talk about that in a second. But what we're doing here is plotting the mean income rank in adulthood of kids by county. So this is a bin scatter plot for kids from high income families. Then it's the 75th percentile of the parental income distribution and kids from low income families, 25th percentile of the parental income distribution. And what we're doing is plotting kids outcomes versus the share of high income people in their county to share people with above median to.
+
+学术演讲者  33:32
+ You can see a positive relationship in both cases consistent with what I was telling you earlier. This is the access. So this is a this is a county level. I'm going to show you something, but let me show you in a second with the access. Sorry, sorry, this is the share friends above.
+
+学术演讲者  33:51
+ Median. Yes, yes, that's right. That's right. Okay, and so you know, the key thing that you see here is that the slope is steeper for the orange than the green. But we're not in the max. Case for the green thing is completely flat, right? So even for kids from high income families, being in having a friend group that is higher income on average is associated with better outcomes.
+
+发言人2  34:14
+ So if I wanted to ask the question if on the margin, I move a low Ses kid into one of these high Ses places on reducing the share that are, so I'm going to have some harm on the high gain from the low income here.
+
+学术演讲者  34:28
+ Yeah, but it's not true. Yes.
+
+发言人2  34:31
+ I can see it benefits because I'm doing it in the percentiles. If I wanted to do this in dollars, if I wanted to look at the overall, I think you'll get the same answer.
+
+学术演讲者  34:36
+ In dollars, yeah, yeah, I think you get something similar, but we should.
+
+发言人2  34:42
+ But it's probably worth doing. Absolutely.
+
+学术演讲者  34:46
+ Dollars, okay, so the point I want to make here is that looks like we're in an intermediate case, right where there's clearly some substitutability, but it's not perfect substitutability. And in fact, if you look at these parameters in the context of the model, it's going to be that beta equals 2.5 K that I showed you in the middle.
+
+学术演讲者  35:06
+ So that's the case we're going to focus on now. You can also do this, as I was saying earlier on your relationship. For the for the rich parents, at least it's your graph is that is that A's and it's, I mean you don't, you know it's going to depend on distribution.
+
+学术演讲者  35:26
+ It's going to depend on.
+
+发言人2  35:30
+ If he did this in actual.
+
+学术演讲者  35:32
+ Yeah, yeah, because you start to get the tail effects and stuff right.
+
+发言人2  35:33
+ Because this isn't percentile and that's and dollars. 我。
+
+学术演讲者  35:40
+ Okay, you can also do this with the research design that I was telling you about before, where we use the finite sample fluctuations across cohorts, and you can ask what is the effect of a 1% increase in your average peer parental Ses by your own parents Ses.
+
+学术演讲者  35:56
+ So the kids with poor parents are on the left, The kids with rich parents are on the right. And you get about that like two to one ratio where there's a bigger effect for the poorest kids and the richest kids, again, consistent, so that could even be the first stage is bigger or the first stage is small treatment effect. Yeah, so we show it's it's the treatment effect of the friends are are bigger for the kids from poor families. So if you're the super poor family being exposed to high ses like, but this is not high, this is the mean rank, right?
+
+学术演讲者  36:30
+ So these are not necessarily kids from the top of the distribution. So this is the average peer parental, not a binary classification. Yeah, that's and all of this stuff. I'm ignoring the heterogeneity I started out with having homophily gender that, you know, I could have more female peers or male peers.
+
+学术演讲者  36:52
+ But maybe I'm treating maybe females are not given, say, networks, and say there could be differences. A gender like I'm ignoring all of that right now. Yeah, we're abstracting from that. I mean, the way we're looking at it is that your peers matter, you know, it's summarized by their socioeconomic class.
+
+学术演讲者  37:07
+ Of course, gender may matter as well. We're not directly modeling that here, but we were using that heterogeneity purely as an instrument for socioeconomic status of your friends, right? So it's consistent with that of heterogeneity, but everything's being channeled through parental, not other. Is the reason why I'm by the nonlinearities and I know we just made it like you thought about sort of various optimal integration segregation policies, then the nonlinearity becomes very important.
+
+学术演讲者  37:37
+ Yes, I mean, the substitutability is fundamental importance as well. But furthermore, like once you're sorting feeding people around, that's that's.
+
+发言人2  37:46
+ You could have efficiency gains with that nonlinearity as opposed to pure.
+
+学术演讲者  37:51
+ Absolutely so. That's right, we can think about, you know whether okay, great. So so that's the structure of the payoff function. And then, of course, there's a cost of education, which we're just, you know, there's some cost of education C that's okay.
+
+学术演讲者  38:11
+ So that's the payoff the outcomes function for for the children. So as Rebecca noted in what I was showing you so far, I kind of took as given there's some neighborhood that people are in and that's going to lead to a certain sizes. So what it's now is that, of course, there's a choice of what community you're in to begin with that's not exogenously assigned as a difference from which was thinking about it, right for different groups by ethnicity and the choice.
+
+学术演讲者  38:41
+ And so I'm going to turn to that next. And this is where we're going to deviate, importantly, from prior versions of models that look a little bit like what I showed you. So how do parents determine which community to live in, so it could be a fully, you know, low income community, a mixed income community, a community with predominantly high income people and so on? So we're going to model the choice of the parents.
+
+学术演讲者  39:10
+ Think about the parents as having following ways, so parents are going to choose which of these neighborhoods to live. Maximize the following function first.
+
