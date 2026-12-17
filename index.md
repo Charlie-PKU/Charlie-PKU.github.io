@@ -2,4 +2,6 @@
 layout: page
 ---
 
-This page is no longer updated. Please visit my current personal website at [www.charliefang.com](https://www.charliefang.com).
+{% assign portal = site.pages | where: "url", "/workspace/" | first %}
+<h1>Workspace</h1>
+{{ portal.content }}
