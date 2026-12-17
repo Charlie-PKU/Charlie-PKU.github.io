@@ -26,14 +26,14 @@ video.onended=()=>showBoard(true)
 function play(q){
  current=q;reset();showBoard(false);$('details').open=false
  $('#title').textContent=q[1];$('#solution').textContent=q[5]
- board.src=q[0]+'.jpg';video.poster=q[0]+'-cover.jpg';video.src=q[0]+'.mp4'
+ board.src=q[0]+'.jpg?v=duo';video.poster=q[0]+'-cover.jpg';video.src=q[0]+'.mp4?v=duo'
  modal.showModal();modal.scrollTop=0;video.play().catch(()=>{})
 }
 $('#close').onclick=()=>modal.close()
 modal.onclose=()=>{video.pause();until=0;video.removeAttribute('src');video.load()}
 quizzes.forEach(([id,title,desc,min,duration],i)=>{
- const btn=document.createElement('button');btn.className='card'
- btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>第'+(i+1)+'问 · '+(['物理','物理','物理','物理','逻辑','经济学'][i])+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
+ const btn=document.createElement('button');btn.className='card '+id
+ btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['物理','物理','物理','物理','逻辑','经济学'][i])+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
  btn.onclick=()=>play(quizzes[i]);if(i>=3) $('.grid').insertBefore(btn,$('.grid').children[i-3]||null);else $('.grid').append(btn)
 })
 $('#random').onclick=()=>{const pool=quizzes.filter(q=>q!==current);play(pool[Math.floor(Math.random()*pool.length)]||quizzes[0])}
