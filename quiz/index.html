@@ -52,6 +52,18 @@ output{font-weight:700;color:#ad4530}output.ok{color:#107256}
 #fields small,#pick em{display:block;font:600 13px/1.6 system-ui;margin-top:4px;color:#b83334}
 #fields :disabled+small,#pick em.good{color:#086143}
 #grade:disabled{opacity:.65;cursor:default}
+
+dialog:first-of-type>.bar:first-child{position:sticky;top:0;background:white;z-index:5;border-bottom:1px solid #ebe8f1}
+#close{min-width:40px;min-height:40px}
+#solution{scroll-margin-top:84px}
+#goal{background:#f3f1fa;padding:11px 14px;margin:10px 0;border-radius:8px;font-size:15px;line-height:1.7}
+#solution aside{background:#edf6f2;padding:14px 18px;margin:22px 0;border-radius:12px}
+#solution aside h4{margin-top:0;color:#185a4c}
+#solution a{text-decoration:underline}
+#solution table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:clamp(13px,3.5vw,16px)}
+#solution :is(td,th){padding:7px 3px;border-bottom:1px solid #dadfe4}
+#solution tr>:first-child{text-align:left}
+#solution tbody tr:last-child{background:#edf6f2}
 </style>
 <header><div class="wrap"><nav><a href="https://www.charliefang.com/">Charlie Fang · Personal website</a><a href="https://www.charliefang.com/harvard/index.html">My Harvard Year</a></nav>
 <div class="tag">CHARLIE'S VIDEO QUIZZES</div><h1>Quiz <i>Lab</i></h1><p>一枚公平的硬币，三个人，最后一个选择的人是你。</p>
@@ -62,7 +74,7 @@ output{font-weight:700;color:#ad4530}output.ok{color:#107256}
 <footer><span>© Charlie Fang</span><span>日语双人旁白 · 中文字幕　 VOICEVOX:青山龍星 / 四国めたん</span></footer>
 <dialog aria-labelledby="title"><div class="bar"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div><div class="frame"><video controls playsinline preload="none"></video><img hidden id="board" alt="中日双语条件板，点击缩放"></div>
 <div class="bar"><button id="swap">查看条件</button><div class="actions"><span id="clock"></span><button id="start">开始计时</button><button id="reset">重置</button></div></div><div hidden id="pick"><span>甲 HHH　乙 THT　·　你的选择</span><em></em><div></div></div><div id="desk"><div class="row"><strong>解答席</strong></div>
-<form id="entry"><div id="fields"></div><div class="row"><button id="grade">提交判定</button><output aria-live="polite"></output><button type="button" id="reveal">查看答案与解析</button></div></form>
+<div id="goal" hidden>收费目标：让每小时从 S 出发的 4,000 辆车，从 S 到 T 的在途时间之和最小。通行费影响选路，不计入时间。</div><form id="entry"><div id="fields"></div><div class="row"><button id="grade">提交判定</button><output aria-live="polite"></output><button type="button" id="reveal">查看答案与解析</button></div></form>
 <article hidden id="solution"></article></div></dialog>
 <dialog id="guard" aria-labelledby="ask"><h3 id="ask">确定揭晓答案吗？</h3><p>将显示完整答案和推导。取消后可继续作答。</p><form method="dialog" class="row"><button autofocus value="no">继续思考</button><button value="yes">确认揭晓</button></form></dialog>
-<script src="quiz.js?v=lock1"></script></html>
+<script src="quiz.js?v=story2"></script></html>

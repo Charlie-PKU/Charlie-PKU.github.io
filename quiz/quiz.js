@@ -51,7 +51,7 @@ function play(q){
  }
  current=q;reset();showBoard(false);prepare(q[0])
  $('#title').textContent=q[1]
- board.src=q[0]+'.jpg?v=steady1';video.poster=q[0]+'-cover.jpg';video.src=q[0]+'.mp4?v=steady1'
+ board.src=q[0]+'.jpg?v=story2';video.poster=q[0]+'-cover.jpg';video.src=q[0]+'.mp4?v=story2'
  modal.showModal();modal.scrollTop=0;video.play().catch(()=>{})
 }
 $('#close').onclick=()=>modal.close()
@@ -80,6 +80,7 @@ $('#entry').oninput=e=>{
  e.target.nextElementSibling.textContent=''
 }
 function prepare(id){
+ $('#goal').hidden=id!=='bypass'
  clearMark();sol.replaceChildren();sol.hidden=true;$('#reveal').textContent='查看答案与解析'
  note.textContent='';note.className='';grade.disabled=false;grade.textContent='提交判定'
  $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">请选择</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'保留 '+k+' 位小数':'整数')+'">')+ '<small></small></label>').join('')
@@ -150,7 +151,7 @@ bypass:['开通前 65.0 分钟 · 免费后 80.0 分钟 · 最优收费 45.0 元
 line('M25 83L164 28 M164 138L303 83','#2775a3')+line('M25 83L164 138 M164 28L303 83','#c5872e')+line('M164 39V123 M158 115L164 123L170 115',red)+label(14,88,'S')+label(313,88,'T')+label(164,22,'A')+label(164,155,'B')+label(195,86,'500')+label(82,39,'2,250')+label(245,39,'1,750')+label(82,136,'1,750')+label(245,136,'2,250'),
 ['先弄清谁在 B 汇合','这里是稳定车流。假设每小时各有 2,000 辆走 S→A→B 和 S→B。前者 20 分钟到 B，会遇到提前 25 分钟出发的后者。因此 B→T 每小时通过 4,000 辆。这个例子只说明如何加总流量。'],
 ['司机各自选最快的路','开通前两条路线对称。若车流不等，较慢路线就有人愿意换路，所以各走 2,000 辆。免费开通后，每条蓝路最多耗时 40 分钟，总比黄路的 45 分钟短。走捷径可用蓝路替代任一黄路。','开通前  20 + 45 = 65 分钟\n免费后  40 + 40 = 80 分钟'],
-['城市要让所有人合计用时最短','设两条蓝路 S→A、B→T 的小时流量为 x、y。两条黄路分别承载 4000−x、4000−y。每段用时乘通过车辆数，再求和。费用只影响选路，不计入在途时间。','总车分钟 = (x² + y²)/100 + 45(8000 − x − y)\n= [(x − 2250)² + (y − 2250)²]/100 + 258750'],
+['为什么要乘以车流量？','市政府要把每小时出发的 4,000 辆车的全程时间加起来。比如 2,000 辆车各开 20 分钟，就贡献 40,000 车·分钟。车辆总数固定，最小化总和与最小化平均值等价。设两条蓝路 S→A、B→T 的小时流量为 x、y。两条黄路分别承载 4000−x、4000−y。每段用时乘通过车辆数，再求和。费用只影响选路，不计入在途时间。','总车分钟 = (x² + y²)/100 + 45(8000 − x − y)\n= [(x − 2250)² + (y − 2250)²]/100 + 258750'],
 ['怎样让司机自愿这样走？','两平方项同时为零时，捷径流量为 2250 + 2250 − 4000 = 500，两条老路各有 1750 辆。三条路都有人走，含通行费的出行成本必须相等。','老路  22.5 + 45 = 67.5 分钟\n捷径  22.5 + 22.5 = 45 分钟\n收费  (67.5 − 45) × 2 = 45 元\n平均用时  258750 ÷ 4000 ≈ 64.7 分钟']],
 penney:['反反正 TTH · 1/2 · 不能超过','同一组对手下，六种排列的获胜概率。各条长度按概率绘制。',
 ['HHT','HTH','HTT','THH','TTH','TTT'].map((s,i)=>label(30,23+24*i,s)+line('M58 '+(18+i*24)+'h'+400*[5/16,2/7,2/7,7/16,1/2,7/26][i],i===4?green:'#77659f')+label(290,23+24*i,['5/16','2/7','2/7','7/16','1/2','7/26'][i])).join(''),
@@ -159,5 +160,32 @@ penney:['反反正 TTH · 1/2 · 不能超过','同一组对手下，六种排�
 ['回到第一枚硬币','代入得到 p(T) = 1/2 + p(T)/8，所以 p(T) = 4/7。第一枚为 H 时，下一步是 HH 或 HT。','p(H) = [2/7 + 4/7]/2 = 3/7\n初始胜率 = [3/7 + 4/7]/2 = 1/2'],
 ['如何验证这是最优选择？','对每种候选，保留能匹配任一目标开头的最长末尾。自己先命中记 1，对手先命中记 0，其他状态取两个后续状态的平均。下列每行最后两列再取平均，就得到图中胜率。最高为一半，恰与另外两人的胜率之和相等。','排列　　 p(H)　　 p(T)\nHHT　　 3/8　　 1/4\nHTH　　 3/7　　 1/7\nHTT　　 3/7　　 1/7\nTHH　　 3/8　　 1/2\nTTH　　 3/7　　 4/7\nTTT　　 3/13　　4/13']]
 })[id]
-return '<h3>'+answer+'</h3><svg viewBox="0 0 328 170" role="img" aria-label="'+caption+'">'+fig+'</svg><p>'+caption+'</p>'+steps.map(([title,body,math],i)=>'<h4>0'+(i+1)+'　'+title+'</h4><p>'+body+'</p>'+(math?'<code>'+math+'</code>':'')).join('')
+return '<h3>'+answer+'</h3><svg viewBox="0 0 328 170" role="img" aria-label="'+caption+'">'+fig+'</svg><p>'+caption+'</p>'+(id==='bypass'?historyBox:'')+steps.map(([title,body,math],i)=>'<h4>0'+(i+1)+'　'+title+'</h4><p>'+body+'</p>'+(math?'<code>'+math+'</code>':'')).join('') + (id==='bypass'?costBox:'')
 }
+const historyBox=`<aside><h4>布雷斯悖论 · 一条没人愿意放弃的路</h4>
+<p>1968 年，德国数学家 Dietrich Braess 在一篇交通规划论文里问了一个问题。假如每位司机都知道哪条路最快，给他们多一个选择，结果能有多糟？</p>
+<p>原论文的算例里，总流量为 6，两条老路各分到 3，走哪条都要 83 个时间单位。此时一位司机看看新路，算出来只要 70。你会换吗？</p>
+<p>人人都看到了这 13 个单位的便宜。可捷径与老路共用路段，改道的人越多，原先的时间表就越不准。等到谁也无法靠单独换路省时间时，三条路线竟然都要 92。明明还能恢复原来的分流，却没人愿意率先放弃捷径。</p>
+<p>原文还考察了总流量为 2 和 20 的情形，个人选择与规划结果在这两种情况下能一致。可见负面效果取决于需求和路网。本题另设了 4,000 辆车和零秒连接线，再加入收费决策。</p>
+<a href="https://homepage.rub.de/Dietrich.Braess/Paradox-BNW.pdf" target="_blank" rel="noopener">读原论文英译版 · Transportation Science，2005，§3–4 ↗</a></aside>`
+const costBox=`<h4>05　平均省了时间，谁却更慢了？</h4>
+<table><thead><tr><th>路网状态</th><th>合计（车·分钟）</th><th>平均（分钟）</th></tr></thead><tbody>
+<tr><td>开通前</td><td>260,000</td><td>65</td></tr><tr><td>免费通行</td><td>320,000</td><td>80</td></tr><tr><td>最优收费</td><td>258,750</td><td>64.6875</td></tr></tbody></table>
+<p>与没修路时相比，走捷径的 500 辆各省 20 分钟，合计省 10,000 车·分钟。走老路的 3,500 辆各多花 2.5 分钟，合计多花 8,750 车·分钟。两者相抵净省 1,250 车·分钟，摊到每辆车只有 18.75 秒。</p>
+<code>(500 × 45 + 3,500 × 67.5) ÷ 4,000<br>= 64.6875 ≈ 64.7 分钟</code>
+<h4>06　和公地悲剧有什么关系？</h4>
+<p>共享的是两段蓝路的通行能力。最初别人还没改道时，独自抄近路只要 20 + 20 = 40 分钟。等人人都走捷径，你走要 80 分钟，单独退回老路却要 40 + 45 = 85 分钟。大家都想回到 65 分钟，但一个人做不到。</p>
+<p>这就是拥堵外部性。司机会算自己的耗时，却没有把自己给其他车造成的延误算进去。布雷斯悖论还多了一步：新增连接改变了大家的选路，让原本较快的均衡消失了。</p>
+<h4>07　为什么恰好收 45 元？</h4>
+<p>在最优分流处，把每小时一辆车的流量从老路改到捷径，会多用一段蓝路，少用一段不拥堵的黄路。蓝路每车约多花 0.01 分钟，乘上 2,250 辆，边际外部延误约为 22.5 车·分钟。按每分钟 2 元折算，就是 45 元。</p>
+<p>收费后，老路的时间成本是 135 元，捷径是 90 元加 45 元。都高于修路前的 130 元。平均在途时间下降，并不保证每位司机都受益。若要评价福利，还得说明通行费收入归谁、如何使用，以及建设和管理成本。</p>`
+let shade=false
+function outside(e){
+ const r=modal.getBoundingClientRect()
+ return e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)
+}
+modal.addEventListener('pointerdown',e=>{shade=outside(e)})
+modal.addEventListener('click',e=>{
+ if(shade&&outside(e)&&!guard.open)modal.close()
+ shade=false
+})
