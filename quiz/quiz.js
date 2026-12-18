@@ -22,6 +22,7 @@ p(T)=[1+p(TH)]/2，解得 p(T)=4/7。
 HHT　5/16　　 HTH　2/7
 HTT　2/7　　  THH　7/16
 TTH　1/2　　  TTT　7/26`]
+,['pit','撤店前三天','去核机还在运转。今天早上，你会签下换机单吗？',12,'1:14','']
 ]
 const $=s=>document.querySelector(s),modal=$('dialog'),video=$('video'),board=$('#board'),start=$('#start')
 let current,remaining,until=0
@@ -58,12 +59,13 @@ $('#close').onclick=()=>modal.close()
 modal.onclose=()=>{video.pause();until=0;video.removeAttribute('src');video.load()}
 quizzes.forEach(([id,title,desc,min,duration],i)=>{
  const btn=document.createElement('button');btn.className='card '+id
- btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['物理','物理','物理','物理','逻辑','经济学','概率'][i])+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
- btn.onclick=()=>play(quizzes[i]);if(id==='penney') $('.grid').prepend(btn);else if(i>=3) $('.grid').insertBefore(btn,$('.grid').children[i-3]||null);else $('.grid').append(btn)
+ btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['物理','物理','物理','物理','逻辑','经济学','概率','经济学'][i])+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
+ btn.onclick=()=>play(quizzes[i]);if(id==='penney'||id==='pit') $('.grid').prepend(btn);else if(i>=3) $('.grid').insertBefore(btn,$('.grid').children[i-3]||null);else $('.grid').append(btn)
 })
 $('#random').onclick=()=>{const pool=quizzes.filter(q=>q!==current);play(pool[Math.floor(Math.random()*pool.length)]||quizzes[0])}
 
 const specs={
+pit:[['今早的决定','换新',['换新','继续用']],['三天最低期望总成本 · 元',146.25,2],['今早的临界报价 · 元',121.25,2]],
 sunset:[['两次日落间隔 · 秒',591,0]],
 orbit:[['沿旋转方向','前方',['前方','后方']],['最短弧长 · 米',57,1]],
 core:[['红车用时 · 秒',2512,0],['蓝车用时 · 秒',2512,0],['红车峰值 · 米/秒',8000,0],['蓝车峰值 · 米/秒',4000,0]],
@@ -80,7 +82,7 @@ $('#entry').oninput=e=>{
  e.target.nextElementSibling.textContent=''
 }
 function prepare(id){
- $('#goal').hidden=id!=='bypass'
+
  clearMark();sol.replaceChildren();sol.hidden=true;$('#reveal').textContent='查看答案与解析'
  note.textContent='';note.className='';grade.disabled=false;grade.textContent='提交判定'
  $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">请选择</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'保留 '+k+' 位小数':'整数')+'">')+ '<small></small></label>').join('')
@@ -153,6 +155,16 @@ line('M25 83L164 28 M164 138L303 83','#2775a3')+line('M25 83L164 138 M164 28L303
 ['司机各自选最快的路','开通前两条路线对称。若车流不等，较慢路线就有人愿意换路，所以各走 2,000 辆。免费开通后，每条蓝路最多耗时 40 分钟，总比黄路的 45 分钟短。走捷径可用蓝路替代任一黄路。','开通前  20 + 45 = 65 分钟\n免费后  40 + 40 = 80 分钟'],
 ['为什么要乘以车流量？','市政府要把每小时出发的 4,000 辆车的全程时间加起来。比如 2,000 辆车各开 20 分钟，就贡献 40,000 车·分钟。车辆总数固定，最小化总和与最小化平均值等价。设两条蓝路 S→A、B→T 的小时流量为 x、y。两条黄路分别承载 4000−x、4000−y。每段用时乘通过车辆数，再求和。费用只影响选路，不计入在途时间。','总车分钟 = (x² + y²)/100 + 45(8000 − x − y)\n= [(x − 2250)² + (y − 2250)²]/100 + 258750'],
 ['怎样让司机自愿这样走？','两平方项同时为零时，捷径流量为 2250 + 2250 − 4000 = 500，两条老路各有 1750 辆。三条路都有人走，含通行费的出行成本必须相等。','老路  22.5 + 45 = 67.5 分钟\n捷径  22.5 + 22.5 = 45 分钟\n收费  (67.5 − 45) × 2 = 45 元\n平均用时  258750 ÷ 4000 ≈ 64.7 分钟']],
+pit:['今早换新 · 146.25 元 · 临界报价 121.25 元','三天都从早晨开始决策。每格是从当下到撤店的最低期望成本，单位为元。',
+['剩余天数','绿','黄','红'].map((s,i)=>label(45+i*78,25,s)).join('')+
+[['1 天','0','40','110'],['2 天','10','115','120'],['3 天','36.25','146.25','146.25']].map((r,i)=>r.map((s,k)=>label(45+k*78,62+39*i,s)).join('')).join(''),
+['第一步为什么从最后一天开始？','到最后一天早晨，你知道机器的状态，也无需再为明天打算。绿机免费用，黄机花 40 元继续用，红机运行要 140 元，换新只需 110 元。把这三个最小值写在第一行。','剩 1 天：绿 0，黄 40，红 110'],
+['只剩两天，黄机换不换？','换新后当天运行免费，明早有四分之一的概率变黄，所以今天换的两天总成本是 120 元。沿用黄机则明早有一半概率变红。届时你仍可换机，所以红色对应 110 元。','换新：110 + ¾ × 0 + ¼ × 40 = 120\n继续：40 + ½ × 40 + ½ × 110 = 115'],
+['补齐第二行','绿机无需换新，成本就是明天可能出现的 40 元乘以四分之一。红机若不换，今天就要 140 元，已超过换新后的两天总成本。因此绿、黄、红分别填 10、115、120。'],
+['回到今天：多一天为什么会翻盘？','换新的机器也会磨损。今天换新，明早可能是绿或黄。继续使用，明早则可能是黄或红。直接使用第二行，因为它已经包含了明早能根据情况重新决策的价值。','换新：110 + ¾ × 10 + ¼ × 115 = 146.25\n继续：40 + ½ × 115 + ½ × 120 = 157.50'],
+['只改变今早的报价','假设今天报价为 P，明后天仍是 110 元。继续使用的成本不变。让两项期望成本相等，即得到店长最多愿意付的价格。若以后每天都改价，第二行也必须重新计算。','P + 36.25 = 157.50\nP = 121.25 元'],
+['从公交车发动机到喜茶去核机','1987 年，John Rust 在 Econometrica 发表了关于 Harold Zurcher 更换 GMC 公交车发动机决策的研究。研究者能观察到里程与更换记录，能否由此反推决策者所面对的成本？本题把方向倒过来，给定成本求最优决策。三天期限、颜色与价格均为教学设定。'],
+['把这张表写成 Bellman 方程','用 Vₙ(s) 表示状态为 s、还剩 n 天时的最小期望成本。每次先看见状态再选择，未来成本按实际运行的机器状态取期望。这也是为什么不能先把明早的状态平均，再决定换不换。','V₀(s) = 0\nVₙ(s) = min { c(s) + E[Vₙ₋₁ | 沿用 s]，\n110 + E[Vₙ₋₁ | 新绿机] }']],
 penney:['反反正 TTH · 1/2 · 不能超过','同一组对手下，六种排列的获胜概率。各条长度按概率绘制。',
 ['HHT','HTH','HTT','THH','TTH','TTT'].map((s,i)=>label(30,23+24*i,s)+line('M58 '+(18+i*24)+'h'+400*[5/16,2/7,2/7,7/16,1/2,7/26][i],i===4?green:'#77659f')+label(290,23+24*i,['5/16','2/7','2/7','7/16','1/2','7/26'][i])).join(''),
 ['只记下一轮还有用的末尾','甲等 HHH，乙等 THT。先试 TTH。若末尾是 TT，再多几个 T 也无妨，下一枚 H 就让你赢。若末尾是 HT，只需记住 T，因为 HT 不是这三个目标中任何一个的开头。'],
@@ -160,7 +172,7 @@ penney:['反反正 TTH · 1/2 · 不能超过','同一组对手下，六种排�
 ['回到第一枚硬币','代入得到 p(T) = 1/2 + p(T)/8，所以 p(T) = 4/7。第一枚为 H 时，下一步是 HH 或 HT。','p(H) = [2/7 + 4/7]/2 = 3/7\n初始胜率 = [3/7 + 4/7]/2 = 1/2'],
 ['如何验证这是最优选择？','对每种候选，保留能匹配任一目标开头的最长末尾。自己先命中记 1，对手先命中记 0，其他状态取两个后续状态的平均。下列每行最后两列再取平均，就得到图中胜率。最高为一半，恰与另外两人的胜率之和相等。','排列　　 p(H)　　 p(T)\nHHT　　 3/8　　 1/4\nHTH　　 3/7　　 1/7\nHTT　　 3/7　　 1/7\nTHH　　 3/8　　 1/2\nTTH　　 3/7　　 4/7\nTTT　　 3/13　　4/13']]
 })[id]
-return '<h3>'+answer+'</h3><svg viewBox="0 0 328 170" role="img" aria-label="'+caption+'">'+fig+'</svg><p>'+caption+'</p>'+(id==='bypass'?historyBox:'')+steps.map(([title,body,math],i)=>'<h4>0'+(i+1)+'　'+title+'</h4><p>'+body+'</p>'+(math?'<code>'+math+'</code>':'')).join('') + (id==='bypass'?costBox:'')
+return '<h3>'+answer+'</h3><svg viewBox="0 0 328 170" role="img" aria-label="'+caption+'">'+fig+'</svg><p>'+caption+'</p>'+(id==='bypass'?historyBox:'')+steps.map(([title,body,math],i)=>'<h4>0'+(i+1)+'　'+title+'</h4><p>'+body+'</p>'+(math?'<code>'+math+'</code>':'')).join('') + (id==='bypass'?costBox:id==='pit'?teaBox:'')
 }
 const historyBox=`<aside><h4>布雷斯悖论 · 一条没人愿意放弃的路</h4>
 <p>1968 年，德国数学家 Dietrich Braess 在一篇交通规划论文里问了一个问题。假如每位司机都知道哪条路最快，给他们多一个选择，结果能有多糟？</p>
@@ -189,3 +201,5 @@ modal.addEventListener('click',e=>{
  if(shade&&outside(e)&&!guard.open)modal.close()
  shade=false
 })
+
+const teaBox='<aside><h4>延伸讨论 · 从决策到识别</h4><p>两家门店的设备磨损相同，甲店换得更早。仅凭更换记录，能断言甲店买新机器更便宜吗？如果你还能拿到停机时长和高峰订单数据，怎样区分换机价格与停机损失的影响？</p><a href="https://doi.org/10.2307/1911259" target="_blank" rel="noopener">John Rust (1987) · Optimal Replacement of GMC Bus Engines ↗</a></aside>'
