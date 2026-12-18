@@ -45,8 +45,13 @@ output{font-weight:700;color:#ad4530}output.ok{color:#107256}
 #solution p{margin:6px 0}
 #solution svg{display:block;width:100%;max-width:490px;margin:auto;background:#f7f6fc;border-radius:12px;font:14px system-ui}
 #solution code{display:block;padding:10px 14px;background:#f6f4fb;border-left:3px solid #805eaa;white-space:pre-wrap;font:16px/1.8 system-ui}
-#paper{font-size:13px;color:#635b72}
-canvas{display:block;width:100%;height:220px;touch-action:none;margin:10px 0;background:radial-gradient(#c9c5de 1px,transparent 1px) 0 0/18px 18px;border:1px solid #ccc;border-radius:8px}
+
+#fields :disabled,#pick button[aria-pressed=true]:disabled{color:#086143;-webkit-text-fill-color:#086143;background:#e0f6e9;border:2px solid #25996b;opacity:1;cursor:default}
+#fields [aria-invalid=true],#pick button[aria-invalid=true]{color:#ae2529;background:#fff0ee;border:2px solid #ce474a}
+#pick button:disabled{cursor:default;opacity:.55}
+#fields small,#pick em{display:block;font:600 13px/1.6 system-ui;margin-top:4px;color:#b83334}
+#fields :disabled+small,#pick em.good{color:#086143}
+#grade:disabled{opacity:.65;cursor:default}
 </style>
 <header><div class="wrap"><nav><a href="https://www.charliefang.com/">Charlie Fang · Personal website</a><a href="https://www.charliefang.com/harvard/index.html">My Harvard Year</a></nav>
 <div class="tag">CHARLIE'S VIDEO QUIZZES</div><h1>Quiz <i>Lab</i></h1><p>一枚公平的硬币，三个人，最后一个选择的人是你。</p>
@@ -56,9 +61,8 @@ canvas{display:block;width:100%;height:220px;touch-action:none;margin:10px 0;bac
 <main><section><h2>视频挑战</h2><button id="random"><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor"><rect x="1" y="1" width="18" height="18" rx="4" stroke="currentColor" fill="none" stroke-width="1.6"/><circle cx="6" cy="6" r="1.6"/><circle cx="14" cy="6" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="6" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/></svg>随机一题</button></section><div class="grid"></div></main>
 <footer><span>© Charlie Fang</span><span>日语双人旁白 · 中文字幕　 VOICEVOX:青山龍星 / 四国めたん</span></footer>
 <dialog aria-labelledby="title"><div class="bar"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div><div class="frame"><video controls playsinline preload="none"></video><img hidden id="board" alt="中日双语条件板，点击缩放"></div>
-<div class="bar"><button id="swap">查看条件</button><div class="actions"><span id="clock"></span><button id="start">开始计时</button><button id="reset">重置</button></div></div><div hidden id="pick"><span>甲 HHH　乙 THT　·　你的选择</span><div></div></div><div id="desk"><div class="row"><strong>解答席</strong><button id="scratch">手写草稿</button></div>
-<div hidden id="paper"><canvas aria-label="手写草稿区"></canvas><button id="wipe">清空草稿</button> 草稿不参与判分</div>
+<div class="bar"><button id="swap">查看条件</button><div class="actions"><span id="clock"></span><button id="start">开始计时</button><button id="reset">重置</button></div></div><div hidden id="pick"><span>甲 HHH　乙 THT　·　你的选择</span><em></em><div></div></div><div id="desk"><div class="row"><strong>解答席</strong></div>
 <form id="entry"><div id="fields"></div><div class="row"><button id="grade">提交判定</button><output aria-live="polite"></output><button type="button" id="reveal">查看答案与解析</button></div></form>
 <article hidden id="solution"></article></div></dialog>
 <dialog id="guard" aria-labelledby="ask"><h3 id="ask">确定揭晓答案吗？</h3><p>将显示完整答案和推导。取消后可继续作答。</p><form method="dialog" class="row"><button autofocus value="no">继续思考</button><button value="yes">确认揭晓</button></form></dialog>
-<script src="quiz.js?v=judge3"></script></html>
+<script src="quiz.js?v=lock1"></script></html>

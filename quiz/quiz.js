@@ -46,7 +46,7 @@ function play(q){
   const b=document.createElement('button')
   b.innerHTML=s+'<small>'+s.replaceAll('H','正').replaceAll('T','反')+'</small>'
   b.setAttribute('aria-pressed','false')
-  b.onclick=()=>{clearMark();for(const v of choices.children)v.setAttribute('aria-pressed',String(v===b))}
+  b.onclick=()=>{clearMark();note.textContent='';choices.querySelector('[aria-invalid]')?.removeAttribute('aria-invalid');for(const v of choices.children)v.setAttribute('aria-pressed',String(v===b))}
   choices.append(b)
  }
  current=q;reset();showBoard(false);prepare(q[0])
@@ -71,31 +71,42 @@ boom:[['首次抵达 · 秒',2.12,2],['发声时水平距离 · 米',1600,0]],
 luna:[['四位密码','7042','四位数字']],
 bypass:[['开通前 · 分钟',65,1],['免费开通后 · 分钟',80,1],['最优收费 · 元/车',45,1]],
 penney:[['最高胜率','1/2','最简分数'],['能超过甲乙胜率之和吗？','不能',['能','不能']]]}
-const out=$('output'),sol=$('#solution'),guard=$('#guard'),paper=$('#paper'),pad=$('canvas'),pen=pad.getContext('2d')
-pad.width=1600;pad.height=440
-function clearMark(){out.textContent='';out.className='';$('#fields').querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'))}
-$('#entry').oninput=clearMark
-$('#wipe').onclick=()=>pen.clearRect(0,0,1600,440)
-$('#scratch').onclick=()=>{paper.hidden=!paper.hidden;$('#scratch').textContent=paper.hidden?'手写草稿':'收起草稿'}
-function point(e){let r=pad.getBoundingClientRect();return [(e.clientX-r.left)*1600/r.width,(e.clientY-r.top)*440/r.height]}
-pad.onpointerdown=e=>{pad.setPointerCapture(e.pointerId);pen.strokeStyle='#392c62';pen.lineWidth=4;pen.lineCap='round';pen.beginPath();pen.moveTo(...point(e))}
-pad.onpointermove=e=>{if(pad.hasPointerCapture(e.pointerId)){pen.lineTo(...point(e));pen.stroke()}}
+const out=$('output'),sol=$('#solution'),guard=$('#guard')
+const grade=$('#grade'),note=$('#pick em')
+function clearMark(){out.textContent='';out.className=''}
+$('#entry').oninput=e=>{
+ clearMark()
+ e.target.removeAttribute('aria-invalid')
+ e.target.nextElementSibling.textContent=''
+}
 function prepare(id){
- clearMark();sol.replaceChildren();sol.hidden=true;$('#reveal').textContent='查看答案与解析';paper.hidden=true;$('#scratch').textContent='手写草稿';$('#wipe').click()
- $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">请选择</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'保留 '+k+' 位小数':'整数')+'">')+'</label>').join('')
+ clearMark();sol.replaceChildren();sol.hidden=true;$('#reveal').textContent='查看答案与解析'
+ note.textContent='';note.className='';grade.disabled=false;grade.textContent='提交判定'
+ $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">请选择</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'保留 '+k+' 位小数':'整数')+'">')+ '<small></small></label>').join('')
 }
 $('#entry').onsubmit=e=>{
  e.preventDefault();clearMark()
  const id=current[0],pick=$('#pick [aria-pressed=true]')
- if(id==='penney'&&!pick){out.textContent='请先选择排列';return}
- let blank=false,pass=id!=='penney'||pick.textContent.startsWith('TTH')
+
+ let pass=true,blank=false
+ if(id==='penney'&&!pick?.disabled){
+  if(!pick){note.textContent='请选择排列';blank=true;pass=false}
+  else if(pick.textContent.startsWith('TTH')){
+   $('#pick').querySelectorAll('button').forEach(b=>b.disabled=true)
+   note.className='good';note.textContent='✓ 排列正确，已锁定'
+  }else{pass=false;pick.setAttribute('aria-invalid','true');note.textContent='× 请重选排列'}
+ }
  $('#fields').querySelectorAll('input,select').forEach((el,i)=>{
+ if(el.disabled)return
  const [,key,k]=specs[id][i];let v=el.value.normalize('NFKC').trim().replace(/\s*\/\s*/g,'/')
  if(!v)blank=true
  if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(v)&&typeof key==='number')v=v.replaceAll(',','')
  let ok=typeof key==='number'?/^\d+(\.\d+)?$/.test(v)&&Number(v)===key:v===key
- if(!ok){pass=false;el.setAttribute('aria-invalid','true')}
+ el.nextElementSibling.textContent=ok?'✓ 正确，已锁定':v?'× 请修改':'待填写'
+ if(ok){el.removeAttribute('aria-invalid');el.disabled=true}
+ else{pass=false;if(v)el.setAttribute('aria-invalid','true')}
  })
+ grade.disabled=pass;grade.textContent=pass?'已完成':'重新判定'
  if(pass){if(until){clock();until=0;clock()}out.className='ok'}
  out.textContent=blank?'请填完全部答案':pass?'○ 正解！全对了':'× 未全对，再试一次'
 }
