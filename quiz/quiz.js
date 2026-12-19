@@ -34,6 +34,10 @@ let current,remaining,until=0
 function clock(){
  if(until){remaining=Math.max(0,until-Date.now());if(!remaining)until=0}
  const s=Math.ceil(remaining/1000)
+ const a=$('#arena')
+ a.style.setProperty('--left',remaining/(current[3]*600)+'%')
+ a.dataset.phase=s<=10?'end':s<=60?'warn':'normal'
+ a.classList.toggle('running',!!until)
  $('#clock').textContent=[Math.floor(s/60),s%60].map(n=>String(n).padStart(2,'0')).join(':')
  start.textContent=until?'暂停':!remaining?'重新计时':remaining===current[3]*60000?'开始计时':'继续'
 }
@@ -55,7 +59,7 @@ function play(q){
   b.onclick=()=>{clearMark();note.textContent='';choices.querySelector('[aria-invalid]')?.removeAttribute('aria-invalid');for(const v of choices.children)v.setAttribute('aria-pressed',String(v===b))}
   choices.append(b)
  }
- current=q;reset();showBoard(false);prepare(q[0])
+ current=q;reset();showBoard(false);prepare(q[0]);reviewed=false;$("#past").open=false;refresh()
  $('#title').textContent=q[1]
  board.src=q[0]+'.jpg?v=story2';video.poster=q[0]+'-cover.jpg';video.src=q[0]+'.mp4?v=story2'
  modal.showModal();modal.scrollTop=0;video.play().catch(()=>{})
@@ -98,7 +102,7 @@ function prepare(id){
  $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">请选择</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'保留 '+k+' 位小数':'整数')+'">')+ '<small></small></label>').join('')
 }
 $('#entry').onsubmit=e=>{
- e.preventDefault();clearMark()
+ e.preventDefault();if(grade.disabled)return;clearMark()
  const id=current[0],pick=$('#pick [aria-pressed=true]')
 
  let pass=true,blank=false
@@ -120,11 +124,14 @@ $('#entry').onsubmit=e=>{
  else{pass=false;if(v)el.setAttribute('aria-invalid','true')}
  })
  grade.disabled=pass;grade.textContent=pass?'已完成':'重新判定'
- if(pass){if(until){clock();until=0;clock()}out.className='ok'}
+ if(pass){if(until){clock();until=0;clock()}out.className='ok';$('#arena').dataset.phase='done'}
+ const marks=Array.from(document.querySelectorAll('#fields input,#fields select'),el=>el.disabled?'✓':el.value.trim()?'×':'—')
+ if(id==='penney')marks.unshift(!pick?'—':pick.disabled?'✓':'×')
+ if(marks.some(m=>m!=='—'))saveResult(pass,marks.join(' '))
  out.textContent=blank?'请填完全部答案':pass?'○ 正解！全对了':'× 未全对，再试一次'
 }
 $('#reveal').onclick=()=>{if(!sol.hidden){sol.hidden=true;sol.replaceChildren();$('#reveal').textContent='查看答案与解析';return}guard.returnValue='no';guard.showModal()}
-guard.onclose=()=>{if(guard.returnValue!=='yes'||!modal.open)return
+guard.onclose=()=>{if(guard.returnValue!=='yes'||!modal.open)return;reviewed=true
  video.pause();if(until){clock();until=0;clock()}
  sol.innerHTML=explain(current[0]);sol.hidden=false;$('#reveal').textContent='收起解析';sol.scrollIntoView({block:'start'})}
 function explain(id){
@@ -245,3 +252,48 @@ modal.addEventListener('click',e=>{
 })
 
 const teaBox='<aside><h4>延伸讨论 · 从决策到识别</h4><p>两家门店的设备磨损相同，甲店换得更早。仅凭更换记录，能断言甲店买新机器更便宜吗？如果你还能拿到停机时长和高峰订单数据，怎样区分换机价格与停机损失的影响？</p><a href="https://doi.org/10.2307/1911259" target="_blank" rel="noopener">John Rust (1987) · Optimal Replacement of GMC Bus Engines ↗</a></aside>'
+
+const historyKey='charliefang.quiz.v1.'
+let reviewed=false,volatile=false
+const cache=new Map()
+function refresh(){
+ try{
+  for(const key of Object.keys(localStorage)){
+   if(!key.startsWith(historyKey))continue
+   try{const item=JSON.parse(localStorage.getItem(key));if(item&&Number.isFinite(item.at)&&typeof item.pass==='boolean')cache.set(key,item)}catch{}
+  }
+ }catch{volatile=true}
+ const records=[...cache.values()].sort((a,b)=>b.at-a.at)
+ let done=0
+ for(const [id] of quizzes){
+  const card=$('.card.'+id+' .info')
+  const badge=card.querySelector('.record')||card.appendChild(document.createElement('span'))
+  badge.className='record'
+  const list=records.filter(r=>r.id===id),last=list[0],wins=list.filter(r=>r.pass).length
+  if(wins)done++
+  badge.dataset.result=!last?'new':last.pass?'win':'miss'
+  badge.textContent=last?((last.pass?'✓ 上次全对':'× 上次未全对')+'　'+wins+'/'+list.length+' 次全对'):'尚无记录'
+  if(current?.[0]!==id)continue
+  $('#past summary').textContent='答题记录 · '+list.length+' 次'+(volatile?'（存储不可用，新记录仅本页有效）':'')
+  $('#log').replaceChildren(...list.map(r=>{
+   const row=document.createElement('div')
+   row.className=r.pass?'won':'lost'
+   row.textContent=new Date(r.at).toLocaleString('zh-CN',{hour12:false})+'　'+(r.pass?'全对':'未全对')+'　'+(r.manual?'手动补记':r.marks+(r.reviewed?' · 看过解析':''))
+   return row
+  }))
+ }
+ $('#score').textContent='已通关 '+done+' / '+quizzes.length+'　·　'+(volatile?'当前无法持久保存，请检查浏览器存储权限':'成绩保存在本机浏览器，可在题内查看或补记')
+}
+function saveResult(pass,marks,manual=false){
+ const item={id:current[0],at:Date.now(),pass,marks,manual,reviewed}
+ const key=historyKey+item.at+'.'+Math.random().toString(36).slice(2)
+ cache.set(key,item)
+ try{localStorage.setItem(key,JSON.stringify(item))}catch{volatile=true}
+ refresh()
+ $('#log').scrollTop=0
+}
+for(const [id,pass] of [['won',true],['lost',false]])$('#'+id).onclick=()=>{
+ if(confirm('补记《'+current[1]+'》一次'+(pass?'全对':'未全对')+'？'))saveResult(pass,'',true)
+}
+window.addEventListener('storage',e=>{if(!e.key||e.key.startsWith(historyKey)){if(!volatile)cache.clear();refresh()}})
+refresh()

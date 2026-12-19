@@ -64,17 +64,38 @@ dialog:first-of-type>.bar:first-child{position:sticky;top:0;background:white;z-i
 #solution :is(td,th){padding:7px 3px;border-bottom:1px solid #dadfe4}
 #solution tr>:first-child{text-align:left}
 #solution tbody tr:last-child{background:#edf6f2}
+ 
+#arena{--light:#ffda63;display:flex;gap:9px;align-items:center;position:relative;margin-left:auto;color:var(--light);background:linear-gradient(135deg,#251f37,#110e1b);border-radius:10px;padding:6px 16px 9px;overflow:hidden;box-shadow:0 3px 10px #2314362a}
+#clock{font:900 38px/1.08 ui-monospace,Consolas,monospace;letter-spacing:.035em;text-shadow:0 0 12px color-mix(in srgb,currentColor 34%,transparent)}
+#arena:after{content:'';position:absolute;bottom:0;left:0;height:4px;width:var(--left);background:currentColor}
+#arena[data-phase=warn]{--light:#ff994a}
+#arena[data-phase=end]{--light:#ff6673}
+#arena[data-phase=done]{--light:#5df3bc}
+@media(prefers-reduced-motion:no-preference){#arena[data-phase=end].running svg{animation:beat 1s infinite alternate}}
+@keyframes beat{to{transform:scale(1.16);filter:drop-shadow(0 0 4px currentColor)}}
+.record{display:block;margin-top:13px;font-size:14px;color:#656478;font-weight:600}
+.record[data-result=win]{color:#087457}.record[data-result=miss]{color:#b53438}
+#score{font-size:14px;margin:0 0 16px;color:#594572}
+#past{margin:14px 0;background:#f6f5fb;border-radius:10px;padding:12px 14px;font-size:14px}
+#past summary{cursor:pointer;font-weight:bold;color:#594572}
+#past small{display:block;margin:8px 0}#past p{margin:10px 0 4px}
+#log{max-height:240px;overflow:auto}
+#log div{border-top:1px solid #dfdceb;padding:8px 0;font-variant-numeric:tabular-nums}
+#log .won{color:#07684d}#log .lost{color:#ad293a}
+dialog:first-of-type>.bar:first-child{flex-wrap:nowrap}
+#title{min-width:0;line-height:1.25}
+@media(max-width:540px){#arena{gap:4px;padding:6px 8px 9px}#arena svg{width:22px}#clock{font-size:27px}#title{font-size:16px}#close{padding:4px;min-width:29px}}
 </style>
 <header><div class="wrap"><nav><a href="https://www.charliefang.com/">Charlie Fang · Personal website</a><a href="https://www.charliefang.com/harvard/index.html">My Harvard Year</a></nav>
 <div class="tag">CHARLIE'S VIDEO QUIZZES</div><h1>Quiz <i>Lab</i></h1><p>一张回收网，六枚失序的木牌。</p>
 <svg class="art" viewBox="0 0 420 210" fill="none" aria-hidden="true"><defs><linearGradient id="planet" x2=".8" y2="1"><stop stop-color="#f8f7ff"/><stop offset="1" stop-color="#b3a0d9"/></linearGradient></defs>
 <g transform="translate(213 103) rotate(-20)" stroke="#715a97" stroke-width="1.4"><ellipse rx="198" ry="53" stroke-dasharray="4 6" opacity=".65"/><ellipse rx="160" ry="38"/><circle r="72" fill="url(#planet)"/><g opacity=".58"><ellipse rx="30" ry="72"/><ellipse rx="56" ry="72"/><path d="M0-72V72M-72 0H72M-65-30Q0-13 65-30M-65 30Q0 47 65 30M-46-55Q0-45 46-55M-46 55Q0 65 46 55"/></g><path d="M-160 0A160 38 0 0 0 160 0" stroke-width="2"/><circle cx="-126" cy="23" r="12" fill="#efb16c"/><circle cx="151" cy="-13" r="7" fill="#98c3b0"/><circle cx="95" cy="46" r="4" fill="#715a97"/></g><g fill="#75649d"><circle cx="73" cy="52" r="3"/><circle cx="342" cy="155" r="3"/><circle cx="130" cy="35" r="2"/><circle cx="300" cy="179" r="2"/></g></svg>
 </div></header>
-<main><section><h2>视频挑战</h2><button id="random"><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor"><rect x="1" y="1" width="18" height="18" rx="4" stroke="currentColor" fill="none" stroke-width="1.6"/><circle cx="6" cy="6" r="1.6"/><circle cx="14" cy="6" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="6" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/></svg>随机一题</button></section><div class="grid"></div></main>
+<main><section><h2>视频挑战</h2><button id="random"><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor"><rect x="1" y="1" width="18" height="18" rx="4" stroke="currentColor" fill="none" stroke-width="1.6"/><circle cx="6" cy="6" r="1.6"/><circle cx="14" cy="6" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="6" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/></svg>随机一题</button></section><div id="score"></div><div class="grid"></div></main>
 <footer><span>© Charlie Fang</span><span>日语双人旁白 · 中文字幕　 VOICEVOX:青山龍星 / 四国めたん</span></footer>
-<dialog aria-labelledby="title"><div class="bar"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div><div class="frame"><video controls playsinline preload="none"></video><img hidden id="board" alt="中日双语条件板，点击缩放"></div>
-<div class="bar"><button id="swap">查看条件</button><div class="actions"><span id="clock"></span><button id="start">开始计时</button><button id="reset">重置</button></div></div><div hidden id="pick"><span>甲 HHH　乙 THT　·　你的选择</span><em></em><div></div></div><div id="desk"><div class="row"><strong>解答席</strong></div>
+<dialog aria-labelledby="title"><div class="bar"><h2 id="title"></h2><div id="arena" role="timer" aria-label="剩余时间"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="18" r="11"/><path d="M13 2h6m-3 0v4m9 4 2-2M16 11v7l5 3"/></svg><span id="clock"></span></div><button id="close" aria-label="关闭">×</button></div><div class="frame"><video controls playsinline preload="none"></video><img hidden id="board" alt="中日双语条件板，点击缩放"></div>
+<div class="bar"><button id="swap">查看条件</button><div class="actions"><button id="start">开始计时</button><button id="reset">重置</button></div></div><div hidden id="pick"><span>甲 HHH　乙 THT　·　你的选择</span><em></em><div></div></div><div id="desk"><div class="row"><strong>解答席</strong></div>
 <form id="entry"><div id="fields"></div><div class="row"><button id="grade">提交判定</button><output aria-live="polite"></output><button type="button" id="reveal">查看答案与解析</button></div></form>
-<article hidden id="solution"></article></div></dialog>
+<details id="past"><summary></summary><small>仅保存在当前浏览器。按提交顺序显示各项判定，最新在前。</small><div id="log"></div><p>补记以前的挑战</p><button id="won">补记全对</button> <button id="lost">补记未全对</button></details><article hidden id="solution"></article></div></dialog>
 <dialog id="guard" aria-labelledby="ask"><h3 id="ask">确定揭晓答案吗？</h3><p>将显示完整答案和推导。取消后可继续作答。</p><form method="dialog" class="row"><button autofocus value="no">继续思考</button><button value="yes">确认揭晓</button></form></dialog>
-<script src="quiz.js?v=duo19"></script></html>
+<script src="quiz.js?v=arena20"></script></html>
