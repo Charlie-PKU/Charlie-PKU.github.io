@@ -383,13 +383,18 @@ function openDaily(s,expired=false){
  if(s.end){beginAnswers(s);if(expired)finish(true)}
  else retryVideo()
 }
-launch.onclick=()=>{
+launch.onclick=async()=>{
  if(today!==boston()&&!readState()?.end)return location.reload()
  const s=readState()||{id:dailyQ[0]}
  if(s.result)return play(dailyQ)
  if(!writeState(s))return
- document.documentElement.requestFullscreen?.().catch(()=>{})
- openDaily(s)
+ launch.disabled=true
+ // Wait until fullscreen has entered the top layer before placing the modal above it.
+ try{
+  try{if(!document.fullscreenElement)await document.documentElement.requestFullscreen?.()}catch{}
+  const fresh=readState()||s
+  if(!modal.open&&!fresh.result)openDaily(fresh)
+ }finally{launch.disabled=false}
 }
 function finalizeUI(s){
  contest=s;ending=true;until=0
