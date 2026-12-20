@@ -29,6 +29,20 @@ TTH　1/2　　  TTT　7/26`]
 ,['tally','失序的木牌','译数一个没少，却没人记得哪块木牌对应哪个数。你能读懂港口的新订单吗？',10,'1:10','']
 ,['catchsky','空中截获','返回舱已经下落了两秒。地面仅剩一张网，最慢要以多快的速度射出？',12,'1:10','']
 ]
+// Append one entry to releases per Boston date. id.mp4, id.jpg and id-cover.jpg live beside quiz.js.
+// {date:'YYYY-MM-DD',id:'dYYYYMMDD',title,subject,desc,minutes,duration:'1:00',fields:[['label',12,0]],solution:'<h3>...</h3>...'}
+const releases=[
+]
+function boston(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date())}
+const today=boston(),original=quizzes.slice(),editions=releases.filter(r=>r.date<=today)
+for(const r of editions)quizzes.push([r.id,r.title,r.desc,r.minutes,r.duration,''])
+const slot='quiz.show.2.'+today
+const readState=()=>{try{return JSON.parse(localStorage.getItem(slot))}catch{return null}}
+const scheduled=editions.find(r=>r.date===today)
+const rotation=original[(Math.floor(Date.parse(today)/86400000)+1)%original.length]
+const dailyQ=quizzes.find(q=>q[0]===readState()?.id)||quizzes.find(q=>q[0]===scheduled?.id)||rotation
+let live=false,contest=null,ending=false
+
 const $=s=>document.querySelector(s),modal=$('dialog'),video=$('video'),board=$('#board'),start=$('#start')
 let current,remaining,until=0
 function clock(){
@@ -45,7 +59,7 @@ function reset(){until=0;remaining=current[3]*60000;clock()}
 setInterval(()=>{if(until)clock()},200)
 start.onclick=()=>{if(until){clock();until=0}else{if(!remaining)reset();until=Date.now()+remaining}clock()}
 $('#reset').onclick=reset
-function showBoard(b){if(b)video.pause();video.hidden=b;board.hidden=!b;board.classList.remove('zoom');$('#swap').textContent=b?'返回视频':'查看条件'}
+function showBoard(b){$('#translation').hidden=!b||current[0]!=='home';if(b)video.pause();video.hidden=b;board.hidden=!b;board.classList.remove('zoom');$('#swap').textContent=b?'返回视频':'查看条件'}
 board.onclick=()=>board.classList.toggle('zoom')
 $('#swap').onclick=()=>showBoard(board.hidden)
 video.onended=()=>showBoard(true)
@@ -62,13 +76,13 @@ function play(q){
  current=q;reset();showBoard(false);prepare(q[0]);reviewed=false;$("#past").open=false;refresh()
  $('#title').textContent=q[1]
  board.src=q[0]+'.jpg?v=story2';video.poster=q[0]+'-cover.jpg';video.src=q[0]+'.mp4?v=story2'
- modal.showModal();modal.scrollTop=0;video.play().catch(()=>{})
+ modal.showModal();modal.scrollTop=0;if(!live)video.play().catch(()=>{})
 }
 $('#close').onclick=()=>modal.close()
 modal.onclose=()=>{video.pause();until=0;video.removeAttribute('src');video.load()}
 quizzes.forEach(([id,title,desc,min,duration],i)=>{
  const btn=document.createElement('button');btn.className='card '+id
- btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['物理','物理','物理','物理','逻辑','经济学','概率','经济学','经济学','经济学','经济学','语言学','物理'][i])+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
+ btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['物理','物理','物理','物理','逻辑','经济学','概率','经济学','经济学','经济学','经济学','语言学','物理'][i]||editions.find(r=>r.id===id)?.subject)+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
  btn.onclick=()=>play(quizzes[i]);if(id==='penney'||i>=7) $('.grid').prepend(btn);else if(i>=3) $('.grid').insertBefore(btn,$('.grid').children[i-3]||null);else $('.grid').append(btn)
 })
 $('#random').onclick=()=>{const pool=quizzes.filter(q=>q!==current);play(pool[Math.floor(Math.random()*pool.length)]||quizzes[0])}
@@ -87,6 +101,7 @@ boom:[['首次抵达 · 秒',2.12,2],['发声时水平距离 · 米',1600,0]],
 luna:[['四位密码','7042','四位数字']],
 bypass:[['开通前 · 分钟',65,1],['免费开通后 · 分钟',80,1],['最优收费 · 元/车',45,1]],
 penney:[['最高胜率','1/2','最简分数'],['能超过甲乙胜率之和吗？','不能',['能','不能']]]}
+for(const r of editions)specs[r.id]=r.fields
 const out=$('output'),sol=$('#solution'),guard=$('#guard')
 const grade=$('#grade'),note=$('#pick em')
 function clearMark(){out.textContent='';out.className=''}
@@ -127,7 +142,7 @@ $('#entry').onsubmit=e=>{
  if(pass){if(until){clock();until=0;clock()}out.className='ok';$('#arena').dataset.phase='done'}
  const marks=Array.from(document.querySelectorAll('#fields input,#fields select'),el=>el.disabled?'✓':el.value.trim()?'×':'—')
  if(id==='penney')marks.unshift(!pick?'—':pick.disabled?'✓':'×')
- if(marks.some(m=>m!=='—'))saveResult(pass,marks.join(' '))
+ if(!live&&marks.some(m=>m!=='—'))saveResult(pass,marks.join(' '))
  out.textContent=blank?'请填完全部答案':pass?'○ 正解！全对了':'× 未全对，再试一次'
 }
 $('#reveal').onclick=()=>{if(!sol.hidden){sol.hidden=true;sol.replaceChildren();$('#reveal').textContent='查看答案与解析';return}guard.returnValue='no';guard.showModal()}
@@ -135,6 +150,7 @@ guard.onclose=()=>{if(guard.returnValue!=='yes'||!modal.open)return;reviewed=tru
  video.pause();if(until){clock();until=0;clock()}
  sol.innerHTML=explain(current[0]);sol.hidden=false;$('#reveal').textContent='收起解析';sol.scrollIntoView({block:'start'})}
 function explain(id){
+ const extra=editions.find(r=>r.id===id);if(extra)return extra.solution
 const line=(d,c='#77659f')=>'<path d="'+d+'" stroke="'+c+'" stroke-width="2.6" fill="none"/>',
 label=(x,y,s)=>'<text x="'+x+'" y="'+y+'" fill="#302847" text-anchor="middle">'+s+'</text>',
 dot=(x,y)=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="#167f77"/>',
@@ -278,7 +294,7 @@ function refresh(){
   $('#log').replaceChildren(...list.map(r=>{
    const row=document.createElement('div')
    row.className=r.pass?'won':'lost'
-   row.textContent=new Date(r.at).toLocaleString('zh-CN',{hour12:false})+'　'+(r.pass?'全对':'未全对')+'　'+(r.manual?'手动补记':r.marks+(r.reviewed?' · 看过解析':''))
+   row.textContent=new Date(r.at).toLocaleString('zh-CN',{hour12:false})+'　'+(r.pass?'全对':'未全对')+'　'+(r.official?'正式挑战　':'')+(r.manual?'手动补记':r.marks+(r.reviewed?' · 看过解析':''))
    return row
   }))
  }
@@ -297,3 +313,185 @@ for(const [id,pass] of [['won',true],['lost',false]])$('#'+id).onclick=()=>{
 }
 window.addEventListener('storage',e=>{if(!e.key||e.key.startsWith(historyKey)){if(!volatile)cache.clear();refresh()}})
 refresh()
+
+const launch=$('#launch'),pastMain=$('main'),cross=$('#cross'),again=$('#again'),resume=$('#resume')
+const inputs=()=>Array.from(document.querySelectorAll('#fields input,#fields select'))
+const resultKey=historyKey+'official.'+today
+function writeState(s){
+ try{localStorage.setItem(slot,JSON.stringify(s));return true}
+ catch{alert('无法保存挑战，请启用浏览器本地存储或腾出空间。');return false}
+}
+function lobby(){
+ const st=readState(),done=!!st?.result
+ $('#stamp').textContent='QUIZ LAB　 /　'+today.replaceAll('-','.')+'　 /　'+(scheduled?'DAILY':'ENCORE')
+ $('#lobby').classList.toggle('finished',done)
+ $('#headline').textContent=done?(st.result.pass?'正解！全对了':'挑战结束'):(st?'挑战进行中':'每日挑战')
+ $('#brief').textContent=done?dailyQ[1]+'　·　'+st.result.marks+'　·　'+(st.result.auto?'到时交卷':'主动交卷'):st?.end?'倒计时仍在继续，返回后接着作答。':(scheduled?'':'往期精选　·　')+'片尾自动计时　·　仅一次交卷机会'
+ launch.textContent=done?'回看本场':st?'继续挑战':'▶　进入挑战'
+ pastMain.hidden=!done
+}
+function snapshot(){
+ return {values:inputs().map(x=>x.value),choice:$('#pick [aria-pressed=true]')?.textContent.slice(0,3)}
+}
+function restore(s){
+ inputs().forEach((el,i)=>el.value=s.values?.[i]??'')
+ for(const b of document.querySelectorAll('#pick button'))b.setAttribute('aria-pressed',String(b.textContent.slice(0,3)===s.choice))
+}
+function draft(){
+ if(!live||ending)return
+ const s=readState()
+ if(!s?.end||s.result||Date.now()>=s.end){syncShow();return}
+ writeState({...s,...snapshot()})
+}
+$('#entry').addEventListener('input',draft)
+$('#pick').addEventListener('click',draft)
+function beginAnswers(s){
+ contest=s
+ modal.classList.remove('intro')
+ resume.hidden=true
+ showBoard(true)
+ modal.scrollTop=0
+ grade.textContent='提交判定'
+ until=s.end
+ clock()
+}
+function trailerDone(){
+ if(!live||!modal.classList.contains('intro'))return
+ const s=readState()
+ if(s?.result)return syncShow()
+ if(!s)return
+ if(!s.end){s.end=Date.now()+dailyQ[3]*60000;if(!writeState(s))return}
+ beginAnswers(s)
+}
+video.onended=()=>live?trailerDone():showBoard(true)
+function retryVideo(){
+ if(!live||!modal.classList.contains('intro'))return
+ resume.hidden=true
+ video.play().catch(()=>{if(live&&modal.classList.contains('intro'))resume.hidden=false})
+}
+resume.onclick=()=>{if(video.error)video.load();retryVideo()}
+video.addEventListener('error',()=>{if(live&&modal.classList.contains('intro')){resume.hidden=false;resume.textContent='重新加载视频'}})
+video.addEventListener('pause',()=>{if(live&&!video.ended&&modal.classList.contains('intro'))resume.hidden=false})
+video.addEventListener('playing',()=>resume.hidden=true)
+function openDaily(s,expired=false){
+ live=true;ending=false;contest=s
+ modal.classList.add('live','intro')
+ video.controls=false
+ resume.textContent='▶ 继续播放';resume.hidden=true;again.hidden=true
+ play(dailyQ)
+ restore(s)
+ if(s.end){beginAnswers(s);if(expired)finish(true)}
+ else retryVideo()
+}
+launch.onclick=()=>{
+ if(today!==boston()&&!readState()?.end)return location.reload()
+ const s=readState()||{id:dailyQ[0]}
+ if(s.result)return play(dailyQ)
+ if(!writeState(s))return
+ document.documentElement.requestFullscreen?.().catch(()=>{})
+ openDaily(s)
+}
+function finalizeUI(s){
+ contest=s;ending=true;until=0
+ if(cross.open)cross.close()
+ modal.classList.remove('intro')
+ showBoard(true);resume.hidden=true
+ restore(s)
+ const m=s.result.marks.split(' ')
+ if(current[0]==='penney'){
+  const ok=m.shift()==='✓'
+  for(const b of document.querySelectorAll('#pick button')){b.disabled=true;if(!ok&&b.getAttribute('aria-pressed')==='true')b.setAttribute('aria-invalid','true')}
+  note.textContent=ok?'✓ 正确':'× 未答对'
+ }
+ inputs().forEach((el,i)=>{
+  el.disabled=true
+  const ok=m[i]==='✓'
+  el.setAttribute('aria-invalid',String(!ok))
+  el.nextElementSibling.className=ok?'good':''
+  el.nextElementSibling.textContent=ok?'✓ 正确':m[i]==='—'?'— 未作答':'× 错误'
+ })
+ remaining=Math.max(0,s.end-s.result.at);clock()
+ $('#arena').dataset.phase=s.result.pass?'done':'end'
+ grade.disabled=true;again.hidden=false
+ out.className=s.result.pass?'ok':''
+ out.textContent=(s.result.auto?'时间到！':'已交卷　')+(s.result.pass?'全对！':'答对 '+s.result.marks.split(' ').filter(x=>x==='✓').length+' / '+s.result.marks.split(' ').length)
+ try{localStorage.setItem(resultKey,JSON.stringify(s.result))}catch{}
+ cache.set(resultKey,s.result)
+ refresh();lobby()
+ again.scrollIntoView({block:'nearest'})
+}
+function finish(auto){
+ if(!live||ending)return
+ const s=readState()
+ if(!s?.end)return
+ if(s.result)return finalizeUI(s)
+ const now=Date.now()
+ auto=auto||now>=s.end
+ if(!auto)Object.assign(s,snapshot())
+ restore(s)
+ ending=true;until=0
+ judge({preventDefault(){}})
+ const marks=inputs().map(el=>el.disabled?'✓':el.value.trim()?'×':'—')
+ if(current[0]==='penney')marks.unshift(!s.choice?'—':s.choice==='TTH'?'✓':'×')
+ s.result={id:s.id,at:Math.min(now,s.end),official:true,pass:marks.every(v=>v==='✓'),marks:marks.join(' '),auto}
+ writeState(s);finalizeUI(s)
+}
+const judge=$('#entry').onsubmit
+$('#entry').onsubmit=e=>{
+ if(!live)return judge(e)
+ e.preventDefault()
+ if(!contest?.end||ending)return
+ if(Date.now()>=contest.end)return finish(true)
+ draft();if(!ending)cross.showModal()
+}
+$('#confirmFinal').onclick=()=>finish(false)
+$('#keep').onclick=()=>cross.close()
+again.onclick=()=>modal.close()
+modal.addEventListener('close',()=>{
+ if(!live)return
+ live=false;ending=false;contest=null;until=0
+ modal.classList.remove('intro','live')
+ video.controls=true;again.hidden=true;resume.hidden=true
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+ lobby()
+ if(boston()!==today)location.reload()
+})
+function syncShow(){
+ const s=readState()
+ if(!s)return
+ if(s.result){
+  if(live&&!ending)finalizeUI(s)
+  else if(!live&&pastMain.hidden)lobby()
+  return
+ }
+ if(!s.end)return
+ if(live&&!contest?.end){restore(s);beginAnswers(s)}
+ if(Date.now()>=s.end&&!ending){
+  if(live)finish(true)
+  else if(!modal.open)openDaily(s,true)
+ }
+}
+window.addEventListener('storage',e=>{if(e.key===slot){syncShow();lobby()}})
+document.addEventListener('visibilitychange',syncShow)
+window.addEventListener('pageshow',syncShow)
+setInterval(()=>{if(!modal.open&&today!==boston()&&(!readState()?.end||readState()?.result))return location.reload();syncShow()},250)
+lobby();syncShow()
+for(const key of (()=>{
+ try{return Object.keys(localStorage).filter(k=>k.startsWith('quiz.show.2.')&&k<slot)}catch{return []}
+})()){
+ const s=JSON.parse(localStorage.getItem(key))
+ if(!s?.end||s.result||s.end>Date.now())continue
+ const marks=specs[s.id]?.map(([,answer],i)=>{
+  const v=(s.values?.[i]||'').normalize('NFKC').trim().replace(/\s*\/\s*/g,'/')
+  if(!v)return '—'
+  if(typeof answer==='string')return v===answer?'✓':'×'
+  const num=/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(v)?v.replaceAll(',',''):v
+  return /^\d+(\.\d+)?$/.test(num)&&Number(num)===answer?'✓':'×'
+ })
+ if(!marks)continue
+ if(s.id==='penney')marks.unshift(!s.choice?'—':s.choice==='TTH'?'✓':'×')
+ s.result={id:s.id,at:s.end,official:true,pass:marks.every(x=>x==='✓'),marks:marks.join(' '),auto:true}
+ localStorage.setItem(historyKey+'official.'+key.slice(-10),JSON.stringify(s.result))
+ localStorage.setItem(key,JSON.stringify(s))
+ refresh()
+}
