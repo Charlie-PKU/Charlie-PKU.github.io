@@ -1,12 +1,12 @@
 const quizzes=[
-['sunset','再见落日','太阳刚沉入海面，你乘电梯追上了它。离第二次日落还有多久？',5,'0:51','591 秒。设上升速度为 v，地球自转角速度 ω = 2π/86400。第二次日落时，视线恰好与地球相切，故 (R + vt) cos(ωt) = R。按题设代入余弦近似式，去掉 t = 0 这个初始解，得到 vt² + Rt − 2v/ω² = 0。取正根约 590.96 秒。'],
-['orbit','宇宙跳远','在旋转的空间站里原地起跳，落地时，你会在起跳线的哪一侧？',10,'0:59','前方 57.0 米。在惯性系中，以圆心为原点，宇航员的位置为 (100 − 10t, 10t)。再次回到圆周时 t = 10 秒，他从起点沿旋转方向跨过了四分之一圈。标线转过 1 弧度，两者沿内壁相距 100 × (π/2 − 1) 米。'],
-['core','地心竞速','两列车靠重力穿过地球。红车的路程是蓝车的两倍，谁先到站？',10,'0:53','同时到达，均用时 2512 秒。红车最高速度为 8000 米/秒，蓝车为 4000 米/秒。以各隧道中点为原点，将引力投影到轨道上，得到 a = −(g/R)x。两车的角频率均为 1/800 弧度每秒，穿越用时都是半个周期。最高速度等于角频率乘以各自隧道长度的一半。']
+['sunset','Sunset Twice','太阳刚沉入海面，你乘电梯追上了它。离第二次日落还有多久？',5,'0:51','591 秒。设上升速度为 v，地球自转角速度 ω = 2π/86400。第二次日落时，视线恰好与地球相切，故 (R + vt) cos(ωt) = R。按题设代入余弦近似式，去掉 t = 0 这个初始解，得到 vt² + Rt − 2v/ω² = 0。取正根约 590.96 秒。'],
+['orbit','A Leap in Orbit','在旋转的空间站里原地起跳，落地时，你会在起跳线的哪一侧？',10,'0:59','前方 57.0 米。在惯性系中，以圆心为原点，宇航员的位置为 (100 − 10t, 10t)。再次回到圆周时 t = 10 秒，他从起点沿旋转方向跨过了四分之一圈。标线转过 1 弧度，两者沿内壁相距 100 × (π/2 − 1) 米。'],
+['core','Race Through Earth','两列车靠重力穿过地球。红车的路程是蓝车的两倍，谁先到站？',10,'0:53','同时到达，均用时 2512 秒。红车最高速度为 8000 米/秒，蓝车为 4000 米/秒。以各隧道中点为原点，将引力投影到轨道上，得到 a = −(g/R)x。两车的角频率均为 1/800 弧度每秒，穿越用时都是半个周期。最高速度等于角频率乘以各自隧道长度的一半。']
 ,
-['boom','迟到的巨响','战机飞过头顶，天空却一片寂静。第一声巨响来自航线上的哪一点？',8,'0:54','2.12 秒，正上方之前 1,600 米。设发声点在正上方之前 x 米，声波到达时刻为 t = √(x² + 1200²)/340 − x/425。把第一项拆成直角三角形两边的投影，利用 √(x² + 1200²) ≥ 0.8x + 0.6 × 1200，得到 t ≥ 720/340。等号成立时 x : 1200 = 4 : 3。此时声音走了 2,000 米，飞机在发声后又飞了 2,500 米。'],
-['luna','月面最后一试','月球基地即将断电。五条旧记录，最后一次输入机会，你能启动备用电源吗？',8,'0:50','7042。5618 排除 5、6、1、8。于是 6048 的两个 H 只能是第二位的 0 和第三位的 4。4162 中的 4 位置不对，所以另一个数字 2 必须在第四位。8924 中 2 和 4 已经占满两个 B，排除 9。最后看 2907，除了 2 和 0，还需要一个 7，只能放在第一位。'],
-['bypass','零秒捷径','每小时 4,000 辆车，车流稳定。修一条零秒捷径，通勤会更快吗？',12,'0:55','开通前 65.0 分钟，免费开通后 80.0 分钟。最优收费为每车 45.0 元。各路段的 n 是每小时通过该段的总车流量，汇合时各路线流量相加。开通前两路均分车流。开通后每条蓝路最多用 40 分钟，比黄路的 45 分钟短，所以免费时人人都走两段蓝路。设两条蓝路的流量为 x、y，对应黄路的流量为 4000−x、4000−y。每小时出发车辆的总用时（车·分钟）为 (x²+y²)/100 + 45(8000−x−y)，配方得 x=y=2250 最优，捷径流量为 500。两条老路各用 67.5 分钟，捷径路线用 45 分钟，差额 22.5 分钟折合 45 元，正好让三条路线的出行成本相同。此时平均通勤时间为 64.7 分钟。'],
-['penney','硬币暗战','甲选正正正，乙选反正反。轮到你了，能让自己的胜率超过他们两人之和吗？',12,'1:00',`最佳选择是 TTH（反反正），胜率为 1/2，恰好等于另外两人的胜率之和，无法超过。甲和乙各为 1/4。
+['boom','The Delayed Boom','战机飞过头顶，天空却一片寂静。第一声巨响来自航线上的哪一点？',8,'0:54','2.12 秒，正上方之前 1,600 米。设发声点在正上方之前 x 米，声波到达时刻为 t = √(x² + 1200²)/340 − x/425。把第一项拆成直角三角形两边的投影，利用 √(x² + 1200²) ≥ 0.8x + 0.6 × 1200，得到 t ≥ 720/340。等号成立时 x : 1200 = 4 : 3。此时声音走了 2,000 米，飞机在发声后又飞了 2,500 米。'],
+['luna','One Last Attempt','月球基地即将断电。五条旧记录，最后一次输入机会，你能启动备用电源吗？',8,'0:50','7042。5618 排除 5、6、1、8。于是 6048 的两个 H 只能是第二位的 0 和第三位的 4。4162 中的 4 位置不对，所以另一个数字 2 必须在第四位。8924 中 2 和 4 已经占满两个 B，排除 9。最后看 2907，除了 2 和 0，还需要一个 7，只能放在第一位。'],
+['bypass','The Zero-Second Shortcut','每小时 4,000 辆车，车流稳定。修一条零秒捷径，通勤会更快吗？',12,'0:55','开通前 65.0 分钟，免费开通后 80.0 分钟。最优收费为每车 45.0 元。各路段的 n 是每小时通过该段的总车流量，汇合时各路线流量相加。开通前两路均分车流。开通后每条蓝路最多用 40 分钟，比黄路的 45 分钟短，所以免费时人人都走两段蓝路。设两条蓝路的流量为 x、y，对应黄路的流量为 4000−x、4000−y。每小时出发车辆的总用时（车·分钟）为 (x²+y²)/100 + 45(8000−x−y)，配方得 x=y=2250 最优，捷径流量为 500。两条老路各用 67.5 分钟，捷径路线用 45 分钟，差额 22.5 分钟折合 45 元，正好让三条路线的出行成本相同。此时平均通勤时间为 64.7 分钟。'],
+['penney','A Race of Coins','甲选正正正，乙选反正反。轮到你了，能让自己的胜率超过他们两人之和吗？',12,'1:00',`最佳选择是 TTH（反反正），胜率为 1/2，恰好等于另外两人的胜率之和，无法超过。甲和乙各为 1/4。
   
 只需记住仍有用的末尾。设已出现某串、尚未决出胜负时，你最终获胜的概率为 p(该串)。一旦出现 TT，接下来第一个 H 就让你获胜，所以 p(TT)=1。
   
@@ -22,17 +22,17 @@ p(T)=[1+p(TH)]/2，解得 p(T)=4/7。
 HHT　5/16　　 HTH　2/7
 HTT　2/7　　  THH　7/16
 TTH　1/2　　  TTT　7/26`]
-,['pit','撤店前三天','去核机还在运转。今天早上，你会签下换机单吗？',12,'1:14','']
-,['shaft','矿镇的八十个岗位','矿山投产当年，镇上多了八十个制造业岗位。矿山能领几份功？',12,'1:10','']
-,['home','同一张返乡车票','同样补助 60 美元，购票时减免和到站后报销，能让多少户家庭踏上归途？',12,'1:10','']
-,['gridx','百兆瓦时的去向','白天有用不完的风，夜里却要烧煤。一天的电，该留多少到夜里送？',15,'1:10','']
-,['tally','失序的木牌','译数一个没少，却没人记得哪块木牌对应哪个数。你能读懂港口的新订单吗？',10,'1:10','']
-,['catchsky','空中截获','返回舱已经下落了两秒。地面仅剩一张网，最慢要以多快的速度射出？',12,'1:10','']
+,['pit','Three Days to Closing','去核机还在运转。今天早上，你会签下换机单吗？',12,'1:14','']
+,['shaft','Eighty New Jobs','矿山投产当年，镇上多了八十个制造业岗位。矿山能领几份功？',12,'1:10','']
+,['home','A Ticket Home','同样补助 60 美元，购票时减免和到站后报销，能让多少户家庭踏上归途？',12,'1:10','']
+,['gridx','Where the Power Goes','白天有用不完的风，夜里却要烧煤。一天的电，该留多少到夜里送？',15,'1:10','']
+,['tally','The Scrambled Ledger','译数一个没少，却没人记得哪块木牌对应哪个数。你能读懂港口的新订单吗？',10,'1:10','']
+,['catchsky','Midair Intercept','返回舱已经下落了两秒。地面仅剩一张网，最慢要以多快的速度射出？',12,'1:10','']
 ]
 // Append one entry to releases per Boston date. id.mp4, id.jpg and id-cover.jpg live beside quiz.js.
 // {date:'YYYY-MM-DD',id:'dYYYYMMDD',title,subject,desc,minutes,duration:'1:00',fields:[['label',12,0]],solution:'<h3>...</h3>...'}
 const releases=[
-{"date": "2026-12-20", "id": "d20261220", "title": "熄灯之后", "subject": "概率", "desc": "午夜的海上基地，只剩一台巡检机器人。", "minutes": 10, "duration": "0:54", "fields": [["概率（%，保留两位小数）", 2.73, 2]], "solution": "<h3>把圆环在暗塔处剪开</h3><p>若最后依次点亮 4、5，那么从 1 出发，在碰到 4 之前必须绕另一边走到 6。沿途必定点亮 11、10、9、8、7、6。此时 2、3 可能仍暗，但不影响判断。只要接下来先到 4 而非 5，就必然沿长弧经过 2、3，从而保证 4 恰好倒数第二亮。到 6 之前也不可能先亮 5，因为到 5 必须经过 4 或 6。</p><svg viewBox=\"0 0 480 80\" style=\"width:100%\"><path d=\"M20 44H460\" stroke=\"#8097ab\"/><circle cx=\"20.0\" cy=\"44\" r=\"16\" fill=\"#147366\"/><text x=\"20.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">6</text><circle cx=\"64.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"64.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">7</text><circle cx=\"108.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"108.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">8</text><circle cx=\"152.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"152.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">9</text><circle cx=\"196.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"196.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">10</text><circle cx=\"240.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"240.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">11</text><circle cx=\"284.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"284.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">0</text><circle cx=\"328.0\" cy=\"44\" r=\"16\" fill=\"#ad5811\"/><text x=\"328.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">1</text><text x=\"328.0\" y=\"19\" text-anchor=\"middle\">起点</text><circle cx=\"372.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"372.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">2</text><circle cx=\"416.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"416.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">3</text><circle cx=\"460.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"460.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">4</text></svg><p>绿色为目标。先到 6 的概率为 3/10。</p><p>为什么能数格子？设从某格出发先到目标端的概率为 p。它等于左右两格概率的平均值，所以相邻格概率差恒定。从失败端的 0 到目标端的 1 共 10 格，1 号距失败端 4 号有 3 格。</p><svg viewBox=\"0 0 480 80\" style=\"width:100%\"><path d=\"M20 44H460\" stroke=\"#8097ab\"/><circle cx=\"20.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"20.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">5</text><circle cx=\"60.0\" cy=\"44\" r=\"16\" fill=\"#ad5811\"/><text x=\"60.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">6</text><text x=\"60.0\" y=\"19\" text-anchor=\"middle\">起点</text><circle cx=\"100.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"100.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">7</text><circle cx=\"140.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"140.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">8</text><circle cx=\"180.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"180.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">9</text><circle cx=\"220.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"220.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">10</text><circle cx=\"260.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"260.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">11</text><circle cx=\"300.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"300.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">0</text><circle cx=\"340.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"340.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">1</text><circle cx=\"380.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"380.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">2</text><circle cx=\"420.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"420.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">3</text><circle cx=\"460.0\" cy=\"44\" r=\"16\" fill=\"#147366\"/><text x=\"460.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">4</text></svg><p>绿色为目标。先到 4 的概率为 1/11。</p><p>首次到 6 后，未来各步独立。这次 5 是失败端，4 是目标端。两端相距 11 格，6 离 5 仅一格。先到 4 后只剩 5，最终必会访问它（每 12 步至少有 2⁻¹² 的机会绕一圈）。</p><h3>3/10 × 1/11 = 3/110 ≈ 2.73%</h3><p>第一步已知，不再乘 1/2。</p>"},
+{"date": "2026-12-20", "id": "d20261220", "title": "After the Blackout", "subject": "Probability", "desc": "Midnight at sea. Twelve lighthouses go dark, and one repair bot is on duty.", "minutes": 10, "duration": "0:54", "fields": [["Probability (%, two decimal places)", 2.73, 2]], "solution": "<h3>Two races around the ring</h3><p>To light 4 and then 5 last, the bot must reach 6 before 4. Otherwise, it could not light 6 without visiting 5 or passing through 4. On the way from 1 to 6 around the long side, it lights 11 through 6. Towers 2 and 3 might still be dark.</p><h4>1. Reach 6 before 4</h4><svg viewBox=\"0 0 480 80\" style=\"width:100%\"><path d=\"M20 44H460\" stroke=\"#8097ab\"/><circle cx=\"20.0\" cy=\"44\" r=\"16\" fill=\"#147366\"/><text x=\"20.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">6</text><circle cx=\"64.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"64.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">7</text><circle cx=\"108.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"108.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">8</text><circle cx=\"152.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"152.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">9</text><circle cx=\"196.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"196.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">10</text><circle cx=\"240.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"240.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">11</text><circle cx=\"284.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"284.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">0</text><circle cx=\"328.0\" cy=\"44\" r=\"16\" fill=\"#ad5811\"/><text x=\"328.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">1</text><text x=\"328.0\" y=\"19\" text-anchor=\"middle\">Start</text><circle cx=\"372.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"372.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">2</text><circle cx=\"416.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"416.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">3</text><circle cx=\"460.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"460.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">4</text></svg><p>Green marks the target. At either interior neighbor, the bot has the same rule. So the chance of reaching green first at each interior point equals the average of the chances on either side. Consecutive probabilities differ by a constant. They rise from 0 to 1 over ten gaps. Tower 1 is three gaps from the losing end, giving 3/10.</p><h4>2. From 6, reach 4 before 5</h4><svg viewBox=\"0 0 480 80\" style=\"width:100%\"><path d=\"M20 44H460\" stroke=\"#8097ab\"/><circle cx=\"20.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"20.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">5</text><circle cx=\"60.0\" cy=\"44\" r=\"16\" fill=\"#ad5811\"/><text x=\"60.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">6</text><text x=\"60.0\" y=\"19\" text-anchor=\"middle\">Start</text><circle cx=\"100.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"100.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">7</text><circle cx=\"140.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"140.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">8</text><circle cx=\"180.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"180.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">9</text><circle cx=\"220.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"220.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">10</text><circle cx=\"260.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"260.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">11</text><circle cx=\"300.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"300.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">0</text><circle cx=\"340.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"340.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">1</text><circle cx=\"380.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"380.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">2</text><circle cx=\"420.0\" cy=\"44\" r=\"16\" fill=\"#364865\"/><text x=\"420.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">3</text><circle cx=\"460.0\" cy=\"44\" r=\"16\" fill=\"#147366\"/><text x=\"460.0\" y=\"50\" text-anchor=\"middle\" fill=\"white\">4</text></svg><p>Future steps are independent of the path to 6. Now the two ends are eleven gaps apart. Starting one gap from 5 gives a chance of 1/11. This route must pass 2 and 3, so 4 really is next to last. Only 5 remains. It will light with probability one, since twelve consecutive clockwise steps would suffice and independent blocks give repeated chances.</p><h3>3/10 × 1/11 = 3/110 ≈ 2.73%</h3><p>The first move from 0 to 1 is given. It carries no additional probability factor.</p>"},
 ]
 function boston(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date())}
 const today=boston(),original=quizzes.slice(),editions=releases.filter(r=>r.date<=today)
@@ -54,13 +54,13 @@ function clock(){
  a.dataset.phase=s<=10?'end':s<=60?'warn':'normal'
  a.classList.toggle('running',!!until)
  $('#clock').textContent=[Math.floor(s/60),s%60].map(n=>String(n).padStart(2,'0')).join(':')
- start.textContent=until?'暂停':!remaining?'重新计时':remaining===current[3]*60000?'开始计时':'继续'
+ start.textContent=until?'Pause':!remaining?'Restart timer':remaining===current[3]*60000?'Start timer':'Resume'
 }
 function reset(){until=0;remaining=current[3]*60000;clock()}
 setInterval(()=>{if(until)clock()},200)
 start.onclick=()=>{if(until){clock();until=0}else{if(!remaining)reset();until=Date.now()+remaining}clock()}
 $('#reset').onclick=reset
-function showBoard(b){$('#translation').hidden=!b||current[0]!=='home';if(b)video.pause();video.hidden=b;board.hidden=!b;board.classList.remove('zoom');$('#swap').textContent=b?'返回视频':'查看条件'}
+function showBoard(b){$('#translation').hidden=!b||current[0]!=='home';if(b)video.pause();video.hidden=b;board.hidden=!b;board.classList.remove('zoom');$('#swap').textContent=b?'Back to video':'Show problem'}
 board.onclick=()=>board.classList.toggle('zoom')
 $('#swap').onclick=()=>showBoard(board.hidden)
 video.onended=()=>showBoard(true)
@@ -76,14 +76,14 @@ function play(q){
  }
  current=q;reset();showBoard(false);prepare(q[0]);reviewed=false;$("#past").open=false;refresh()
  $('#title').textContent=q[1]
- const rev=q[0]==='d20261220'?'?v=en20':'?v=story2';board.src=q[0]+'.jpg'+rev;video.poster=q[0]+'-cover.jpg'+(q[0]==='d20261220'?rev:'');video.src=q[0]+'.mp4'+rev
+ const rev=q[0]==='d20261220'?'?v=english201':'?v=story2';board.src=q[0]+'.jpg'+rev;video.poster=q[0]+'-cover.jpg'+(q[0]==='d20261220'?rev:'');video.src=q[0]+'.mp4'+rev
  modal.showModal();modal.scrollTop=0;if(!live)video.play().catch(()=>{})
 }
 $('#close').onclick=()=>modal.close()
 modal.onclose=()=>{video.pause();until=0;video.removeAttribute('src');video.load()}
 quizzes.forEach(([id,title,desc,min,duration],i)=>{
  const btn=document.createElement('button');btn.className='card '+id
- btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg'+(id==='d20261220'?'?v=en20':'')+'"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['物理','物理','物理','物理','逻辑','经济学','概率','经济学','经济学','经济学','经济学','语言学','物理'][i]||editions.find(r=>r.id===id)?.subject)+'</span><span>限时 '+min+' 分钟</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
+ btn.innerHTML='<span class="cover"><img alt="" src="'+id+'-cover.jpg'+(id==='d20261220'?'?v=english201':'')+'"><span class="play"></span><b>'+duration+'</b></span><span class="info"><span class="meta"><span>'+(['Physics','Physics','Physics','Physics','Logic','Economics','Probability','Economics','Economics','Economics','Economics','Linguistics','Physics'][i]||editions.find(r=>r.id===id)?.subject)+'</span><span>'+min+' min</span></span><strong>'+title+'</strong><span class="desc">'+desc+'</span></span>'
  btn.onclick=()=>play(quizzes[i]);if(id==='penney'||i>=7) $('.grid').prepend(btn);else if(i>=3) $('.grid').insertBefore(btn,$('.grid').children[i-3]||null);else $('.grid').append(btn)
 })
 $('#random').onclick=()=>{const pool=quizzes.filter(q=>q!==current);play(pool[Math.floor(Math.random()*pool.length)]||quizzes[0])}
@@ -113,9 +113,9 @@ $('#entry').oninput=e=>{
 }
 function prepare(id){
 
- clearMark();sol.replaceChildren();sol.hidden=true;$('#reveal').textContent='查看答案与解析'
- note.textContent='';note.className='';grade.disabled=false;grade.textContent='提交判定'
- $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">请选择</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'保留 '+k+' 位小数':'整数')+'">')+ '<small></small></label>').join('')
+ clearMark();sol.replaceChildren();sol.hidden=true;$('#reveal').textContent='Show solution'
+ note.textContent='';note.className='';grade.disabled=false;grade.textContent='Submit answers'
+ $('#fields').innerHTML=specs[id].map(([name,key,k])=>'<label>'+name+(Array.isArray(k)?'<select><option value="">Choose</option>'+k.map(s=>'<option>'+s+'</option>').join('')+'</select>':'<input autocomplete="off" inputmode="'+(key==='1/2'?'text':k===0||key==='7042'?'numeric':'decimal')+'" placeholder="'+(typeof k==='string'?k:k?'Round to '+k+' decimal places':'Whole number')+'">')+ '<small></small></label>').join('')
 }
 $('#entry').onsubmit=e=>{
  e.preventDefault();if(grade.disabled)return;clearMark()
@@ -123,11 +123,11 @@ $('#entry').onsubmit=e=>{
 
  let pass=true,blank=false
  if(id==='penney'&&!pick?.disabled){
-  if(!pick){note.textContent='请选择排列';blank=true;pass=false}
+  if(!pick){note.textContent='Choose a sequence';blank=true;pass=false}
   else if(pick.textContent.startsWith('TTH')){
    $('#pick').querySelectorAll('button').forEach(b=>b.disabled=true)
-   note.className='good';note.textContent='✓ 排列正确，已锁定'
-  }else{pass=false;pick.setAttribute('aria-invalid','true');note.textContent='× 请重选排列'}
+   note.className='good';note.textContent='✓ Correct sequence, locked'
+  }else{pass=false;pick.setAttribute('aria-invalid','true');note.textContent='× Try another sequence'}
  }
  $('#fields').querySelectorAll('input,select').forEach((el,i)=>{
  if(el.disabled)return
@@ -135,21 +135,21 @@ $('#entry').onsubmit=e=>{
  if(!v)blank=true
  if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(v)&&typeof key==='number')v=v.replaceAll(',','')
  let ok=typeof key==='number'?/^\d+(\.\d+)?$/.test(v)&&Number(v)===key:v===key
- el.nextElementSibling.textContent=ok?'✓ 正确，已锁定':v?'× 请修改':'待填写'
+ el.nextElementSibling.textContent=ok?'✓ Correct, locked':v?'× Try again':'Required'
  if(ok){el.removeAttribute('aria-invalid');el.disabled=true}
  else{pass=false;if(v)el.setAttribute('aria-invalid','true')}
  })
- grade.disabled=pass;grade.textContent=pass?'已完成':'重新判定'
+ grade.disabled=pass;grade.textContent=pass?'Solved':'Check again'
  if(pass){if(until){clock();until=0;clock()}out.className='ok';$('#arena').dataset.phase='done'}
  const marks=Array.from(document.querySelectorAll('#fields input,#fields select'),el=>el.disabled?'✓':el.value.trim()?'×':'—')
  if(id==='penney')marks.unshift(!pick?'—':pick.disabled?'✓':'×')
  if(!live&&marks.some(m=>m!=='—'))saveResult(pass,marks.join(' '))
- out.textContent=blank?'请填完全部答案':pass?'○ 正解！全对了':'× 未全对，再试一次'
+ out.textContent=blank?'Complete every field':pass?'○ Perfect score!':'× Not quite. Try again.'
 }
-$('#reveal').onclick=()=>{if(!sol.hidden){sol.hidden=true;sol.replaceChildren();$('#reveal').textContent='查看答案与解析';return}guard.returnValue='no';guard.showModal()}
+$('#reveal').onclick=()=>{if(!sol.hidden){sol.hidden=true;sol.replaceChildren();$('#reveal').textContent='Show solution';return}guard.returnValue='no';guard.showModal()}
 guard.onclose=()=>{if(guard.returnValue!=='yes'||!modal.open)return;reviewed=true
  video.pause();if(until){clock();until=0;clock()}
- sol.innerHTML=explain(current[0]);sol.hidden=false;$('#reveal').textContent='收起解析';sol.scrollIntoView({block:'start'})}
+ sol.innerHTML=explain(current[0]);sol.hidden=false;$('#reveal').textContent='Hide solution';sol.scrollIntoView({block:'start'})}
 function explain(id){
  const extra=editions.find(r=>r.id===id);if(extra)return extra.solution
 const line=(d,c='#77659f')=>'<path d="'+d+'" stroke="'+c+'" stroke-width="2.6" fill="none"/>',
@@ -289,17 +289,17 @@ function refresh(){
   const list=records.filter(r=>r.id===id),last=list[0],wins=list.filter(r=>r.pass).length
   if(wins)done++
   badge.dataset.result=!last?'new':last.pass?'win':'miss'
-  badge.textContent=last?((last.pass?'✓ 上次全对':'× 上次未全对')+'　'+wins+'/'+list.length+' 次全对'):'尚无记录'
+  badge.textContent=last?((last.pass?'✓ Last attempt perfect':'× Last attempt incomplete')+' '+wins+'/'+list.length+' perfect'):'No attempts yet'
   if(current?.[0]!==id)continue
-  $('#past summary').textContent='答题记录 · '+list.length+' 次'+(volatile?'（存储不可用，新记录仅本页有效）':'')
+  $('#past summary').textContent='History · '+list.length+' attempts'+(volatile?' (Storage unavailable. New entries are temporary.)':'')
   $('#log').replaceChildren(...list.map(r=>{
    const row=document.createElement('div')
    row.className=r.pass?'won':'lost'
-   row.textContent=new Date(r.at).toLocaleString('zh-CN',{hour12:false})+'　'+(r.pass?'全对':'未全对')+'　'+(r.official?'正式挑战　':'')+(r.manual?'手动补记':r.marks+(r.reviewed?' · 看过解析':''))
+   row.textContent=new Date(r.at).toLocaleString('en-US',{hour12:false})+' '+(r.pass?'Perfect':'Not all correct')+' '+(r.official?'Official ':'')+(r.manual?'Manual entry':r.marks+(r.reviewed?' · Solution viewed':''))
    return row
   }))
  }
- $('#score').textContent='已通关 '+done+' / '+quizzes.length+'　·　'+(volatile?'当前无法持久保存，请检查浏览器存储权限':'成绩保存在本机浏览器，可在题内查看或补记')
+ $('#score').textContent='Solved '+done+' / '+quizzes.length+' · '+(volatile?'Check your browser storage permissions to save progress.':'Scores are saved in this browser. Open a quiz to review or log attempts.')
 }
 function saveResult(pass,marks,manual=false){
  const item={id:current[0],at:Date.now(),pass,marks,manual,reviewed}
@@ -310,7 +310,7 @@ function saveResult(pass,marks,manual=false){
  $('#log').scrollTop=0
 }
 for(const [id,pass] of [['won',true],['lost',false]])$('#'+id).onclick=()=>{
- if(confirm('补记《'+current[1]+'》一次'+(pass?'全对':'未全对')+'？'))saveResult(pass,'',true)
+ if(confirm('Log an attempt for “'+current[1]+'” as '+(pass?'Perfect':'Not all correct')+'?'))saveResult(pass,'',true)
 }
 window.addEventListener('storage',e=>{if(!e.key||e.key.startsWith(historyKey)){if(!volatile)cache.clear();refresh()}})
 refresh()
@@ -320,15 +320,15 @@ const inputs=()=>Array.from(document.querySelectorAll('#fields input,#fields sel
 const resultKey=historyKey+'official.'+today
 function writeState(s){
  try{localStorage.setItem(slot,JSON.stringify(s));return true}
- catch{alert('无法保存挑战，请启用浏览器本地存储或腾出空间。');return false}
+ catch{alert('Could not save. Enable local storage or free up space.');return false}
 }
 function lobby(){
  const st=readState(),done=!!st?.result
- $('#stamp').textContent='QUIZ LAB　 /　'+today.replaceAll('-','.')+'　 /　'+(scheduled?'DAILY':'ENCORE')
+ $('#stamp').textContent='QUIZ LAB  / '+today.replaceAll('-','.')+'  / '+(scheduled?'DAILY':'ENCORE')
  $('#lobby').classList.toggle('finished',done)
- $('#headline').textContent=done?(st.result.pass?'正解！全对了':'挑战结束'):(st?'挑战进行中':'每日挑战')
- $('#brief').textContent=done?dailyQ[1]+'　·　'+st.result.marks+'　·　'+(st.result.auto?'到时交卷':'主动交卷'):st?.end?'倒计时仍在继续，返回后接着作答。':(scheduled?'':'往期精选　·　')+'片尾自动计时　·　仅一次交卷机会'
- launch.textContent=done?'回看本场':st?'继续挑战':'▶　进入挑战'
+ $('#headline').textContent=done?(st.result.pass?'Perfect score!':'Challenge complete'):(st?'Challenge in progress':'Daily Challenge')
+ $('#brief').textContent=done?dailyQ[1]+' · '+st.result.marks+' · '+(st.result.auto?'Time expired':'Submitted'):st?.end?'The clock is running. Resume to finish.':(scheduled?'':'From the archive · ')+'The timer starts after the video. One submission only.'
+ launch.textContent=done?'Review challenge':st?'Resume challenge':'▶ Start challenge'
  pastMain.hidden=!done
 }
 function snapshot(){
@@ -352,7 +352,7 @@ function beginAnswers(s){
  resume.hidden=true
  showBoard(true)
  modal.scrollTop=0
- grade.textContent='提交判定'
+ grade.textContent='Submit answers'
  until=s.end
  clock()
 }
@@ -371,14 +371,14 @@ function retryVideo(){
  video.play().catch(()=>{if(live&&modal.classList.contains('intro'))resume.hidden=false})
 }
 resume.onclick=()=>{if(video.error)video.load();retryVideo()}
-video.addEventListener('error',()=>{if(live&&modal.classList.contains('intro')){resume.hidden=false;resume.textContent='重新加载视频'}})
+video.addEventListener('error',()=>{if(live&&modal.classList.contains('intro')){resume.hidden=false;resume.textContent='Reload video'}})
 video.addEventListener('pause',()=>{if(live&&!video.ended&&modal.classList.contains('intro'))resume.hidden=false})
 video.addEventListener('playing',()=>resume.hidden=true)
 function openDaily(s,expired=false){
  live=true;ending=false;contest=s
  modal.classList.add('live','intro')
  video.controls=false
- resume.textContent='▶ 继续播放';resume.hidden=true;again.hidden=true
+ resume.textContent='▶ Resume video';resume.hidden=true;again.hidden=true
  play(dailyQ)
  restore(s)
  if(s.end){beginAnswers(s);if(expired)finish(true)}
@@ -407,20 +407,20 @@ function finalizeUI(s){
  if(current[0]==='penney'){
   const ok=m.shift()==='✓'
   for(const b of document.querySelectorAll('#pick button')){b.disabled=true;if(!ok&&b.getAttribute('aria-pressed')==='true')b.setAttribute('aria-invalid','true')}
-  note.textContent=ok?'✓ 正确':'× 未答对'
+  note.textContent=ok?'✓ Correct':'× Incorrect'
  }
  inputs().forEach((el,i)=>{
   el.disabled=true
   const ok=m[i]==='✓'
   el.setAttribute('aria-invalid',String(!ok))
   el.nextElementSibling.className=ok?'good':''
-  el.nextElementSibling.textContent=ok?'✓ 正确':m[i]==='—'?'— 未作答':'× 错误'
+  el.nextElementSibling.textContent=ok?'✓ Correct':m[i]==='—'?'— Unanswered':'× Incorrect'
  })
  remaining=Math.max(0,s.end-s.result.at);clock()
  $('#arena').dataset.phase=s.result.pass?'done':'end'
  grade.disabled=true;again.hidden=false
  out.className=s.result.pass?'ok':''
- out.textContent=(s.result.auto?'时间到！':'已交卷　')+(s.result.pass?'全对！':'答对 '+s.result.marks.split(' ').filter(x=>x==='✓').length+' / '+s.result.marks.split(' ').length)
+ out.textContent=(s.result.auto?'Time is up! ':'Submitted ')+(s.result.pass?'Perfect!':'Correct '+s.result.marks.split(' ').filter(x=>x==='✓').length+' / '+s.result.marks.split(' ').length)
  try{localStorage.setItem(resultKey,JSON.stringify(s.result))}catch{}
  cache.set(resultKey,s.result)
  refresh();lobby()
