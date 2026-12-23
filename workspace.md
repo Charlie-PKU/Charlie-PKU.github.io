@@ -10,6 +10,7 @@ permalink: /workspace/
 .private-portal .private-portal__card strong{font-size:1.55rem}
 .private-portal .private-portal__card:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:680px){.private-portal .private-portal__grid{grid-template-columns:1fr}.private-portal .private-portal__card{min-height:auto}}
+.private-portal .private-portal__card:nth-child(5){border-left-color:#2477aa;grid-column:1/-1}
 </style>
 <div class="private-portal">
   <div class="private-portal__grid">
@@ -32,6 +33,11 @@ permalink: /workspace/
       <span class="private-portal__eyebrow">Video challenges</span>
       <strong>Quiz Lab</strong>
       <span>Watch a quiz, start the clock, and test your answer.</span>
+    </a>
+    <a class="private-portal__card" href="/econ-lab/" target="_blank" rel="noopener noreferrer">
+      <span class="private-portal__eyebrow">Economist assessment centre</span>
+      <strong>Econ Lab</strong>
+      <span>Practise interviews, write timed policy briefs, and review your feedback.</span>
     </a>
   </div>
 </div>
