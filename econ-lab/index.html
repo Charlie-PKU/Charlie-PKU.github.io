@@ -292,7 +292,89 @@ const clipExamples=[
 'More than 1,600 schools closed during the academic year. Verified attacks in 2025 are a different measure. Around 750,000 children were internally displaced. An assessment based only on current enrolment could exclude the children facing the greatest barriers.',
 'Restrictions on secondary education affect the future supply of female health workers. By October the nutrition appeal was only 30% funded, and more than 300 delivery sites had closed in eight months. Appeal coverage alone cannot show whether remote families still receive services.'
 ]
+const simulations=[]
+function mock(org,mode,title,prompt,model,targets,extra={}){
+ const index=bank.length
+ bank.push({org,mode,title,prompt,model,targets,key:targets.map(t=>t[0]).join('. ')+'.',min:mode===1?3:10,listen:'',url:'',simulation:true,...extra})
+ simulations.push(index);return index
+}
+const teamCriteria=[['Propose a concrete choice','prioriti|fund|recommend|choose|pilot|propos|select|support'],['Use evidence from the case','[0-9]|million|percent|half'],['Reconcile competing priorities','but|while|although|instead|trade.off|however|risk|despite'],['Explain how the update affected your view','my|changed|revis|retain|still|would now|reconsider|initial|assum'],['Identify a next step','check|verify|monitor|request|ask|collect|confirm|test|track|consult']]
+const grid=mock('World Bank',0,'WBG YPP · A grid investment decision',
+'Your team has $40m. The utility proposes a $40m transmission upgrade that would cut industrial outages by 30%. The social specialist proposes $25m for rural feeders reaching 70 clinics. The finance lead wants a reserve for overruns. Neither project can be split.\n\nDraft the team’s closing pitch. Make a choice, use one figure and address the strongest objection. Aim for 45–65 words.',
+'We recommend funding the feeders and reserving $15m for contingencies. This protects power at 70 clinics while limiting exposure to overruns. Industry would still face outages, so we would ask the utility to identify the worst bottlenecks for the next budget round.\n\nI assumed all clinics lacked backup. The smaller incremental reach weakens my case. I would check outage hours and battery life at the remaining clinics before confirming the choice.',teamCriteria,
+{update:'The health ministry reports that 50 of the 70 clinics already have reliable backup power.'})
+const inclusion=mock('World Bank',0,'WBG YPP · Jobs and host communities',
+'A district can spend $3m on either 3,000 training places or 1,200 wage subsidies. Employers favour subsidies. The municipal team worries that subsidized hires will displace local workers. Refugee representatives say work permits are the main barrier.\n\nDraft a 45–65 word joint recommendation. Reconcile two views and identify what you would measure.',
+'We recommend a pilot of wage subsidies conditional on firms adding positions. With 1,200 slots, employers could offer immediate jobs, but existing workers might be displaced. We would compare total employment and retention at participating firms with similar firms outside the pilot.\n\nI initially treated permits as a minor constraint. The delay shifts the priority to processing permits. I would ask the ministry to verify eligibility before firms recruit.',teamCriteria,
+{update:'The permit office now projects a six-month delay. The subsidy window closes in four months.'})
+const macro=mock('IMF',1,'IMF EP · External adjustment',
+'A fuel importer has a fixed exchange rate, inflation of 9% and reserves covering two months of imports. Oil prices rise again. Walk the panel through your diagnosis and a policy package. Follow-up: the treasury discloses large unhedged dollar debts. What changes?',
+'The oil shock raises the import bill and drains reserves if the central bank defends the peg. I would verify the financing gap and near-term maturities. Fiscal policy should replace broad fuel subsidies with temporary targeted transfers. Tighter monetary policy may contain second-round inflation but will weaken demand. Dollar debt raises the domestic cost of depreciation, so I would stress-test borrowers and secure liquidity before changing the regime.',
+[['Trace the external shock','import|current account|trade balance'],['Discuss the peg and reserves','reserve|peg|intervention'],['Explain a fiscal response','fiscal|subsid|transfer|budget'],['Discuss monetary trade-offs','rate|monetary|tighten'],['Reassess foreign-currency exposure','debt|dollar|balance sheet|currency mismatch']])
+const adbVoice=mock('ADB',1,'ADB YPP · Recorded response',
+'Why ADB, and why this programme? Use one example of turning evidence into an operational decision. Explain what you personally did and how you would adapt that approach in a developing member country in Asia.',
+'I want to work at ADB because regional power trade links energy access with climate resilience. The YPP would let me learn how project teams turn evidence into investment decisions. In a grid study, I compared outage exposure across districts and recommended phasing expansion where benefits were uncertain. In a new country I would first ask the utility and local communities whether the same constraints apply.',
+[['Connect to ADB','ADB|Asian Development Bank'],['Explain programme fit','programme|program|YPP|rotation'],['Identify your own work','I [a-z]+ed|I led|I built|I ran'],['Show an operational decision','decision|recommend|chang|phase|prioriti'],['Adapt to local conditions','local|country|region|community|communit|context']])
+const wbVoice=mock('World Bank',1,'WBG YPP · Technical panel',
+'A minister says your study shows a new transmission line created jobs. An economist suspects relocation. A social specialist asks who lost out. Explain your identification strategy, address both concerns and tell the minister what decision your evidence can support.',
+'I would compare connected districts with similar districts awaiting connection and check whether their job trends were parallel before construction. Local gains could reflect relocation, so I would track firm exits and employment in neighbouring areas as well. I would report results separately for low-income workers. Until we know the net effect, I would recommend a phased rollout with monitoring.',
+[['Define a counterfactual','comparison|compare|control|counterfactual|untreated'],['Check identification','trend|selection|assumption|placebo'],['Separate displacement from net gains','relocat|displac|net |spillover'],['Name an affected group','worker|poor|income|household|women'],['Translate evidence into action','recommend|pilot|rollout|phase|monitor']])
+const aiibCase=mock('AIIB',0,'AIIB · Investment committee note',
+'A rail project has a positive economic NPV of $35m. Annual operating cash flow is $9m against $10m in annual debt service. The sponsor expects ridership to grow by 20%. Write 65–90 words to the investment committee. Calculate current debt coverage, distinguish bankability from economic value and set a condition for proceeding.',
+'Current debt service coverage is 0.9 times, leaving a $1m annual shortfall. The positive economic NPV may reflect time savings that do not generate fare income. I would defer approval until the sponsor presents a credible funding plan. Stress-test ridership below forecast and verify whether a committed subsidy or a revised repayment schedule can cover the gap without relying on 20% growth.',
+[['Compute coverage of 0.9','0[.]90*\\b|90%'],['Explain the financing gap','shortfall|gap|insufficient|cannot cover'],['Interpret social value','time saving|economic|welfare|social'],['Test demand risk','ridership|demand|forecast'],['State an approval condition','condition|until|require|contingent|subject to']])
+function mc(question,options,i,why){return [question,options,i,why]}
+const adbTest=mock('ADB',0,'ADB YPP · Reasoning and judgment',
+'Answer three questions. Then write 35–55 words explaining your response to the last scenario. These are original practice items. The written rationale is an added coaching exercise.',
+'I would flag the discrepancy immediately and ask the country team to reconcile the two figures against the source file. I would share only verified totals, label the unresolved figure as provisional and give the project lead a deadline for a corrected table.',
+[['Disclose the discrepancy','flag|disclos|inform|notify|explain'],['Check the source','verify|verified|reconcile|source|check'],['Protect the decision','provisional|hold|delay|deadline|correct|update']],
+{items:[mc('A $60m project has disbursed 40%. What share of the original budget remains after another $9m is paid?',['35%','45%','55%'],1,'$60m less $24m and $9m leaves $27m, or 45%.'),mc('Every approved loan passed appraisal. Some appraised loans were delayed. Which conclusion follows?',['Some approved loans were delayed','All delayed loans were approved','No approved loan skipped appraisal'],2,'Appraisal is necessary for approval. The delayed loans may never have been approved.'),mc('A country team sends conflicting beneficiary totals just before a meeting. Which action best protects the decision?',['Flag the discrepancy, verify the source and share confirmed figures','Use the higher figure because it came last','Average both without a caveat'],0,'Keep the meeting useful while making uncertainty explicit.')]})
+const unTest=mock('UN',0,'UN YPP · Development and sustainability',
+'An urban survey interviews 900 of 1,000 host households and 150 of 300 displaced households. Answer the three questions. Write 45–65 words advising a programme lead on a defensible public release.',
+'I would publish separate response rates of 90% and 50% with a warning about nonresponse. Displaced households that moved may face different conditions. Compare respondents with the baseline sample, attempt callbacks and test whether weighting changes the estimates before publishing a pooled result. Suppress small cells that could identify households.',
+[['Identify uneven response','90%|50%|response rate'],['Explain selection risk','selection|nonresponse|non-response|bias|different|missing'],['Recommend a remedy','weight|callback|follow.up|baseline|recontact'],['Protect respondents','suppress|privacy|confidential|identif|disclosure']],
+{items:[mc('What is the response-rate gap?',['30 points','40 points','60 points'],1,'The response rates are 90% and 50%.'),mc('What can the gap alone establish?',['Unequal coverage','The direction of poverty bias','A causal effect of displacement'],0,'Response rates alone do not reveal outcomes among missing households.'),mc('A public table identifies one household. What should happen first?',['Release it without names','Attach a warning','Aggregate or suppress the cell and check disclosure risk'],2,'Other fields can identify respondents even without names.')]})
+const research=mock('IMF',1,'IMF EP · Research interview',
+'Explain a paper of yours to a macroeconomist. What variation identifies the result? Which assumption worries you most? If the result holds locally, what would you still need before using it in a national growth forecast?',
+'I study how reliable power affects production. I compare firms before and after grid connection with firms still waiting for service. My main concern is that planners selected faster-growing districts. I would examine pre-trends and planned routes. For a national forecast, I would also estimate displacement and investment costs because a local output gain may come from activity moving across districts.',
+[['State the research question','study|paper|research|estimate'],['Explain variation','compar|variation|instrument|before|random'],['Name a threat','selection|selected|bias|assum|concern|endogen'],['Give a check','test|trend|placebo|robust|check|examin'],['Link to aggregate outcomes','aggregate|national|growth|forecast|spillover|macro']])
+const fullCase=mock('World Bank',0,'WBG YPP · Full-length case rehearsal',bank[grid].prompt.replace('Aim for 45–65 words.','Prepare a joint presentation with peers or rehearse aloud alone. Enter your speaking notes before moving on.'),bank[grid].model,teamCriteria,{update:bank[grid].update,min:60,full:true})
+const paperTest=mock('IMF',4,'IMF EP · Critical commentary',
+'Choose one of the two working papers below. In a short note of roughly 1½–2 pages, summarize the question, design and findings. Prioritize one threat to interpretation, propose a feasible test and explain what changes for policy. Identify the paper you chose. This exercise adapts a historical format.',
+'Choose a paper to see the relevant sample after submission.',[['Explain the question','question|stud|examin|estimate'],['Describe the design','sample|data|survey|firm|regress'],['State a finding','find|result|estimate|loss'],['Critique inference','bias|assum|concern|select|causal'],['Connect a test to policy','test|check|compar|policy|robust']],{min:90,papers:true})
+const hiringGuides=[
+['WBG YPP','https://www.worldbank.org/ext/en/careers/talent-programs/young-professionals-program','The process may include recorded video, stream assessments, a virtual job try-out and a 45–50 minute panel. The assessment centre combines a group case and joint presentation (about 45 minutes) with an individual reflection (about 15 minutes). No universal referee report is listed. Practise naming the trade-off, what a teammate changed in your thinking and what you would verify.',[grid,inclusion,wbVoice,fullCase]],
+['IMF EP','https://www.imf.org/-/media/files/about/careers/economist-program/economist-program-downloadable-brief.pdf','The 30–40 minute preliminary interview includes research and economics. Prepare for macro policy and behavioural questions at the panel. The current brief confirms a 90-minute writing test. A historical guide described choosing one of three papers for a short summary and critique. Our optional version offers two. The paper you submit for review is a separate assessment.',[research,macro,paperTest]],
+['ADB YPP','https://www.adb.org/work-with-us/careers/adb-young-professionals-program','Online assessment, recorded answers to preset questions and panel interviews. The official overview does not specify a fixed test mix. Our reasoning and judgment items are practice examples. In the oral response, connect one action you took to a development problem in Asia.',[adbTest,adbVoice]],
+['AIIB · General recruitment','https://jobs.aiib.org/content/How-we-hire/','Depending on the role, expect a recorded response, written task or technical test. Panels typically include four to six people. In a project note, separate economic value from cash available to service debt.',[aiibCase]],
+['UN YPP · Development and Sustainability','https://www.un.org/sites/un2.un.org/files/2026_ypp_comms_guidance_for_focal_points_eng.pdf','The 2026 exam is online. Follow your invitation for the actual format. This independent exercise combines data interpretation with advice on how to communicate uncertainty.',[unTest]]]
+function hiring(){
+ return '<details><summary>Hiring simulations · WBG, IMF, ADB, AIIB & UN</summary><p>Original practice cases. Timings are condensed unless marked full length. Oral practice records audio only. Panel and team roles are simulated. Scores are practice estimates.</p>'+hiringGuides.map(([name,url,desc,ids],j)=>'<details><summary>'+name+'</summary><p>'+desc+'</p><a href="'+url+'" target="_blank" rel="noopener">Official guide ↗</a>'+(j===1?' · <a href="https://www.mediaterre.org/redirect/1882%2C15.html#page=3" target="_blank" rel="noopener">Archived format ↗</a>':'')+ids.map(extra).join('')+'</details>').join('')+'</details>'
+}
+function simulationFields(q){
+ if(q.papers)return [5,6].map(i=>'<p><label><input type="radio" name="paper" '+(q.paper===i?'checked':'')+' onchange="draft.paper='+i+';save(\'draft\',draft)"> '+bank[i].title+'</label> · <a target="_blank" rel="noopener" href="'+bank[i].url+'">Read paper ↗</a></p>').join('')
+ if(q.items)return q.items.map((x,i)=>'<fieldset><legend>'+esc(x[0])+'</legend>'+x[1].map((a,j)=>'<label style="display:block"><input type="radio" name="item'+i+'" '+(q.picks?.[i]===j?'checked':'')+' onchange="pick('+i+','+j+')"> '+esc(a)+'</label>').join('')+'</fieldset>').join('')
+ if(!q.update)return ''
+ return q.phase?'<div class="tip"><b>Team update</b><p>'+esc(q.update)+'</p>Reflect individually. What did you assume, how has your judgment changed and what will you do next? '+(q.full?'':'Aim for 35–55 words.')+'</div><details><summary>Your locked pitch</summary><p>'+esc(q.pitch)+'</p></details>':'<div class="tip">Team pitch · '+(q.full?45:6)+' min. Your notes lock when you continue or time expires. The final '+(q.full?15:4)+' minutes are for individual reflection.</div>'
+}
+function moveOn(){
+ if(!draft?.update||draft.phase)return
+ const q=draft
+ q.pitch=q.answer;q.answer='';q.phase=2
+ q.end=Math.min(q.end,Date.now()+(q.full?15:4)*60000)
+ save('draft',q);clearInterval(timer);exam()
+}
+function itemHits(r){return r.items.filter((x,i)=>r.picks?.[i]===x[2]).length}
+function mockResult(r){
+ if(r.items)return '<details open><summary>Reasoning · '+itemHits(r)+' / '+r.items.length+'</summary>'+r.items.map(([question,opts,j,why],i)=>'<p><b>'+esc(question)+'</b><br>Your choice · '+esc(opts[r.picks?.[i]]??'Skipped')+'<br>Answer · '+esc(opts[j])+'<br>'+esc(why)+'</p>').join('')+'</details>'
+ if(r.update)return '<div class="tip"><b>Team update</b> · '+esc(r.update)+'</div>'
+ if(r.papers)return '<p>Selected paper · '+esc(bank[r.paper]?.title||'Unspecified')+'</p>'
+ return ''
+}
+
 function exemplar(r){
+ if(r.papers)return r.paper?originals[r.paper]:originals[5]+String.fromCharCode(10,10)+originals[6]
+ if(r.model)return r.model
  let i=r.index
  if(r.compact&&i===0)return originals[0].split('Output rose 12%')[0].trim()
  if(i<15)return originals[i]
@@ -320,6 +402,7 @@ const needsAudio=r=>r.voice&&!r.edited&&!r.generated?.trim()&&!r.transcript?.tri
 const answerOf=r=>spokenAnswer(r,r.transcript??r.answer??''),attempted=r=>!!(answerOf(r).trim()||r.voice||Object.keys(r.picks||{}).length)
 const jordan=r=>[85,99].includes(r.index),wrongRevenue=/\b(?:generated?|earned|raised|collected|brought in|received|was)\b.{0,35}(?:tax|revenue|cash)|(?:tax revenue|cash receipts).{0,25}(?:rose|increased|860)/i
 function points(r,a){
+ if(r.targets)return r.targets.map(([label,pattern],i)=>[label,new RegExp(pattern,'i').test(r.update?(i<3?r.pitch||'':r.reflection||''):a)])
  let tests=[]
  if(r.compact&&r.quiz){
  const details=r.quiz.map(x=>x.correct)
@@ -367,6 +450,8 @@ function analyse(r){
  if(words(s)>(r.voice?42:32)){long++;why.push(words(s)+' words. Break after the main claim and put the reason in a second sentence.')}
  if(/\b(?:basically|actually|very very|in order to|it is important to note that|as we all know|I would like to say that|in my personal opinion|uh+|um+|you know)\b/i.test(s)){filler++;why.push('Try cutting “'+s.match(/\b(?:basically|actually|very very|in order to|it is important to note that|as we all know|I would like to say that|in my personal opinion|uh+|um+|you know)\b/i)[0]+'”'+(/in order to/i.test(s)?' down to “to”':'')+'.')}
  if(/\b(?:some things|many aspects|this issue|a lot of things|something|some measures|various factors|better results|some problems)\b/i.test(s))why.push('Name the specific constraint, measure or result.')
+ if(r.update&&/we agreed|we decided|our team agreed/i.test(s)&&!/because|given|since|but|while/i.test(s))why.push('Explain which competing concern shaped the decision.')
+ if(r.update&&/changed my mind|changed my view|would reconsider/i.test(s)&&!/because|after|given|since/i.test(s))why.push('State what you learned and which part of your recommendation it changes.')
  if(r.index===7&&/^\s*we\b/i.test(s)&&!/\bI\b/.test(a))why.push('Which step did you own? Start with “I checked…” and name the test.')
  if(!r.voice){
  if(/\b(?:proves? that|definitely caused|clearly proves?|guarantees? that)\b/i.test(s))why.push('Check whether the evidence establishes causality. If the comparison is observational, describe the association and name a possible confounder.')
@@ -379,14 +464,15 @@ function analyse(r){
  }).join('')
  const ratio=checks.filter(x=>x[1]).length/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
  const fit=n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
- const action=r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:r.mode===3?/^subject\s*:/im.test(a):/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
+ const action=r.targets?checks.at(-1)[1]:r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:r.mode===3?/^subject\s*:/im.test(a):/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
  const metrics=[],add=(title,max,val,hint)=>metrics.push([title,max,Math.min(max,Math.max(0,Math.round(val))),hint])
  if(r.quiz)add('Listening',15,15*correctCount(r)/r.quiz.length,correctCount(r)+' of '+r.quiz.length+' correct')
- const cap=r.quiz?25:40
+ if(r.items)add('Reasoning',30,itemHits(r)*10,'Three original practice items')
+ const cap=r.items?10:r.quiz?25:40
  add('Key points',cap,cap*ratio*Math.min(1,n/24)-bad*3,'Topic matches and factual checks below')
  add('Structure',15,scale*(5+(seen.size>=(r.compact&&r.quiz?2:3)?5:0)+(/\b(but|then|because|therefore|however|while|so|if|since|first|although|as a result)\b/i.test(a)?5:0)),'Distinct sentences and links between ideas')
  add('Clarity',15,scale*(15-3*notes.length-2*long),'Sentence length, vague wording and repetition')
- add(r.index===7?'Outcome':r.mode===3?'Subject':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.mode===3?'Include a subject line':'Give a next step or policy implication')
+ add(r.index===7?'Outcome':r.targets?'Follow-through':r.mode===3?'Subject':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.targets?checks.at(-1)[0]:r.mode===3?'Include a subject line':'Give a next step or policy implication')
  if(r.voice&&wpm)add('Delivery',20,scale*(20-(wpm<85||wpm>185?5:0)-Math.min(9,d.pauses*2)-filler),wpm+' words/min · '+d.pauses+' pauses ≥ 1.2 s · Volume-based estimate only')
  else add('Concision',20,scale*(20-4*repeat-3*filler-2*long-(fit?0:7)),n+' words'+(limit?' · Target '+limit[0]:'')+(r.voice?' · Text only':''))
  return {metrics,checks,lines,total:r.voice&&!n?null:metrics.reduce((v,m)=>v+m[2],0)}
@@ -603,9 +689,10 @@ function completedOn(d){
  rows.find(r=>r.date===when&&r.daily==null&&attempted(r)&&(r.index===schedule(d)||(d===firstDay&&r.index===2)))
 }
 const shortStart=Date.UTC(2026,11,26)/86400000,shortEnd=Date.UTC(2027,2,26)/86400000,summer=Date.UTC(2027,5,1)/86400000
-const compactSaturdays=[...tracks[0].slice(1),...tracks[3].slice(2)]
+const compactSaturdays=[grid,adbTest,aiibCase,unTest,inclusion,...tracks[0].slice(1),...tracks[3].slice(2)]
 function sessionTask(i,d=day()){
  const q=bank[i],w=weekday(d)
+ if(q.simulation)return q
  if(d<shortStart||i!==daily(d)||q.mode===4||q.mode===1||!(d<shortEnd||(w===5&&d<summer)))return q
  const copy={...q,min:10,compact:true}
  if(q.clip){
@@ -636,13 +723,16 @@ function daily(d=day()){
  if(w===5){
  if(d<summer)return compactSaturdays[dates.size%compactSaturdays.length]
  const reviews=[...dates].filter(t=>t>=summer).length
- return tracks[5][reviews%tracks[5].length]
+ const long=[paperTest,...tracks[5]]
+ return long[reviews%long.length]
  }
  const n=dates.size
  if(w===0){
  if(n===0)return schedule(epoch)
  return audioIds[mod(n-1,audioIds.length)]
  }
+ if(w===1&&n>0){const pool=[macro,adbVoice,wbVoice,...tracks[1].slice(1)];return pool[(n-1)%pool.length]}
+ if(w===6){const pool=[research,...tracks[6]];return pool[n%pool.length]}
  if(w===3)return real[mod(n*3,real.length)]
  return tracks[w][mod(n,tracks[w].length)]
 }
@@ -656,7 +746,7 @@ function weekStrip(d){
  const when=monday+j
  if(when<firstDay)return ''
  const r=completedOn(when),today=when===d
- const title=r?(r.clip?(r.clip.audioOnly?'Audio memo':'Video'):r.compact&&j===5?'Policy brief':series[j][0]):when<d?'Rescheduled':today?'Today':'?'
+ const title=r?(r.clip?(r.clip.audioOnly?'Audio memo':'Video'):r.simulation?(r.update?'Case':r.items?'Reasoning':modes[r.mode]):r.compact&&j===5?'Policy brief':series[j][0]):when<d?'Rescheduled':today?'Today':'?'
  const tag=r?'button':'div'
  return '<'+tag+' class="slot'+(today?' active':'')+'" '+(r?'onclick="revisit('+when+')" aria-label="Review '+name+' · '+title+'"':'')+'><small>'+name+(r?' ✓':'')+'</small><b>'+title+'</b><span>'+(r?'Review →':when<d?'Later':'Sealed')+'</span></'+tag+'>'
  }).join('')+'</div>'
@@ -696,9 +786,9 @@ function historyPage(){
 
 
 function materials(){
-app.innerHTML=`<h1>Materials</h1><p>Study notes, interview experiences and career resources.</p><div class="list">${[['Economics',[0,5,6,8]],['Interviews & writing',[1,2,3,7,9]],['Research papers',[4]],['How to practise',[10]]].map(([title,ids],j)=>'<details><summary>'+title+'</summary>'+ids.map(i=>note(tips[i])).join('')+(j===2?[5,6].map(i=>'<p><a target="_blank" rel="noreferrer" href="'+bank[i].url+'">'+bank[i].title+' ↗</a></p>').join(''):'')+'</details>').join('')}<details><summary>Listening room · 8 audio calls &amp; 14 videos</summary><p>Listen twice, write a brief and check your comprehension. Today’s recording unlocks here after submission.</p><h3>Camera off · UN Geneva</h3>${audioIds.map(extra).join('')}<div class="line"></div><h3>Meeting video · World Bank Live</h3>${real.map(extra).join('')}</details><details id="pool"><summary>Extra practice</summary><div id="questions"></div></details><details id="career"><summary>Career Desk</summary><div id="resources"></div></details></div>`
+app.innerHTML=`<h1>Materials</h1><p>Study notes, interview experiences and career resources.</p><div class="list">${hiring()}${[['Economics',[0,5,6,8]],['Interviews & writing',[1,2,3,7,9]],['Research papers',[4]],['How to practise',[10]]].map(([title,ids],j)=>'<details><summary>'+title+'</summary>'+ids.map(i=>note(tips[i])).join('')+(j===2?[5,6].map(i=>'<p><a target="_blank" rel="noreferrer" href="'+bank[i].url+'">'+bank[i].title+' ↗</a></p>').join(''):'')+'</details>').join('')}<details><summary>Listening room · 8 audio calls &amp; 14 videos</summary><p>Listen twice, write a brief and check your comprehension. Today’s recording unlocks here after submission.</p><h3>Camera off · UN Geneva</h3>${audioIds.map(extra).join('')}<div class="line"></div><h3>Meeting video · World Bank Live</h3>${real.map(extra).join('')}</details><details id="pool"><summary>Extra practice</summary><div id="questions"></div></details><details id="career"><summary>Career Desk</summary><div id="resources"></div></details></div>`
 library();desk()}
-function extra(i){if(bank[i].clip&&bank[i].clip===bank[daily()].clip&&!rows.some(r=>r.index===daily()&&r.date===date()))return "";if(i===daily()&&!rows.some(r=>r.index===i&&r.date===date()))return '';let q=bank[i];return `<div class="entry"><div><span class="muted">${q.org} · ${q.clip?(q.clip.audioOnly?"Audio only":"Video"):modes[q.mode]} · ${q.min} min</span><b>${q.title}</b></div><button onclick="openQ(${i})">Open →</button></div>`}
+function extra(i){if(i===fullCase&&daily()===grid&&!completedOn(day()))return '';if(bank[i].clip&&bank[i].clip===bank[daily()].clip&&!rows.some(r=>r.index===daily()&&r.date===date()))return "";if(i===daily()&&!rows.some(r=>r.index===i&&r.date===date()))return '';let q=bank[i];return `<div class="entry"><div><span class="muted">${q.org} · ${q.clip?(q.clip.audioOnly?"Audio only":"Video"):modes[q.mode]} · ${q.min} min</span><b>${q.title}</b></div><button onclick="openQ(${i})">Open →</button></div>`}
 
 function options(list,v){return list.map(x=>'<option '+(v===x?'selected':'')+'>'+x+'</option>').join('')}
 function library(){$("questions").innerHTML=`<h2>Assessments</h2><p>Today’s challenge joins the practice bank after submission.</p><div class="row"><select aria-label="Institution" onchange="fi=this.value;library()"><option value="">All institutions</option>${options(orgs,fi)}</select><select aria-label="Skill" onchange="fm=this.value;library()"><option value="">All skills</option>${options(modes,fm)}</select></div><div class="list section">${bank.map((q,i)=>(!fi||q.org===fi)&&(!fm||modes[q.mode]===fm)?extra(i):'').join('')||'No matching tasks. Try another filter.'}</div>`}
@@ -716,7 +806,7 @@ const tips=[
 ['Candidate guide · Independent practice','Disable translation and AI tools before starting. Review your original answer after submission. Written responses stay in this browser. Recordings stay in this browser. Scores are for practice only.']]
 function note(t,open=false){return '<details '+(open?'open':'')+'><summary>'+t[0]+'</summary><p>'+t[1]+'</p>'+(t[2]?'<a target="_blank" rel="noreferrer" href="'+t[2]+'">'+t[3]+' ↗</a>':'')+'</details>'}
 let practiceDate=null;function openQ(i,origin=null){practiceDate=origin;let r=rows.find(x=>x.index===i&&x.date===date());if(r&&attempted(r))return review(r.id)
-let q=sessionTask(i),sealed=i===daily();shell(tab);app.innerHTML=`<div class="desk"><button class="link" onclick="page(tab)">← Back</button><div class="box section">${sealed?'<span class="badge purple">'+modes[q.mode]+'</span>　'+q.min+' min':chips(q)}<h2 class="section">${sealed?'Ready to begin?':q.title}</h2><p>One attempt. Auto-submit at time limit. No pasting or outside assistance.</p><div class="tip">${q.compact&&q.clip?'Allow '+Math.ceil((q.clip.to-q.clip.from)/60)+' minutes for one listen. Use the remaining time for three checks and a short note.':q.clip?.audioOnly?'Camera off. You will hear an original United Nations briefing without video, slides or captions. Use headphones and listen at most twice. Answer three questions and write your memo.':q.clip?'Original World Bank meeting. Use headphones, keep captions off and listen at most twice. Opening the linked recording is permitted. Complete the three checks and your written response.':['Close AI, translation and grammar tools before you begin.','Allow microphone access. Read the question on screen. Recording starts when you begin. Stay on this page until you submit.','Check your volume. You may play the briefing twice.','Include a subject and body. Omit sensitive information.','You may open the assigned paper in another tab. This permitted switch will be logged.'][q.mode]}</div>
+let q=sessionTask(i),sealed=i===daily();shell(tab);app.innerHTML=`<div class="desk"><button class="link" onclick="page(tab)">← Back</button><div class="box section">${sealed?'<span class="badge purple">'+modes[q.mode]+'</span>　'+q.min+' min':chips(q)}<h2 class="section">${sealed?'Ready to begin?':q.title}</h2><p>${q.simulation?'Original simulation. ':''}One attempt. Auto-submit at time limit. No pasting or outside assistance.</p><div class="tip">${q.update?'Two timed stages. Your team pitch locks before the individual reflection. '+(q.full?'45 + 15 minutes.':'6 + 4 minutes.'):q.compact&&q.clip?'Allow '+Math.ceil((q.clip.to-q.clip.from)/60)+' minutes for one listen. Use the remaining time for three checks and a short note.':q.clip?.audioOnly?'Camera off. You will hear an original United Nations briefing without video, slides or captions. Use headphones and listen at most twice. Answer three questions and write your memo.':q.clip?'Original World Bank meeting. Use headphones, keep captions off and listen at most twice. Opening the linked recording is permitted. Complete the three checks and your written response.':['Close AI, translation and grammar tools before you begin.','Allow microphone access. Read the question on screen. Recording starts when you begin. Stay on this page until you submit.','Check your volume. You may play the briefing twice.','Include a subject and body. Omit sensitive information.','You may open the assigned paper in another tab. This permitted switch will be logged.'][q.mode]}</div>
 ${q.mode===1?'<p><label><input type="checkbox" id="asr" checked> Transcribe after submission · Local model download on first use</label></p>':''}
 ${!q.clip&&[1,2].includes(q.mode)?'<button onclick="speak(\'This is an audio test.\')">Test audio</button> ':''}<button class="primary" onclick="start(${i},this)">Begin test →</button>${q.mode===1?' <button onclick="start('+i+',this,true)">Use text instead</button>':''}<p class="muted">Text stays in this browser. Exclude confidential data.</p></div></div>`}
 function speak(t){if(!window.speechSynthesis)return msg('Speech playback is unavailable in this browser.');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.95;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))msg('Playback failed. Check the English voice pack.')};speechSynthesis.speak(u)}
@@ -730,13 +820,13 @@ function edit(){draft.answer=$('answer').value;save('draft',draft);$('count').in
 function play(){if(!draft||draft.plays>=2)return;speak(draft.listen);draft.plays++;save('draft',draft);$('listen').innerText='Play briefing · '+(2-draft.plays)+' left';$('listen').disabled=draft.plays>=2}
 document.addEventListener('visibilitychange',()=>{if(draft&&document.hidden){draft.away++;save('draft',draft)}if(draft&&!document.hidden)tick()})
 window.onbeforeunload=e=>{if(draft){e.preventDefault();e.returnValue=''}}
-function tick(){if(!draft)return;let x=Math.max(0,Math.ceil((draft.end-Date.now())/1000));$('clock').innerText=[Math.floor(x/60),x%60].map(k=>('0'+k).slice(-2)).join(':');if(x<=30)$('clock').style.color='#ffce94';if(!x)finish()}
-function exam(){shell(-1);let q=draft;app.innerHTML=`<div class="desk"><div class="spread sticky"><b>${q.org} · ${modes[q.mode]}</b><span id="clock" class="clock"></span></div><div class="box"><small>QUESTION 1 OF 1</small><h2>${q.title}</h2><div class="en">${esc(q.prompt)}</div>${q.url?'<a target="_blank" rel="noreferrer" href="'+q.url+'">Open assigned paper ↗</a>':''}${q.clip?player(q)+picks(q):''}${q.listen?'<br><button id="listen" onclick="play()" '+(q.plays>=2?'disabled':'')+'>Play briefing · '+(2-q.plays)+' left</button>':''}
+function tick(){if(!draft)return;if(draft.update&&!draft.phase&&Date.now()>=draft.end-(draft.full?15:4)*60000)return moveOn();let x=Math.max(0,Math.ceil((draft.end-Date.now()-(draft.update&&!draft.phase?(draft.full?15:4)*60000:0))/1000));$('clock').innerText=[Math.floor(x/60),x%60].map(k=>('0'+k).slice(-2)).join(':');if(x<=30)$('clock').style.color='#ffce94';if(!x)finish()}
+function exam(){shell(-1);let q=draft;app.innerHTML=`<div class="desk"><div class="spread sticky"><b>${q.org} · ${modes[q.mode]}</b><span id="clock" class="clock"></span></div><div class="box"><small>${q.update?(q.phase?'2 OF 2 · REFLECTION':'1 OF 2 · TEAM PITCH'):q.simulation?'ORIGINAL SIMULATION':'QUESTION 1 OF 1'}</small><h2>${q.title}</h2><div class="en">${esc(q.prompt)}</div>${simulationFields(q)}${q.url?'<a target="_blank" rel="noreferrer" href="'+q.url+'">Open assigned paper ↗</a>':''}${q.clip?player(q)+picks(q):''}${q.listen?'<br><button id="listen" onclick="play()" '+(q.plays>=2?'disabled':'')+'>Play briefing · '+(2-q.plays)+' left</button>':''}
 ${q.voice?'<p>'+(rec?'🔴 Recording · Submit when you finish speaking':'Recording interrupted by refresh. Continue in writing.')+'</p>':''}
-<div class="line"></div><textarea id="answer" maxlength="25000" lang="en" spellcheck="false" autocomplete="off" autocorrect="off" oninput="edit()" onpaste="event.preventDefault();msg(\'Pasting is disabled during the assessment.\')" ondrop="event.preventDefault()" placeholder="${q.voice&&rec?'Optional live transcript':'Write your answer in English…'}" ${q.voice&&rec?'readonly hidden style="display:none"':''}>${esc(q.answer)}</textarea><div class="spread"><span id="count"></span><button class="primary" onclick="confirmSubmit()">Submit →</button></div><div id="confirm"></div></div></div>`;edit();timer=setInterval(tick,300);tick()}
-function confirmSubmit(){$('confirm').innerHTML=(draft.quiz&&Object.keys(draft.picks||{}).length<3?'<b>Some listening checks are unanswered. They will count as incorrect.</b>':'')+'<div class="tip">Submit your final response? You cannot edit it later.　<button onclick="finish()">Confirm submission</button> <button onclick="this.parentNode.remove()">Keep working</button></div>'}
+<div class="line"></div><textarea id="answer" maxlength="25000" lang="en" spellcheck="false" autocomplete="off" autocorrect="off" oninput="edit()" onpaste="event.preventDefault();msg(\'Pasting is disabled during the assessment.\')" ondrop="event.preventDefault()" placeholder="${q.voice&&rec?'Optional live transcript':'Write your answer in English…'}" ${q.voice&&rec?'readonly hidden style="display:none"':''}>${esc(q.answer)}</textarea><div class="spread"><span id="count"></span><button class="primary" onclick="confirmSubmit()">${q.update&&!q.phase?'Lock pitch & continue →':'Submit →'}</button></div><div id="confirm"></div></div></div>`;edit();timer=setInterval(tick,300);tick()}
+function confirmSubmit(){if(draft.update&&!draft.phase)return moveOn();if(draft.items&&Object.keys(draft.picks||{}).length<draft.items.length)return msg('Answer each question before submitting.');if(draft.papers&&!draft.paper)return msg('Select your paper first.');$('confirm').innerHTML=(draft.quiz&&Object.keys(draft.picks||{}).length<3?'<b>Some listening checks are unanswered. They will count as incorrect.</b>':'')+'<div class="tip">Submit your final response? You cannot edit it later.　<button onclick="finish()">Confirm submission</button> <button onclick="this.parentNode.remove()">Keep working</button></div>'}
 function audioStore(id,blob){return new Promise((resolve,reject)=>{let a=indexedDB.open('econAudio',1);a.onupgradeneeded=()=>a.result.createObjectStore('audio');a.onerror=reject;a.onsuccess=()=>{let s=a.result.transaction('audio','readwrite').objectStore('audio'),r=blob?s.put(blob,id):s.get(id);r.onsuccess=()=>resolve(r.result);r.onerror=reject}})}
-async function finish(){if(!draft)return;stopCall();clearInterval(timer);let r=draft;draft=null;save('draft',null);r.seconds=Math.min(r.min*60,Math.round((Date.now()-r.start)/1000));rows.unshift(r);save('rows',rows);window.speechSynthesis?.cancel();sr?.stop();sr=null;app.innerHTML='Saving response…'
+async function finish(){if(!draft)return;stopCall();clearInterval(timer);let r=draft;if(r.update){r.reflection=r.phase?r.answer:'';r.pitch=r.phase?r.pitch:r.answer;r.answer=[r.pitch,r.reflection].filter(Boolean).join(String.fromCharCode(10,10))}draft=null;save('draft',null);r.seconds=Math.min(r.min*60,Math.round((Date.now()-r.start)/1000));rows.unshift(r);save('rows',rows);window.speechSynthesis?.cancel();sr?.stop();sr=null;app.innerHTML='Saving response…'
 if(rec){let old=rec;rec=null;if(old.state!=='inactive')await new Promise(resolve=>{old.onstop=resolve;old.stop()});stream.getTracks().forEach(t=>t.stop());try{await audioStore(r.id,new Blob(chunks,{type:old.mimeType}))}catch{msg('Could not save audio on this device')}chunks=[]}
 review(r.id,r.localASR)}
 async function review(id,auto=false,refresh=false){
@@ -758,11 +848,11 @@ async function review(id,auto=false,refresh=false){
  <div id="speechText">${needsAudio(r)&&r.answer?.trim()?'<div class="gaps">Earlier live captions may be incomplete. The original is kept below.</div>':''}<details><summary>${t?'Correct':'Enter'} transcript</summary><small>Match the recording. The score updates when saved. Remove any recorded question.</small><textarea id="correction" maxlength="25000">${esc(t)}</textarea><button onclick="correctTranscript('${id}')">Save & rescore</button>${[...new Set([r.answer,r.generated])].filter(x=>x&&x!==t).map(x=>'<p>'+(x===r.generated?'Full automatic transcript':'Earlier live captions')+'</p><div class="answer">'+esc(x)+'</div>').join('')}</details>`:''}
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  <div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
- <section class="panel model"><h3>${r.mode===1?'Sample interview answer':'Sample answer'}</h3>
+ <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(sample)+' words · '+(words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(sample)}</div></section></div>
  ${r.quiz?'<details><summary>Listening · '+correctCount(r)+' / '+r.quiz.length+'</summary>'+itemReview(r)+'</details>':''}
- <details><summary>Question & session</summary><p>${esc(r.prompt)}</p><p>${esc(r.listen)}</p>${r.clip?player(r,true):''}<small>${r.seconds||0} seconds · ${r.away||0} tab switches</small></details>
+ ${mockResult(r)}<details><summary>Question & session</summary><p>${esc(r.prompt)}</p><p>${esc(r.listen)}</p>${r.clip?player(r,true):''}<small>${r.seconds||0} seconds · ${r.away||0} tab switches</small></details>
  ${r.grade?'<details><summary>Additional review · '+r.grade.scores.reduce((a,b)=>a+b,0)+' / 100</summary>'+labels.map((l,j)=>l+' '+r.grade.scores[j]+'/20').join(' · ')+'<pre>'+esc(r.grade.feedback)+'</pre></details>':t&&window.LanguageModel?`<details><summary>Detailed language feedback</summary><div id="machine"><button onclick="readyReview('${id}',true)">Run on-device review</button> An extra model download may be required.</div></details>`:''}
  </div>`
  if(refresh){
