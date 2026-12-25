@@ -354,14 +354,42 @@ function score(r){let v=analyse(r).total;return (r.quiz?'Listening '+correctCoun
 function localWorker(){
  self.onmessage=async e=>{
  try{
- const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.2/dist/transformers.min.js')
+ let lib,base
+ for(const root of ['https://cdn.jsdelivr.net/npm/','https://unpkg.com/']){
+ base=root+'@huggingface/transformers@3.7.2/dist/'
+ try{lib=await import(base+'transformers.min.js');break}catch{}
+ }
+ if(!lib)throw Error('engine')
+ const {pipeline,env}=lib
  env.allowLocalModels=false
  env.backends.onnx.wasm.numThreads=1
- env.backends.onnx.wasm.wasmPaths='https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.2/dist/'
- const pipe=await pipeline('automatic-speech-recognition','Xenova/whisper-tiny.en',{device:'wasm',dtype:'q8'})
- self.postMessage({status:'Transcribing locally…'})
- const out=await pipe(e.data,{chunk_length_s:30,stride_length_s:5,return_timestamps:true})
- self.postMessage({text:out.text})
+ env.backends.onnx.wasm.wasmPaths=base
+ let last=0
+ const tell=status=>self.postMessage({status})
+ tell('Downloading English model · Keep this tab open')
+ const pipe=await pipeline('automatic-speech-recognition','Xenova/whisper-tiny.en',{device:'wasm',dtype:'q8',progress_callback:p=>{
+ if(p.status==='progress'&&p.loaded>500000&&Date.now()-last>400){last=Date.now();tell('Loading '+(p.file.includes('encoder')?'encoder':p.file.includes('decoder')?'decoder':'model')+' · '+(p.loaded/1048576).toFixed(1)+' MB')}
+ if(p.status==='done'&&p.file.endsWith('.onnx'))tell('Preparing English model…')
+ }})
+ const audio=e.data,parts=[]
+ for(let start=0;start<audio.length;){
+ let end=Math.min(start+26*16000,audio.length)
+ if(end<audio.length){
+ let best=Infinity,limit=end
+ for(let j=end-4*16000;j<=limit;j+=800){
+ let v=0;for(let i=j-800;i<j;i++)v+=audio[i]*audio[i]
+ if(v<=best){best=v;end=j}
+ }
+ }
+ const piece=audio.subarray(start,end)
+ tell('Transcribing · '+Math.ceil(end/16000)+' of '+Math.ceil(audio.length/16000)+' seconds')
+ if(piece.length>3200&&piece.some(x=>Math.abs(x)>.0001)){
+ const out=await pipe(piece,{return_timestamps:false})
+ if(out.text?.trim())parts.push(out.text.trim())
+ }
+ start=end
+ }
+ self.postMessage({text:parts.join(' ')})
  }catch(e){self.postMessage({error:String(e)})}
  }
 }
@@ -377,44 +405,107 @@ function measure(samples){
  levels.forEach((v,i)=>{if(v>gate){if(first<0)first=i;else if(i-last>60)pauses++;last=i}})
  return {span:first<0?0:(last-first+1)/50,pauses}
 }
-let busyId=null,viewId=null,recordURL=null
+let busyId=null,viewId=null,recordURL=null,wavURL=null,prepared=null,jobStatus=''
+const tried=new Set()
 function leaveReview(){
- viewId=null
- if(recordURL){URL.revokeObjectURL(recordURL);recordURL=null}
+ viewId=null;prepared=null
+ $('audio')?.pause()
+ for(const url of [recordURL,wavURL])if(url)URL.revokeObjectURL(url)
+ recordURL=wavURL=null
  window.speechSynthesis?.cancel()
+}
+function makeWave(samples,rate){
+ const buf=new ArrayBuffer(44+samples.length*2),v=new DataView(buf)
+ function tag(i,t){for(let c of t)v.setUint8(i++,c.charCodeAt(0))}
+ function u32(i,n){v.setUint32(i,n,true)}
+ function u16(i,n){v.setUint16(i,n,true)}
+ tag(0,'RIFF');u32(4,buf.byteLength-8);tag(8,'WAVEfmt ');u32(16,16);u16(20,1);u16(22,1)
+ u32(24,rate);u32(28,rate*2);u16(32,2);u16(34,16);tag(36,'data');u32(40,buf.byteLength-44)
+ for(let i=0;i<samples.length;i++)v.setInt16(44+2*i,Math.round(Math.max(-1,Math.min(1,samples[i]))*32767),true)
+ return new Blob([buf],{type:'audio/wav'})
+}
+async function prepareRecording(blob){
+ const ctx=new OfflineAudioContext(1,1,16000)
+ let a=await ctx.decodeAudioData(await blob.arrayBuffer())
+ const samples=a.getChannelData(0).slice()
+ if(a.numberOfChannels>1){
+ let right=a.getChannelData(1),power=x=>x.reduce((sum,y)=>sum+y*y,0)
+ if(power(right)>power(samples))samples.set(right)
+ }
+ let peak=0
+ for(const x of samples)peak=Math.max(peak,Math.abs(x))
+ if(peak>.0001&&peak<.45){
+ const gain=Math.min(60,.75/peak)
+ for(let i=0;i<samples.length;i++)samples[i]*=gain
+ }
+ return {samples,delivery:measure(samples),duration:a.duration,peak}
+}
+function describeAudio(rec){return Math.floor(rec.duration/60)+':'+String(Math.floor(rec.duration%60)).padStart(2,'0')+' · '+(rec.peak<.0001?'Nearly silent':rec.delivery.pauses+' long pauses')}
+async function mountRecording(r,auto){
+ const id=r.id,el=$('audio')
+ let blob
+ try{blob=await audioStore(id)}catch{}
+ if(viewId!==id||el!==$('audio'))return
+ if(!blob?.size){$('status').innerText='No audio found. Use the original browser and device.';return}
+ recordURL=URL.createObjectURL(blob)
+ const ext=blob.type.includes('mp4')?'mp4':blob.type.includes('ogg')?'ogg':'webm'
+ $('download').innerHTML='<a href="'+recordURL+'" download="interview-'+r.date+'.'+ext+'">Original</a>'
+ $('status').innerText='Preparing playback…'
+ let rec
+ try{rec=await prepareRecording(blob)}catch{}
+ if(viewId!==id||el!==$('audio'))return
+ if(!rec){el.src=recordURL;$('status').innerText='Audio decoding failed. Download Original and try Chrome or Edge on this device.';return}
+ prepared=rec
+ wavURL=URL.createObjectURL(makeWave(rec.samples,16000))
+ el.onerror=()=>{if(el.src===wavURL){el.src=recordURL;$('status').innerText='Using original audio. Download WAV for seeking.'}}
+ el.src=wavURL
+ $('download').innerHTML+=' · <a href="'+wavURL+'" download="interview-'+r.date+'.wav">WAV</a>'
+ $('lengthInfo').innerText=describeAudio(rec)
+ $('status').innerText=busyId===id?jobStatus:r.generated?'Transcript saved on this device.':answerOf(r).trim()?'':'Ready for local transcription.'
+ if((auto||r.localASR!==false)&&!answerOf(r).trim()&&!busyId&&!tried.has(id))transcribe(id)
 }
 async function transcribe(id){
  if(busyId)return msg('A recording is already being processed.')
- let r=rows.find(x=>x.id===id),worker,url,timer
- const status=t=>{if(viewId===id&&$('status'))$('status').innerText=t}
- busyId=id;status('Opening recording…')
+ const r=rows.find(x=>x.id===id)
+ let worker,url,timer,stage='Opening recording'
+ const status=t=>{jobStatus=t;if(viewId===id&&$('status'))$('status').innerText=t}
+ tried.add(id);busyId=id;status('Opening recording…')
  try{
- let blob=await audioStore(id)
- if(!blob?.size)throw Error('missing')
- const audio=await new OfflineAudioContext(1,1,16000).decodeAudioData(await blob.arrayBuffer()),samples=audio.getChannelData(0).slice(),delivery=measure(samples)
- if(delivery.span<.5)throw Error('quiet')
- status('Loading English model · The first download may take a few minutes.')
+ const rec=prepared||await prepareRecording(await audioStore(id))
+ if(rec.peak<.0001)throw Error('silent')
+ const samples=rec.samples.slice()
+ stage='Loading speech engine';status(stage+' · First use downloads about 65 MB.')
  url=URL.createObjectURL(new Blob(['('+localWorker.toString()+')()'],{type:'text/javascript'}))
  worker=new Worker(url,{type:'module'})
  const result=await new Promise((resolve,reject)=>{
- timer=setTimeout(()=>reject(Error('timeout')),480000)
- worker.onmessage=({data})=>data.status?status(data.status):data.error?reject(Error(data.error)):resolve(data.text)
+ function reset(){clearTimeout(timer);timer=setTimeout(()=>reject(Error('timeout')),240000)}
+ reset()
+ worker.onmessage=({data})=>{
+ reset()
+ if(data.status){stage=data.status;status(stage)}
+ else if(data.error)reject(Error(data.error))
+ else resolve(data.text)
+ }
  worker.onerror=()=>reject(Error('worker'))
  worker.postMessage(samples,[samples.buffer])
  })
- if(!result?.trim())throw Error('quiet')
+ if(!result?.trim())throw Error('empty')
  if(!r.answer?.trim())r.answer=result.trim()
- r.generated=result.trim();r.delivery=delivery
+ r.generated=result.trim();r.delivery=rec.delivery
  if(!r.edited)r.transcript=r.generated
- save('rows',rows);busyId=null
- if(viewId===id)await review(id)
- }catch(e){status(e.message==='missing'?'Recording unavailable. Open this page in the original browser.':e.message==='quiet'?'No clear speech detected. Play the recording and enter a transcript.':'Could not finish locally. Check your connection and retry in a current desktop browser, or enter a transcript below.')}
- finally{clearTimeout(timer);worker?.terminate();if(url)URL.revokeObjectURL(url);if(busyId===id)busyId=null}
+ stage='Saving transcript'
+ save('rows',rows)
+ status(r.edited?'Automatic version saved below your edited transcript.':'Transcript saved on this device.')
+ if(viewId===id)await review(id,false,true)
+ }catch(e){
+ const reason=e.message==='silent'?'The recording is nearly silent. Check your microphone.':e.message==='empty'?'No words detected. Listen to the WAV and retry.':stage==='Saving transcript'?'Could not save transcript. Check browser storage.':stage+' failed. '+(e.message==='timeout'?'Timed out. ':e.message==='worker'?'Worker blocked. ':'')+'Retry in this browser or download WAV.'
+ status(reason)
+ }finally{clearTimeout(timer);worker?.terminate();if(url)URL.revokeObjectURL(url);busyId=null}
 }
 function correctTranscript(id){
  let r=rows.find(x=>x.id===id),t=$('correction').value.trim()
  if(!t)return msg('Enter the words you spoke.')
- r.transcript=t;r.edited=true;save('rows',rows);review(id)
+ r.transcript=t;r.edited=true;save('rows',rows);review(id,false,true)
 }
 function sampleVoice(){
  $('audio')?.pause()
@@ -543,25 +634,25 @@ function audioStore(id,blob){return new Promise((resolve,reject)=>{let a=indexed
 async function finish(){if(!draft)return;stopCall();clearInterval(timer);let r=draft;draft=null;save('draft',null);r.seconds=Math.min(r.min*60,Math.round((Date.now()-r.start)/1000));rows.unshift(r);save('rows',rows);window.speechSynthesis?.cancel();sr?.stop();sr=null;app.innerHTML='Saving response…'
 if(rec){let old=rec;rec=null;if(old.state!=='inactive')await new Promise(resolve=>{old.onstop=resolve;old.stop()});stream.getTracks().forEach(t=>t.stop());try{await audioStore(r.id,new Blob(chunks,{type:old.mimeType}))}catch{msg('Could not save audio on this device')}chunks=[]}
 review(r.id,r.localASR)}
-async function review(id,auto=false){
+async function review(id,auto=false,refresh=false){
  const r=rows.find(x=>x.id===id)
  if(!r)return page(1)
- shell(1);viewId=id
+ if(!refresh){shell(1);viewId=id}
  const {total,metrics,checks,lines}=analyse(r),missing=checks.filter(c=>!c[1]),t=answerOf(r),sample=exemplar(r)
- app.innerHTML=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
- <h2>${esc(r.title)}</h2>
+ const markup=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
+ <h2>${esc(r.title)}</h2><div id="assessment">
  ${total==null?'<div class="gaps">Score pending · Transcribe your recording to begin.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
  <details class="rubric"><summary>Scoring rubric & key points</summary>
  ${total==null?'':metrics.map(([l,m,v,h])=>'<div class="criteria"><b>'+l+' · '+v+' / '+m+'</b>'+esc(h)+'</div>').join('')}
  ${checks.map(([s,ok])=>'<div class="criteria">'+(total==null?'• ':ok?'✓ Matched · ':'? Check · ')+esc(s)+'</div>').join('')}
  <p>${esc(r.key)}</p><small>Rule-based estimate. Keyword matches can miss paraphrases or incorrect claims. Language checks cover length and wording. ${r.voice?'Pace and silence cannot assess pronunciation.':''}</small></details>
  ${missing.length&&t?'<div class="gaps"><b>Check for missing points</b><br>'+missing.map(x=>esc(x[0])).join(' · ')+'</div>':''}
- <div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
- ${r.voice?`<audio id="audio" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
+ </div><div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
+ ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
  <button onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
- <details><summary>${t?'Correct':'Enter'} transcript</summary><small>Match the recording. The score updates when saved. Remove any recorded question.</small><textarea id="correction" maxlength="25000">${esc(t)}</textarea><button onclick="correctTranscript('${id}')">Save & rescore</button>${[...new Set([r.answer,r.generated])].filter(x=>x&&x!==t).map(x=>'<p>Original transcript</p><div class="answer">'+esc(x)+'</div>').join('')}</details>`:''}
+ <div id="speechText"><details><summary>${t?'Correct':'Enter'} transcript</summary><small>Match the recording. The score updates when saved. Remove any recorded question.</small><textarea id="correction" maxlength="25000">${esc(t)}</textarea><button onclick="correctTranscript('${id}')">Save & rescore</button>${[...new Set([r.answer,r.generated])].filter(x=>x&&x!==t).map(x=>'<p>Original transcript</p><div class="answer">'+esc(x)+'</div>').join('')}</details>`:''}
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.generated===t?' · Automatic transcript':r.transcript?' · Edited transcript':' · Original text'):'')+'</small>':''}
- <div class="answer">${lines||(!r.voice?'No written answer.':'')}</div></section>
+ <div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':'Sample answer'}</h3>
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(sample)+' words · '+(words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(sample)}</div></section></div>
@@ -569,22 +660,16 @@ async function review(id,auto=false){
  <details><summary>Question & session</summary><p>${esc(r.prompt)}</p><p>${esc(r.listen)}</p>${r.clip?player(r,true):''}<small>${r.seconds||0} seconds · ${r.away||0} tab switches</small></details>
  ${r.grade?'<details><summary>Additional review · '+r.grade.scores.reduce((a,b)=>a+b,0)+' / 100</summary>'+labels.map((l,j)=>l+' '+r.grade.scores[j]+'/20').join(' · ')+'<pre>'+esc(r.grade.feedback)+'</pre></details>':t&&window.LanguageModel?`<details><summary>Detailed language feedback</summary><div id="machine"><button onclick="readyReview('${id}',true)">Run on-device review</button> An extra model download may be required.</div></details>`:''}
  </div>`
+ if(refresh){
+ const tmp=document.createElement('template');tmp.innerHTML=markup
+ const replacement=tmp.content.querySelector('#speechText')
+ if(document.activeElement===$('correction')){replacement.querySelector('details').open=true;replacement.querySelector('textarea').value=$('correction').value}
+ $('assessment').replaceWith(tmp.content.querySelector('#assessment'))
+ $('speechText').replaceWith(replacement)
+ }else app.innerHTML=markup
  if(t&&!r.grade&&window.LanguageModel)readyReview(id)
- if(!r.voice)return
- try{
- const blob=await audioStore(id)
- if(viewId!==id)return
- if(!blob?.size)throw Error()
- recordURL=URL.createObjectURL(blob);$('audio').src=recordURL
- $('download').innerHTML='<a href="'+recordURL+'" download="interview-'+r.date+(blob.type.includes('mp4')?'.mp4':'.webm')+'">Download</a>'
- if(busyId!==id)$('status').innerText=r.delivery?'Local audio · '+r.delivery.pauses+' long pauses':'On-device transcription · First use downloads a model.'
- if(auto&&!t&&!busyId)transcribe(id)
- }catch{if(viewId===id)$('status').innerText='No recording found here. Try the device and browser used for this interview.'}
+ if(r.voice&&!refresh)await mountRecording(r,auto)
 }
-
-
-
-
 
 const base={"jobs": [{"id": "j0", "org": "wb", "name": "World Bank YPP · Infrastructure", "url": "https://www.worldbank.org/ext/en/careers/talent-programs/young-professionals-program"}, {"id": "j1", "org": "wb", "name": "World Bank DEC / DIME · Research and evaluation", "url": "https://www.worldbank.org/ext/en/careers"}, {"id": "j2", "org": "wb", "name": "World Bank · Development data", "url": "https://www.worldbank.org/ext/en/careers"}, {"id": "j3", "org": "imf", "name": "IMF Economist Program", "url": "https://www.imf.org/en/About/Careers"}, {"id": "j4", "org": "adb", "name": "ADB · Regional development and energy", "url": "https://www.adb.org/work-with-us/careers"}, {"id": "j5", "org": "aiib", "name": "AIIB · Project appraisal", "url": "https://www.aiib.org/en/opportunities/career/index.html"}, {"id": "j6", "org": "ebrd", "name": "EBRD · Transition and sector economics", "url": "https://jobs.ebrd.com/"}, {"id": "j7", "org": "idb", "name": "IDB · Development and impact evaluation", "url": "https://jobs.iadb.org/"}, {"id": "j8", "org": "eib", "name": "EIB · Infrastructure appraisal", "url": "https://www.eib.org/en/about/careers/index.htm"}, {"id": "j9", "org": "afd", "name": "AFD · Climate and development", "url": "https://www.afd.fr/en/work-afd"}, {"id": "j10", "org": "oecd", "name": "OECD · Environment and development", "url": "https://www.oecd.org/en/about/careers.html"}, {"id": "j11", "org": "iea", "name": "IEA · Energy systems and policy", "url": "https://www.iea.org/about/careers"}, {"id": "j12", "org": "un", "name": "UN · Development and migration", "url": "https://careers.un.org/"}], "events": [{"id": "c0", "org": "wb", "name": "Infra4Dev", "url": "https://www.worldbank.org/en/events/2026/06/04/infra4dev-conference-2026"}, {"id": "c1", "org": "wb", "name": "World Bank infrastructure seminars", "url": "https://www.worldbank.org/en/events"}, {"id": "c2", "org": "adb", "name": "ADB / ADBI research conferences", "url": "https://www.adb.org/adbi/events"}, {"id": "c3", "org": "adb", "name": "ADB Annual Meeting 2027", "url": "https://www.adb.org/about/annual-meetings"}, {"id": "c4", "org": "aiib", "name": "AIIB Annual Meeting", "url": "https://www.aiib.org/en/news-events/events/annual-meetings/2026/faq/index.html"}, {"id": "c5", "name": "AERE Summer Conference", "url": "https://www.aere.org/summer-conference"}, {"id": "c6", "name": "GTAP Annual Conference 2027", "url": "https://gtap.agecon.purdue.edu/events/Conferences/2027/index.aspx"}, {"id": "c7", "name": "UC Berkeley Haas POWER Conference 2027", "url": "https://haas.berkeley.edu/energy-institute/events/power-conference/"}, {"id": "c8", "name": "IAEE International Conference", "url": "https://www.iaee.org/en/conferences/"}, {"id": "c9", "name": "NBER Energy and Environmental Economics", "url": "https://www.nber.org/conferences"}], "orgs": [{"id": "wb", "url": "https://www.worldbank.org/ext/en/careers", "name": "World Bank", "body": "Infrastructure, evaluation, country operations · YPP, Economist, DEC / DIME and sector operations"}, {"id": "imf", "url": "https://www.imf.org/en/About/Careers", "name": "IMF", "body": "Fiscal and external surveillance · Economist Program and experienced hires"}, {"id": "adb", "url": "https://www.adb.org/work-with-us/careers", "name": "ADB", "body": "Development research and project analysis · YPP, economic research and project roles"}, {"id": "aiib", "url": "https://www.aiib.org/en/opportunities/career/index.html", "name": "AIIB", "body": "Sustainable infrastructure finance · Economics, investment operations and appraisal"}, {"id": "ebrd", "url": "https://jobs.ebrd.com/", "name": "EBRD", "body": "Transition economics · Economist, sector economics and impact"}, {"id": "idb", "url": "https://jobs.iadb.org/", "name": "IDB", "body": "Regional development · Research economist and evaluation"}, {"id": "eib", "url": "https://www.eib.org/en/about/careers/index.htm", "name": "EIB", "body": "Project appraisal · Appraisal and sector specialists"}, {"id": "afd", "url": "https://www.afd.fr/en/work-afd", "name": "AFD", "body": "Climate finance · Research, evaluation and energy projects"}, {"id": "oecd", "url": "https://www.oecd.org/en/about/careers.html", "name": "OECD", "body": "Policy analysis · Economist, policy analyst and data roles"}, {"id": "iea", "url": "https://www.iea.org/about/careers", "name": "IEA", "body": "Energy modelling · Energy analysis, modelling and data"}, {"id": "un", "url": "https://careers.un.org/", "name": "United Nations", "body": "Development and migration · Economic affairs, statistics and evaluation"}], "evidence": [], "modules": [], "milestones": []};
 const groups=['Roles','Events','Institutions','Research evidence','Writing bank','Milestones'],groupKeys=Object.keys(base)
