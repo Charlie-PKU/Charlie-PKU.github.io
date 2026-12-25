@@ -287,7 +287,22 @@ function exemplar(r){
  if(i<85)return originals[5+(i-79)%2]+'\n\nFor this review, I would prioritize '+r.title.split(' · ')[0].toLowerCase()+' because it determines how far readers can take the results.'
  return clipExamples[i>=113?i-99:(i-85)%14]||r.key
 }
-const answerOf=r=>r.transcript??r.answer??'',attempted=r=>!!(answerOf(r).trim()||r.voice||Object.keys(r.picks||{}).length)
+function spokenAnswer(r,text){
+ if(!r.voice||r.edited||!text)return text
+ const tokens=[...text.matchAll(/[a-z0-9']+/gi)],prompt=(r.prompt||'').toLowerCase().match(/[a-z0-9']+/g)||[]
+ if(prompt.length<8)return text
+ let pos=0,count=0,end=0
+ for(let i=0;i<Math.min(tokens.length,prompt.length+6);i++){
+ const j=prompt.indexOf(tokens[i][0].toLowerCase(),pos)
+ if(j<pos||j>pos+3)continue
+ count++;pos=j+1;end=tokens[i].index+tokens[i][0].length
+ if(pos===prompt.length)break
+ }
+ if(count/prompt.length<.72||pos<prompt.length-1)return text
+ return text.slice(end).replace(/^[\s.,?!:;–—-]+/,'').replace(/^(?:(?:yes|hello|okay|ok|hi)[\s.,?!]*)?can you hear me[\s.,?!]*(?:yes\b[\s.,?!]*)?/i,'').trim()
+}
+const needsAudio=r=>r.voice&&!r.edited&&!r.generated?.trim()&&!r.transcript?.trim()
+const answerOf=r=>spokenAnswer(r,r.transcript??r.answer??''),attempted=r=>!!(answerOf(r).trim()||r.voice||Object.keys(r.picks||{}).length)
 const jordan=r=>[85,99].includes(r.index),wrongRevenue=/\b(?:generated?|earned|raised|collected|brought in|received|was)\b.{0,35}(?:tax|revenue|cash)|(?:tax revenue|cash receipts).{0,25}(?:rose|increased|860)/i
 function points(r,a){
  let tests=[]
@@ -461,15 +476,15 @@ async function mountRecording(r,auto){
  el.src=wavURL
  $('download').innerHTML+=' · <a href="'+wavURL+'" download="interview-'+r.date+'.wav">WAV</a>'
  $('lengthInfo').innerText=describeAudio(rec)
- $('status').innerText=busyId===id?jobStatus:r.generated?'Transcript saved on this device.':answerOf(r).trim()?'':'Ready for local transcription.'
- if((auto||r.localASR!==false)&&!answerOf(r).trim()&&!busyId&&!tried.has(id))transcribe(id)
+ $('status').innerText=busyId===id?jobStatus:r.edited?'Edited transcript saved.':r.generated?(answerOf(r)?'Transcript saved on this device.':'Only the prompt or mic check was detected. Check the WAV.'):'Ready to transcribe the full recording.'
+ if((auto||r.localASR!==false)&&needsAudio(r)&&!busyId&&!tried.has(id))transcribe(id)
 }
 async function transcribe(id){
  if(busyId)return msg('A recording is already being processed.')
  const r=rows.find(x=>x.id===id)
  let worker,url,timer,stage='Opening recording'
  const status=t=>{jobStatus=t;if(viewId===id&&$('status'))$('status').innerText=t}
- tried.add(id);busyId=id;status('Opening recording…')
+ tried.add(id);busyId=id;if($('retrySpeech'))$('retrySpeech').disabled=true;status('Opening recording…')
  try{
  const rec=prepared||await prepareRecording(await audioStore(id))
  if(rec.peak<.0001)throw Error('silent')
@@ -495,12 +510,12 @@ async function transcribe(id){
  if(!r.edited)r.transcript=r.generated
  stage='Saving transcript'
  save('rows',rows)
- status(r.edited?'Automatic version saved below your edited transcript.':'Transcript saved on this device.')
+ status(r.edited?'Automatic version saved below your edited transcript.':answerOf(r)?'Transcript saved on this device.':'Only the prompt or mic check was detected. Check the WAV.')
  if(viewId===id)await review(id,false,true)
  }catch(e){
  const reason=e.message==='silent'?'The recording is nearly silent. Check your microphone.':e.message==='empty'?'No words detected. Listen to the WAV and retry.':stage==='Saving transcript'?'Could not save transcript. Check browser storage.':stage+' failed. '+(e.message==='timeout'?'Timed out. ':e.message==='worker'?'Worker blocked. ':'')+'Retry in this browser or download WAV.'
  status(reason)
- }finally{clearTimeout(timer);worker?.terminate();if(url)URL.revokeObjectURL(url);busyId=null}
+ }finally{clearTimeout(timer);worker?.terminate();if(url)URL.revokeObjectURL(url);busyId=null;if(viewId===id&&$("retrySpeech")){$("retrySpeech").disabled=false;$("retrySpeech").textContent="Retry transcription"}}
 }
 function correctTranscript(id){
  let r=rows.find(x=>x.id===id),t=$('correction').value.trim()
@@ -641,7 +656,7 @@ async function review(id,auto=false,refresh=false){
  const {total,metrics,checks,lines}=analyse(r),missing=checks.filter(c=>!c[1]),t=answerOf(r),sample=exemplar(r)
  const markup=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
  <h2>${esc(r.title)}</h2><div id="assessment">
- ${total==null?'<div class="gaps">Score pending · Transcribe your recording to begin.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
+ ${total==null?'<div class="gaps">Score pending · Waiting for your spoken answer.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
  <details class="rubric"><summary>Scoring rubric & key points</summary>
  ${total==null?'':metrics.map(([l,m,v,h])=>'<div class="criteria"><b>'+l+' · '+v+' / '+m+'</b>'+esc(h)+'</div>').join('')}
  ${checks.map(([s,ok])=>'<div class="criteria">'+(total==null?'• ':ok?'✓ Matched · ':'? Check · ')+esc(s)+'</div>').join('')}
@@ -649,9 +664,9 @@ async function review(id,auto=false,refresh=false){
  ${missing.length&&t?'<div class="gaps"><b>Check for missing points</b><br>'+missing.map(x=>esc(x[0])).join(' · ')+'</div>':''}
  </div><div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
  ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
- <button onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
- <div id="speechText"><details><summary>${t?'Correct':'Enter'} transcript</summary><small>Match the recording. The score updates when saved. Remove any recorded question.</small><textarea id="correction" maxlength="25000">${esc(t)}</textarea><button onclick="correctTranscript('${id}')">Save & rescore</button>${[...new Set([r.answer,r.generated])].filter(x=>x&&x!==t).map(x=>'<p>Original transcript</p><div class="answer">'+esc(x)+'</div>').join('')}</details>`:''}
- ${t?'<small>'+words(t)+' words'+(r.voice?(r.generated===t?' · Automatic transcript':r.transcript?' · Edited transcript':' · Original text'):'')+'</small>':''}
+ <button id="retrySpeech" onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
+ <div id="speechText">${needsAudio(r)&&r.answer?.trim()?'<div class="gaps">Earlier live captions may be incomplete. The original is kept below.</div>':''}<details><summary>${t?'Correct':'Enter'} transcript</summary><small>Match the recording. The score updates when saved. Remove any recorded question.</small><textarea id="correction" maxlength="25000">${esc(t)}</textarea><button onclick="correctTranscript('${id}')">Save & rescore</button>${[...new Set([r.answer,r.generated])].filter(x=>x&&x!==t).map(x=>'<p>'+(x===r.generated?'Full automatic transcript':'Earlier live captions')+'</p><div class="answer">'+esc(x)+'</div>').join('')}</details>`:''}
+ ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  <div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':'Sample answer'}</h3>
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(sample)+' words · '+(words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
@@ -667,7 +682,7 @@ async function review(id,auto=false,refresh=false){
  $('assessment').replaceWith(tmp.content.querySelector('#assessment'))
  $('speechText').replaceWith(replacement)
  }else app.innerHTML=markup
- if(t&&!r.grade&&window.LanguageModel)readyReview(id)
+ if(t&&!needsAudio(r)&&!r.grade&&window.LanguageModel)readyReview(id)
  if(r.voice&&!refresh)await mountRecording(r,auto)
 }
 
