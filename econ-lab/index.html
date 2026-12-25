@@ -294,6 +294,7 @@ const clipExamples=[
 ]
 function exemplar(r){
  let i=r.index
+ if(r.compact&&i===0)return originals[0].split('Output rose 12%')[0].trim()
  if(i<15)return originals[i]
  if(i<63){let j=Math.floor((i-15)/4),s=caseReplies[j];if(r.mode===3)return 'Subject: Decision on '+cases[j][0].toLowerCase()+'\n\nDear team,\n\n'+s+'\n\nCould you send the underlying estimates and their assumptions by Thursday? I will circulate a sensitivity check before Friday’s decision.\n\nBest,\nAlex';return s}
  if(i<71){let [a,b,c]=storyParts[i-63];return 'On a recent project, '+a+'. I was responsible for keeping the evidence credible while meeting the operational deadline. I '+b+'. As a result, '+c+'. I now agree on the decision and the evidence needed before starting the analysis.'}
@@ -320,6 +321,11 @@ const answerOf=r=>spokenAnswer(r,r.transcript??r.answer??''),attempted=r=>!!(ans
 const jordan=r=>[85,99].includes(r.index),wrongRevenue=/\b(?:generated?|earned|raised|collected|brought in|received|was)\b.{0,35}(?:tax|revenue|cash)|(?:tax revenue|cash receipts).{0,25}(?:rose|increased|860)/i
 function points(r,a){
  let tests=[]
+ if(r.compact&&r.quiz){
+ const details=r.quiz.map(x=>x.correct)
+ const hit=details.some(x=>(x.match(/\d+(?:\.\d+)?|[a-z]{5,}/gi)||[]).some(v=>!['about','their','would','which','these','through','after','before'].includes(v.toLowerCase())&&a.toLowerCase().includes(v.toLowerCase())))
+ return [['Include one fact from the recording',hit],['Explain one implication or next step',/\b(so|because|means|suggests?|implies|should|need|could|would|may|recommend|therefore|risk|check|monitor|propose|prioriti[sz]e)\b/i.test(a)]]
+ }
  if(jordan(r))tests=[
  ['About 80% lived outside camps',/(?:\b80\b|eighty|four (?:out of |in )five)/i,/outside|non.camp|host commun/i],
  ['Poverty was higher outside camps',/poor|poverty/i,/higher|more|worse|poorer|greater/i,/outside|host commun|non.camp|there\b/i],
@@ -347,7 +353,7 @@ function analyse(r){
  if(!key)return esc(s)
  if(r.index===7&&/\b(?:I|we)\s+(?:checked|verified|reviewed|tested|validated)\s+(?:it|the (?:data|analysis|results?)|everything)(?:\s+again)?[.!?]?\s*$/i.test(s))why.push('Name the check. Which sample, assumption or estimate did you compare?')
  if(r.index===7&&/(?:went well|worked out|everything was fine|were happy|was resolved)/i.test(s))why.push('Replace the general outcome with what changed in the estimate, brief or decision.')
- if(jordan(r)){
+ if(jordan(r)&&!r.compact){
  if(/(?:\b(?:[1-9]\d|100)\s*(?:%|percent))/.test(s)&&/outside|host commun/i.test(s)&&!/80\s*(?:%|percent)/.test(s)&&!/poverty rate/i.test(s)){why.push('Verify the share living outside camps. The speaker said about 80%.');bad++;checks[0][1]=false}
  if(wrongRevenue.test(s)&&!/\bnot\b|rather than|never|no cash/i.test(s)){why.push('The estimate concerns aid that was no longer needed. Remove the claim of cash receipts.');bad++;checks[4][1]=false}
  if(/higher (?:poverty )?(?:rates? )?(?:in|inside) (?:the )?camps|(?:in|inside) (?:the )?camps (?:were poorer|had higher poverty)/i.test(s)){why.push('Reverse the comparison. Poverty was higher outside camps.');checks[1][1]=false;bad++}
@@ -373,12 +379,12 @@ function analyse(r){
  }).join('')
  const ratio=checks.filter(x=>x[1]).length/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
  const fit=n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
- const action=r.index===7?checks[4][1]:r.mode===3?/^subject\s*:/im.test(a):/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
+ const action=r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:r.mode===3?/^subject\s*:/im.test(a):/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
  const metrics=[],add=(title,max,val,hint)=>metrics.push([title,max,Math.min(max,Math.max(0,Math.round(val))),hint])
  if(r.quiz)add('Listening',15,15*correctCount(r)/r.quiz.length,correctCount(r)+' of '+r.quiz.length+' correct')
  const cap=r.quiz?25:40
  add('Key points',cap,cap*ratio*Math.min(1,n/24)-bad*3,'Topic matches and factual checks below')
- add('Structure',15,scale*(5+(seen.size>=3?5:0)+(/\b(but|then|because|therefore|however|while|so|if|since|first|although|as a result)\b/i.test(a)?5:0)),'Distinct sentences and links between ideas')
+ add('Structure',15,scale*(5+(seen.size>=(r.compact&&r.quiz?2:3)?5:0)+(/\b(but|then|because|therefore|however|while|so|if|since|first|although|as a result)\b/i.test(a)?5:0)),'Distinct sentences and links between ideas')
  add('Clarity',15,scale*(15-3*notes.length-2*long),'Sentence length, vague wording and repetition')
  add(r.index===7?'Outcome':r.mode===3?'Subject':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.mode===3?'Include a subject line':'Give a next step or policy implication')
  if(r.voice&&wpm)add('Delivery',20,scale*(20-(wpm<85||wpm>185?5:0)-Math.min(9,d.pauses*2)-filler),wpm+' words/min · '+d.pauses+' pauses ≥ 1.2 s · Volume-based estimate only')
@@ -596,6 +602,26 @@ function completedOn(d){
  return rows.find(r=>r.date===when&&r.daily===true&&attempted(r))||
  rows.find(r=>r.date===when&&r.daily==null&&attempted(r)&&(r.index===schedule(d)||(d===firstDay&&r.index===2)))
 }
+const shortStart=Date.UTC(2026,11,26)/86400000,shortEnd=Date.UTC(2027,2,26)/86400000,summer=Date.UTC(2027,5,1)/86400000
+const compactSaturdays=[...tracks[0].slice(1),...tracks[3].slice(2)]
+function sessionTask(i,d=day()){
+ const q=bank[i],w=weekday(d)
+ if(d<shortStart||i!==daily(d)||q.mode===4||q.mode===1||!(d<shortEnd||(w===5&&d<summer)))return q
+ const copy={...q,min:10,compact:true}
+ if(q.clip){
+ const length=q.clip.to-q.clip.from
+ copy.prompt='Listen once and complete the three checks. In '+(length>300?'30–45':'45–65')+' words, report one key fact and explain one implication or next step.'
+ copy.key='Report one fact accurately, then give a distinct implication or recommendation.'
+ }else if(q.mode===3){
+ copy.prompt=q.prompt.replace(/(?:100–140|100–130|100|120)[- ]words?/,'65–90 words').replace('Write a 65–90 words email','Write an email in 65–90 words')
+ }else if(q.mode===2){
+ copy.mode=0;copy.listen=''
+ copy.prompt=cases[Math.floor((i-15)/4)][1]+' Write 60–90 words for a project lead. Name the most important risk, explain why it matters and propose a check.'
+ }else{
+ copy.prompt=q.prompt.replace(/(?:180–250|200) words?/,'65–90 words').replace('Write a 65–90 words note to the country director','Write 65–90 words to the country director').replace('Compare two options, state one assumption and recommend an action with a monitoring indicator.','Recommend one action and explain one risk.')
+ }
+ return copy
+}
 function daily(d=day()){
  if(d<firstDay)return schedule(d)
  const done=completedOn(d)
@@ -606,6 +632,11 @@ function daily(d=day()){
  if(!attempted(r)||r.daily===false)continue
  const past=Date.parse(r.date)/86400000
  if(past>=firstDay&&past<d&&weekday(past)===w&&(r.daily===true||r.index===schedule(past)||(past===firstDay&&r.index===2)))dates.add(past)
+ }
+ if(w===5){
+ if(d<summer)return compactSaturdays[dates.size%compactSaturdays.length]
+ const reviews=[...dates].filter(t=>t>=summer).length
+ return tracks[5][reviews%tracks[5].length]
  }
  const n=dates.size
  if(w===0){
@@ -625,7 +656,7 @@ function weekStrip(d){
  const when=monday+j
  if(when<firstDay)return ''
  const r=completedOn(when),today=when===d
- const title=r?(r.clip?(r.clip.audioOnly?'Audio memo':'Video'):series[j][0]):when<d?'Rescheduled':today?'Today':'?'
+ const title=r?(r.clip?(r.clip.audioOnly?'Audio memo':'Video'):r.compact&&j===5?'Policy brief':series[j][0]):when<d?'Rescheduled':today?'Today':'?'
  const tag=r?'button':'div'
  return '<'+tag+' class="slot'+(today?' active':'')+'" '+(r?'onclick="revisit('+when+')" aria-label="Review '+name+' · '+title+'"':'')+'><small>'+name+(r?' ✓':'')+'</small><b>'+title+'</b><span>'+(r?'Review →':when<d?'Later':'Sealed')+'</span></'+tag+'>'
  }).join('')+'</div>'
@@ -685,11 +716,11 @@ const tips=[
 ['Candidate guide · Independent practice','Disable translation and AI tools before starting. Review your original answer after submission. Written responses stay in this browser. Recordings stay in this browser. Scores are for practice only.']]
 function note(t,open=false){return '<details '+(open?'open':'')+'><summary>'+t[0]+'</summary><p>'+t[1]+'</p>'+(t[2]?'<a target="_blank" rel="noreferrer" href="'+t[2]+'">'+t[3]+' ↗</a>':'')+'</details>'}
 let practiceDate=null;function openQ(i,origin=null){practiceDate=origin;let r=rows.find(x=>x.index===i&&x.date===date());if(r&&attempted(r))return review(r.id)
-let q=bank[i],sealed=i===daily();shell(tab);app.innerHTML=`<div class="desk"><button class="link" onclick="page(tab)">← Back</button><div class="box section">${sealed?'<span class="badge purple">'+modes[q.mode]+'</span>　'+q.min+' min':chips(q)}<h2 class="section">${sealed?'Ready to begin?':q.title}</h2><p>One attempt. Auto-submit at time limit. No pasting or outside assistance.</p><div class="tip">${q.clip?.audioOnly?'Camera off. You will hear an original United Nations briefing without video, slides or captions. Use headphones and listen at most twice. Answer three questions and write your memo.':q.clip?'Original World Bank meeting. Use headphones, keep captions off and listen at most twice. Opening the linked recording is permitted. Complete the three checks and your written response.':['Close AI, translation and grammar tools before you begin.','Allow microphone access. Read the question on screen. Recording starts when you begin. Stay on this page until you submit.','Check your volume. You may play the briefing twice.','Include a subject and body. Omit sensitive information.','You may open the assigned paper in another tab. This permitted switch will be logged.'][q.mode]}</div>
+let q=sessionTask(i),sealed=i===daily();shell(tab);app.innerHTML=`<div class="desk"><button class="link" onclick="page(tab)">← Back</button><div class="box section">${sealed?'<span class="badge purple">'+modes[q.mode]+'</span>　'+q.min+' min':chips(q)}<h2 class="section">${sealed?'Ready to begin?':q.title}</h2><p>One attempt. Auto-submit at time limit. No pasting or outside assistance.</p><div class="tip">${q.compact&&q.clip?'Allow '+Math.ceil((q.clip.to-q.clip.from)/60)+' minutes for one listen. Use the remaining time for three checks and a short note.':q.clip?.audioOnly?'Camera off. You will hear an original United Nations briefing without video, slides or captions. Use headphones and listen at most twice. Answer three questions and write your memo.':q.clip?'Original World Bank meeting. Use headphones, keep captions off and listen at most twice. Opening the linked recording is permitted. Complete the three checks and your written response.':['Close AI, translation and grammar tools before you begin.','Allow microphone access. Read the question on screen. Recording starts when you begin. Stay on this page until you submit.','Check your volume. You may play the briefing twice.','Include a subject and body. Omit sensitive information.','You may open the assigned paper in another tab. This permitted switch will be logged.'][q.mode]}</div>
 ${q.mode===1?'<p><label><input type="checkbox" id="asr" checked> Transcribe after submission · Local model download on first use</label></p>':''}
 ${!q.clip&&[1,2].includes(q.mode)?'<button onclick="speak(\'This is an audio test.\')">Test audio</button> ':''}<button class="primary" onclick="start(${i},this)">Begin test →</button>${q.mode===1?' <button onclick="start('+i+',this,true)">Use text instead</button>':''}<p class="muted">Text stays in this browser. Exclude confidential data.</p></div></div>`}
 function speak(t){if(!window.speechSynthesis)return msg('Speech playback is unavailable in this browser.');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.95;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))msg('Playback failed. Check the English voice pack.')};speechSynthesis.speak(u)}
-async function start(i,b,typed=false){if(draft)return;let q=bank[i],voice=q.mode===1&&!typed,asr=$('asr')?.checked;b.disabled=true
+async function start(i,b,typed=false){if(draft)return;let q=sessionTask(i),voice=q.mode===1&&!typed,asr=$('asr')?.checked;b.disabled=true
 if(voice){try{stream=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(stream);chunks=[];rec.ondataavailable=e=>chunks.push(e.data);rec.start(1000)}catch{stream?.getTracks().forEach(t=>t.stop());b.disabled=false;return msg('Microphone unavailable. Check permissions or use text.')}}
 if(draft)return
 draft={id:crypto.randomUUID(),date:date(),practiceDate,index:i,daily:i===daily(),...q,answer:'',voice,localASR:voice&&asr,start:Date.now(),end:Date.now()+q.min*60000,plays:0,away:0};save('draft',draft);exam()
