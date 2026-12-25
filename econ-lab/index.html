@@ -28,6 +28,20 @@
 .panel sup{font-weight:bold;padding:0 4px}
 #status{font-size:14px;margin:6px 0}
 @media(max-width:700px){.compare{grid-template-columns:1fr}.result{gap:12px;padding:16px}.panel{padding:16px}.breakdown{gap:8px}}
+body{font-size:17px}
+.panel .answer,.panel textarea,.en,.desk #answer{font-size:18px;line-height:1.7}
+.panel .fix,.gaps,.criteria,.panel button,#status{font-size:16px}
+.panel .fix{padding:11px 14px;line-height:1.55;margin:9px 0 14px;border-left:3px solid #cd8b32}
+.panel h3{font-size:22px}
+.panel small,.review small{font-size:13px;letter-spacing:.055em}
+.breakdown div,.muted{font-size:14px}
+.week{grid-template-columns:repeat(var(--days,7),minmax(0,1fr))}
+.week .slot{font-size:15px;min-width:0;overflow-wrap:anywhere}
+.week button.slot{border-radius:0;border-width:0 1px 0 0;line-height:1.6}
+.week button.slot:hover{background:#e6f2ec;color:#20473c}
+.week button.slot:hover span{color:inherit}
+.week .slot span{font-size:13px}
+@media(max-width:720px){.week .slot{width:100%;grid-template-columns:62px 1fr 78px}.week button.slot{border-width:0 0 1px}.panel .answer{font-size:17px}}
 </style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
@@ -348,8 +362,14 @@ function analyse(r){
  if(/\b(?:basically|actually|very very|in order to|it is important to note that|as we all know|I would like to say that|in my personal opinion|uh+|um+|you know)\b/i.test(s)){filler++;why.push('Try cutting “'+s.match(/\b(?:basically|actually|very very|in order to|it is important to note that|as we all know|I would like to say that|in my personal opinion|uh+|um+|you know)\b/i)[0]+'”'+(/in order to/i.test(s)?' down to “to”':'')+'.')}
  if(/\b(?:some things|many aspects|this issue|a lot of things|something|some measures|various factors|better results|some problems)\b/i.test(s))why.push('Name the specific constraint, measure or result.')
  if(r.index===7&&/^\s*we\b/i.test(s)&&!/\bI\b/.test(a))why.push('Which step did you own? Start with “I checked…” and name the test.')
+ if(!r.voice){
+ if(/\b(?:proves? that|definitely caused|clearly proves?|guarantees? that)\b/i.test(s))why.push('Check whether the evidence establishes causality. If the comparison is observational, describe the association and name a possible confounder.')
+ if(/\b(?:significantly|substantially|dramatically|considerably)\b/i.test(s)&&!/\d/.test(s))why.push('Give the size of the change and its baseline. If “significant” refers to a statistical test, report the uncertainty.')
+ if(/\b(?:further research is needed|more research is needed|take appropriate (?:measures|action)|should be considered|should be addressed)\b/i.test(s))why.push('Make this actionable. Name who should do what and which decision the result would inform.')
+ if(/\b(?:due to the fact that|at this point in time|in the event that)\b/i.test(s))why.push('Tighten the wording. Try “'+(/due to the fact that/i.test(s)?'because':/at this point/i.test(s)?'now':'if')+'”.')
+ }
  if(!why.length)return esc(s)
- notes.push(why);return '<mark>'+esc(s.trim())+'<sup>'+notes.length+'</sup></mark><span class="fix">'+notes.length+' · '+esc(why.join(' '))+'</span>'
+ notes.push(why);return esc(s.match(/^\s*/)[0])+'<mark>'+esc(s.trim())+'<sup>'+notes.length+'</sup></mark><span class="fix">'+notes.length+' · '+esc(why.join(' '))+'</span>'
  }).join('')
  const ratio=checks.filter(x=>x[1]).length/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
  const fit=n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
@@ -570,7 +590,46 @@ async function readyReview(id,manual=false){
  finally{model?.destroy();aiRunning=false}
 }
 
-function daily(d=day()){return schedule(d)}
+const firstDay=epoch+3
+function completedOn(d){
+ const when=iso(d)
+ return rows.find(r=>r.date===when&&r.daily===true&&attempted(r))||
+ rows.find(r=>r.date===when&&r.daily==null&&attempted(r)&&(r.index===schedule(d)||(d===firstDay&&r.index===2)))
+}
+function daily(d=day()){
+ if(d<firstDay)return schedule(d)
+ const done=completedOn(d)
+ if(done)return done.index
+ if(draft?.daily&&draft.date===iso(d))return draft.index
+ const w=weekday(d),dates=new Set()
+ for(const r of rows){
+ if(!attempted(r)||r.daily===false)continue
+ const past=Date.parse(r.date)/86400000
+ if(past>=firstDay&&past<d&&weekday(past)===w&&(r.daily===true||r.index===schedule(past)||(past===firstDay&&r.index===2)))dates.add(past)
+ }
+ const n=dates.size
+ if(w===0){
+ if(n===0)return schedule(epoch)
+ return audioIds[mod(n-1,audioIds.length)]
+ }
+ if(w===3)return real[mod(n*3,real.length)]
+ return tracks[w][mod(n,tracks[w].length)]
+}
+function revisit(d){
+ const r=completedOn(d)
+ if(r&&!draft)review(r.id)
+}
+function weekStrip(d){
+ const monday=d-weekday(d),start=Math.max(0,firstDay-monday)
+ return '<div class="week" style="--days:'+Math.max(1,7-start)+'">'+weekdays.map((name,j)=>{
+ const when=monday+j
+ if(when<firstDay)return ''
+ const r=completedOn(when),today=when===d
+ const title=r?(r.clip?(r.clip.audioOnly?'Audio memo':'Video'):series[j][0]):when<d?'Rescheduled':today?'Today':'?'
+ const tag=r?'button':'div'
+ return '<'+tag+' class="slot'+(today?' active':'')+'" '+(r?'onclick="revisit('+when+')" aria-label="Review '+name+' · '+title+'"':'')+'><small>'+name+(r?' ✓':'')+'</small><b>'+title+'</b><span>'+(r?'Review →':when<d?'Later':'Sealed')+'</span></'+tag+'>'
+ }).join('')+'</div>'
+}
 function shell(n){stopCall();leaveReview();tab=n;scrollTo(0,0);$('nav').innerHTML='<button class="brand" onclick="page(0)" '+(draft?'disabled':'')+'>Econ <i>Lab</i></button>'+(draft?'<small>Timed session</small>':'<div class="tabs">'+['Today','History','Materials'].map((s,j)=>'<button class="'+(n===j?'on':'')+'" onclick="page('+j+')">'+s+'</button>').join('')+'</div>');$('foot').innerText=draft?'Independent work only · No AI or translation tools':'Independent practice · Responses saved in this browser only'}
 function page(n=0){if(draft)return;if(n===1)filter='All';shell(n);[home,historyPage,materials][n]()}
 const art=`<svg viewBox="0 0 310 265" fill="none" aria-hidden="true"><circle cx="159" cy="135" r="117" fill="#fff" opacity=".55"/><g transform="rotate(-10 150 140)" stroke="#345c52" stroke-width="2.1" stroke-linejoin="round"><rect x="63" y="41" width="156" height="196" rx="10" fill="#8eb7a8"/><rect x="72" y="35" width="153" height="195" rx="8" fill="#fffcf5"/><path d="M93 36v194" stroke="#dec6c5"/>${Array.from({length:8},(_,j)=>'<path d="M80 '+(53+j*22)+'h-14q-13 6 0 11h6"/>').join('')}<path d="M112 62h61m-61 9h38" stroke-width="4"/><path d="M111 153h94M111 93v60"/><path d="M121 152v-20h14v20m12 0v-33h14v33m12 0v-49h14v49" fill="#c7bada"/><path d="M118 118l28-21 13 5 35-22m-14 0h14v14" stroke="#548978"/><path d="M111 173h87m-87 13h87m-87 13h55" stroke="#a1b2ac"/></g><g transform="rotate(30 238 135)" stroke="#54416e" stroke-width="2"><rect x="227" y="38" width="20" height="148" rx="5" fill="#9176b6"/><path d="M227 183l10 30 10-30z" fill="#f5dfbf"/><path d="M233 201l4 12 4-12z" fill="#54416e"/><path d="M227 54h20v9h-20z" fill="#fff"/><path d="M234 70v107" stroke="#d8c8ef"/></g><path d="M31 73v20m-10-10h20m210 117v22m-11-11h22M210 20v14m-7-7h14" stroke="#9a81bd" stroke-width="2.4" stroke-linecap="round"/></svg>`
@@ -585,9 +644,9 @@ const sealedArt=`<svg viewBox="0 0 310 265" fill="none" aria-hidden="true">
 <text x="150" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="47" fill="white" stroke="none">?</text></g>
 <path d="M34 54h24M46 42v24M233 24h16m-8-8v16M257 213h24m-12-12v24" stroke="#9378b6" stroke-width="3" stroke-linecap="round"/></svg>`
 function home(){
-let d=day(),w=weekday(d),i=daily(d),q=bank[i],done=rows.find(r=>r.date===date()&&r.index===i),mon=d-w
+let d=day(),w=weekday(d),i=daily(d),q=bank[i],done=completedOn(d)
 app.innerHTML=`<section class="hero">${done?art:sealedArt}<div class="copy"><small>Today · ${new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}</small><h1>${done?q.title:'Daily <i>Challenge</i>'}</h1>${done?chips(q):''}<p>${done?'Your response is saved. Review your answer and feedback.':'Open the envelope to see the format and time limit. The clock starts only when you begin.'}</p><button class="primary" onclick="openQ(${i})">${done?'Review response':'Open envelope'}　→</button></div></section>
-<div class="spread section"><h2>This week</h2><span class="muted">One challenge a day</span></div><div class="week">${weekdays.map((name,j)=>{const id=daily(mon+j),complete=rows.some(r=>(r.date===iso(mon+j)||r.practiceDate===iso(mon+j))&&r.index===id),visible=j<w||complete;return `<div class="slot ${w===j?'active':''}"><small>${name} ${complete?'✓':''}</small><b>${visible?(bank[id].clip?(j===0?'Audio memo':'Video'):series[j][0]):j===w?'Today':'?'}</b><span>${visible?bank[id].min+' min':'Sealed'}</span></div>`}).join('')}</div>`}
+<div class="spread section"><h2>This week</h2><span class="muted">One challenge a day</span></div>${weekStrip(d)}`}
 let filter='All'
 function historyPage(){
  const all=rows.filter(attempted).sort((a,b)=>b.date.localeCompare(a.date)),heard=all.filter(r=>r.quiz),scores=all.map(r=>analyse(r).total).filter(v=>v!=null),shown=all.filter(r=>filter==='All'||filter===modes[r.mode])
@@ -625,7 +684,7 @@ const tips=[
 ['Writing · Ask for a decision','Put the decision in the subject line. Give the deadline, explain the constraint and recommend one of two options. Can the recipient move things forward with a one-line reply?'],
 ['Candidate guide · Independent practice','Disable translation and AI tools before starting. Review your original answer after submission. Written responses stay in this browser. Recordings stay in this browser. Scores are for practice only.']]
 function note(t,open=false){return '<details '+(open?'open':'')+'><summary>'+t[0]+'</summary><p>'+t[1]+'</p>'+(t[2]?'<a target="_blank" rel="noreferrer" href="'+t[2]+'">'+t[3]+' ↗</a>':'')+'</details>'}
-let practiceDate=null;function openQ(i,origin=null){practiceDate=origin;let r=rows.find(x=>x.index===i&&x.date===date());if(r)return review(r.id)
+let practiceDate=null;function openQ(i,origin=null){practiceDate=origin;let r=rows.find(x=>x.index===i&&x.date===date());if(r&&attempted(r))return review(r.id)
 let q=bank[i],sealed=i===daily();shell(tab);app.innerHTML=`<div class="desk"><button class="link" onclick="page(tab)">← Back</button><div class="box section">${sealed?'<span class="badge purple">'+modes[q.mode]+'</span>　'+q.min+' min':chips(q)}<h2 class="section">${sealed?'Ready to begin?':q.title}</h2><p>One attempt. Auto-submit at time limit. No pasting or outside assistance.</p><div class="tip">${q.clip?.audioOnly?'Camera off. You will hear an original United Nations briefing without video, slides or captions. Use headphones and listen at most twice. Answer three questions and write your memo.':q.clip?'Original World Bank meeting. Use headphones, keep captions off and listen at most twice. Opening the linked recording is permitted. Complete the three checks and your written response.':['Close AI, translation and grammar tools before you begin.','Allow microphone access. Read the question on screen. Recording starts when you begin. Stay on this page until you submit.','Check your volume. You may play the briefing twice.','Include a subject and body. Omit sensitive information.','You may open the assigned paper in another tab. This permitted switch will be logged.'][q.mode]}</div>
 ${q.mode===1?'<p><label><input type="checkbox" id="asr" checked> Transcribe after submission · Local model download on first use</label></p>':''}
 ${!q.clip&&[1,2].includes(q.mode)?'<button onclick="speak(\'This is an audio test.\')">Test audio</button> ':''}<button class="primary" onclick="start(${i},this)">Begin test →</button>${q.mode===1?' <button onclick="start('+i+',this,true)">Use text instead</button>':''}<p class="muted">Text stays in this browser. Exclude confidential data.</p></div></div>`}
