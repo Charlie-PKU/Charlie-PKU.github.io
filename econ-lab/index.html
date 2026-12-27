@@ -42,6 +42,7 @@ body{font-size:17px}
 .week button.slot:hover span{color:inherit}
 .week .slot span{font-size:13px}
 @media(max-width:720px){.week .slot{width:100%;grid-template-columns:62px 1fr 78px}.week button.slot{border-width:0 0 1px}.panel .answer{font-size:17px}}
+.review del{color:#8d242a;background:#fee3df;text-decoration-thickness:1.5px}.review ins{color:#145438;background:#d0f3da;text-decoration:none;font-weight:600;margin-left:4px}.phaseLabel{display:block;margin:16px 0 8px;border-top:1px solid #9db4d1;padding-top:10px}.review .fix{white-space:normal}.review .panel .answer{overflow-wrap:anywhere}
 </style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
@@ -301,7 +302,7 @@ function mock(org,mode,title,prompt,model,targets,extra={}){
 const teamCriteria=[['Propose a concrete choice','prioriti|fund|recommend|choose|pilot|propos|select|support'],['Use evidence from the case','[0-9]|million|percent|half'],['Reconcile competing priorities','but|while|although|instead|trade.off|however|risk|despite'],['Explain how the update affected your view','my|changed|revis|retain|still|would now|reconsider|initial|assum'],['Identify a next step','check|verify|monitor|request|ask|collect|confirm|test|track|consult']]
 const grid=mock('World Bank',0,'WBG YPP · A grid investment decision',
 'Your team has $40m. The utility proposes a $40m transmission upgrade that would cut industrial outages by 30%. The social specialist proposes $25m for rural feeders reaching 70 clinics. The finance lead wants a reserve for overruns. Neither project can be split.\n\nDraft the team’s closing pitch. Make a choice, use one figure and address the strongest objection. Aim for 45–65 words.',
-'We recommend funding the feeders and reserving $15m for contingencies. This protects power at 70 clinics while limiting exposure to overruns. Industry would still face outages, so we would ask the utility to identify the worst bottlenecks for the next budget round.\n\nI assumed all clinics lacked backup. The smaller incremental reach weakens my case. I would check outage hours and battery life at the remaining clinics before confirming the choice.',teamCriteria,
+'We recommend funding the feeders and reserving $15m for contingencies. This would improve power reliability at 70 clinics while limiting exposure to unexpected project costs. Industry would still face outages, so we would ask the utility to identify the worst bottlenecks for the next budget round.\n\nI assumed all clinics lacked backup. Knowing that 50 already have reliable backup weakens my case. I would still favour feeders if the remaining 20 face frequent outages that interrupt emergency care. I would verify that risk first.',teamCriteria,
 {update:'The health ministry reports that 50 of the 70 clinics already have reliable backup power.'})
 const inclusion=mock('World Bank',0,'WBG YPP · Jobs and host communities',
 'A district can spend $3m on either 3,000 training places or 1,200 wage subsidies. Employers favour subsidies. The municipal team worries that subsidized hires will displace local workers. Refugee representatives say work permits are the main barrier.\n\nDraft a 45–65 word joint recommendation. Reconcile two views and identify what you would measure.',
@@ -374,6 +375,7 @@ function mockResult(r){
 
 function exemplar(r){
  if(r.papers)return r.paper?originals[r.paper]:originals[5]+String.fromCharCode(10,10)+originals[6]
+ if(gridCase(r))return bank[grid].model
  if(r.model)return r.model
  let i=r.index
  if(r.compact&&i===0)return originals[0].split('Output rose 12%')[0].trim()
@@ -402,6 +404,10 @@ const needsAudio=r=>r.voice&&!r.edited&&!r.generated?.trim()&&!r.transcript?.tri
 const answerOf=r=>spokenAnswer(r,r.transcript??r.answer??''),attempted=r=>!!(answerOf(r).trim()||r.voice||Object.keys(r.picks||{}).length)
 const jordan=r=>[85,99].includes(r.index),wrongRevenue=/\b(?:generated?|earned|raised|collected|brought in|received|was)\b.{0,35}(?:tax|revenue|cash)|(?:tax revenue|cash receipts).{0,25}(?:rose|increased|860)/i
 function points(r,a){
+ if(gridCase(r)){
+ const p=r.pitch||'',f=r.reflection||''
+ return [['Choose an investment',/recommend|choose|select|support|favour|favor|prioriti|fund|propose/i.test(p)],['Use a case figure',/\b(30|70|40|25|15)(?:m|million|clinics)?\b/i.test(p)],['Answer the strongest objection',/reserve|overrun|contingen|budget|industrial|factory|clinic/i.test(p)&&/but |however|while|although|risk|only if|despite|yet |so |address|would still/i.test(p)],['Explain how backup affects the choice',/50|20|backup|back.up/i.test(f)&&/benefit|priority|prioriti|weaken|strengthen|less|fewer|remain|lower|reduce|avoid|extra|because|still|reinforc/i.test(f)],['Specify the next check',/check|verify|monitor|request|ask|collect|confirm|test|track|consult|investigate|assess |compare/i.test(f)]]
+ }
  if(r.targets)return r.targets.map(([label,pattern],i)=>[label,new RegExp(pattern,'i').test(r.update?(i<3?r.pitch||'':r.reflection||''):a)])
  let tests=[]
  if(r.compact&&r.quiz){
@@ -428,10 +434,86 @@ function points(r,a){
  }
  return tests.map(([s,...patterns])=>[s,patterns.every(p=>p.test(a))])
 }
+const edits=[
+ [/\beconomy (development|output|growth|activity|benefits?|impact|recovery|policy)\b/gi,'economic $1','Use the adjective “economic” before a noun.'],
+ [/\bmaint(?:ainence|ainance|enence|anence|enace|aince)\b/gi,'maintenance','Spelling · maintain → maintenance.'],
+ [/\b(developement|developmet)\b/gi,'development','Spelling · development.'],
+ [/\bgoverment\b/gi,'government','Spelling · government.'],
+ [/\b(informations|evidences|equipments|advices|infrastructures)\b/gi,m=>m.slice(0,-1),'Usually uncountable in policy writing.'],
+ [/\b([0-9]+)(clinics?|people|households?|firms?|workers?|years?|months?|days?|projects?|countries|percent|million|billion)\b/gi,'$1 $2','Separate quantities from their units.'],
+ [/\bi\b/g,'I','Capitalize the first-person pronoun.'],
+ [/\bthe enough\b/gi,'enough','“Enough” already determines the noun.'],
+ [/\bthe both\b/gi,'both','Use “both” without an article here.'],
+ [/\b(a|an) (evidence|information|advice)\b/gi,'$2','Use a mass noun or specify a piece of evidence.'],
+ [/\bwould like to (?:select|choose|recommend)\b/gi,'recommend','Style · state the recommendation directly.'],
+ [/\b(?:Firstly|Secondly|Thirdly),\s*/g,'','Optional cut · let the reason lead.'],
+ [/\bmore helpful for\b/gi,'more beneficial to','Style · name the specific benefit if possible.'],
+ [/\breduction of (industrial |power |electricity )?outages\b/gi,'reduction in $1outages','Use “reduction in” for the outcome and “by” for the size of the change.'],
+ [/\b(?:can|will) guarantee\b/gi,'may support','Evidence · distinguish a forecast from a guarantee.'],
+ [/\bas the infrastructure\b/gi,'as part of the power network','Specify the role of the investment.'],
+ [/\bachieve spillover effects\b/gi,'generate spillovers','Use “generate” for indirect effects.'],
+ [/\bsuch as (promote|create|reduce|increase|improve|provide|support|build)\b/gi,m=>m.replace(/\w+$/,v=>v.replace(/e$/,'')+'ing'),'Use a noun or an -ing form after “such as” when listing activities.'],
+ [/\bpromote more jobs created\b/gi,'create jobs','Remove the redundant passive construction.'],
+ [/\bin different stages\b/gi,'at different stages','Use “at” for stages of a process.'],
+ [/\bfeeders project\b/gi,'feeder project','Use the singular noun as a modifier.'],
+ [/\b(larger and broader|bigger and larger)\b/gi,'wider','Style · choose one dimension and say how you measure it.'],
+ [/\bupgrade of grid\b/gi,'grid upgrade','Use a compound noun or write “upgrade of the grid”.'],
+ [/\b(?:my )?judg(?:e)?ment as the team\b/gi,'My assessment','Use your individual voice in the reflection.'],
+ [/\bnow changed a little bit\b/gi,'has changed','Avoid hedging twice. Specify the change.'],
+ [/\bdue to the fact that\b/gi,'because','Style · shorten the connector.'],
+ [/\bin order to\b/gi,'to','Style · cut two words.'],
+ [/\bdiscuss about\b/gi,'discuss','“Discuss” takes a direct object.'],
+ [/\bmore (better|worse|easier|higher|lower)\b/gi,'$1','Use one comparative.'],
+ [/\baccording to me\b/gi,'in my view','Style · introduce your own judgment directly.'],
+ [/\b(could|would|should|can|may|must) (reduces|increases|improves|creates|helps|leads|provides|supports)\b/gi,m=>m.slice(0,-1),'Use the base verb after a modal.']
+]
+function gridCase(r){return r.index===grid||r.index===fullCase}
+function redline(s,r,why){
+ const changes=[]
+ function apply(re,to,note){
+ for(const m of s.matchAll(re)){
+ const at=m.index,end=at+m[0].length
+ if(changes.some(c=>c.at<end&&c.end>at))continue
+ const next=typeof to==='function'?to(m[0]):to.replace(/\$(\d)/g,(_,i)=>m[i]||'')
+ changes.push({at,end,next})
+ if(!why.includes(note))why.push(note)
+ }}
+ if(!r.voice){
+ if(gridCase(r)){
+ apply(/\bthe transmission (?=plays\b)/gi,'the transmission upgrade ','Name the investment, rather than the process of transmitting power.')
+ apply(/(?<=, )transmission project(?= has\b)/gi,'the transmission project','Use “the” for the specific project.')
+ apply(/\bsuch as promote more jobs created\b/gi,'such as creating jobs','After “such as”, use a noun or an -ing form. Check whether jobs are a net gain.')
+ if(/relative to|compared (?:with|to)/i.test(s)&&/\d+\s*clinics/i.test(s)&&/outages/i.test(s))why.push('Compare investments on the same basis. Clinics reached and outages avoided have different units.')
+ if(/vulnerable areas/i.test(s))why.push('Cut the location claim unless the case identifies which areas benefit.')
+ if(/job|employment/i.test(s)&&/construction|spillover/i.test(s))why.push('Consider cutting the jobs argument. Both projects need labour and the case supplies no net employment estimates.')
+ if(/larger|broader|wider/.test(s)&&/effect/i.test(s))why.push('Replace this general claim with the strongest objection and a response.')
+ if(/(backup|back-up)/i.test(s)&&/transmission|grid/i.test(s))why.push('The update concerns clinics. Explain how backup changes the extra benefit of a feeder.')
+ if(/health (sectors?|project)|ministry/i.test(s))why.push('Choose between the two power investments. A separate health budget is outside this decision.')
+ }
+ for(const rule of edits)apply(...rule)
+ if(/,\s*(?:i|we|the)\s+(?:support|recommend|propose|\d+%)/i.test(s))why.push('Check for two independent clauses joined by a comma. A full stop may be clearer.')
+ }
+ let out='',last=0
+ for(const {at,end,next} of changes.sort((a,b)=>a.at-b.at)){
+ out+=esc(s.slice(last,at))+'<del>'+esc(s.slice(at,end))+'</del>'+(next?' <ins>'+esc(next)+'</ins>':'')
+ last=end
+ }
+ return changes.length?out+esc(s.slice(last)):null
+}
+function phaseLabel(r,j){
+ const n=words((j?r.reflection:r.pitch)||''),[lo,hi]=j?[35,55]:[45,65]
+ return '<b class="phaseLabel">'+(j?'2 · Individual reflection':'1 · Closing pitch')+'<br><small>'+n+' words'+(r.full?'':' · Aim for '+lo+'–'+hi+(n>hi?' · Cut '+(n-hi):n<lo?' · Add '+(lo-n):' · On target'))+'</small></b>'
+}
+function caseHelp(r){
+ if(!gridCase(r))return ''
+ return '<details class="rubric"><summary>Decode the task · Grid investment</summary><p><b>Feeder</b> · A distribution line serving local customers. The proposed rural lines would reach 70 clinics.</p><p><b>Cost overrun</b> · Spending above budget. The $40m upgrade leaves no cushion. The $25m alternative leaves $15m.</p><p><b>Closing pitch</b> · Give the team’s recommendation, one supporting number and a reply to the strongest counterargument.</p><p><b>Reflection</b> · Identify an assumption, interpret the news about 50 clinics and decide whether to change your recommendation. What would you verify?</p></details>'
+}
+const alternativeGrid='We recommend upgrading the transmission network. The projected 30% reduction in industrial outages could help firms avoid costly production stops. The project would leave no reserve for cost overruns, so we would proceed only if the utility can secure a fixed price within budget.\n\nI initially assumed all 70 clinics depended entirely on the grid. Knowing that 50 have reliable backup strengthens my preference for transmission. Before confirming it, I would check how often outages interrupt essential care at the other 20 clinics.'
+
 function analyse(r){
  const a=answerOf(r),n=words(a),checks=points(r,a),seen=new Set(),parts=a.split(/(?<=[.!?])(?=\s)|(?=\n)/),notes=[]
- let bad=0,repeat=0,long=0,filler=0
- const lines=parts.map((s,i)=>{
+ let clarityFlags=0,bad=0,repeat=0,long=0,filler=0
+ const renderParts=list=>list.map((s,i)=>{
  let why=[],key=s.trim().toLowerCase()
  if(!key)return esc(s)
  if(r.index===7&&/\b(?:I|we)\s+(?:checked|verified|reviewed|tested|validated)\s+(?:it|the (?:data|analysis|results?)|everything)(?:\s+again)?[.!?]?\s*$/i.test(s))why.push('Name the check. Which sample, assumption or estimate did you compare?')
@@ -459,11 +541,16 @@ function analyse(r){
  if(/\b(?:further research is needed|more research is needed|take appropriate (?:measures|action)|should be considered|should be addressed)\b/i.test(s))why.push('Make this actionable. Name who should do what and which decision the result would inform.')
  if(/\b(?:due to the fact that|at this point in time|in the event that)\b/i.test(s))why.push('Tighten the wording. Try “'+(/due to the fact that/i.test(s)?'because':/at this point/i.test(s)?'now':'if')+'”.')
  }
+ if(why.length)clarityFlags++
+ const annotated=redline(s,r,why)
  if(!why.length)return esc(s)
+ if(annotated){notes.push(why);return annotated+'<sup>'+notes.length+'</sup><div class="fix">'+notes.length+' · '+why.slice(0,2).map(esc).join('<br>')+(why.length>2?'<details><summary>'+ (why.length-2)+' more notes</summary>'+why.slice(2).map(esc).join('<br>')+'</details>':'')+'</div>'}
  notes.push(why);return esc(s.match(/^\s*/)[0])+'<mark>'+esc(s.trim())+'<sup>'+notes.length+'</sup></mark><span class="fix">'+notes.length+' · '+esc(why.join(' '))+'</span>'
  }).join('')
+ const renderPhase=(text,j)=>phaseLabel(r,j)+renderParts((text||'').split(/(?<=[.!?])(?=\s)|(?=\n)/))
+ const lines=r.update?renderPhase(r.pitch,0)+renderPhase(r.reflection,1):renderParts(parts)
  const ratio=checks.filter(x=>x[1]).length/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
- const fit=n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
+ const fit=r.update&&!r.full?words(r.pitch||"")>=45&&words(r.pitch||"")<=65&&words(r.reflection||"")>=35&&words(r.reflection||"")<=55:n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
  const action=r.targets?checks.at(-1)[1]:r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:r.mode===3?/^subject\s*:/im.test(a):/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
  const metrics=[],add=(title,max,val,hint)=>metrics.push([title,max,Math.min(max,Math.max(0,Math.round(val))),hint])
  if(r.quiz)add('Listening',15,15*correctCount(r)/r.quiz.length,correctCount(r)+' of '+r.quiz.length+' correct')
@@ -471,10 +558,10 @@ function analyse(r){
  const cap=r.items?10:r.quiz?25:40
  add('Key points',cap,cap*ratio*Math.min(1,n/24)-bad*3,'Topic matches and factual checks below')
  add('Structure',15,scale*(5+(seen.size>=(r.compact&&r.quiz?2:3)?5:0)+(/\b(but|then|because|therefore|however|while|so|if|since|first|although|as a result)\b/i.test(a)?5:0)),'Distinct sentences and links between ideas')
- add('Clarity',15,scale*(15-3*notes.length-2*long),'Sentence length, vague wording and repetition')
+ add('Clarity',15,scale*(15-3*clarityFlags-2*long),'Sentence length, vague wording and repetition')
  add(r.index===7?'Outcome':r.targets?'Follow-through':r.mode===3?'Subject':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.targets?checks.at(-1)[0]:r.mode===3?'Include a subject line':'Give a next step or policy implication')
  if(r.voice&&wpm)add('Delivery',20,scale*(20-(wpm<85||wpm>185?5:0)-Math.min(9,d.pauses*2)-filler),wpm+' words/min · '+d.pauses+' pauses ≥ 1.2 s · Volume-based estimate only')
- else add('Concision',20,scale*(20-4*repeat-3*filler-2*long-(fit?0:7)),n+' words'+(limit?' · Target '+limit[0]:'')+(r.voice?' · Text only':''))
+ else add('Concision',20,scale*(20-4*repeat-3*filler-2*long-(fit?0:7)),r.update&&!r.full?'Separate targets for pitch and reflection':n+' words'+(limit?' · Target '+limit[0]:'')+(r.voice?' · Text only':''))
  return {metrics,checks,lines,total:r.voice&&!n?null:metrics.reduce((v,m)=>v+m[2],0)}
 }
 function score(r){let v=analyse(r).total;return (r.quiz?'Listening '+correctCount(r)+'/3 · ':'')+(v==null?'Transcript needed':v+' / 100')}
@@ -840,17 +927,18 @@ async function review(id,auto=false,refresh=false){
  <details class="rubric"><summary>Scoring rubric & key points</summary>
  ${total==null?'':metrics.map(([l,m,v,h])=>'<div class="criteria"><b>'+l+' · '+v+' / '+m+'</b>'+esc(h)+'</div>').join('')}
  ${checks.map(([s,ok])=>'<div class="criteria">'+(total==null?'• ':ok?'✓ Matched · ':'? Check · ')+esc(s)+'</div>').join('')}
- <p>${esc(r.key)}</p><small>Rule-based estimate. Keyword matches can miss paraphrases or incorrect claims. Language checks cover length and wording. ${r.voice?'Pace and silence cannot assess pronunciation.':''}</small></details>
+ <p>${esc(r.key)}</p><small>Rule-based estimate. Keyword matches can miss paraphrases or incorrect claims. Edits include optional style suggestions. Automated checks may miss errors. ${r.voice?'Pace and silence cannot assess pronunciation.':''}</small></details>
  ${missing.length&&t?'<div class="gaps"><b>Check for missing points</b><br>'+missing.map(x=>esc(x[0])).join(' · ')+'</div>':''}
- </div><div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
+ </div>${caseHelp(r)}<div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
  ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
  <button id="retrySpeech" onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
  <div id="speechText">${needsAudio(r)&&r.answer?.trim()?'<div class="gaps">Earlier live captions may be incomplete. The original is kept below.</div>':''}<details><summary>${t?'Correct':'Enter'} transcript</summary><small>Match the recording. The score updates when saved. Remove any recorded question.</small><textarea id="correction" maxlength="25000">${esc(t)}</textarea><button onclick="correctTranscript('${id}')">Save & rescore</button>${[...new Set([r.answer,r.generated])].filter(x=>x&&x!==t).map(x=>'<p>'+(x===r.generated?'Full automatic transcript':'Earlier live captions')+'</p><div class="answer">'+esc(x)+'</div>').join('')}</details>`:''}
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
- <div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
+ ${t&&!r.voice?'<details><summary>Original submission</summary><div class="answer">'+esc(t)+'</div></details><small>Suggested edits · <del>Cut</del> <ins>Add</ins></small>':''}<div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
- ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(sample)+' words · '+(words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
- <div class="answer">${esc(sample)}</div></section></div>
+ ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
+ <div class="answer">${esc(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)}</div>
+ ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}</section></div>
  ${r.quiz?'<details><summary>Listening · '+correctCount(r)+' / '+r.quiz.length+'</summary>'+itemReview(r)+'</details>':''}
  ${mockResult(r)}<details><summary>Question & session</summary><p>${esc(r.prompt)}</p><p>${esc(r.listen)}</p>${r.clip?player(r,true):''}<small>${r.seconds||0} seconds · ${r.away||0} tab switches</small></details>
  ${r.grade?'<details><summary>Additional review · '+r.grade.scores.reduce((a,b)=>a+b,0)+' / 100</summary>'+labels.map((l,j)=>l+' '+r.grade.scores[j]+'/20').join(' · ')+'<pre>'+esc(r.grade.feedback)+'</pre></details>':t&&window.LanguageModel?`<details><summary>Detailed language feedback</summary><div id="machine"><button onclick="readyReview('${id}',true)">Run on-device review</button> An extra model download may be required.</div></details>`:''}
