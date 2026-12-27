@@ -43,6 +43,7 @@ body{font-size:17px}
 .week .slot span{font-size:13px}
 @media(max-width:720px){.week .slot{width:100%;grid-template-columns:62px 1fr 78px}.week button.slot{border-width:0 0 1px}.panel .answer{font-size:17px}}
 .review del{color:#8d242a;background:#fee3df;text-decoration-thickness:1.5px}.review ins{color:#145438;background:#d0f3da;text-decoration:none;font-weight:600;margin-left:4px}.phaseLabel{display:block;margin:16px 0 8px;border-top:1px solid #9db4d1;padding-top:10px}.review .fix{white-space:normal}.review .panel .answer{overflow-wrap:anywhere}
+.review .studyNote{background:#f0f5fd;border-color:#cbd9ed;color:#193c62}.lesson{max-width:740px;margin:auto;line-height:1.65}.lesson h3{font-size:20px;margin:20px 0 8px}.lesson p{margin:8px 0 13px}.lesson section{border-left:4px solid #39816d;border-radius:10px;background:white;padding:15px 18px;margin:12px 0}.lesson .cues{font-weight:600;color:#296350;font-size:15px}.lesson dt{font-weight:700}.lesson dd{margin:2px 0 13px}.lesson li{margin:8px 0}.lesson ul{padding-left:20px}.lesson button{font-size:15px}.lesson [hidden]{display:none}
 </style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
@@ -506,7 +507,51 @@ function phaseLabel(r,j){
 }
 function caseHelp(r){
  if(!gridCase(r))return ''
- return '<details class="rubric"><summary>Decode the task · Grid investment</summary><p><b>Feeder</b> · A distribution line serving local customers. The proposed rural lines would reach 70 clinics.</p><p><b>Cost overrun</b> · Spending above budget. The $40m upgrade leaves no cushion. The $25m alternative leaves $15m.</p><p><b>Closing pitch</b> · Give the team’s recommendation, one supporting number and a reply to the strongest counterargument.</p><p><b>Reflection</b> · Identify an assumption, interpret the news about 50 clinics and decide whether to change your recommendation. What would you verify?</p></details>'
+ const [pitch,reflection]=alternativeGrid.split('\n\n')
+ return `<details class="studyNote"><summary>Study note · The grid investment case</summary>
+ <div class="lesson">
+ <div class="spread wrap"><h3>01 · Two answers to practise</h3><button type="button" aria-controls="pitchText reflectionText" aria-expanded="true" onclick="toggleModels(this)">Hide answers</button></div>
+ <p class="muted">Read each answer aloud. Hide both, use the cues to reconstruct them, then check what you missed.</p>
+ <section><b>Team pitch · ${words(pitch)} words</b>
+ <p class="cues">Recommendation → Evidence → Risk → Mitigation</p>
+ <p id="pitchText">${esc(pitch)}</p></section>
+ <section><b>Individual reflection · ${words(reflection)} words</b>
+ <p class="cues">Assumption → New evidence → Revised judgment → Next check</p>
+ <p id="reflectionText">${esc(reflection)}</p></section>
+ <h3>02 · Decode the instructions</h3>
+ <dl><dt>Draft the team’s closing pitch</dt><dd>Give the final recommendation on behalf of the group. Start with “We recommend…” and explain why the decision matters.</dd>
+ <dt>Use one figure</dt><dd>Choose a number that supports your decision. Explain why a 30% reduction in industrial outages matters for production. It does not imply a 30% increase in output.</dd>
+ <dt>Address the strongest objection</dt><dd>Give the best argument against your choice and answer it. If the upgrade uses the entire budget, how will the team manage a cost overrun?</dd>
+ <dt>Reflect individually</dt><dd>Switch from “we” to “I”. Name an assumption and say whether the new information strengthens or weakens your case. You can keep your original choice.</dd></dl>
+ <p class="cues">Short exercise · Aim for 45–65 words in the pitch and 35–55 in the reflection. Count them separately.</p>
+ <h3>03 · Think through the trade-off</h3>
+ <p>The budget is <b>$40m</b>. Neither project can be split.</p>
+ <p><b>Transmission upgrade · $40m</b><br>Fewer outages could protect industrial output. With no reserve, ask whether the utility can cap its exposure to overruns before approving the project.</p>
+ <p><b>Rural feeders · $25m</b><br>Local distribution lines would reach 70 clinics and leave $15m in reserve. If you choose this option, explain how you would handle continued industrial outages.</p>
+ <p><b>What changes when 50 clinics have reliable backup?</b><br>Ask what the feeders would add to existing service. Clinics with backup may still save fuel and maintenance costs. For the other 20, check how often outages interrupt care. The update alone does not tell us whether they lack power.</p>
+ <p><b>What should you cut?</b> Both projects could create construction jobs. Without comparative evidence on net employment, use that sentence to answer the budget objection instead.</p>
+ <h3>04 · Project vocabulary</h3>
+ <dl><dt>Transmission line / distribution feeder</dt><dd>A transmission line moves bulk power across the grid. A feeder carries electricity from a distribution substation toward local users.</dd>
+ <dt>Cost overrun / contingency reserve</dt><dd>A $40m project that costs $46m has a $6m overrun, or 15%. A contingency reserve is money set aside in advance for unexpected costs.</dd>
+ <dt>Power outage / backup power</dt><dd>An outage interrupts the usual supply. A generator or battery can keep essential equipment running.</dd>
+ <dt>Incremental benefit</dt><dd>The extra benefit relative to what would happen without the project. Count improvements in service, not just facilities reached.</dd></dl>
+ <h3>05 · Edit for clarity</h3>
+ <ul><li><del>We would like to select</del> <ins>We recommend</ins> — lead with the decision.</li>
+ <li><del>economy growth</del> <ins>economic growth</ins> — use the adjective in <i>economic output</i> and <i>economic development</i> too.</li>
+ <li><del>can guarantee</del> <ins>could help</ins> — match the strength of the claim to the evidence.</li>
+ <li><del>such as promote</del> <ins>such as promoting</ins> — use a noun or an -ing form when listing activities.</li>
+ <li><del>achieve spillover effects</del> <ins>generate spillovers</ins> — identify who benefits beyond the direct users.</li>
+ <li><b>maintain → maintenance</b> · <b>70 clinics</b> · <b>a reduction in outages</b></li></ul>
+ <h3>06 · Try it from memory</h3>
+ <p>We recommend ___ because ___. The main risk is ___. We would proceed only if ___.</p>
+ <p>I initially assumed ___. Learning that ___ changes my assessment because ___. Before deciding, I would verify ___.</p>
+ </div></details>`
+}
+function toggleModels(button){
+ const hide=button.getAttribute('aria-expanded')==='true'
+ for(const id of ['pitchText','reflectionText'])$(id).hidden=hide
+ button.setAttribute('aria-expanded',String(!hide))
+ button.textContent=hide?'Show answers':'Hide answers'
 }
 const alternativeGrid='We recommend upgrading the existing transmission network to protect industrial production. The projected 30% reduction in industrial outages could help firms avoid costly production stops. The project would leave no reserve for cost overruns, so we would proceed only if the utility can secure a fixed price within budget.\n\nI initially assumed all 70 clinics depended entirely on the grid. Knowing that 50 have reliable backup strengthens my preference for transmission. Before confirming it, I would check how often outages interrupt essential care at the other 20 clinics.'
 
