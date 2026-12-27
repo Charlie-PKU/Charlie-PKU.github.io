@@ -344,6 +344,111 @@ const fullCase=mock('World Bank',0,'WBG YPP · Full-length case rehearsal',bank[
 const paperTest=mock('IMF',4,'IMF EP · Critical commentary',
 'Choose one of the two working papers below. In a short note of roughly 1½–2 pages, summarize the question, design and findings. Prioritize one threat to interpretation, propose a feasible test and explain what changes for policy. Identify the paper you chose. This exercise adapts a historical format.',
 'Choose a paper to see the relevant sample after submission.',[['Explain the question','question|stud|examin|estimate'],['Describe the design','sample|data|survey|firm|regress'],['State a finding','find|result|estimate|loss'],['Critique inference','bias|assum|concern|select|causal'],['Connect a test to policy','test|check|compar|policy|robust']],{min:90,papers:true})
+const readings={
+ prices:['IMF · World Economic Outlook, October 2026','https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026'],
+ markets:['IMF · Global Financial Stability Report, October 2026','https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial-stability-report-october-2026'],
+ budget:['IMF · Fiscal Monitor, October 2025','https://www.imf.org/en/Publications/FM/Issues/2025/10/07/fiscal-monitor-october-2025'],
+ aging:['IMF · World Economic Outlook, April 2025, Chapter 2','https://www.imf.org/en/publications/weo/issues/2025/04/22/world-economic-outlook-april-2025'],
+ gas:['World Bank · Commodity Markets Outlook in eight charts, 2026','https://blogs.worldbank.org/en/developmenttalk/the-commodity-markets-outlook-in-eight-charts4'],
+ trade:['World Bank · Global trade growth, AI and trade policy, 2026','https://blogs.worldbank.org/en/developmenttalk/global-trade-defies-expectations'],
+ jobs:['World Bank · The Global Jobs Challenge','https://www.worldbank.org/en/research/publication/global-jobs-challenge'],
+ debt:['World Bank · International Debt Report 2025 findings','https://www.worldbank.org/en/news/press-release/2025/12/03/developing-countries-debt-outflows-hit-50-year-high-during-2022-2024'],
+ growth:['World Bank · World Development Report 2024','https://www.worldbank.org/en/publication/wdr2024']
+}
+const rotation={panel:[],oral:[],mail:[],note:[]}
+function field(track,source,title,task,answer,term,meaning,criteria){
+ const mode=track==='note'?0:track==='mail'?3:1
+ const instruction=mode===0?'Write a 55–80 word policy note.':mode===3?'Write a 55–85 word email with a subject line.':'Answer the panel in plain English.'
+ const targets=criteria.split(';').map(pair=>pair.split('='))
+ const index=mock(readings[source][0].split(' · ')[0],mode,title,task+'\n\n'+instruction+' This is a hypothetical scenario.',answer,targets,{reading:source,term,meaning})
+ rotation[track].push(index)
+}
+field('oral','prices','The first inflation reading',
+'Fuel prices rise 25%. Headline inflation reaches 7%, core inflation stays at 3% and demand is weak. Should the central bank raise rates? Follow-up: wage settlements begin tracking headline inflation.',
+'I would first check inflation expectations. A one-off fuel shock raises headline inflation, but weak demand and stable core inflation suggest limited pressure elsewhere. Higher rates cannot produce oil and could depress spending. If wage settlements start tracking headline inflation, firms may pass higher costs into other prices. I would monitor services inflation and consider tightening if the pressure persists.',
+'Second-round effects','An initial price shock feeds into wages and prices elsewhere. A higher price level alone need not imply persistently higher inflation.',
+'Distinguish headline from core=core|underlying;Discuss demand=demand|spending|output;Trace wage feedback=wage|salary;Give a policy trigger=expectation|persist|service')
+field('panel','markets','A run on a solvent bank',
+'Depositors withdraw 12% of balances in two days. The bank holds long-term government bonds whose market value has fallen. What must supervisors establish before recommending action? What if the same shock hits several banks?',
+'I would separate a cash shortage from a capital shortfall. Compare near-term withdrawals with available cash and eligible collateral, then value the bond portfolio under stress. A solvent bank may need temporary liquidity against collateral. An insolvent one needs a resolution assessment. If many banks sell bonds together, falling prices can spread losses. I would map common holdings and test further deposit outflows.',
+'Fire sale','Forced sales can depress market prices and trigger losses at other institutions holding the same assets.',
+'Assess liquidity=cash|liquid;Assess solvency=capital|solven;Explain bond exposure=bond|yield;Trace contagion=common|spread|fire sale|contag|system')
+field('mail','gas','The LNG contract question',
+'The utility buys 60% of its liquefied natural gas at a fixed price and 40% on the spot market. Both prices initially equal $10 per unit. Spot gas jumps to $25. Email the finance lead with the new average cost, one caveat and a data request.',
+'Subject: Gas procurement costs after the spot price jump\n\nThe average cost rises to $16 per unit, up 60%, if the purchase mix stays fixed. The contracts still cover most deliveries, so the full spot increase will not immediately reach consumers. Could you confirm contracted volumes and expiry dates by Friday? We need those figures to estimate next quarter’s exposure.',
+'Spot exposure','The spot price applies to purchases for prompt delivery. The weighted price here is 0.6 × $10 + 0.4 × $25 = $16. A long-term contract is fixed-price only if its terms say so.',
+'Compute the blended cost=16|sixteen;Identify the contract share=contract|fixed;State an assumption=mix|volume|share|assum;Request evidence=confirm|provide|send|request|could you')
+field('note','gas','When gas prices reach farms',
+'Imported natural gas doubles in price before planting season. Explain how this could affect food prices even if diesel costs are unchanged. Recommend a targeted response and identify one risk.',
+'Gas is a major input in nitrogen fertilizer production. Higher fertilizer prices could lead farmers to apply less, reducing yields and raising food prices after harvest. I would offer temporary input vouchers to smallholders before planting. If dealers face supply constraints, vouchers could push up prices instead. Monitor local inventories and retail margins before expanding the programme.',
+'Input cost pass-through','A rise in the cost of one input can move through several markets. Inventories, import contracts and the planting calendar affect the timing.',
+'Link gas to fertilizer=fertili|nitrogen|ammonia;Explain the harvest channel=yield|harvest|output|production;Target support=smallholder|target|voucher|poorer;Identify a constraint=supply|inventory|inventories|leakage|risk|shortage')
+field('oral','growth','Beyond factory construction',
+'A middle-income economy has doubled industrial investment, but output per worker is flat. The minister proposes another tax holiday. Give an alternative and explain how you would evaluate it.',
+'I would first check whether firms use their existing machinery effectively. If managers lack technical skills, another tax holiday could buy more idle capacity. I would pilot supplier partnerships with foreign firms and train production managers to adopt proven methods. Compare output per worker and defect rates with similar firms entering later. Expand only if gains persist after support ends.',
+'Technology diffusion','Existing production methods spread across firms through workers, suppliers and learning. Buying equipment does not ensure effective use.',
+'Explain weak productivity=productiv|output|capacity;Discuss adoption=adopt|method|skill|technology;Propose a mechanism=partner|train|supplier|pilot;Evaluate results=compare|test|monitor|track')
+field('panel','prices','An oil exporter faces a windfall',
+'Oil receipts unexpectedly rise by 4% of GDP for one year. The cabinet wants a permanent public wage increase. Advise the finance minister. How would your advice change if the economy were in recession?',
+'I would avoid financing permanent payroll commitments with temporary oil revenue. Save part of the windfall as a buffer and retire expensive debt. If demand is depressed, accelerate maintenance projects that can finish quickly or provide temporary transfers. I would check the non-oil primary balance and stress-test the budget against a lower oil price before accepting any recurring cost.',
+'Non-oil primary balance','Government revenue excluding oil minus spending excluding interest. It helps show the underlying fiscal position when oil receipts swing.',
+'Separate permanent and temporary flows=permanent|recurring;Build fiscal space=save|debt|buffer;Respond to recession=demand|recession|stimulus|transfer;Test resilience=stress|lower oil|non.oil|scenario')
+field('mail','debt','The borrowing headline',
+'A country receives $900m in external loan disbursements, repays $700m in principal and pays $300m in interest. A draft release says external borrowing added $900m in net resources. Email the country director with the correction and a verification request.',
+'Subject: Please correct the external financing figure\n\nGross disbursements were $900m. After principal repayments, net borrowing was $200m. Including interest payments leaves a net transfer of negative $100m to the country. I recommend reporting both measures to avoid overstating available resources. Could the debt office confirm that the three flows cover the same borrowers and reporting period before publication?',
+'Net transfer on debt','Subtract principal repayments and interest from disbursements. Net borrowing deducts principal only. The result depends on the reporting perimeter.',
+'Compute net borrowing=200;Compute net transfer=100;Clarify direction=negative|outflow|paid more|minus|−|-[ $]*100;Verify coverage=confirm|verify|check|period')
+field('note','budget','A spending review under pressure',
+'The ministry must save 1% of GDP. A uniform cut would reduce medicine purchases and administrative spending equally in percentage terms. Recommend a different approach, give one implementation risk and specify an outcome to track.',
+'I would protect essential medicines and review procurement contracts before imposing equal cuts. Compare unit prices across hospitals and consolidate orders where suppliers can compete. Savings may take time, so phase the adjustment and identify temporary administrative savings. Monitor stockouts alongside spending to ensure that lower costs do not come at the expense of patient access.',
+'Spending efficiency','Compare outcomes achieved with the resources used. A smaller budget alone says little about efficiency.',
+'Protect a service=medicine|health|patient;Identify savings=procurement|price|contract|admin;Name a constraint=time|delay|supplier|risk|capacity;Measure performance=stockout|access|monitor|track')
+field('oral','trade','A surge in chip exports',
+'Electronics exports rise 40%, but most components are imported and assembly is automated. Can the government claim that the AI boom has raised domestic incomes by 40%? Name two indicators and one counterfactual.',
+'No. Gross exports include imported components, and automated assembly may employ few workers. I would estimate domestic value added and track real wages or payroll in exposed districts. Compare those districts with similar places less exposed to AI demand, checking pre-existing trends and exchange rate movements. A rise in exports alone cannot tell us how gains were distributed.',
+'Domestic value added','The portion of production value generated at home. Gross exports can include substantial foreign inputs.',
+'Distinguish gross flows=import|foreign;Measure domestic value=value.added|domestic content;Track household gains=wage|payroll|earnings|income;Give a comparison=compare|counterfactual|less exposed|control')
+field('panel','markets','When safe assets become hard to sell',
+'A leveraged fund owns government bonds financed overnight. Yields rise and lenders demand more collateral. Trace the feedback loop. How could this affect public debt auctions? Give one early warning indicator.',
+'Rising yields reduce bond prices. A margin call forces the fund to find cash or sell securities. If several funds unwind together, sales depress prices further and trigger more calls. Dealers may then have less capacity to bid at government auctions, raising borrowing costs. I would monitor funding haircuts and auction bid coverage together.',
+'Margin call','A request for additional collateral after a position loses value or required margins rise. Leverage can turn price changes into forced sales.',
+'Explain inverse price movement=price|valuation;Explain collateral pressure=margin|collateral;Show the feedback loop=sell|sale|unwind;Monitor auction or funding stress=haircut|coverage|bid|spread')
+field('mail','jobs','Training places versus jobs',
+'The labour ministry claims that a training programme created 8,000 jobs because 8,000 graduates found work. Write to the programme manager. Explain what is missing and suggest a feasible evaluation if next year’s course is oversubscribed.',
+'Subject: Measuring the employment impact of training\n\nThe 8,000 placements are encouraging, but some graduates would have found work without the programme. Could we allocate scarce places by lottery among eligible applicants next year? Comparing employment and earnings across both groups six months later would estimate the effect of an offer. Please confirm whether we can follow unsuccessful applicants as well.',
+'Additionality','The outcomes attributable to the programme above what would have happened anyway. Placement counts alone cannot establish it.',
+'Distinguish placement from impact=without|anyway|counterfactual;Use a fair comparison=lottery|random|comparison;Choose a labour outcome=earnings|employment|wage;Request a next step=confirm|please|could|request')
+field('note','prices','Household inflation gaps',
+'Food prices rise 12%. Food represents 50% of spending for poorer households and 20% for richer ones. Other prices are unchanged. Calculate both inflation rates using fixed baskets. Recommend a response and state one limitation.',
+'Food adds 6 percentage points to inflation for poorer households and 2.4 points for richer ones. With other prices unchanged, these are also their inflation rates. I would target temporary transfers to the most exposed families. Fixed spending weights ignore substitution toward cheaper foods, so I would monitor diet quality as well as average prices.',
+'Cost-of-living exposure','Multiply the initial budget share by the price change. The inflation gap is 3.6 percentage points, not 3.6 percent of the richer group’s rate.',
+'Calculate the first rate=6|six;Calculate the second rate=2[.]4;Explain the limitation=substitut|basket|weight;Propose support=transfer|support|target|voucher')
+field('oral','aging','An ageing workforce',
+'The working-age population is projected to shrink by 1% annually. Must GDP fall by 1%? Explain two offsets and one equity concern with raising the retirement age.',
+'Output depends on employment, hours and productivity. Better health and flexible hours could raise participation among older workers, while training and better equipment could increase output per hour. A uniform retirement age may penalize people in physically demanding occupations who cannot work longer. I would examine healthy life expectancy and participation by occupation before recommending a phased reform.',
+'Labour force participation','The share of a specified population that is employed or actively seeking work. Population size alone does not determine hours worked.',
+'Discuss participation=participat|employment;Explain productivity=productiv|output per;Identify unequal exposure=physical|occupation|manual|health;Request evidence=examine|compare|estimate|check|measure')
+field('panel','gas','Storage and the oil futures curve',
+'Spot crude costs $85 per barrel. A six-month futures contract trades at $78. A colleague says this guarantees cheaper fuel in six months. Explain the error and what a refinery should investigate before drawing down inventories.',
+'The curve is in backwardation. A high spot price may reflect the immediate value of holding scarce physical oil. Futures prices also reflect financing, storage and risk premia, so they do not guarantee the future spot price. Before drawing down stocks, I would check delivery lead times and the cost of a refinery shutdown if replacement cargoes arrive late.',
+'Backwardation','The near price exceeds the longer-dated futures price. Physical availability today can be valuable even when later delivery is cheaper.',
+'Identify the curve=backwardation|spot.*higher|spot.*above;Explain scarcity=scarce|scarcity|immediate|convenience;Explain pricing uncertainty=risk|premium|premia|storage;Check operational risk=delivery|shutdown|cargo|lead time')
+field('mail','markets','A pension fund needs cash',
+'A pension fund has more assets than liabilities but must post cash collateral tomorrow. Most assets are illiquid. Email the supervisor explaining the risk and requesting two data items for a stress test.',
+'Subject: Urgent liquidity check for the pension fund\n\nThe fund may be solvent but unable to meet tomorrow’s margin call. Forced sales could depress prices and transmit losses to other investors. Please send the schedule of cash collateral due and the value of unencumbered liquid assets by noon. We can then test whether the fund can withstand a second call without selling long-term holdings.',
+'Liquidity mismatch','Payments become due faster than assets can be converted to cash at reasonable prices. Solvency and liquidity are different tests.',
+'Distinguish solvency from cash=solven;Trace forced sales=forced|selling|sale;Request obligations=collateral|margin;Request available assets=liquid assets|unencumbered|cash buffer')
+field('note','trade','A tariff deadline distorts the data',
+'Imports surge 18% in the month before a tariff takes effect. The central bank interprets this as evidence of overheating. Offer another explanation, two checks and a conditional recommendation.',
+'Firms may be bringing purchases forward to avoid the tariff. Compare imports of affected products with exempt goods, then check whether inventories rise while final sales remain stable. I would avoid tightening policy on a single trade release. If domestic sales and underlying inflation also accelerate after the deadline, the case for tightening would strengthen.',
+'Front-loading','Purchases move to an earlier period in anticipation of a policy change. This can temporarily inflate growth and depress it later.',
+'Explain timing=forward|front.load|early|advance;Use a comparison=compare|exempt|unaffected;Check demand=inventory|inventories|sales;Make the recommendation conditional=if|until|unless|conditional')
+function fieldNote(r){
+ if(!r.reading)return ''
+ const [name,url]=readings[r.reading]
+ return '<section><b>'+esc(r.term)+'</b><p>'+esc(r.meaning)+'</p><a href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(name)+' ↗</a><p class="muted">The source provides background. All case figures and interview prompts are original simulations.</p></section>'
+}
+
 const hiringGuides=[
 ['WBG YPP','https://www.worldbank.org/ext/en/careers/talent-programs/young-professionals-program','The process may include recorded video, stream assessments, a virtual job try-out and a 45–50 minute panel. The assessment centre combines a group case and joint presentation (about 45 minutes) with an individual reflection (about 15 minutes). No universal referee report is listed. Practise naming the trade-off, what a teammate changed in your thinking and what you would verify.',[grid,inclusion,wbVoice,fullCase]],
 ['IMF EP','https://www.imf.org/-/media/files/about/careers/economist-program/economist-program-downloadable-brief.pdf','The 30–40 minute preliminary interview includes research and economics. Prepare for macro policy and behavioural questions at the panel. The current brief confirms a 90-minute writing test. A historical guide described choosing one of three papers for a short summary and critique. Our optional version offers two. The paper you submit for review is a separate assessment.',[research,macro,paperTest]],
@@ -528,7 +633,7 @@ function reviewLesson(r){
  r.mode===1&&/tell us about|time when|describe a time|colleague|mistake|conflict|priorities/i.test(r.prompt)?['Situation → Task → Action → Result','Keep the setup short. Explain what you personally checked or decided and how the outcome changed.','My role was ___. I checked ___ because ___. As a result, ___.']:
  r.mode===1?['Main point → Mechanism → Evidence → Caveat','Answer aloud before reading the example. Give one reason and one condition that would change your answer.','My main point is ___. The mechanism is ___. I would reconsider if ___.']:
  ['Recommendation → Evidence → Risk → Next step','Lead with a decision. Explain one number and respond to the strongest reason to disagree.','I recommend ___ because ___. The main risk is ___. To manage it, we should ___.']
- return '<details class="studyNote"><summary>Study note · '+esc(r.title)+'</summary><div class="lesson"><div class="spread wrap"><h3>01 · Practise aloud</h3><button type="button" aria-controls="pitchText" aria-expanded="true" onclick="toggleModels(this)">Hide answer</button></div><section><p class="cues">'+cue+'</p><div id="pitchText" class="originalText">'+esc(exemplar(r))+'</div></section><h3>02 · Check your reasoning</h3><p>'+esc(r.key)+'</p><p>'+tip+'</p><h3>03 · Try it from memory</h3><p>'+pattern+'</p></div></details>'
+ return '<details class="studyNote"><summary>Study note · '+esc(r.title)+'</summary><div class="lesson"><div class="spread wrap"><h3>01 · Practise aloud</h3><button type="button" aria-controls="pitchText" aria-expanded="true" onclick="toggleModels(this)">Hide answer</button></div><section><p class="cues">'+cue+'</p><div id="pitchText" class="originalText">'+esc(exemplar(r))+'</div></section><h3>02 · Check your reasoning</h3>'+fieldNote(r)+'<p>'+esc(r.key)+'</p><p>'+tip+'</p><h3>03 · Try it from memory</h3><p>'+pattern+'</p></div></details>'
 }
 
 function caseHelp(r){
@@ -622,7 +727,7 @@ function analyse(r){
  const lines=r.update?renderPhase(r.pitch,0)+renderPhase(r.reflection,1):renderParts(parts)
  const ratio=checks.filter(x=>x[1]).length/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
  const fit=r.update&&!r.full?words(r.pitch||"")>=45&&words(r.pitch||"")<=65&&words(r.reflection||"")>=35&&words(r.reflection||"")<=55:n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
- const action=r.targets?checks.at(-1)[1]:r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:r.mode===3?/^subject\s*:/im.test(a):/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
+ const action=r.mode===3?/^subject\s*:/im.test(a):r.targets?checks.at(-1)[1]:r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
  const metrics=[],add=(title,max,val,hint)=>metrics.push([title,max,Math.min(max,Math.max(0,Math.round(val))),hint])
  if(r.quiz)add('Listening',15,15*correctCount(r)/r.quiz.length,correctCount(r)+' of '+r.quiz.length+' correct')
  if(r.items)add('Reasoning',30,itemHits(r)*10,'Three original practice items')
@@ -630,7 +735,7 @@ function analyse(r){
  add('Key points',cap,cap*ratio*Math.min(1,n/24)-bad*3,'Topic matches and factual checks below')
  add('Structure',15,scale*(5+(seen.size>=(r.compact&&r.quiz?2:3)?5:0)+(/\b(but|then|because|therefore|however|while|so|if|since|first|although|as a result)\b/i.test(a)?5:0)),'Distinct sentences and links between ideas')
  add('Clarity',15,scale*(15-3*clarityFlags-2*long),'Sentence length, vague wording and repetition')
- add(r.index===7?'Outcome':r.targets?'Follow-through':r.mode===3?'Subject':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.targets?checks.at(-1)[0]:r.mode===3?'Include a subject line':'Give a next step or policy implication')
+ add(r.index===7?'Outcome':r.mode===3?'Subject':r.targets?'Follow-through':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.mode===3?'Include a subject line':r.targets?checks.at(-1)[0]:'Give a next step or policy implication')
  if(r.voice&&wpm)add('Delivery',20,scale*(20-(wpm<85||wpm>185?5:0)-Math.min(9,d.pauses*2)-filler),wpm+' words/min · '+d.pauses+' pauses ≥ 1.2 s · Volume-based estimate only')
  else add('Concision',20,scale*(20-4*repeat-3*filler-2*long-(fit?0:7)),r.update&&!r.full?'Separate targets for pitch and reflection':n+' words'+(limit?' · Target '+limit[0]:'')+(r.voice?' · Text only':''))
  return {metrics,checks,lines,total:r.voice&&!n?null:metrics.reduce((v,m)=>v+m[2],0)}
@@ -847,7 +952,15 @@ function completedOn(d){
  rows.find(r=>r.date===when&&r.daily==null&&attempted(r)&&(r.index===schedule(d)||(d===firstDay&&r.index===2)))
 }
 const shortStart=Date.UTC(2026,11,26)/86400000,shortEnd=Date.UTC(2027,2,26)/86400000,summer=Date.UTC(2027,5,1)/86400000
-const compactSaturdays=[grid,adbTest,aiibCase,unTest,inclusion,...tracks[0].slice(1),...tracks[3].slice(2)]
+function mixTasks(base,added,positions){
+ const pool=base.slice()
+ added.forEach((id,i)=>pool.splice(positions[i],0,id))
+ return pool
+}
+const compactSaturdays=mixTasks([grid,adbTest,aiibCase,unTest,inclusion,...tracks[0].slice(1),...tracks[3].slice(2)],rotation.note,[2,4,6,8])
+const fieldPanels=mixTasks([tracks[1][0],macro,adbVoice,wbVoice,...tracks[1].slice(1)],rotation.panel,[3,5,7,9])
+const fieldOrals=mixTasks([research,...tracks[6]],rotation.oral,[0,2,4,6])
+const fieldMails=mixTasks(tracks[2],rotation.mail,[1,3,5,7])
 function sessionTask(i,d=day()){
  const q=bank[i],w=weekday(d)
  if(q.simulation)return q
@@ -889,8 +1002,9 @@ function daily(d=day()){
  if(n===0)return schedule(epoch)
  return audioIds[mod(n-1,audioIds.length)]
  }
- if(w===1&&n>0){const pool=[macro,adbVoice,wbVoice,...tracks[1].slice(1)];return pool[(n-1)%pool.length]}
- if(w===6){const pool=[research,...tracks[6]];return pool[n%pool.length]}
+ if(w===1)return fieldPanels[n%fieldPanels.length]
+ if(w===2)return fieldMails[n%fieldMails.length]
+ if(w===6)return fieldOrals[n%fieldOrals.length]
  if(w===3)return real[mod(n*3,real.length)]
  return tracks[w][mod(n,tracks[w].length)]
 }
@@ -1007,7 +1121,7 @@ async function review(id,auto=false,refresh=false){
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  ${t&&r.voice?'<small>Suggested edits · Check against audio</small>':''}${t&&!r.voice?'<details><summary>Original submission</summary><div class="answer">'+esc(t)+'</div></details><small>Suggested edits · <del>Cut</del> <ins>Add</ins></small>':''}<div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
- ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
+ ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':r.reading?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)}</div>
  ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}</section></div>
  ${r.quiz?'<details><summary>Listening · '+correctCount(r)+' / '+r.quiz.length+'</summary>'+itemReview(r)+'</details>':''}
