@@ -52,7 +52,7 @@ body{font-size:17px}
 .rubricGrid .check{color:#87450a;font-weight:600}
 .rubricGrid .hint{color:#66597a;font-size:14px;margin-top:5px}
 @media(max-width:760px){.rubricGrid{grid-template-columns:1fr}.rubricGrid b{flex-basis:7.3em}}
-</style>
+.review .proof{padding:4px 0;background:transparent;border:0;margin:0}.proof summary{font-size:16px}.proof blockquote{margin:8px 0;padding-left:10px;border-left:3px solid #9273b1;overflow-wrap:anywhere;white-space:pre-wrap}.proof p{margin:5px 0;color:#694420}.rubricGrid section{min-width:0}</style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
 const orgs=['World Bank','IMF','UN','ADB','AIIB'],modes=["Policy brief","Oral interview","Listening","Email","Referee report"]
@@ -632,7 +632,30 @@ function reviewQuestion(r){
  const papers=r.papers?[bank[5],bank[6]]:r.url?[r]:[]
  return '<details class="originalQ" open><summary>Original question</summary>'+(r.round?'<b>1 · Main question</b>':r.update?'<b>1 · Team pitch</b>':'')+'<p class="originalText">'+esc(r.prompt)+'</p>'+second+papers.map(x=>'<p><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+esc(x.title)+' ↗</a></p>').join('')+(r.listen?'<p>'+esc(r.listen)+'</p>':'')+(r.clip?'<details><summary>Source recording</summary>'+player(r,true)+'</details>':'')+questions+'<small>'+clockLabel(r.seconds||0)+' elapsed · '+(r.away||0)+' tab switches</small></details>'
 }
-const inflationAnswer='I would hold rates steady for now, assuming inflation expectations remain anchored. Fuel prices have pushed headline inflation up to 7%, but core inflation is still at 3% and demand is weak. Raising rates could hurt spending without addressing the source of the fuel shock.\n\nThe wage news makes me more cautious. I would check whether workers are catching up once or whether pay deals repeatedly follow past inflation. If labour costs outpace productivity and services inflation stays high, I would consider raising rates.'
+const inflationAnswer='I would hold rates steady for now, assuming inflation expectations remain anchored. Fuel prices have pushed headline inflation up to 7%, but core inflation is still at 3% and demand is weak. This suggests limited pressure outside energy. Raising rates could hurt spending without addressing the source of the fuel shock.\n\nThe wage news makes me more cautious. I would check whether workers are catching up once or whether pay deals repeatedly follow past inflation. If wages outpace productivity, unit labour costs rise. Firms may raise prices to protect profit margins, making inflation more persistent. If services inflation stays high, I would consider raising rates.'
+function inflationReading(){
+ const groups=[
+ ['IMF · Start here',[
+ ['Soaring Inflation Puts Central Banks on a Difficult Journey','IMF Blog · 2022','When should a central bank look through a supply shock?','blogs/articles/2022/08/01/blog-soaring-inflation-puts-central-banks-on-a-difficult-journey-080122'],
+ ['Crisis and Monetary Policy','Gita Gopinath · Finance & Development · 2023','How do expectations and second-round effects change the policy response?','publications/fandd/issues/2023/03/crisis-and-monetary-policy-gita-gopinath']]],
+ ['English papers · 5',[
+ ['The Wage Price Spiral','Blanchard · QJE · 1986','How can staggered wage and price adjustments prolong an initial shock?','10.2307/1885696'],
+ ['Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market','Kilian · AER · 2009','What caused oil prices to rise?','10.1257/aer.99.3.1053'],
+ ['The Macroeconomic Effects of Oil Supply News: Evidence from OPEC Announcements','Känzig · AER · 2021','How can supply news move prices before production changes?','10.1257/aer.20190964'],
+ ['Inflation Expectations and Firm Decisions: New Causal Evidence','Coibion, Gorodnichenko & Ropele · QJE · 2020','How do firms respond when their inflation expectations change?','10.1093/qje/qjz029'],
+ ['Optimal Monetary Policy during a Cost of Living Crisis','Olivi, Sterk & Xhani · AER · 2026','Which prices matter when households buy different baskets?','10.1257/aer.20240338']]],
+ ['Chinese papers · 6',[
+ ['Imported inflation, price divergence and monetary policy','Zhu, Che & Li · Management World · 2024 · University summary','How can producer and consumer prices diverge?','https://www.swufe.edu.cn/info/1049/49372.htm'],
+ ['Structural inflation and the formation of inflation expectations','Zhang & Tian · Economic Research Journal · 2020 · University record','Which relative price changes shape expectations?','https://sf.ruc.edu.cn/xzyj/cjsx/xslw/xslw_2020/128585d90426417c80956704e28f527c.htm'],
+ ['Inflation expectations and information stickiness in the news','Zheng et al. · The Journal of World Economy · 2023','How quickly do expectations respond to news?','https://sjjj.magtech.com.cn/CN/Y2023/V46/I4/60'],
+ ['Monetary policy, exchange rates and the changing drivers of inflation','Chen, Long & Yao · The Journal of World Economy · 2018','How does exchange-rate pass-through change over time?','https://sjjj.magtech.com.cn/CN/Y2018/V41/I4/3'],
+ ['From farm to market: What drives food prices?','Yang & Xu · China Economic Quarterly · 2015 · PDF','Where in the supply chain do prices rise?','https://ccj.pku.edu.cn/Article/DownLoad?id=110350825&type=ArticleFile'],
+ ['External resource prices and industrial inflation in China','Su, Qu & Chen · Journal of Finance and Economics · 2015','Find the discussion of first- and second-round effects in China.','https://qks.sufe.edu.cn/J/j00001/Article/Full/A160824011653']]]
+ ]
+ const link=(url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>'
+ return groups.map(([group,list],i)=>'<details><summary>'+group+'</summary>'+(i===2?'<p>English topic labels. Links open Chinese sources.</p>':'')+list.map(([name,by,focus,path])=>'<p>'+link([ 'https://www.imf.org/en/','https://doi.org/',''][i]+path,name)+(i===0?' · '+link('https://www.imf.org/zh/'+path,'Chinese'):'')+'<br>'+esc(by)+'<br><i>'+esc(focus)+'</i></p>').join('')+'</details>').join('')
+}
+
 function inflationLesson(r){
  return `<details class="studyNote"><summary>Study note · From fuel prices to interest rates</summary>
  <div class="lesson">
@@ -666,7 +689,7 @@ function inflationLesson(r){
  <p id="pitchText" class="originalText">${esc(inflationAnswer)}</p>
  <details><summary>Quick check · Fuel stays at $125. Has it become cheaper?</summary><p>No. Its price level is unchanged and its annual inflation rate is zero. The earlier increase has dropped out of the annual comparison.</p></details>
  <details><summary>Quick check · Would a single 7% wage deal force a rate rise?</summary><p>No. Check whether it is a one-time catch-up, what happened to productivity and margins, and whether firms expect to raise prices repeatedly.</p></details>
- <h3>06 · Read further</h3>
+ <h3>06 · Read further</h3>${inflationReading()}
  <p><a target="_blank" rel="noopener" href="https://www.stlouisfed.org/on-the-economy/2023/may/components-key-inflation-measures-say-future-inflation">St. Louis Fed · Headline and core measures ↗</a><br>
  <a target="_blank" rel="noopener" href="https://www.bankofengland.co.uk/monetary-policy-report/2026/may-2026">Bank of England · How energy shocks spread ↗</a><br>
  <a target="_blank" rel="noopener" href="https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202501_02~05fb781826.en.html">ECB · Negotiated wages and catch-up ↗</a></p>
@@ -744,6 +767,82 @@ function toggleModels(button){
 }
 const alternativeGrid='We recommend upgrading the existing transmission network to protect industrial production. The projected 30% reduction in industrial outages could help firms avoid costly production stops. The project would leave no reserve for cost overruns, so we would proceed only if the utility can secure a fixed price within budget.\n\nI initially assumed all 70 clinics depended entirely on the grid. Knowing that 50 have reliable backup strengthens my preference for transmission. Before confirming it, I would check how often outages interrupt essential care at the other 20 clinics.'
 
+// Score from saved text at read time. Never rewrite a historical submission.
+function interviewEvidence(r,a,checks){
+ const units=a.trim().split(/(?<=[.!?])\s+|\n+/).filter(Boolean)
+ const spans=units.flatMap((s,i)=>[s,units.slice(i,i+2).join(' '),units.slice(i,i+3).join(' ')])
+ const inflation=r.index===rotation.oral[0]
+ function best(label,grade,tip){
+  let mark=0,quote=''
+  for(const raw of spans){
+   const s=raw.toLowerCase().replace(/[’]/g,"'")
+   const v=grade(s)
+   if(v>mark||v===mark&&raw.length<quote.length){mark=v;quote=raw}
+  }
+  return {label,mark,quote,tip}
+ }
+ const reason=/\b(because|since|therefore|so|thus|implies|suggests|as a result|which|would|could|risk|means|if|given|reflects|otherwise|led to|resulted in|to avoid)\b/
+ const stance=/\b(?:i|we|bank|committee|policy makers|policymakers)\b.{0,55}\b(?:hold|keep|wait|pause|raise|hike|increase|tighten|cut|leave|maintain|delay|avoid|refrain|recommend|look through|unchanged)\b|\b(?:hold|keep|leave|raise|hike|cut) (?:interest |policy )?rates?\b/
+ const trigger=/\b(if|unless|provided|once|until|conditional on|as long as|should .{1,24} rise)\b/
+ const response=/\b(tighten(?:ing)?|hike|raise|raising|increase|increasing|reconsider|change (?:my|our) (?:view|recommendation)|rate hike|higher rates)\b/
+ const decision=best(inflation?'Initial rate decision':'Answer the question',s=>{
+  if(inflation){
+   if(!stance.test(s)||/^(?:i |we )?(?:would |should )?(?:raise|hike|increase|tighten).{0,45}\bif\b/.test(s)||/should the central bank raise rates\?/.test(s)||/^(if|once|unless) /.test(s)&&!/\b(now|initially|for now|at first)\b/.test(s))return 0
+   return /weak|slack|fuel|temporary|supply|anchored|core|persistent|risk/.test(s)&&reason.test(s)?10:5
+  }
+  if(!/\b(i|we|my|recommend|propose|should|would|suggest|advise|conclude)\b/.test(s)||words(s)<5)return 0
+  return reason.test(s)&&words(s)>=12?10:5
+ },inflation?'State your initial rate choice and give a reason.':'Give a direct answer and support it with a reason or result.')
+ const items=inflation?[
+ best('Headline vs. core',s=>{
+  if(!/\b(core|underlying)\b/.test(s))return 0
+  if(!/headline|overall|all.items|total inflation|fuel|energy/.test(s))return 2
+  if(/core (?:inflation )?(?:at |is |reaches )?(?:7%|seven percent)/.test(s))return 2
+  const gap=/stable|steady|flat|unchanged|remain|still|stays?|lower|gap|diverg|exclud|while|but|whereas/.test(s)
+  const cause=/(fuel|oil|energy).{0,45}(push|rais|driv|lift|explain|increas|boost)|driven by (fuel|oil|energy)|supply shock|energy.driven/.test(s)
+  const inference=/limited pressure|concentrated|not (?:yet )?(?:broad|general|widespread)|little (?:evidence|sign)|has(n't| not) spread|contained|narrow|rather than|not spread|no sign of broad/.test(s)
+  return gap&&cause&&inference?10:gap&&(cause||inference)?8:cause?6:gap?4:2
+ },'Explain why the fuel shock can lift headline inflation while stable core suggests limited spread.'),
+ best('Weak demand',s=>{
+  if(!/demand|spending|slack|output gap|consumption/.test(s))return 0
+  const weak=/weak|slack|subdued|negative output gap|soft demand|fragile/.test(s)
+  const effect=/(rais|tighten|hik|higher rates|borrowing costs).{0,75}(hurt|weigh|weaken|depress|dampen|reduc|slow|cut|lower|discourage|suppress|contract)|harder to (raise|pass)|limited pricing power/.test(s)
+  const trade=/cannot|can't|without addressing|without fixing|does not|won't|little to|unable to/.test(s)&&/supply|fuel|oil|energy/.test(s)
+  return effect&&weak&&trade?10:effect&&weak?8:effect?6:weak&&stance.test(s)&&reason.test(s)?4:2
+ },'Explain how tighter credit could depress spending while doing little to increase fuel supply.'),
+ best('Wage feedback',s=>{
+  if(!/\b(wages?|pay|salar(?:y|ies)|labou?r costs?)\b/.test(s))return 0
+  if(!/cost|margin|price|productivity/.test(s))return 2
+  const cost=/((wage|pay|salar).{0,85}(cost|margin)|labou?r costs?|unit costs?)/.test(s)
+  const pass=/(?:firm|business|compan|employer|producer|cost|wage|pay).{0,100}(?:pass.{0,40}(?:on|through|consumer|price|customer)|(?:raise|increase|push up|lift|hike|higher|feed (?:back )?into) .{0,30}prices|prices (?:rise|increase))/.test(s)&&!/(cannot|can't|will not|won't|do not|never) (raise|pass|increase)/.test(s)
+  const spread=/persist|prolong|beyond (?:fuel|energy)|broader|spiral|further wage|another round|spread|sustain inflation/.test(s)
+  const limit=/productivity|profit margins|absorb|pricing power/.test(s)
+  if(!/wages?|pay|salar/.test(s))return 0
+  return pass&&cost&&spread&&limit?10:pass&&cost&&spread?8:pass?6:cost?4:2
+ },'Link pay to unit costs, price increases and persistence. Consider productivity or margins.'),
+ best('Policy trigger',s=>{
+  const indicator=/expectations?|services? (?:prices?|inflation)|core inflation|wage growth|pay growth|unit labou?r costs/.test(s)
+  if(!indicator)return 0
+  const change=/unanchor|de.anchor|drift|rise|ris(es|ing)|accelerat|stay[s]? high|persist|outpac|exceed|broaden|above target|pick up/.test(s)
+  const link=/(?:if|once|unless|until|provided).{0,110}(?:expectation|service|core|wage|pay growth|labou?r cost)/.test(s)
+  if(!change||!link)return /watch|monitor|check/.test(s)?4:/expectations?|services? inflation/.test(s)?2:0
+  return trigger.test(s)&&response.test(s)&&!/\bshould the central bank\b/.test(s)?(/persist|medium.term|longer.term|repeated|stays? high|unanchor|outpace|sustained/.test(s)?10:8):6
+ },'Specify which sustained change would make you reconsider the rate decision.')
+ ]:checks.map(([label,hit],i)=>best(label,s=>{
+  if(!hit||!points(r,s)[i]?.[1])return 0
+  const detail=/\d|percent|compared|instead|however|although|but|after|before|evidence|result|found|verified|checked|measured|tested|observed|data|example|when|changed/.test(s)
+  if(words(s)<6||r.prompt.toLowerCase().includes(s))return 2
+  return reason.test(s)&&detail&&words(s)>=15?10:reason.test(s)?6:detail?4:2
+ },'Support this point with reasoning and concrete evidence.'))
+ return {items,decision,units}
+}
+function depthGuide(e,metrics){
+ const {items,decision}=e
+ const hints={Structure:'Sequence & links',Clarity:'Precision & length',Delivery:'Pace, pauses & fillers',Concision:'Length & repetition'}
+ const row=({label,mark,quote,tip})=>'<details class="proof"><summary>'+esc(label)+' · '+mark+'/10</summary>'+(quote?'<blockquote>'+esc(quote)+'</blockquote>':'<p>No supporting passage detected.</p>')+(mark<10?'<p>'+esc(tip)+'</p>':'')+'</details>'
+ return '<details class="rubric"><summary>Scoring guide · '+metrics[0][2]+'/40 for content</summary><div class="rubricGrid"><section><strong>Scoring weights</strong><div>Key points · 40 · Analysis depth</div><div>Follow-through · 10 · Decision & rationale</div>'+metrics.filter(x=>hints[x[0]]).map(([l,m])=>'<div>'+l+' · '+m+' · '+hints[l]+'</div>').join('')+'<div class="hint">Rule-based estimate. Select a point to see the evidence.</div></section><section><strong>Key points</strong>'+items.map(row).join('')+'<strong>Follow-through</strong>'+row(decision)+'</section></div></details>'
+}
+
 function analyse(r){
  const a=answerOf(r),n=words(a),checks=points(r,a),seen=new Set(),parts=a.split(/(?<=[.!?])(?=\s)|(?=\n)/),notes=[]
  let clarityFlags=0,bad=0,repeat=0,long=0,filler=0
@@ -797,7 +896,27 @@ function analyse(r){
  add(r.index===7?'Outcome':r.mode===3?'Subject':r.targets?'Follow-through':'Judgment',10,scale*(action?10:0),r.index===7?'State what changed':r.mode===3?'Include a subject line':r.targets?checks.at(-1)[0]:'Give a next step or policy implication')
  if(r.voice&&wpm)add('Delivery',20,scale*(20-(wpm<85||wpm>185?5:0)-Math.min(9,d.pauses*2)-filler),wpm+' words/min · '+d.pauses+' pauses ≥ 1.2 s · Volume-based estimate only')
  else add('Concision',20,scale*(20-4*repeat-3*filler-2*long-(fit?0:7)),r.update&&!r.full?'Separate targets for pitch and reflection':n+' words'+(limit?' · Target '+limit[0]:'')+(r.voice?' · Text only':''))
- return {metrics,checks,lines,total:r.voice&&!n?null:metrics.reduce((v,m)=>v+m[2],0)}
+ let evidence=null
+ if(r.mode===1&&n){
+  evidence=interviewEvidence(r,a,checks)
+  const {items,decision,units}=evidence
+  const set=(i,v)=>metrics[i][2]=Math.round(Math.max(0,Math.min(metrics[i][1],v)))
+  const content=items.reduce((sum,x)=>sum+x.mark,0)/Math.max(1,items.length)
+  set(0,content*4)
+  const lengthFactor=Math.min(1,n/35)
+  const logic=/\b(because|since|therefore|as a result|however|but|given|so|although|while|means|suggests)\b/i.test(a)
+  const sequence=/\b(if|unless|then|first|finally|initially|for now|next|instead|after|once|when|subsequently|in response)\b/i.test(a)
+  set(1,lengthFactor*((seen.size>=3?5:seen.size>=2?3:0)+(logic?5:0)+(sequence?5:0)))
+  set(2,lengthFactor*(15-10*clarityFlags/Math.max(1,units.length)-Math.min(5,repeat+long)))
+  metrics[3][0]='Follow-through'
+  set(3,decision.mark)
+  if(r.voice&&wpm){
+   const perMinute=60/Math.max(30,d.span)
+   set(4,lengthFactor*(20-Math.min(7,Math.max(0,95-wpm,wpm-180)/5)-Math.min(7,Math.max(0,d.pauses*perMinute-1)*1.5)-Math.min(6,filler*perMinute)))
+  }
+ }
+
+ return {metrics,checks,lines,evidence,total:r.voice&&!n?null:metrics.reduce((v,m)=>v+m[2],0)}
 }
 function score(r){let v=analyse(r).total;return (r.quiz?'Listening '+correctCount(r)+'/3 · ':'')+(v==null?'Transcript needed':v+' / 100')}
 function localWorker(){
@@ -1267,11 +1386,11 @@ async function review(id,auto=false,refresh=false){
  const r=rows.find(x=>x.id===id)
  if(!r)return page(1)
  if(!refresh){shell(1);viewId=id}
- const {total,metrics,checks,lines}=analyse(r),t=answerOf(r),sample=exemplar(r)
+ const {total,metrics,checks,lines,evidence}=analyse(r),t=answerOf(r),sample=exemplar(r)
  const markup=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
  <h2>${esc(r.title)}</h2>${reviewQuestion(r)}<div id="assessment">
  ${total==null?'<div class="gaps">Score pending · Waiting for your spoken answer.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
- ${compactRubric(total,metrics,checks)}
+ ${evidence?depthGuide(evidence,metrics):compactRubric(total,metrics,checks)}
  </div>${caseHelp(r)}<div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
  ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
  <button id="retrySpeech" onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
