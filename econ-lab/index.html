@@ -480,6 +480,7 @@ function mockResult(r){
 }
 
 function exemplar(r){
+ if(r.index===rotation.oral[0])return inflationAnswer
  if(r.papers)return r.paper?originals[r.paper]:originals[5]+String.fromCharCode(10,10)+originals[6]
  if(gridCase(r))return bank[grid].model
  if(r.model)return r.model
@@ -623,7 +624,56 @@ function reviewQuestion(r){
  const papers=r.papers?[bank[5],bank[6]]:r.url?[r]:[]
  return '<details class="originalQ" open><summary>Original question</summary>'+(r.update?'<b>1 · Team pitch</b>':'')+'<p class="originalText">'+esc(r.prompt)+'</p>'+second+papers.map(x=>'<p><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+esc(x.title)+' ↗</a></p>').join('')+(r.listen?'<p>'+esc(r.listen)+'</p>':'')+(r.clip?'<details><summary>Source recording</summary>'+player(r,true)+'</details>':'')+questions+'<small>'+clockLabel(r.seconds||0)+' elapsed · '+(r.away||0)+' tab switches</small></details>'
 }
+const inflationAnswer='I would hold rates steady for now, assuming inflation expectations remain anchored. Fuel prices have pushed headline inflation up to 7%, but core inflation is still at 3% and demand is weak. Raising rates could hurt spending without addressing the source of the fuel shock.\n\nThe wage news makes me more cautious. I would check whether workers are catching up once or whether pay deals repeatedly follow past inflation. If labour costs outpace productivity and services inflation stays high, I would consider raising rates.'
+function inflationLesson(r){
+ return `<details class="studyNote"><summary>Study note · From fuel prices to interest rates</summary>
+ <div class="lesson">
+ <h3>01 · What is the panel asking?</h3>
+ <p>The central bank has two decisions to make. Would you raise rates on the first news release? What would change your mind when the new pay agreements arrive?</p>
+ <dl>
+ <dt>Headline inflation reaches 7%</dt><dd>The price of the whole consumer basket is up 7% over the comparison period. Individual items can rise by much more or less.</dd>
+ <dt>Core inflation stays at 3%</dt><dd>Here we use the common measure excluding food and energy. The remaining basket is still getting more expensive at the same rate. Core inflation can still pick up indirect energy costs.</dd>
+ <dt>Demand is weak</dt><dd>Households and firms are reluctant to spend. That makes it harder for businesses to pass higher costs on to customers.</dd>
+ <dt>Wage settlements begin tracking headline inflation</dt><dd>Employers and workers start agreeing on pay increases that follow the overall inflation rate. A settlement is the deal they reach. Tracking means moving in line with a benchmark. It does not require automatic or exact indexation.</dd>
+ </dl>
+ <h3>02 · How can 25%, 7% and 3% all be true?</h3>
+ <p>Imagine last year’s basket cost $100. These illustrative weights and food prices are extra assumptions. The question alone does not give them.</p>
+ <section><b>Change the fuel price</b><p>Fuel inflation <output id="fuelValue">25%</output></p>
+ <input style="width:100%" type="range" min="0" max="50" step="1" value="25" aria-label="Fuel inflation in percent" oninput="fuelExample(this.value)">
+ <p>Fuel · $10 → <b id="fuelBill">$12.50</b><br>Food · $20 → $22.40 (+12%)<br>Other goods and services · $70 → $72.10 (+3%)</p>
+ <p class="cues" aria-live="polite">Total · $100 → <span id="totalBill">$107.00</span><br>Headline · <span id="headlineValue">7.0%</span>　Core · 3.0%</p>
+ <small>Hold all other prices fixed while moving the slider. Each 10 percentage point increase in fuel inflation adds one percentage point to headline inflation in this basket.</small></section>
+ <p><b>One jump versus repeated increases.</b> A fuel price that goes from $100 to $125 and then stays at $125 rises 25% in year one and 0% in year two. Fuel remains expensive even after its inflation rate falls to zero.</p>
+ <h3>03 · Follow the shock through the economy</h3>
+ <p><b>Direct effect.</b> Fuel becomes more expensive at the pump. It immediately raises the cost of the full basket.</p>
+ <p><b>Indirect effect.</b> A delivery company may raise its fees to cover fuel costs. That can move core prices even when fuel itself is excluded.</p>
+ <p><b>Second-round effects.</b> Workers seek pay increases to restore purchasing power. If wage growth exceeds productivity growth, labour cost per unit rises. Firms may absorb some of that cost in profit margins or raise prices. Repeated rounds of wage and price increases can prolong inflation.</p>
+ <p><b>Check the contract.</b> A one-time bonus compensates workers once. A rule that raises base pay every year in line with last year’s CPI can carry past inflation forward. Ask which mechanism is in place.</p>
+ <h3>04 · Decide whether to raise rates</h3>
+ <p>Higher borrowing costs tend to reduce spending and investment. A rate increase cannot supply more fuel. It can limit broader price pressures and help keep expectations anchored. Policy works with a lag.</p>
+ <p><b>Hold for now</b> if the shock looks temporary, demand is weak and medium-term inflation expectations remain close to target. The question gives no inflation target, so explain your assumption.</p>
+ <p><b>Reconsider tightening</b> if repeated wage increases outstrip productivity, services prices keep accelerating or longer-term inflation expectations drift up. A single pay agreement is insufficient evidence of a wage–price spiral.</p>
+ <h3>05 · Practise the answer</h3>
+ <div class="spread wrap"><b>Decision → Reason → New evidence → Trigger</b><button type="button" aria-controls="pitchText" aria-expanded="true" onclick="toggleModels(this)">Hide answer</button></div>
+ <p id="pitchText" class="originalText">${esc(inflationAnswer)}</p>
+ <details><summary>Quick check · Fuel stays at $125. Has it become cheaper?</summary><p>No. Its price level is unchanged and its annual inflation rate is zero. The earlier increase has dropped out of the annual comparison.</p></details>
+ <details><summary>Quick check · Would a single 7% wage deal force a rate rise?</summary><p>No. Check whether it is a one-time catch-up, what happened to productivity and margins, and whether firms expect to raise prices repeatedly.</p></details>
+ <h3>06 · Read further</h3>
+ <p><a target="_blank" rel="noopener" href="https://www.stlouisfed.org/on-the-economy/2023/may/components-key-inflation-measures-say-future-inflation">St. Louis Fed · Headline and core measures ↗</a><br>
+ <a target="_blank" rel="noopener" href="https://www.bankofengland.co.uk/monetary-policy-report/2026/may-2026">Bank of England · How energy shocks spread ↗</a><br>
+ <a target="_blank" rel="noopener" href="https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202501_02~05fb781826.en.html">ECB · Negotiated wages and catch-up ↗</a></p>
+ ${fieldNote(r)}</div></details>`
+}
+function fuelExample(value){
+ const cost=10+Number(value)/10
+ $('fuelValue').textContent=value+'%'
+ $('fuelBill').textContent='$'+cost.toFixed(2)
+ $('totalBill').textContent='$'+(94.5+cost).toFixed(2)
+ $('headlineValue').textContent=(cost-5.5).toFixed(1)+'%'
+}
+
 function reviewLesson(r){
+ if(r.index===rotation.oral[0])return inflationLesson(r)
  const [cue,tip,pattern]=r.update?
  ['Decision → Trade-off → Team update → Reflection','Separate the team’s position from your individual view. Identify which new fact could change the decision.','We recommend ___ despite ___. I assumed ___. After learning ___, I would check ___.']:
  r.items?['Data → Inference → Judgment','Distinguish what the figures establish from what requires an assumption. Explain why your action protects the decision.','The data show ___. We cannot infer ___. I would first ___.']:
