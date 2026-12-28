@@ -44,7 +44,15 @@ body{font-size:17px}
 @media(max-width:720px){.week .slot{width:100%;grid-template-columns:62px 1fr 78px}.week button.slot{border-width:0 0 1px}.panel .answer{font-size:17px}}
 .review del{color:#8d242a;background:#fee3df;text-decoration-thickness:1.5px}.review ins{color:#145438;background:#d0f3da;text-decoration:none;font-weight:600;margin-left:4px}.phaseLabel{display:block;margin:16px 0 8px;border-top:1px solid #9db4d1;padding-top:10px}.review .fix{white-space:normal}.review .panel .answer{overflow-wrap:anywhere}
 .review .studyNote{background:#f0f5fd;border-color:#cbd9ed;color:#193c62}.lesson{max-width:740px;margin:auto;line-height:1.65}.lesson h3{font-size:20px;margin:20px 0 8px}.lesson p{margin:8px 0 13px}.lesson section{border-left:4px solid #39816d;border-radius:10px;background:white;padding:15px 18px;margin:12px 0}.lesson .cues{font-weight:600;color:#296350;font-size:15px}.lesson dt{font-weight:700}.lesson dd{margin:2px 0 13px}.lesson li{margin:8px 0}.lesson ul{padding-left:20px}.lesson button{font-size:15px}.lesson [hidden]{display:none}
-.originalText{white-space:pre-line}.review .originalQ{background:#fff;border-left:4px solid #54766b;margin-bottom:18px}.originalQ p{margin:8px 0 14px}.originalQ .tip{margin-bottom:15px}.originalQ small{color:#556a63}</style>
+.originalText{white-space:pre-line}.review .originalQ{background:#fff;border-left:4px solid #54766b;margin-bottom:18px}.originalQ p{margin:8px 0 14px}.originalQ .tip{margin-bottom:15px}.originalQ small{color:#556a63}.rubricGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:12px;border-top:1px solid #dad2e5;padding-top:12px;font-size:16px;line-height:1.45}
+.rubricGrid strong{display:block;color:#573b7a;margin-bottom:5px}
+.rubricGrid section>div{display:flex;gap:8px;padding:3px 0;align-items:baseline}
+.rubricGrid b{flex:0 0 9.5em}
+.rubricGrid .matched{color:#18604d}
+.rubricGrid .check{color:#87450a;font-weight:600}
+.rubricGrid .hint{color:#66597a;font-size:14px;margin-top:5px}
+@media(max-width:760px){.rubricGrid{grid-template-columns:1fr}.rubricGrid b{flex-basis:7.3em}}
+</style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
 const orgs=['World Bank','IMF','UN','ADB','AIIB'],modes=["Policy brief","Oral interview","Listening","Email","Referee report"]
@@ -1247,19 +1255,23 @@ function audioStore(id,blob){return new Promise((resolve,reject)=>{let a=indexed
 async function finish(){if(!draft)return;stopCall();clearInterval(timer);let r=draft;if(r.update){r.reflection=r.phase?r.answer:'';r.pitch=r.phase?r.pitch:r.answer;r.answer=[r.pitch,r.reflection].filter(Boolean).join(String.fromCharCode(10,10))}draft=null;save('draft',null);r.seconds=Math.min(r.min*60,Math.round((Date.now()-r.start)/1000));rows.unshift(r);save('rows',rows);window.speechSynthesis?.cancel();sr?.stop();sr=null;app.innerHTML='Saving response…'
 if(rec){let old=rec;rec=null;if(old.state!=='inactive')await new Promise(resolve=>{old.onstop=resolve;old.stop()});stream.getTracks().forEach(t=>t.stop());try{await audioStore(r.id,new Blob(chunks,{type:old.mimeType}))}catch{msg('Could not save audio on this device')}chunks=[]}
 review(r.id,r.localASR)}
+function compactRubric(total,metrics,checks){
+ const guide={'Key points':'Coverage & accuracy',Structure:'Logical flow',Clarity:'Precise wording',Outcome:'What changed',Subject:'Email subject','Follow-through':checks.at(-1)?.[0]==='Give a policy trigger'?'Policy trigger':'Final key point',Judgment:'Next step',Delivery:'Pace, pauses & fillers',Concision:'Length & repetition',Listening:'Correct answers',Reasoning:'Correct answers'}
+ const pending=total==null,count=checks.filter(c=>c[1]).length
+ const title=pending?'Key points':count+' / '+checks.length+' points matched'
+ const dimensions=metrics.map(([label,max])=>'<div><b>'+esc(label)+' · '+max+'</b><span>'+esc(guide[label]||label)+'</span></div>').join('')
+ const points=checks.map(([point,hit])=>'<div class="'+(pending?'':hit?'matched':'check')+'"><span>'+(pending?'•':hit?'✓':'Review')+'</span><span>'+esc(point)+'</span></div>').join('')
+ return '<details class="rubric"><summary>Scoring guide · '+title+'</summary><div class="rubricGrid"><section><strong>Scoring weights</strong>'+dimensions+'</section><section><strong>Key points</strong>'+points+(pending?'':'<div class="hint">Keyword matches are approximate.</div>')+'</section></div></details>'
+}
 async function review(id,auto=false,refresh=false){
  const r=rows.find(x=>x.id===id)
  if(!r)return page(1)
  if(!refresh){shell(1);viewId=id}
- const {total,metrics,checks,lines}=analyse(r),missing=checks.filter(c=>!c[1]),t=answerOf(r),sample=exemplar(r)
+ const {total,metrics,checks,lines}=analyse(r),t=answerOf(r),sample=exemplar(r)
  const markup=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
  <h2>${esc(r.title)}</h2>${reviewQuestion(r)}<div id="assessment">
  ${total==null?'<div class="gaps">Score pending · Waiting for your spoken answer.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
- <details class="rubric"><summary>Scoring rubric & key points</summary>
- ${total==null?'':metrics.map(([l,m,v,h])=>'<div class="criteria"><b>'+l+' · '+v+' / '+m+'</b>'+esc(h)+'</div>').join('')}
- ${checks.map(([s,ok])=>'<div class="criteria">'+(total==null?'• ':ok?'✓ Matched · ':'? Check · ')+esc(s)+'</div>').join('')}
- <p>${esc(r.key)}</p><small>Rule-based estimate. Keyword matches can miss paraphrases or incorrect claims. Edits include optional style suggestions. Automated checks may miss errors. ${r.voice?'Pace and silence cannot assess pronunciation.':''}</small></details>
- ${missing.length&&t?'<div class="gaps"><b>Check for missing points</b><br>'+missing.map(x=>esc(x[0])).join(' · ')+'</div>':''}
+ ${compactRubric(total,metrics,checks)}
  </div>${caseHelp(r)}<div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
  ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
  <button id="retrySpeech" onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
