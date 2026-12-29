@@ -53,7 +53,7 @@ body{font-size:17px}
 .rubricGrid .hint{color:#66597a;font-size:14px;margin-top:5px}
 @media(max-width:760px){.rubricGrid{grid-template-columns:1fr}.rubricGrid b{flex-basis:7.3em}}
 .review .proof{padding:4px 0;background:transparent;border:0;margin:0}.proof summary{font-size:16px}.proof blockquote{margin:8px 0;padding-left:10px;border-left:3px solid #9273b1;overflow-wrap:anywhere;white-space:pre-wrap}.proof p{margin:5px 0;color:#694420}.rubricGrid section{min-width:0} .exhibits{font-size:17px;line-height:1.6;margin:18px 0}.exhibits article{margin:12px 0;background:#f5f8f6;border-left:3px solid #5c8b7b;padding:16px;border-radius:6px}.exhibits p{margin:10px 0 0}.matrix{overflow:auto}.exhibits table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.exhibits th,.exhibits td{text-align:right;padding:8px 5px;border-bottom:1px solid #cbdcd6}.exhibits th:first-child{text-align:left}.exhibits figure{margin:12px 0}.bar{display:grid;grid-template-columns:5em 1fr 2em;align-items:center;gap:6px;font-size:16px;margin:5px 0}.bar i{background:#407566;height:14px;display:block;border-radius:0 4px 4px 0}.bar span:nth-child(2){background:#dfeae6}.bar b{text-align:right}@media(max-width:540px){.exhibits article{padding:10px}.exhibits table{font-size:14px}.bar{font-size:14px}}
-</style>
+.powerChoices{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}.powerChoices button[aria-pressed=true]{background:#205843;color:white;border-color:#205843}.powerChoices button{font-weight:600}.review #powerEdit details{background:#ffffff91;font-size:16px}</style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
 const orgs=['World Bank','IMF','UN','ADB','AIIB'],modes=["Policy brief","Oral interview","Listening","Email","Referee report","Evidence brief","Mini referee report"]
@@ -538,7 +538,7 @@ function points(r,a){
  ['Explain the choice to live outside',/independen|autonom|freedom|opportunit|self.relian|mobilit|choice|prefer|dignity/i],
  ['$860m in assistance avoided through work',/860|eight hundred (?:and )?sixty/i,/work|labou?r|employ/i,/sav|avoid|reduc|less|decreas/i,/assistan|aid|support|cost/i],
  ['Distinguish avoided costs from revenue',/not|no |rather than|instead|never|doesn.t/i,/revenue|tax|income|cash|receipt/i]]
- else if(r.index===0)tests=[['Five percentage point gap',/(?:five|5)\s*(percentage point|pp)|12%.*7%/i],['Selection on prior growth',/select|target|prioriti|bias/i,/growth|growing|trend/i],['Check pre-investment trends',/pre.?trend|prior|before|baseline|pre.investment/i],['Consider displacement',/relocat|displac|spillover|neighbou?r/i],['Make expansion conditional on net benefits',/cost|benefit|net gain/i,/stage|phase|pilot|expand|if\b|rollout/i]]
+ else if(r.index===0)tests=[['Five percentage point gap',/\b(?:five|5)[ -]*(?:percentage[ -]points?|pp)\b/i],['Selection on prior growth',/select|target|prioriti|bias|already/i,/growth|growing|trend/i],['Explain why the gap may mislead',/overstat|exaggerat|inflat|bias|not caus|cannot attribute|may reflect|may not reflect|already growing|would have grown/i],['One check · prior trends or relocation',/pre.?trend|prior|before|baseline|pre.investment|relocat|displac|spillover|neighbou?r/i,/trend|compar|check|test|track|examine|assess|plot|estimate/i],['Base investment on expected returns',/cost|benefit|net gain|return/i,/stage|phase|pilot|expand|if\b|rollout|prioriti|target|commit/i]]
  else if(r.index===2)tests=[['Host communities · 80%',/host/i,/80%|80 percent|eighty percent/i],['Camps · 50%',/camp/i,/50%|50 percent|half|fifty percent/i],['Mobile households were harder to reach',/mobil|mov|relocat|travel|transient/i,/reach|miss|respond|attrition|contact|follow/i],['Risk of selection bias',/bias|represent|differ|overestim|underestim|skew|select/i],['Propose a check or remedy',/weight|callback|call back|baseline|follow.up|recontact|sensitivity/i]]
  else if(r.index===7)tests=[['Identify the disagreement',/disagree|concern|question|challenge|doubt|push.?back|skeptic|objected|critic|argued|suspect|worried|disput/i],['State your personal responsibility',/\bI (?:was|had|led|needed|took|managed|owned|worked|wanted)|my (?:task|role|job|responsibility|analysis)/i],['Show how you checked the result',/\bI\b[^.!?]{0,90}(?:check|test|reran|re.ran|replicat|compar|verif|inspect|re.estimat|review|validat|examin|recalculat)/i],['Describe what you communicated',/explain|discuss|showed|present|shar|told|ask|talk|walked|sent|met with|clarif/i],['Name a concrete change or decision',/revis|chang|adopt|updat|decid|adjust|correct|agreed|added|publish|removed|accept|modify|improv|switch|implement/i]]
  else {
@@ -602,6 +602,15 @@ function redline(s,r,why){
  if(/\b(?:serial refugees|dead level|dead owed|in-depthness)\b/i.test(s))why.push('Possible transcription error. Replay this phrase and correct the transcript before assessing your wording.')
  }
  if(!r.voice){
+ if(r.index===0){
+ apply(/\ba credibility check for testing\b[^.!?]*\bis compare\b[^.!?]*\brelative change\b/gi,'I would check whether similar upgraded and untreated districts followed parallel output trends before investment','Keep the comparison. “I would check whether” replaces “is compare” and makes the pre-investment test explicit.')
+ apply(/\bpower grid upgrade is important for raising the productivity\.?/gi,'','Cut this opener. The data measure output. A productivity claim would also require evidence on inputs.')
+ apply(/\bbased on empirical evidence,\s*in connected districts,\s*the\s+/gi,'In connected districts, ','Lead with the comparison and drop the generic introduction.')
+ apply(/\beconomy output rise\b/gi,'economic output rose by','Use the adjective “economic” and the past tense “rose”.')
+ apply(/\bgrid upgrade investment\b/gi,'grid upgrade','The word “investment” is redundant here.')
+ apply(/\bwhile other areas only experience 7% growth/gi,'compared with 7% elsewhere','Avoid “only”. Add the five-percentage-point gap and explain how site selection could inflate it.')
+ apply(/\ba next step is to find the fastest.growing areas\b[^.!?]*/gi,'I would prioritise projects where improved reliability offers the highest expected net benefits','Substantive revision. Prior growth influenced site selection. It does not tell us where an upgrade would add the most value.')
+ }
  if(gridCase(r)){
  apply(/\bthe transmission (?=plays\b)/gi,'the transmission upgrade ','Name the investment, rather than the process of transmitting power.')
  apply(/(?<=, )transmission project(?= has\b)/gi,'the transmission project','Use “the” for the specific project.')
@@ -705,7 +714,35 @@ function fuelExample(value){
  $('headlineValue').textContent=(cost-5.5).toFixed(1)+'%'
 }
 
+const powerRewrite='Output grew by 12% in upgraded districts and 7% elsewhere. The five-percentage-point gap may overstate the effect of the upgrade because planners prioritised districts that were already growing faster.\n\nI would compare output trends in similar upgraded and untreated districts over several years before investment. Before committing $600 million, I would check where unreliable electricity constrains production and prioritise projects with the highest expected net benefits.'
+function powerSamples(r,sample){
+ const personal=/fastest.growing/i.test(answerOf(r))&&/similar/i.test(answerOf(r))
+ return '<div class="powerChoices" role="group" aria-label="Sample answer versions"><button type="button" aria-pressed="true" aria-controls="powerOriginal" onclick="switchPower(this)">Model answer</button><button type="button" aria-pressed="false" aria-controls="powerEdit" onclick="switchPower(this)">'+(personal?'Your answer, polished':'Evidence first')+'</button></div>'+
+ '<div id="powerOriginal"><small>'+words(sample)+' words · Decision first</small><div class="answer">'+esc(sample)+'</div></div>'+
+ '<div id="powerEdit" hidden><small>'+words(powerRewrite)+' words · Evidence first</small><div class="answer">'+esc(powerRewrite)+'</div><details><summary>What changed?</summary><p>Keep the comparison across similar districts. Specify when to compare them and explain why the original selection matters.</p><p>The final sentence changes the investment rule. Fast growth can flag demand for power. Check whether unreliable supply actually limits production and whether the gains justify the cost.</p></details></div>'
+}
+function switchPower(button){
+ for(const b of button.parentElement.querySelectorAll('button')){
+  const active=b===button
+  b.setAttribute('aria-pressed',String(active))
+  $(b.getAttribute('aria-controls')).hidden=!active
+ }
+}
+function powerNote(){
+ return '<details class="studyNote"><summary>Study note · Does faster growth justify another $600 million?</summary><div class="lesson">'+
+ '<h3>01 · Read the assignment</h3><p>The ministry is considering a new investment. Read the 12% and 7% as evidence from an earlier rollout. The prompt leaves that timeline implicit.</p>'+
+ '<p><b>Connected districts</b> are treated as places covered by the earlier upgrade. <b>Elsewhere</b> means the remaining districts. They may already have electricity and may differ from the upgraded districts.</p>'+
+ '<p><b>Planners</b> chose the earlier locations. <b>Prioritised</b> describes their past decision. The <b>country director</b> is the person you advise on the new proposal. The prompt gives no reporting relationship between them.</p>'+
+ '<h3>02 · Interpret the gap</h3><p>Output rose five percentage points faster in upgraded districts. Labour, capital or relocating firms could raise output even if productivity stayed flat. We have no input data here.</p>'+
+ '<section><b>What if the gap was already there?</b><p>Imagine that before the upgrade the groups grew by 10% and 5%. Afterwards they grew by 12% and 7%. Both growth rates rose by two points. If the old gap would have persisted, the observed difference offers no evidence of extra growth.</p><small>The earlier rates are illustrative. The question supplies no pre-investment figures.</small></section>'+
+ '<h3>03 · Check the comparison</h3><p><b>Design.</b> Compare the change in output for similar districts with and without the upgrade.</p><p><b>Credibility check.</b> Plot their output trends over several years <i>before</i> investment. If the selected districts were pulling ahead already, the 5-point gap may exaggerate the project’s contribution. Similar past trends would support the comparison but cannot prove it.</p>'+
+ '<p>One well-explained check meets the prompt. A further check for relocation would ask whether neighbouring districts lost firms as connected districts gained them.</p>'+
+ '<h3>04 · Advise the director</h3><p>Ask where an extra dollar of grid investment would do the most good. Look for production lost during outages, then compare the gains from improved reliability with construction and operating costs.</p>'+
+ '<details><summary>Practise three edits</summary><p><del>Based on empirical evidence</del> → <ins>Output grew by…</ins></p><p><del>A credibility check is compare…</del> → <ins>I would check whether…</ins></p><p><del>Calculate the relative change</del> → <ins>Compare changes in output across the two groups.</ins></p></details></div></details>'
+}
+
 function reviewLesson(r){
+ if(r.index===0)return powerNote()
  if(r.mode===6)return '<details class="studyNote"><summary>Study note · From evidence to critique</summary><div class="lesson"><h3>What changes the conclusion?</h3><p>'+esc(r.lesson)+'</p><p><b>Try this structure</b><br>The evidence supports ___. However, ___ could also explain the result. I suggest ___ to distinguish the two.</p><p><a target="_blank" rel="noopener noreferrer" href="'+paperLinks[r.paperId]+'">'+esc(r.paper)+' ↗</a></p><small>'+(r.paperId===5?'The quotation comes from the <a target="_blank" rel="noopener" href="https://www.unhcr.org/sites/default/files/2023-01/639751a24.pdf">research summary</a>.':'Only the quotation comes directly from the paper.')+' The proposed sentence is fictional. Check how the authors handle the issue in the full paper.</small></div></details>'
  if(r.sourcePack)return '<details class="studyNote"><summary>Study note · How to read the evidence</summary><div class="lesson"><h3>Reconstruct the result</h3><p>'+esc(r.lesson)+'</p><h3>Try again aloud</h3><p>The release says ___. After adjusting for ___, I find ___. Before deciding, I would verify ___.</p></div></details>'
  if(r.index===rotation.oral[0])return inflationLesson(r)
@@ -887,7 +924,12 @@ function analyse(r){
  const renderPhase=(text,j)=>(r.round?'<h3>'+(j?'2 · Follow-up':'1 · Main answer')+'</h3>':phaseLabel(r,j))+renderParts((text||'').split(/(?<=[.!?])(?=\s)|(?=\n)/))
  const sections=r.round&&!r.edited?(r.roundTexts||[r.first,r.second]):null
  const lines=sections&&a.trim()===sections.join('\n\n').trim()?sections.map(renderPhase).join(''):r.update?renderPhase(r.pitch,0)+renderPhase(r.reflection,1):renderParts(parts)
- const ratio=checks.filter(x=>x[1]).length/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
+ let partial=0
+ if(r.index===0){
+ if(!checks[0][1]&&/12%/.test(a)&&/7%/.test(a)){partial+=.5;checks[0][0]='Partial · Add the gap in percentage points'}
+ if(!checks[3][1]&&/similar|comparab|match/i.test(a)&&/track|compar|trend/i.test(a)){partial+=.5;checks[3][0]='Partial · Specify trends before investment'}
+ }
+ const ratio=(checks.filter(x=>x[1]).length+partial)/Math.max(1,checks.length),limit=r.prompt.match(/(\d+)(?:[–-](\d+))?[- ]words?/i),lo=limit?+limit[1]*(limit[2]?1:.9):0,hi=limit?+(limit[2]||limit[1])*(limit[2]?1:1.1):Infinity
  const fit=r.update&&!r.full?words(r.pitch||"")>=45&&words(r.pitch||"")<=65&&words(r.reflection||"")>=35&&words(r.reflection||"")<=55:n>=lo&&n<=hi,scale=Math.min(1,n/Math.max(35,lo*.65),.25+ratio*1.5),d=r.delivery,wpm=d?.span?Math.round(n*60/d.span):0
  const action=r.sourcePack?/\b(recommend|check|verify|hold|keep|revise|measure|compare|track|pilot|confirm|assess|delay|defer|request|monitor|should|propose|report|do not|avoid|review)\b/i.test(a):r.mode===3?/^subject\s*:/im.test(a):r.targets?checks.at(-1)[1]:r.compact&&r.quiz?checks[1][1]:r.index===7?checks[4][1]:/recommend|should|would|next|propose|need|suggest|could|advise|prioriti|urge|must|plan|check|monitor|test|evaluate/i.test(a)
  const metrics=[],add=(title,max,val,hint)=>metrics.push([title,max,Math.min(max,Math.max(0,Math.round(val))),hint])
@@ -1557,9 +1599,10 @@ async function review(id,auto=false,refresh=false){
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  ${t&&r.voice?'<small>Suggested edits · Check against audio</small>':''}${t&&!r.voice?'<details><summary>Original submission</summary><div class="answer">'+esc(t)+'</div></details><small>Suggested edits · <del>Cut</del> <ins>Add</ins></small>':''}<div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
+ ${r.index===0?powerSamples(r,sample):`
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':r.reading?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)}</div>
- ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}</section></div>
+ ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}`}</section></div>
  ${r.quiz?'<details><summary>Listening · '+correctCount(r)+' / '+r.quiz.length+'</summary>'+itemReview(r)+'</details>':''}
  ${r.update?'':mockResult(r)}
  ${r.grade?'<details><summary>Additional review · '+r.grade.scores.reduce((a,b)=>a+b,0)+' / 100</summary>'+labels.map((l,j)=>l+' '+r.grade.scores[j]+'/20').join(' · ')+'<pre>'+esc(r.grade.feedback)+'</pre></details>':t&&window.LanguageModel?`<details><summary>Detailed language feedback</summary><div id="machine"><button onclick="readyReview('${id}',true)">Run on-device review</button> An extra model download may be required.</div></details>`:''}
