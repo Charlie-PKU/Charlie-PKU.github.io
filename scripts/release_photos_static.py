@@ -22,6 +22,23 @@ def release(root, now=None):
         return cipher.decrypt(payload[:12], payload[12:], None)
 
     records = json.loads(decrypt('manifest.bin'))
+
+    # A small independently encrypted overlay lets us correct future editions
+    # without rebuilding the historical vault.  Rows in this vault replace
+    # rows with the same publication date in the original manifest.
+    overlay_key = os.environ.get('PHOTO_RELEASE_KEY_V2')
+    overlay_vault = root / '.photo-vault-v2'
+    if overlay_key and (overlay_vault / 'manifest.bin').exists():
+        overlay_cipher = AESGCM(base64.urlsafe_b64decode(overlay_key))
+
+        def decrypt_overlay(name):
+            payload = (overlay_vault / name).read_bytes()
+            return overlay_cipher.decrypt(payload[:12], payload[12:], None)
+
+        overlay_records = json.loads(decrypt_overlay('manifest.bin'))
+        records_by_date = {row['date']: row for row in records}
+        records_by_date.update({row['date']: row for row in overlay_records})
+        records = [records_by_date[date] for date in sorted(records_by_date)]
     now = now or datetime.now(timezone.utc)
     edition_date = (now - timedelta(hours=15)).date().isoformat()
     released = [row for row in records if row['date'] <= edition_date]
@@ -33,7 +50,10 @@ def release(root, now=None):
         photo = row['photo']
         filename = row['date'] + '.jpg'
         photo['image'] = '/photos/images/' + filename
-        (image_dir / filename).write_bytes(decrypt(row['encrypted_file']))
+        image_bytes = (decrypt_overlay(row['encrypted_file'])
+                       if row.get('vault') == 'v2'
+                       else decrypt(row['encrypted_file']))
+        (image_dir / filename).write_bytes(image_bytes)
         (data_dir / (row['date'] + '.json')).write_text(
             json.dumps(photo, ensure_ascii=False), encoding='utf-8')
     dates = [row['date'] for row in released]

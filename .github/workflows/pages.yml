@@ -26,6 +26,7 @@ jobs:
         run: python scripts/release_photos_static.py
         env:
           PHOTO_RELEASE_KEY: ${{ secrets.PHOTO_RELEASE_KEY }}
+          PHOTO_RELEASE_KEY_V2: ${{ secrets.PHOTO_RELEASE_KEY_V2 }}
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with:
@@ -41,6 +42,7 @@ jobs:
       - name: Check private assets are excluded
         run: |
           test ! -e _site/.photo-vault
+          test ! -e _site/.photo-vault-v2
           test ! -e _site/private
           test ! -e _site/scripts
       - uses: actions/upload-pages-artifact@v3
