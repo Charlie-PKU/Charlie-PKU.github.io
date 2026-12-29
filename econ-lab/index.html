@@ -54,6 +54,7 @@ body{font-size:17px}
 @media(max-width:760px){.rubricGrid{grid-template-columns:1fr}.rubricGrid b{flex-basis:7.3em}}
 .review .proof{padding:4px 0;background:transparent;border:0;margin:0}.proof summary{font-size:16px}.proof blockquote{margin:8px 0;padding-left:10px;border-left:3px solid #9273b1;overflow-wrap:anywhere;white-space:pre-wrap}.proof p{margin:5px 0;color:#694420}.rubricGrid section{min-width:0} .exhibits{font-size:17px;line-height:1.6;margin:18px 0}.exhibits article{margin:12px 0;background:#f5f8f6;border-left:3px solid #5c8b7b;padding:16px;border-radius:6px}.exhibits p{margin:10px 0 0}.matrix{overflow:auto}.exhibits table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.exhibits th,.exhibits td{text-align:right;padding:8px 5px;border-bottom:1px solid #cbdcd6}.exhibits th:first-child{text-align:left}.exhibits figure{margin:12px 0}.bar{display:grid;grid-template-columns:5em 1fr 2em;align-items:center;gap:6px;font-size:16px;margin:5px 0}.bar i{background:#407566;height:14px;display:block;border-radius:0 4px 4px 0}.bar span:nth-child(2){background:#dfeae6}.bar b{text-align:right}@media(max-width:540px){.exhibits article{padding:10px}.exhibits table{font-size:14px}.bar{font-size:14px}}
 .powerChoices{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}.powerChoices button[aria-pressed=true]{background:#205843;color:white;border-color:#205843}.powerChoices button{font-weight:600}.review #powerEdit details{background:#ffffff91;font-size:16px}.recBadge{margin:16px 0;padding:10px 16px;background:#f1edf8;color:#533e72;border-radius:12px;gap:6px;flex-wrap:wrap}.recBadge button{color:inherit}.recallBox{background:#f7f4fc}.recallBox h3{font-size:22px;line-height:1.5;margin:18px 0}.recallBox #recallText{min-height:104px;height:110px;font-size:18px}.recSample{margin-top:16px;background:#e2f4ec;padding:15px;border-radius:12px}.recSample h3{margin:7px 0 13px;color:#194a3a}.recRates{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.recRates button{padding:9px 3px}.recRates button:first-child{background:#ffebdd}.recRates button:last-child{background:#dbf0e7}.addExpr{display:grid;gap:12px;justify-items:start;margin:14px 0}.addExpr label{width:100%}.addExpr input{display:block;width:100%;border:1px solid #cdd7d3;padding:10px;font:inherit;border-radius:8px;margin-top:5px}.desk #recallList,.recSample,#recallCue{overflow-wrap:anywhere}@media(max-width:480px){.recRates{grid-template-columns:1fr 1fr}.recallBox .spread{flex-wrap:wrap}}
+.fxPair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.fxPair>div,.fxFlow{padding:14px;border-radius:12px;background:#e2f3ec;color:#194c3c}.fxPair>div+div{background:#eee8fb;color:#4d366e}.fxFlow{text-align:center;background:#f4f7fb;color:#223950}.fxFlow .fxPair{margin-bottom:0}.fx figure{margin:14px 0}.fx input[type=range]{width:100%;display:block;accent-color:#246c59}.fxBar{display:grid;grid-template-columns:3.7em 1fr 3.8em;align-items:center;gap:8px;margin:8px 0;font-variant-numeric:tabular-nums}.fxBar>div{display:flex;background:#dde5e9;border-radius:5px;overflow:hidden}.fxBar i,.fxBar em{height:19px;background:#277861}.fxBar em{background:#8562b2}.fxBar b{text-align:right}.fx output{font-weight:bold}.fx section{overflow-wrap:anywhere}.fx h3{margin-top:24px}.fx .fxPair p{margin-bottom:0}@media(max-width:550px){.fxPair{grid-template-columns:1fr}.fxBar{font-size:14px}.fx .lesson section{padding:10px}}
 </style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
@@ -596,6 +597,39 @@ function redline(s,r,why){
  changes.push({at,end,next})
  if(!why.includes(note))why.push(note)
  }}
+ if(r.index===1){
+ if(/neighbor cost/i.test(s))why.push('Possible audio mismatch. Did you mean labour costs? Listen before editing.')
+ apply(/^\s*is determined by three factors\b/gi,'I would highlight three drivers of export competitiveness','The opening may be clipped. Check the recording before adding a subject.')
+ apply(/the first factor is that the production cost/gi,'First, consider production costs','Start with the key noun. “The first factor is that” needs a complete clause.')
+ apply(/which determined by.{0,90}capital rent/gi,'which depend on labour costs and the cost of capital','Check the recording for “labour costs”. Use “the rental rate of capital” for the price of capital services.')
+ apply(/^\s*in the production process\./gi,'','This fragment may belong to the previous sentence. Check the automatic punctuation.')
+ apply(/if the,?\s*if the labor is very cheap/gi,'if wages are low','Low wages matter only in relation to productivity. Compare labour cost per unit of output.')
+ apply(/the capital can be rented in a very low price/gi,'firms can rent equipment at a low cost','For equipment, say “rent equipment at a low cost”. For finance, name the interest rate.')
+ apply(/the production cost will be very low in this small economy/gi,'unit costs may fall, other things equal','Avoid certainty. Low output per worker may offset cheap labour.')
+ apply(/the price of the goods will be very competitive in the international market/gi,'exporters may be able to offer lower prices abroad','Lower costs could also raise margins. State what you assume about pricing.')
+ apply(/the second factor,? I think,? is exchange rate/gi,'Second, the exchange rate matters','Use “the exchange rate”. Pause here and specify the direction of the change.')
+ apply(/especially in the international transaction.{0,160}profit margin/gi,'a weaker currency can widen exporters’ profit margins if dollar prices stay fixed','Check this passage against the audio. A wider margin does not automatically mean a lower price for buyers.')
+ apply(/and to make their exports very competitive/gi,'','Use the next sentence to explain the alternative pricing decision.')
+ apply(/if the exchange rate is very beneficial.{0,155}this small economy/gi,'if exporters keep local prices fixed, depreciation can lower foreign prices and stimulate demand. Imported inputs may become more expensive.','“Beneficial” leaves the direction unclear. Explain who pays less and who faces higher costs.')
+ apply(/the third one I think is a trade policy\.?/gi,'Third, trade policy affects market access.','Trade policy is usually uncountable here. Start a new sentence.')
+ apply(/so for the small economy if if.{0,100}international trade policy/gi,'','Cut the repeated introduction and move straight to the instrument.')
+ apply(/for example such as.{0,60}international firms/gi,'For example, lower tariffs on imported inputs can cut costs','Use one example marker. A subsidy for exporters is another instrument, but it has a fiscal cost.')
+ apply(/and also to proactively lower.{0,75}many sectors/gi,'and trade agreements can open foreign markets','Distinguish cutting domestic tariffs from negotiating access abroad.')
+ apply(/so that will be very good.{0,90}open economy/gi,'','This repeats the conclusion. Use the time to explain a mechanism.')
+ apply(/and if the small opening economy.{0,300}long term/gi,'Reliable electricity helps exporters avoid production disruptions and meet delivery deadlines','“Small open economy” is the term. Replace a vague reference to stability with one specific non-price advantage.')
+ apply(/so in that channel.{0,80}three factors/gi,'','The structure is already clear. End with a takeaway.')
+ apply(/the production cost, the exchange rate and the currency.{0,45}trade policy/gi,'In the long run, productivity helps firms compete even as wages rise','Avoid counting the currency and the exchange rate twice.')
+ apply(/from my understanding,? under a currency (?:pack|peg).{0,160}kind of (?:pack|peg)/gi,'Under a peg, the exchange rate against the anchor currency is fixed or tightly managed','Define the constraint immediately. “Pack” may be an automatic transcription error.')
+ apply(/I would check which country does.{0,80}(?:pack|peg) with/gi,'I would ask which currency the domestic currency is pegged to','Good instinct. Use statement order in an indirect question and “pegged to”.')
+ apply(/so what.s the target currency/gi,'Which markets do exporters sell to','“Anchor currency” is idiomatic. Add the destination question to avoid repeating yourself.')
+ apply(/for example,? if you just.{0,200}very stable/gi,'For example, a credible dollar peg reduces exchange rate uncertainty for exporters paid in dollars','The size of the anchor economy does not ensure stability against every currency.')
+ apply(/so under the currency (?:pack|peg).{0,195}international transaction/gi,'If the dollar strengthens against the euro, the same shipment can cost European buyers more','Take the next step from the anchor to the trading partner. Keep the dollar price fixed in this example.')
+ apply(/so the whole process will be very smooth/gi,'','Specify the risk reduced. A peg cannot guarantee smooth trade.')
+ apply(/and the small economy will be competitive.{0,165}without currency (?:pack|peg)/gi,'A stable nominal exchange rate does not guarantee price competitiveness','For comparisons use “more competitive than”. The claim itself needs qualification.')
+ apply(/but I would also be very concerned.{0,245}export competitiveness/gi,'If domestic inflation exceeds inflation in the anchor economy, the currency appreciates in real terms. I would therefore focus on productivity and relative unit labour costs','Finish with the adjustment mechanism. Check the final phrase against the audio before correcting it.')
+ apply(/currency pack/gi,'currency peg','Possible recognition error. Listen for “peg” /peɡ/ before judging pronunciation.')
+ apply(/\bsmall opening economy\b/gi,'small open economy','Use the standard economic term.')
+ }
  if(r.voice){
  apply(/\b(?:um+|uh+|you know)\b/gi,'','Optional cut · listen back first. A pause can replace a filler.')
  apply(/\b(I|the|we|and)\s+\1\b/gi,m=>m.split(' ')[0],'Check the audio for a repeated word before revising.')
@@ -723,6 +757,7 @@ function powerSamples(r,sample){
  '<div id="powerEdit" hidden><small>'+words(powerRewrite)+' words · Evidence first</small><div class="answer">'+esc(powerRewrite)+'</div><details><summary>What changed?</summary><p>Keep the comparison across similar districts. Specify when to compare them and explain why the original selection matters.</p><p>The final sentence changes the investment rule. Fast growth can flag demand for power. Check whether unreliable supply actually limits production and whether the gains justify the cost.</p></details></div>'
 }
 function switchPower(button){
+ window.speechSynthesis?.cancel()
  for(const b of button.parentElement.querySelectorAll('button')){
   const active=b===button
   b.setAttribute('aria-pressed',String(active))
@@ -742,7 +777,90 @@ function powerNote(){
  '<details><summary>Practise three edits</summary><p><del>Based on empirical evidence</del> → <ins>Output grew by…</ins></p><p><del>A credibility check is compare…</del> → <ins>I would check whether…</ins></p><p><del>Calculate the relative change</del> → <ins>Compare changes in output across the two groups.</ins></p></details></div></details>'
 }
 
+const fxAnswer=[
+'I would look at three things: production costs, exchange rates and access to foreign markets.\n\nFirst, firms benefit from affordable finance and reliable energy. For labour, I would compare wages with output per worker. Even a high-wage producer can be competitive if workers produce enough per hour to keep unit labour costs low.\n\nSecond, a weaker currency can make exports cheaper for foreign buyers. How much buyers gain depends on how exporters set prices. Some may keep dollar prices unchanged and earn a higher margin. For firms that import components, higher input costs can offset part of that gain.\n\nThird, lower tariffs on imported inputs can cut costs, while trade agreements can improve market access. Reliability matters too. A buyer may pay more for a supplier that can deliver on time. That is one reason why reliable electricity and efficient ports matter for exports.',
+'I would first ask which currency the country pegs to and where its firms sell their goods. A credible dollar peg reduces uncertainty for exporters paid in dollars. But if the dollar strengthens against the euro, those exporters may become less competitive in Europe.\n\nEven against the dollar, a fixed nominal rate does not lock in competitiveness. If domestic prices rise faster than US prices, the currency appreciates in real terms.\n\nWhile the peg holds, I would put more weight on productivity and relative unit costs. I would check whether unreliable power or slow customs clearance is driving up costs before recommending reforms.'
+]
+function fxListen(i){
+ document.querySelectorAll('audio').forEach(a=>a.pause())
+ if(window.speechSynthesis?.speaking)return speechSynthesis.cancel()
+ speak(fxAnswer[i])
+}
+function fxSamples(r,sample){
+ const personal=/capital|rent/i.test(answerOf(r))&&/trade polic|trade barrier|subsid/i.test(answerOf(r))
+ return '<div class="powerChoices" role="group" aria-label="Sample answer versions"><button aria-pressed="true" aria-controls="fxOriginal" onclick="switchPower(this)">Model answer</button><button aria-pressed="false" aria-controls="fxPolish" onclick="switchPower(this)">'+(personal?'Your answer, polished':'Three-factor version')+'</button></div>'+
+ '<div id="fxOriginal"><button onclick="sampleVoice()">Play / stop</button> <small>Short version · Synthetic voice</small><div class="answer">'+esc(sample)+'</div></div>'+
+ '<div id="fxPolish" hidden><small>Expanded rewrite · Synthetic voice</small>'+fxAnswer.map((s,i)=>'<h3 class="section">'+(i?'2 · Under a peg':'1 · Export competitiveness')+'</h3><button onclick="fxListen('+i+')">Play / stop</button> <small>'+words(s)+' words</small><div class="answer">'+esc(s)+'</div>').join('')+
+ '<details><summary>What changed?</summary><p>The rewrite keeps the three factors, the margin argument and the question about the anchor. It adds productivity, imported inputs and relative inflation. It qualifies the claim that a stable rate automatically improves competitiveness.</p></details></div>'
+}
+function fxCalc(){
+ const rate=Number($('fxRate').value),price=100/rate,cost=6+30/rate,margin=price-cost
+ $('fxRateVal').textContent=rate.toFixed(1)
+ $('fxPrice').textContent='$'+price.toFixed(2)
+ $('fxCost').textContent='$'+cost.toFixed(2)
+ $('fxMargin').textContent=(margin<0?'−':'')+'$'+Math.abs(margin).toFixed(2)
+ $('fxSum').textContent='$'+cost.toFixed(2)
+ $('fxDomestic').style.width=300/rate+'%'
+ $('fxMargin').style.color=margin<0?'#a23d26':'#205843'
+ $('fxReport').textContent='Imported fabric now costs '+(rate*6).toFixed(1)+' LC. At a fixed local selling price, the exporter '+(margin<-.001?'loses money.':margin>.001?'still earns a profit.':'breaks even.')
+ const pi=Number($('fxInfl').value),q=102/(100+pi)*100
+ $('fxInflVal').textContent=pi+'%'
+ $('fxReal').textContent=q.toFixed(1)
+ $('fxQbar').style.width=(q/110*100)+'%'
+ $('fxResult').textContent=pi===2?'No real change. The two price levels grew at the same rate.':'Real '+(pi>2?'appreciation':'depreciation')+' of '+Math.abs(q-100).toFixed(1)+'% against the anchor. Domestic goods are relatively '+(pi>2?'more':'less')+' expensive.'
+}
+function fxNote(){
+ return `<details class="studyNote fx"><summary>Study note · Can a stable currency lose competitiveness?</summary><div class="lesson">
+ <p class="cues">Start with the price a buyer pays. Then ask how much the exporter keeps.</p>
+ <h3>01 · What does a foreign buyer compare?</h3>
+ <p>A small open economy trades with the world but has little influence on world prices. Its firms may still set prices for differentiated products. Compare the delivered price, quality and reliability of competing offers.</p>
+ <div class="fxPair"><div><b>Price</b><p>Wages relative to productivity, financing and energy costs, tariffs, freight and currency conversion.</p></div><div><b>Non-price</b><p>Quality, after-sales service and meeting deadlines. Reliable power helps a factory deliver on time.</p></div></div>
+ <section><b>Unit labour cost = daily labour compensation ÷ daily output per worker</b>
+ <figure><figcaption>Labour cost per identical unit · common currency</figcaption>
+ <div class="fxBar"><span>A</span><div><i style="width:100%"></i></div><b>$2.00</b></div>
+ <div class="fxBar"><span>B</span><div><i style="width:50%"></i></div><b>$1.00</b></div></figure>
+ A pays $20 for 10 units. B pays $100 for 100 units. B pays five times the daily wage and incurs half the labour cost per unit. Compare other costs before ranking total costs.</section>
+ <p><b>Policy levers.</b> A country can cut its own tariffs on imported components or simplify customs procedures. Lower barriers in a foreign market generally require negotiation. A subsidy may lower private costs but uses public funds.</p>
+ <h3>02 · Follow a shirt through a depreciation</h3>
+ <div class="fxFlow"><b>Weaker home currency</b><div class="fxPair"><div>↓<br>Fixed local price<br><b>Buyer pays fewer dollars</b></div><div>↑<br>Dollar-priced fabric<br><b>Factory pays more local currency</b></div></div></div>
+ <section><p>The shirt sells for 100 local currency units (LC). Domestic costs are 30 LC and imported fabric costs $6. Move the exchange rate from 10 to 12.5 LC per dollar.</p>
+ <label>LC per US dollar · <output id="fxRateVal">12.5</output><input id="fxRate" type="range" min="10" max="15" step=".1" value="12.5" oninput="fxCalc()"></label>
+ <div class="fxPair"><div><b>At 10 LC/$</b><br>Price $10.00<br>Cost $9.00<br>Profit $1.00</div><div aria-live="polite"><b>At your rate</b><br>Price <output id="fxPrice">$8.00</output><br>Cost <output id="fxCost">$8.40</output><br>Profit <output id="fxMargin" style="color:#a23d26">−$0.40</output></div></div>
+ <figure><figcaption>Cost per shirt in dollars · same scale</figcaption>
+ <div class="fxBar"><span>Before</span><div><i style="width:60%"></i><em style="width:30%"></em></div><b>$9.00</b></div>
+ <div class="fxBar"><span>Now</span><div><i style="width:60%"></i><em id="fxDomestic" style="width:24%"></em></div><b id="fxSum">$8.40</b></div>
+ <small>Green · Imported fabric　 Purple · Domestic costs</small></figure>
+ <p id="fxReport">Imported fabric now costs 75.0 LC. At a fixed local selling price, the exporter loses money.</p></section>
+ <p><b>Exchange rate pass-through</b> measures how far a currency move shows up in prices. At 12.5 LC/$, dollar cost falls only 6.7% because fabric still costs $6. The local currency loses 20% of its dollar value. If the firm keeps the dollar price at $10 instead, dollar profit rises to $1.60. The buyer sees no price cut.</p>
+ <h3>03 · What does a peg actually fix?</h3>
+ <p><b>To peg a currency to the dollar</b> means the monetary authority aims to keep its value fixed or within a narrow range against the dollar. The dollar is the <b>anchor currency</b>. To resist depreciation, the central bank may sell foreign exchange reserves or adjust interest rates to defend the peg.</p>
+ <div class="fxFlow"><b>Jordanian dinar ↔ US dollar</b><br>Nominal link maintained<div class="fxPair"><div>Dollar buyer<br><b>Stable conversion rate</b></div><div>Euro buyer<br><b>Exposed to USD/EUR</b></div></div></div>
+ <p>Suppose a Jordanian exporter charges the equivalent of $100. If one dollar buys €0.90 and later €0.99, the same order rises from €90 to €99. The dinar–dollar peg has not moved. This is an illustrative cross-rate example.</p>
+ <p><b>Ask two questions.</b> Which currency is the domestic currency pegged to? Which markets and invoice currencies matter for exporters?</p>
+ <h3>04 · Real appreciation without a nominal move</h3>
+ <section><b>q = E × P* / P</b><p>E is LC per unit of foreign currency. P* is the foreign price level and P is the home price level. Here a fall in q means real appreciation. Both price indices start at 100. Hold E fixed and foreign inflation at 2%.</p>
+ <label>Home inflation · <output id="fxInflVal">8%</output><input id="fxInfl" type="range" min="0" max="15" step="1" value="8" oninput="fxCalc()"></label>
+ <div class="fxBar"><span>Start</span><div><i style="width:90.909%"></i></div><b>100</b></div>
+ <div class="fxBar"><span>Now</span><div><i id="fxQbar" style="width:85.859%"></i></div><b id="fxReal">94.4</b></div>
+ <p id="fxResult" aria-live="polite">Real appreciation of 5.6% against the anchor. Domestic goods are relatively more expensive.</p>
+ <small>At 8% home inflation, 100 × 1.02 / 1.08 = 94.44. The inflation gap gives a first-order approximation of 6%.</small></section>
+ <p>The <b>real effective exchange rate (REER)</b> combines real rates across trading partners using weights. Check the source’s convention. Many published indices rise with appreciation. A bilateral rate alone cannot tell you how competitive exports are overall.</p>
+ <h3>05 · How does adjustment change?</h3>
+ <div class="fxPair"><div><b>Float</b><p>Market depreciation may lower export prices. Imported inputs, invoicing and markups can weaken the effect.</p></div><div><b>Peg</b><p>While parity holds, firms must rely more on relative cost changes, productivity, quality and logistics to compete against the anchor economy.</p></div></div>
+ <p><b>Internal devaluation</b> lowers domestic wages or prices relative to competitors without changing nominal parity. Sticky wages can make adjustment slow and costly in jobs. Productivity improvements offer another way to reduce unit costs.</p>
+ <details><summary>Interview vocabulary · Say it aloud</summary><p>Peg /peɡ/ · Pack /pæk/. Say “pegged to”, “maintain the peg” and “defend the peg”. A market-driven weakening is depreciation. An official reduction in a fixed parity is devaluation.</p><p>Replace “very beneficial” with a mechanism. Try “lower financing costs”, “protect profit margins”, “improve market access” or “reduce delivery delays”.</p></details>
+ <details><summary>Quick check · Would a strong anchor guarantee strong exports?</summary><p>No. A stable conversion rate can coexist with overvaluation. Check relative prices, competing suppliers, destination markets and export market shares.</p></details>
+ <details><summary>Further reading · 5 sources</summary>
+ <p><a target="_blank" rel="noopener" href="https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Real-Exchange-Rates">IMF · Real Exchange Rates: What Money Can Buy ↗</a><br>Start with the difference between a currency price and a goods price.</p>
+ <p><a target="_blank" rel="noopener" href="https://www.imf.org/-/media/files/publications/cr/2020/english/1jorea2020001.pdf#page=67">IMF · Jordan, 2020 Article IV report ↗</a><br>Read the external assessment. How did a rising US dollar affect Jordan’s REER?</p>
+ <p><a target="_blank" rel="noopener" href="https://www.elibrary.imf.org/view/journals/061/2026/006/article-A001-en.xml">IMF · How to Operationalize an Exchange Rate Peg ↗</a><br>How does a central bank maintain parity?</p>
+ <p><a target="_blank" rel="noopener" href="https://doi.org/10.1257/aer.104.7.1942">Amiti, Itskhoki &amp; Konings · AER, 2014 ↗</a><br>Why does importing inputs change how exporters set prices?</p>
+ <p><a target="_blank" rel="noopener" href="https://sjjj.magtech.com.cn/CN/Y2017/V40/I8">Song &amp; Xie · The Journal of World Economy, 2017, pp. 78–102 ↗</a><br>Chinese issue contents. Compare processing exporters with ordinary exporters.</p></details>
+ </div></details>`
+}
+
 function reviewLesson(r){
+ if(r.index===1)return fxNote()
  if(r.index===0)return powerNote()
  if(r.mode===6)return '<details class="studyNote"><summary>Study note · From evidence to critique</summary><div class="lesson"><h3>What changes the conclusion?</h3><p>'+esc(r.lesson)+'</p><p><b>Try this structure</b><br>The evidence supports ___. However, ___ could also explain the result. I suggest ___ to distinguish the two.</p><p><a target="_blank" rel="noopener noreferrer" href="'+paperLinks[r.paperId]+'">'+esc(r.paper)+' ↗</a></p><small>'+(r.paperId===5?'The quotation comes from the <a target="_blank" rel="noopener" href="https://www.unhcr.org/sites/default/files/2023-01/639751a24.pdf">research summary</a>.':'Only the quotation comes directly from the paper.')+' The proposed sentence is fictional. Check how the authors handle the issue in the full paper.</small></div></details>'
  if(r.sourcePack)return '<details class="studyNote"><summary>Study note · How to read the evidence</summary><div class="lesson"><h3>Reconstruct the result</h3><p>'+esc(r.lesson)+'</p><h3>Try again aloud</h3><p>The release says ___. After adjusting for ___, I find ___. Before deciding, I would verify ___.</p></div></details>'
@@ -923,7 +1041,7 @@ function analyse(r){
  notes.push(why);return esc(s.match(/^\s*/)[0])+'<mark>'+esc(s.trim())+'<sup>'+notes.length+'</sup></mark><span class="fix">'+notes.length+' · '+esc(why.join(' '))+'</span>'
  }).join('')
  const renderPhase=(text,j)=>(r.round?'<h3>'+(j?'2 · Follow-up':'1 · Main answer')+'</h3>':phaseLabel(r,j))+renderParts((text||'').split(/(?<=[.!?])(?=\s)|(?=\n)/))
- const sections=r.round&&!r.edited?(r.roundTexts||[r.first,r.second]):null
+ const sections=r.round&&!r.edited?(r.roundTexts||[r.first,r.second]):r.index===1&&r.round&&a.split('\n\n').length===2?a.split('\n\n'):null
  const lines=sections&&a.trim()===sections.join('\n\n').trim()?sections.map(renderPhase).join(''):r.update?renderPhase(r.pitch,0)+renderPhase(r.reflection,1):renderParts(parts)
  let partial=0
  if(r.index===0){
@@ -1512,6 +1630,12 @@ const sealedArt=`<svg viewBox="0 0 310 265" fill="none" aria-hidden="true">
 <text x="150" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="47" fill="white" stroke="none">?</text></g>
 <path d="M34 54h24M46 42v24M233 24h16m-8-8v16M257 213h24m-12-12v24" stroke="#9378b6" stroke-width="3" stroke-linecap="round"/></svg>`
 const recallSet=[
+['fxPeg',1,'本国货币盯住哪一种货币？','Ask about the currency used as the anchor.','Which currency is the domestic currency pegged to?'],
+['fxUnit',1,'工资低并不能保证单位劳动成本低。','Explain why low wages alone are insufficient.','Low wages alone do not guarantee low unit labour costs.'],
+['fxDep',1,'本币贬值可以降低外国买家的购买价格。','Explain the possible price effect for foreign buyers.','Currency depreciation can make exports cheaper for foreign buyers.'],
+['fxInputs',1,'进口成本上升可能抵消部分竞争优势。','Explain how higher input costs can reduce the benefit of depreciation.','Higher import costs may offset part of the competitive gain.'],
+['fxReal',1,'名义汇率固定时，国内通胀高于锚货币经济体仍可能导致实际升值。','Explain how the currency can appreciate in real terms under a peg.','Higher inflation at home than in the anchor economy can cause real appreciation even under a peg.'],
+['fxFocus',1,'在盯住汇率制度下，恢复竞争力更依赖生产率提高和相对成本调整。','Explain which adjustments matter more when nominal depreciation is constrained.','Under a currency peg, restoring competitiveness relies more on productivity growth and relative cost adjustment.'],
 ['stage',0,'我建议分阶段实施这项投资。','Recommend making the investment in several steps.','I would stage the investment.','I recommend a phased rollout.'],
 ['commit',0,'在承诺投入全部资金之前，先评估第一阶段。','Evaluate phase one before promising all the funding.','Evaluate the first phase before committing the full amount.'],
 ['overstate',0,'观察到的差距可能高估项目的因果效应。','Say the observed gap could make the project look more effective than it is.','The observed gap may overstate the causal effect of the project.'],
@@ -1714,7 +1838,7 @@ async function review(id,auto=false,refresh=false){
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  ${t&&r.voice?'<small>Suggested edits · Check against audio</small>':''}${t&&!r.voice?'<details><summary>Original submission</summary><div class="answer">'+esc(t)+'</div></details><small>Suggested edits · <del>Cut</del> <ins>Add</ins></small>':''}<div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
- ${r.index===0?powerSamples(r,sample):`
+ ${r.index===1?fxSamples(r,sample):r.index===0?powerSamples(r,sample):`
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':r.reading?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)}</div>
  ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}`}</section></div>
