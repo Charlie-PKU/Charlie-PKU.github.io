@@ -55,7 +55,7 @@ body{font-size:17px}
 .review .proof{padding:4px 0;background:transparent;border:0;margin:0}.proof summary{font-size:16px}.proof blockquote{margin:8px 0;padding-left:10px;border-left:3px solid #9273b1;overflow-wrap:anywhere;white-space:pre-wrap}.proof p{margin:5px 0;color:#694420}.rubricGrid section{min-width:0} .exhibits{font-size:17px;line-height:1.6;margin:18px 0}.exhibits article{margin:12px 0;background:#f5f8f6;border-left:3px solid #5c8b7b;padding:16px;border-radius:6px}.exhibits p{margin:10px 0 0}.matrix{overflow:auto}.exhibits table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.exhibits th,.exhibits td{text-align:right;padding:8px 5px;border-bottom:1px solid #cbdcd6}.exhibits th:first-child{text-align:left}.exhibits figure{margin:12px 0}.bar{display:grid;grid-template-columns:5em 1fr 2em;align-items:center;gap:6px;font-size:16px;margin:5px 0}.bar i{background:#407566;height:14px;display:block;border-radius:0 4px 4px 0}.bar span:nth-child(2){background:#dfeae6}.bar b{text-align:right}@media(max-width:540px){.exhibits article{padding:10px}.exhibits table{font-size:14px}.bar{font-size:14px}}
 .powerChoices{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}.powerChoices button[aria-pressed=true]{background:#205843;color:white;border-color:#205843}.powerChoices button{font-weight:600}.review #powerEdit details{background:#ffffff91;font-size:16px}.recBadge{margin:16px 0;padding:10px 16px;background:#f1edf8;color:#533e72;border-radius:12px;gap:6px;flex-wrap:wrap}.recBadge button{color:inherit}.recallBox{background:#f7f4fc}.recallBox h3{font-size:22px;line-height:1.5;margin:18px 0}.recallBox #recallText{min-height:104px;height:110px;font-size:18px}.recSample{margin-top:16px;background:#e2f4ec;padding:15px;border-radius:12px}.recSample h3{margin:7px 0 13px;color:#194a3a}.recRates{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.recRates button{padding:9px 3px}.recRates button:first-child{background:#ffebdd}.recRates button:last-child{background:#dbf0e7}.addExpr{display:grid;gap:12px;justify-items:start;margin:14px 0}.addExpr label{width:100%}.addExpr input{display:block;width:100%;border:1px solid #cdd7d3;padding:10px;font:inherit;border-radius:8px;margin-top:5px}.desk #recallList,.recSample,#recallCue{overflow-wrap:anywhere}@media(max-width:480px){.recRates{grid-template-columns:1fr 1fr}.recallBox .spread{flex-wrap:wrap}}
 .fxPair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.fxPair>div,.fxFlow{padding:14px;border-radius:12px;background:#e2f3ec;color:#194c3c}.fxPair>div+div{background:#eee8fb;color:#4d366e}.fxFlow{text-align:center;background:#f4f7fb;color:#223950}.fxFlow .fxPair{margin-bottom:0}.fx figure{margin:14px 0}.fx input[type=range]{width:100%;display:block;accent-color:#246c59}.fxBar{display:grid;grid-template-columns:3.7em 1fr 3.8em;align-items:center;gap:8px;margin:8px 0;font-variant-numeric:tabular-nums}.fxBar>div{display:flex;background:#dde5e9;border-radius:5px;overflow:hidden}.fxBar i,.fxBar em{height:19px;background:#277861}.fxBar em{background:#8562b2}.fxBar b{text-align:right}.fx output{font-weight:bold}.fx section{overflow-wrap:anywhere}.fx h3{margin-top:24px}.fx .fxPair p{margin-bottom:0}@media(max-width:550px){.fxPair{grid-template-columns:1fr}.fxBar{font-size:14px}.fx .lesson section{padding:10px}}
-</style>
+.gigTranscript{overflow-wrap:anywhere}.gigTranscript p{font-size:1.06rem;line-height:1.7}.gigTranscript mark{background:#ffebbb;color:#392c14}</style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
 const orgs=['World Bank','IMF','UN','ADB','AIIB'],modes=["Policy brief","Oral interview","Listening","Email","Referee report","Evidence brief","Mini referee report"]
@@ -214,6 +214,12 @@ async function fallbackCall(el,source,start){
  }catch{fail()}
 }
 
+function nextListening(pool,count,d,video){
+ const order=video?[0,3,8,6,9,12,1,4,7,10,13,2,5,11]:[0,1,2,4,3,5,6,7]
+ const past=rows.filter(r=>r.daily!==false&&r.date<iso(d)&&pool.includes(r.index)&&attempted(r)).sort((a,b)=>a.date.localeCompare(b.date))
+ const used=new Set(past.slice(Math.floor(past.length/pool.length)*pool.length).map(r=>r.index))
+ return order.map(i=>pool[i]).find(i=>!used.has(i))??pool[count%pool.length]
+}
 const schedule=(d)=>{let w=weekday(d),week=Math.floor((d-epoch)/7)
  if(w===0&&week>0)return audioIds[mod(week-1,audioIds.length)]
  if(w===3&&week>=0)return real[mod(week*3,real.length)]
@@ -225,7 +231,7 @@ function player(r,reviewing=false){
  return `<div class="clip"><small>World Bank Live · ${clockLabel(to-from)} · Meeting video</small><h3>${speaker}</h3>
  <iframe title="World Bank meeting excerpt" src="https://www.youtube-nocookie.com/embed/${video}?start=${from}&amp;end=${to}&amp;playsinline=1&amp;rel=0&amp;cc_load_policy=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
  <div class="muted">Listen from ${clockLabel(from)} to ${clockLabel(to)}. ${reviewing?'':'Keep captions off and limit yourself to two plays. '}If the player is unavailable, <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${video}&amp;t=${from}s">open the recording ↗</a>.</div>
- ${reviewing?'<a target="_blank" rel="noopener" href="https://live.worldbank.org/en/event/'+path+'">'+name+' · Event and transcript ↗</a>':''}</div>`}
+ ${reviewing?'<a target="_blank" rel="noopener" href="https://live.worldbank.org/en/event/'+path+'">'+name+' · Event and transcript ↗</a>':''}</div>${reviewing&&gigClip(r)?gigTranscript():''}`}
 function picks(q){return `<details class="checks" ${q.picks?'open':''}><summary>Listening checks · 3 questions</summary><p>Open after the first listen. Each answer is worth one point.</p>${q.quiz.map((x,i)=>`<fieldset><legend>${i+1}. ${esc(x.question)}</legend>${x.options.map((v,j)=>`<label><input type="radio" name="check${i}" ${q.picks?.[i]===j?'checked':''} onchange="pick(${i},${j})"> ${esc(v)}</label>`).join('')}</fieldset>`).join('')}</details>`}
 function pick(i,j){if(!draft)return;draft.picks??={};draft.picks[i]=j;save('draft',draft)}
 function correctCount(r){return r.quiz.filter((x,i)=>x.options[r.picks?.[i]]===x.correct).length}
@@ -530,6 +536,11 @@ function points(r,a){
  }
  if(r.targets)return r.targets.map(([label,pattern],i)=>[label,new RegExp(pattern,'i').test(r.update?(i<3?r.pitch||'':r.reflection||''):a)])
  let tests=[]
+ if(r.compact&&r.quiz&&/journalist’s concern|attribute one response/.test(r.prompt)){
+ const roles=r.index===real[8]?/minister|shide/i.test(a):/journalist|reporter|asked|questioned/i.test(a)&&/official|responded|replied|WHO |IOM /i.test(a)
+ const fact=r.index===real[8]?/drought|reserve|two years|debt|ukraine/i:r.index===audioIds[1]?/spending|health|budget|pocket|financ/i:/overlap|duplicat|pool|fund|business|shelter/i
+ return [['Separate the question and the response',roles&&fact.test(a)],['Give a distinct policy implication',/should|recommend|suggest|would|could|implies|therefore|risk|monitor|may |need to/i.test(a)]]
+ }
  if(r.compact&&r.quiz){
  const details=r.quiz.map(x=>x.correct)
  const hit=details.some(x=>(x.match(/\d+(?:\.\d+)?|[a-z]{5,}/gi)||[]).some(v=>!['about','their','would','which','these','through','after','before'].includes(v.toLowerCase())&&a.toLowerCase().includes(v.toLowerCase())))
@@ -863,7 +874,77 @@ function fxNote(){
  </div></details>`
 }
 
+function gigClip(r){return r.clip?.event===3&&r.clip.from===133}
+function gigBrief(r){return gigClip(r)&&r.compact&&r.index===real[3]}
+const gigModel="In Pakistan, female doctors use an online platform to consult patients who cannot easily leave home. Remote consultations can bring more doctors into practice and expand access to care. I would track how many previously inactive doctors return to paid work through the platform each month."
+const gigPolished="The speaker reported that more than 10% of jobs in developing countries are delivered through online platforms. Flexible schedules can make it easier for women and young people to enter the labour market. Policymakers should work with platforms to protect personal data and safeguard workers against exploitation."
+function gigVersions(r){
+ const own=gigMatch(answerOf(r))
+ return '<div class="powerChoices" role="group" aria-label="Sample versions"><button aria-controls="gigCase" aria-pressed="true" onclick="switchPower(this)">Model answer</button><button aria-controls="gigNumbers" aria-pressed="false" onclick="switchPower(this)">'+(own?'Your answer, polished':'Data & policy version')+'</button></div>'+
+ [gigModel,gigPolished].map((s,i)=>'<div id="'+(i?'gigNumbers" hidden':'gigCase"')+'><small>'+words(s)+' words · '+(i?'Estimate → Access → Safeguards':'Case → Mechanism → Indicator')+'</small><div class="answer">'+esc(s)+'</div><p class="fix">'+(i?'Keep the speaker’s scope and direction. Treat privacy and worker protection as separate objectives.':'The final sentence proposes a way to measure new participation. It is your advice, separate from the case.')+'</p></div>').join('')
+}
+function gigNote(){
+ return `<details class="studyNote"><summary>Study note · Online work and labour markets</summary><div class="lesson">
+ <h3>01 · Listen for the direction</h3>
+ <p><b>Nearly 10%</b> falls just short of ten. <b>Upwards of 10%</b> puts ten at the lower end. In this speech, use “more than 10%”. <b>Roughly 10%</b> leaves the direction open.</p>
+ <section><b>Speaker → figure → denominator → scope</b><p>Murthi reported that more than 10% of <b>jobs</b> in <b>developing countries</b> were delivered through online platforms.</p></section>
+ <p>The report estimates that online gig workers accounted for 4.4–12.5% of the <b>global labour force</b>. One person may hold several jobs or have inactive accounts. The speech and the report use different units and populations.</p>
+ <details><summary>02 · Which work counts?</summary><p>Both the listing and the service are online. A remote consultation arranged through a platform fits. A driver finds a passenger online and gives the ride in person. Both can be gig work. A salaried employee working from home need not be a gig worker.</p></details>
+ <details><summary>03 · Why might participation rise?</summary>
+ <p><b>Doctors</b> → less commuting and easier scheduling → a return to paid work becomes feasible.</p>
+ <p><b>Patients</b> → fewer travel barriers → access to medical advice from home.</p>
+ <p>Suppose an on-site job pays $50 a day and commuting and care cost $35. Remote work pays $40 with $10 in costs. Net earnings rise from $15 to $30. If staying home is worth $20, the person takes only the remote job. These figures are illustrative.</p>
+ <p><b>Extensive margin</b> · Does she enter work?<br><b>Intensive margin</b> · Does she work more hours once employed?</p>
+ <p>Counting consultations alone cannot tell you whether more doctors entered practice. Ask how many were previously out of work. The example illustrates a mechanism. Establishing a causal effect would require a credible comparison.</p></details>
+ <details><summary>04 · From risk to policy</summary><p>Who can see patient records? Restrict access to authorised staff. What if a platform withholds pay? Require transparent payment rules and an appeals process. Privacy safeguards alone cannot resolve pay disputes.</p><p>Whether labour laws apply depends on the jurisdiction and the employment relationship. Ask which protections cover independent contractors.</p><section>The policy challenge is to preserve flexibility while ensuring adequate protection for workers.</section></details>
+ <details><summary>05 · Twelve expressions to practise</summary>
+ <p><b>Size</b> · upwards of 10% · account for a substantial share of employment</p>
+ <p><b>Access</b> · offer greater flexibility · lower barriers to entry · facilitate labour force participation · expand access to essential services</p>
+ <p><b>Opportunity</b> · the first step on the job ladder · unlock employment opportunities · make use of underutilised human capital</p>
+ <p><b>Protection</b> · fall under existing labour laws · safeguard workers against exploitation · address gaps in social protection</p>
+ <p>Use <b>reports</b> to attribute a statement, <b>estimates</b> for a measured quantity, <b>suggests</b> for a tentative inference and <b>projects</b> for a forecast.</p></details>
+ <details><summary>06 · Try it aloud, then check</summary><p>Explain how one platform could help both doctors and patients. Finish with one measurable outcome.</p><details><summary>Compare your answer</summary><p>${gigModel}</p></details>
+ <p>Transfer the idea to displacement. How might work restrictions affect trained professionals?</p><details><summary>One possible answer</summary><p>Restrictions on employment may leave refugees’ skills underused, even where local employers struggle to fill vacancies.</p></details></details>
+ <p><a href="https://live.worldbank.org/en/event/2023/online-gig-work-digital-labor-markets" target="_blank" rel="noopener">World Bank Live · Working Without Borders ↗</a> · <a href="https://documents1.worldbank.org/curated/en/099071923115525297/pdf/P1773020edfe8502109e510a62932fd62d7.pdf#page=43" target="_blank" rel="noopener">Measuring online gig work ↗</a></p>
+ </div></details>`
+}
+function gigTranscript(){
+ const remarks=[["Welcome", "Hi, Shaks. I apologize, I'm obviously not as good with online things as I should be because it took me a while to unmute, but let's get started. Good morning, good afternoon, good evening to everyone who's joining us online. I'm absolutely delighted to welcome all of you to this discussion, which will launch our new report on Working Without Borders."], ["What counts as gig work?", "Now, we all know that jobs are absolutely central to poverty reduction, but very few of us know about how many jobs are created online and are delivered online, and that's what this report that we are launching today is about. Now, for short, it's called gig work. And what do we mean by gig work? We mean work that is advertised through online platforms and is delivered through online platforms."], ["Measuring the market", "We've heard about this in developed countries. Very few of us know about how prevalent this is in developing countries. That's what's so unique about this report. It uses new data collection methods to try and estimate how much of this work happens online, and you'll be staggered to know that it's upwards of 10%. Upwards of 10% of jobs in developing countries are delivered through online platforms."], ["Flexibility and entry", "Now, what's great about these platforms? What's great is that they offer incredible flexibility. Flexibility for women who may not be able to work outside the home; flexibility for young people for whom this may be the first step on the job ladder."], ["Pakistan \u00b7 Remote consultations", "I was in Pakistan earlier this year, and I met an entrepreneur couple who have created an online platform through which they are delivering health services. This allows women, they're called lady doctors at Pakistan, to work from home, providing a consultation, medical consultation for other women who can only access medical services from home. This is an example of the kind of employment and entrepreneurship that is unlocked through the gig economy."], ["Protection and privacy", "Now, while the potential is great for women, for young people, for people with disabilities, there are also questions that are raised by this kind of employment. Does this kind of employment fall under labor laws, for example? As policymakers, as interested participants, how do we prevent exploitation? How is the data that is used through these online platforms? How can it be protected? How can there be data privacy? All of these are very important public policy questions, and that is what the report identifies as perils, and then it offers solutions and recommendations to think through."], ["Opening the discussion", "I'm delighted that we have a really distinguished panel of experts who are going to bring their thoughts and their perspectives on the promise of this economy, the perils, and directions in which this can be developed further. With that, let me hand back to Shaks, and I welcome everyone to join the online discussion, to listen to the panelists, and of course to download, read, and think through the recommendations of our report. Back to you, Shaks."]]
+ return '<details class="gigTranscript"><summary>English transcript · Opening remarks</summary><p class="muted">Mamta Murthi · World Bank Live · Video 02:13–06:13. The published remarks are grouped by topic and may extend slightly beyond the clip.</p>'+remarks.map(([title,t])=>'<h3>'+esc(title)+'</h3><p>'+esc(t).replace(/upwards of 10%|jobs in developing countries|first step on the job ladder|fall under labor laws/gi,'<mark>$&</mark>')+'</p>').join('')+'<a target="_blank" rel="noopener" href="https://live.worldbank.org/en/event/2023/online-gig-work-digital-labor-markets">Source · World Bank Live transcript ↗</a></details>'
+}
+function gigMatch(t){
+ const normalized=t.trim().toLowerCase().replace(/\s+/g,' ')
+ return Array.from(normalized).reduce((n,c)=>(Math.imul(n,31)+c.charCodeAt(0))>>>0,0)===4118057126
+}
+function gigReview(r,a){
+ const changes=[
+ [/A key fact is that the World Bank team finds that/i,'The speaker reported that','Lead with attribution. The two “that” clauses delay the figure. Use “estimates” when reporting the study’s own estimate.'],
+ [/nearly 10% jobs/i,'more than 10% of jobs in developing countries','“Nearly” reverses the direction. Add “of” before the group and specify the geographical scope.'],
+ [/are advertised and delivered via online platforms/i,'are delivered through online platforms','The figure refers to delivery. Advertising and delivery together define online gig work in the talk.'],
+ [/, which is called gig economy/i,'','If you keep the definition, call it “online gig work”. The gig economy also includes services delivered in person.'],
+ [/This is quite prelevant and creates huge flexibility/i,'Flexible schedules can make it easier','Spelling · prevalent means widespread. Relevant means related. The figure already conveys scale. Replace “huge” with a concrete mechanism.'],
+ [/women, young people/i,'women and young people','Join the two groups with “and”.'],
+ [/participate in the labor market/i,'enter the labour market','Your phrasing is grammatical. “Enter” focuses on people starting work. Both labour and labor are valid.'],
+ [/One implication is that policy-makers should cooperate/i,'Policymakers should work with platforms','Name the partner and start with the action. The hyphen is a style choice.'],
+ [/help data protection and privacy in gig economy,/i,'protect personal data','Use a direct verb. Another option is “strengthen privacy safeguards in the gig economy”.'],
+ [/to avoid exploitation to workers/i,'and safeguard workers against exploitation','Use “exploitation of workers”. Keep the two policies parallel. Data protection alone cannot prevent unfair pay.']]
+ let k=0
+ const lines=a.trim().replace(/\s+/g,' ').split(/(?<=[.!?])\s+/).map((s,i)=>{
+  let pos=0,html='',notes=''
+  for(const [re,to,why] of changes){
+   const m=re.exec(s);if(!m||m.index<pos)continue
+   html+=esc(s.slice(pos,m.index))+'<del>'+esc(m[0])+'</del>'+(to?' <ins>'+esc(to)+'</ins>':'')+'<sup> '+(++k)+'</sup>'
+   pos=m.index+m[0].length
+   notes+='<div class="fix">'+k+' · '+esc(why)+'</div>'
+  }
+  return '<h3>'+['1 · Report the figure','2 · Explain access','3 · Name the safeguard'][i]+'</h3>'+html+esc(s.slice(pos))+notes
+ }).join('')
+ const metrics=[['Listening',15,5*correctCount(r)],['Key points',25,19],['Structure',15,14],['Clarity',15,10],['Judgment',10,7],['Concision',20,14]]
+ return {metrics,lines,checks:[['Identify how online work is arranged and delivered',true],['Match the direction of the estimate and its geographical scope',false],['Link flexibility to labour market entry',true],['Explain how the proposed safeguard addresses the risk',false]],total:metrics.reduce((v,m)=>v+m[2],0)}
+}
+
 function reviewLesson(r){
+ if(gigBrief(r))return gigNote()
  if(r.index===1)return fxNote()
  if(r.index===0)return powerNote()
  if(r.mode===6)return '<details class="studyNote"><summary>Study note · From evidence to critique</summary><div class="lesson"><h3>What changes the conclusion?</h3><p>'+esc(r.lesson)+'</p><p><b>Try this structure</b><br>The evidence supports ___. However, ___ could also explain the result. I suggest ___ to distinguish the two.</p><p><a target="_blank" rel="noopener noreferrer" href="'+paperLinks[r.paperId]+'">'+esc(r.paper)+' ↗</a></p><small>'+(r.paperId===5?'The quotation comes from the <a target="_blank" rel="noopener" href="https://www.unhcr.org/sites/default/files/2023-01/639751a24.pdf">research summary</a>.':'Only the quotation comes directly from the paper.')+' The proposed sentence is fictional. Check how the authors handle the issue in the full paper.</small></div></details>'
@@ -1008,6 +1089,7 @@ function depthGuide(e,metrics){
 }
 
 function analyse(r){
+ if(gigBrief(r)&&gigMatch(answerOf(r)))return gigReview(r,answerOf(r))
  const a=answerOf(r),n=words(a),checks=points(r,a),seen=new Set(),parts=a.split(/(?<=[.!?])(?=\s)|(?=\n)/),notes=[]
  let clarityFlags=0,bad=0,repeat=0,long=0,filler=0
  const renderParts=list=>list.map((s,i)=>{
@@ -1564,6 +1646,15 @@ function sessionTask(i,d=day()){
  const length=q.clip.to-q.clip.from
  copy.prompt='Listen once and complete the three checks. In '+(length>300?'30–45':'45–65')+' words, report one key fact and explain one implication or next step.'
  copy.key='Report one fact accurately, then give a distinct implication or recommendation.'
+ if(i===real[0])copy.model='Roughly four in five refugees in Jordan lived outside camps despite higher measured poverty there. I would compare access to jobs and assistance before drawing conclusions about the effect of location.'
+ if(i===audioIds[0])copy.model=clipExamples[14]+' I would track how many families remain housed after six months.'
+ if([audioIds[1],audioIds[2],real[8]].includes(i)){
+ const task=i===real[8]?'Identify the issue raised in the exchange, attribute one response to the minister and explain its policy implication.':'Distinguish the journalist’s concern from the official’s response. Add one implication for your policy team.'
+ copy.prompt='Listen once and complete the three checks. Write 45–65 words. '+task
+ copy.key=task
+ if(i===real[8])copy.model='Asked about the debt negotiations, the minister said the process had lasted more than two years. Drought and the war in Ukraine put pressure on foreign exchange reserves. I would assess how further delays could affect the government’s ability to finance essential imports over the next year.'
+ if(i===audioIds[2])copy.model='The journalist questioned whether IOM and UNHCR were duplicating work. IOM described support for small businesses and explained why pooled funds alone could not meet operational needs. Before merging services, I would map which groups each agency reaches and identify gaps in coverage.'
+ }
  }else if(q.mode===3){
  copy.prompt=q.prompt.replace(/(?:100–140|100–130|100|120)[- ]words?/,'65–90 words').replace('Write a 65–90 words email','Write an email in 65–90 words')
  }else if(q.mode===2){
@@ -1597,12 +1688,12 @@ function daily(d=day()){
  const prior=[...dates].filter(t=>t>=summer).length
  if(d>=summer&&prior%4===1)return sourceIds[Math.floor(prior/4)%sourceIds.length]
  const heard=rows.filter(x=>x.daily!==false&&x.date<iso(d)&&x.clip?.audioOnly&&weekday(Date.parse(x.date)/86400000)===0&&attempted(x)).length
- return audioIds[mod(heard,audioIds.length)]
+ return nextListening(audioIds,heard,d,false)
  }
  if(w===1)return fieldPanels[n%fieldPanels.length]
  if(w===2)return writingPool[n%writingPool.length]
  if(w===6)return fieldOrals[n%fieldOrals.length]
- if(w===3)return real[mod(n*3,real.length)]
+ if(w===3)return nextListening(real,n,d,true)
  return tracks[w][mod(n,tracks[w].length)]
 }
 function revisit(d){
@@ -1634,6 +1725,10 @@ const sealedArt=`<svg viewBox="0 0 310 265" fill="none" aria-hidden="true">
 <text x="150" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="47" fill="white" stroke="none">?</text></g>
 <path d="M34 54h24M46 42v24M233 24h16m-8-8v16M257 213h24m-12-12v24" stroke="#9378b6" stroke-width="3" stroke-linecap="round"/></svg>`
 const recallSet=[
+['gigScope',real[3],'发言人表示，发展中国家超过一成的工作通过网络平台交付。','Report the figure, scope and direction.','The speaker reported that upwards of 10% of jobs in developing countries are delivered through online platforms.'],
+['gigAccess',real[3],'灵活的工作安排可以降低进入劳动力市场的门槛。','Explain how flexible schedules can help people enter work.','Flexible working arrangements can lower barriers to labour force participation.'],
+['gigLaw',real[3],'这类工作是否受现行劳动法管辖？','Ask whether current labour laws cover this work.','Does this type of work fall under existing labour laws?'],
+['gigRisk',real[3],'如何在保持灵活性的同时保护工人免受剥削？','Ask how to balance flexibility with worker protection.','How can we preserve flexibility while safeguarding workers against exploitation?'],
 ['fxPeg',1,'本国货币盯住哪一种货币？','Ask about the currency used as the anchor.','Which currency is the domestic currency pegged to?'],
 ['fxUnit',1,'工资低并不能保证单位劳动成本低。','Explain why low wages alone are insufficient.','Low wages alone do not guarantee low unit labour costs.'],
 ['fxDep',1,'本币贬值可以降低外国买家的购买价格。','Explain the possible price effect for foreign buyers.','Currency depreciation can make exports cheaper for foreign buyers.'],
@@ -1920,6 +2015,7 @@ async function review(id,auto=false,refresh=false){
  const markup=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
  <h2>${esc(r.title)}</h2>${reviewQuestion(r)}<div id="assessment">
  ${total==null?'<div class="gaps">Score pending · Waiting for your spoken answer.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
+ ${gigBrief(r)&&gigMatch(t)?'<div class="tip"><b>Editorial review</b> · Strong structure. Correct the direction and scope of the figure, then separate privacy from worker protection. Content combines key points (19/25) and judgment (7/10).</div>':''}
  ${evidence?depthGuide(evidence,metrics):compactRubric(total,metrics,checks)}
  </div>${caseHelp(r)}<div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
  ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
@@ -1928,7 +2024,7 @@ async function review(id,auto=false,refresh=false){
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  ${t&&r.voice?'<small>Suggested edits · Check against audio</small>':''}${t&&!r.voice?'<details><summary>Original submission</summary><div class="answer">'+esc(t)+'</div></details><small>Suggested edits · <del>Cut</del> <ins>Add</ins></small>':''}<div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
- ${r.index===1?fxSamples(r):r.index===0?powerSamples(r,sample):`
+ ${gigBrief(r)?gigVersions(r):r.index===1?fxSamples(r):r.index===0?powerSamples(r,sample):`
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':r.reading?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)}</div>
  ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}`}</section></div>
