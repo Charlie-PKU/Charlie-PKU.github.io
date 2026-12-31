@@ -677,7 +677,7 @@ function reviewQuestion(r){
  const questions=list.map(([q,opts],i)=>'<p><b>'+(i+1)+'. '+esc(q)+'</b><br>'+opts.map((x,j)=>String.fromCharCode(65+j)+'. '+esc(x)).join('　')+'</p>').join('')
  const second=r.round?'<div class="tip"><b>2 · Follow-up</b><p>'+esc(r.follow)+'</p></div>':r.update?'<div class="tip"><b>Team update</b> · '+esc(r.update)+'</div><b>2 · Individual reflection</b><p>Reflect individually. What did you assume, how has your judgment changed and what will you do next? '+(r.full?'':'Aim for 35–55 words.')+'</p>':''
  const papers=r.papers?[bank[5],bank[6]]:r.url?[r]:[]
- return '<details class="originalQ" open><summary>Original question</summary>'+(r.round?'<b>1 · Main question</b>':r.update?'<b>1 · Team pitch</b>':'')+'<p class="originalText">'+esc(r.prompt)+'</p>'+displaySources(r,true)+second+papers.map(x=>'<p><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+esc(x.title)+' ↗</a></p>').join('')+(r.listen?'<p>'+esc(r.listen)+'</p>':'')+(r.clip?'<details><summary>Source recording</summary>'+player(r,true)+'</details>':'')+questions+'<small>'+clockLabel(r.seconds||0)+' elapsed · '+(r.away||0)+' tab switches</small></details>'
+ return '<details class="originalQ" open><summary>Original question</summary>'+(r.round?'<b>1 · Main question</b>':r.update?'<b>1 · Team pitch</b>':'')+'<p class="originalText">'+esc(r.prompt)+'</p>'+displaySources(r,true)+second+papers.map(x=>'<p><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+esc(x.title)+' ↗</a></p>').join('')+(r.listen?'<p>'+esc(r.listen)+'</p>':'')+(r.clip?'<details><summary>Source recording</summary>'+player(r,true)+'</details>':'')+questions+'<small>'+clockLabel(r.seconds||0)+' elapsed · '+esc(r.away||0)+' tab switches</small></details>'
 }
 const inflationAnswer='I would hold rates steady for now, assuming inflation expectations remain anchored. Fuel prices have pushed headline inflation up to 7%, but core inflation is still at 3% and demand is weak. This suggests limited pressure outside energy. Raising rates could hurt spending without addressing the source of the fuel shock.\n\nThe wage news makes me more cautious. I would check whether workers are catching up once or whether pay deals repeatedly follow past inflation. If wages outpace productivity, unit labour costs rise. Firms may raise prices to protect profit margins, making inflation more persistent. If services inflation stays high, I would consider raising rates.'
 function inflationReading(){
@@ -1387,7 +1387,7 @@ function displaySources(r,review=false){
  if(typeof p==='string')return '<p>'+esc(p)+'</p>'
  if(p.table)return '<div class="matrix"><table aria-label="'+esc(name)+'">'+p.table.map((row,i)=>'<tr>'+row.map((x,j)=>i&&j?'<td>'+esc(x)+'</td>':'<th scope="'+(i?'row':'col')+'">'+esc(x)+'</th>').join('')+'</tr>').join('')+'</table></div>'
  const max=Math.max(...p.bars.map(x=>x[1]))
- return '<figure><figcaption>'+esc(p.unit)+'</figcaption>'+p.bars.map(([label,v])=>'<div class="bar"><span>'+esc(label)+'</span><span><i style="width:'+100*v/max+'%"></i></span><b>'+v+'</b></div>').join('')+'</figure>'
+ return '<figure><figcaption>'+esc(p.unit)+'</figcaption>'+p.bars.map(([label,v])=>'<div class="bar"><span>'+esc(label)+'</span><span><i style="width:'+100*v/max+'%"></i></span><b>'+esc(v)+'</b></div>').join('')+'</figure>'
  }).join('')+'</article>').join('')
  const html='<div class="exhibits">'+body+'</div>'
  return review?'<details><summary>Source material</summary>'+html+'</details>':html
@@ -1620,7 +1620,7 @@ function weekStrip(d){
  return '<'+tag+' class="slot'+(today?' active':'')+'" '+(r?'onclick="revisit('+when+')" aria-label="Review '+name+' · '+title+'"':'')+'><small>'+name+(r?' ✓':'')+'</small><b>'+title+'</b><span>'+(r?'Review →':when<d?'Later':'Sealed')+'</span></'+tag+'>'
  }).join('')+'</div>'
 }
-function shell(n){stopCall();leaveReview();tab=n;scrollTo(0,0);$('nav').innerHTML='<button class="brand" onclick="page(0)" '+(draft?'disabled':'')+'>Econ <i>Lab</i></button>'+(draft?'<small>Timed session</small>':'<div class="tabs">'+['Today','History','Materials'].map((s,j)=>'<button class="'+(n===j?'on':'')+'" onclick="page('+j+')">'+s+'</button>').join('')+'</div>');$('foot').innerText=draft?'Independent work only · No AI or translation tools':'Independent practice · Responses saved in this browser only'}
+function shell(n){stopCall();leaveReview();tab=n;scrollTo(0,0);$('nav').innerHTML='<button class="brand" onclick="page(0)" '+(draft?'disabled':'')+'>Econ <i>Lab</i></button>'+(draft?'<small>Timed session</small>':'<div class="tabs">'+['Today','History','Materials'].map((s,j)=>'<button class="'+(n===j?'on':'')+'" onclick="page('+j+')">'+s+'</button>').join('')+'</div>');$('foot').innerText=draft?'Independent work only · No AI or translation tools':'Independent practice · Saved locally · Transfer via History'}
 function page(n=0){if(draft)return;if(n===1)filter='All';shell(n);[home,historyPage,materials][n]()}
 const art=`<svg viewBox="0 0 310 265" fill="none" aria-hidden="true"><circle cx="159" cy="135" r="117" fill="#fff" opacity=".55"/><g transform="rotate(-10 150 140)" stroke="#345c52" stroke-width="2.1" stroke-linejoin="round"><rect x="63" y="41" width="156" height="196" rx="10" fill="#8eb7a8"/><rect x="72" y="35" width="153" height="195" rx="8" fill="#fffcf5"/><path d="M93 36v194" stroke="#dec6c5"/>${Array.from({length:8},(_,j)=>'<path d="M80 '+(53+j*22)+'h-14q-13 6 0 11h6"/>').join('')}<path d="M112 62h61m-61 9h38" stroke-width="4"/><path d="M111 153h94M111 93v60"/><path d="M121 152v-20h14v20m12 0v-33h14v33m12 0v-49h14v49" fill="#c7bada"/><path d="M118 118l28-21 13 5 35-22m-14 0h14v14" stroke="#548978"/><path d="M111 173h87m-87 13h87m-87 13h55" stroke="#a1b2ac"/></g><g transform="rotate(30 238 135)" stroke="#54416e" stroke-width="2"><rect x="227" y="38" width="20" height="148" rx="5" fill="#9176b6"/><path d="M227 183l10 30 10-30z" fill="#f5dfbf"/><path d="M233 201l4 12 4-12z" fill="#54416e"/><path d="M227 54h20v9h-20z" fill="#fff"/><path d="M234 70v107" stroke="#d8c8ef"/></g><path d="M31 73v20m-10-10h20m210 117v22m-11-11h22M210 20v14m-7-7h14" stroke="#9a81bd" stroke-width="2.4" stroke-linecap="round"/></svg>`
 const sealedArt=`<svg viewBox="0 0 310 265" fill="none" aria-hidden="true">
@@ -1758,11 +1758,97 @@ let d=day(),w=weekday(d),i=daily(d),q=bank[i],done=completedOn(d)
 app.innerHTML=`<section class="hero">${done?art:sealedArt}<div class="copy"><small>Today · ${new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}</small><h1>${done?q.title:'Daily <i>Challenge</i>'}</h1>${done?chips(done):''}<p>${done?'Your response is saved. Review your answer and feedback.':'Open the envelope to see the format and time limit. The clock starts only when you begin.'}</p><button class="primary" onclick="openQ(${i})">${done?'Review response':'Open envelope'}　→</button></div></section>
 <div class="spread section"><h2>This week</h2><span class="muted">One challenge a day</span></div>${weekStrip(d)}${recallBadge()}`}
 let filter='All'
+function transferPanel(count){
+ return `<details class="box" style="margin:12px 0" id="transfer"><summary>Transfer history</summary>
+ <p>Move saved answers, transcripts and reviews between browsers. Only open backups you created. No automatic sync.</p>
+ <label>Backup password · 10+ characters<input type="password" id="moveKey" autocomplete="off" style="display:block;width:100%;font-size:16px"></label>
+ <p>Use the same password on both devices. It cannot be recovered.</p>
+ <b>1 · On the original device</b>
+ <p><label><input type="checkbox" id="withAudio" checked> Include available recordings</label></p>
+ <button onclick="moveHistory(false)" ${count?'':'disabled'}>Export ${count} submissions</button>
+ <p>Save the encrypted file to a private drive or send it to your phone.</p>
+ <b>2 · On the other device</b>
+ <p><input aria-label="Choose your backup" style="max-width:100%" type="file" id="moveFile"></p>
+ <button onclick="moveHistory(true)">Import backup</button>
+ <p class="muted">Existing answers stay unchanged. Missing recordings can be added later.</p>
+ <strong id="moveStatus" role="status"></strong></details>`
+}
+async function backupKey(password,salt){
+ const api=crypto.subtle
+ const material=await api.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey'])
+ return api.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+async function packageHistory(list,password,audio){
+ const tracks=[],blobs=[]
+ if(audio)for(const r of list.filter(r=>r.voice)){
+  for(const suffix of ['', '-1','-2']){
+   const id=r.id+suffix,b=await audioStore(id)
+   if(b?.size){tracks.push([id,b.type,b.size]);blobs.push(b)}
+  }
+ }
+ const meta=new TextEncoder().encode(JSON.stringify({list,tracks}))
+ const len=new DataView(new ArrayBuffer(4))
+ len.setUint32(0,meta.length)
+ const data=new Blob([len,meta,...blobs])
+ if(data.size>128*1024*1024)throw Error('large')
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
+ const encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv},await backupKey(password,salt),await data.arrayBuffer())
+ const url=URL.createObjectURL(new Blob(['ECON01',salt,iv,encrypted],{type:'application/octet-stream'}))
+ const a=document.createElement('a')
+ a.href=url;a.download='Econ-Lab-'+date()+'.econ';document.body.append(a);a.click();a.remove()
+ setTimeout(()=>URL.revokeObjectURL(url),60000)
+ return list.length+' submissions and '+tracks.length+' recordings exported.'
+}
+async function restoreHistory(file,password){
+ if(file.size>128*1024*1024+50||await file.slice(0,6).text()!=='ECON01')throw Error()
+ const src=new Uint8Array(await file.arrayBuffer())
+ const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:src.slice(22,34)},await backupKey(password,src.slice(6,22)),src.subarray(34))
+ let pos=4+new DataView(raw).getUint32(0)
+ const {list,tracks}=JSON.parse(new TextDecoder().decode(new Uint8Array(raw,4,pos-4)))
+ const ids=new Set(),allowed=new Set()
+ for(const r of list){
+  if(typeof r.id!=='string'||!/^[a-zA-Z0-9_-]{1,80}$/.test(r.id)||ids.has(r.id)||!/^\d{4}-\d\d-\d\d$/.test(r.date)||!Number.isInteger(r.index)||!bank[r.index]||!Number.isInteger(r.mode)||!modes[r.mode]||!attempted(r))throw Error()
+  if(r.url&&!/^https?:\/\//i.test(r.url)||r.away!=null&&!Number.isInteger(r.away)||r.grade&&!r.grade.scores.every(Number.isInteger))throw Error()
+  if(r.clip){if(!bank[r.index].clip)throw Error();r.clip=bank[r.index].clip}
+  analyse(r);reviewQuestion(r)
+  ids.add(r.id)
+  if(r.voice)for(const suffix of ['','-1','-2'])allowed.add(r.id+suffix)
+ }
+ const clips=[]
+ for(const [id,type,size] of tracks){
+  if(!allowed.delete(id)||!Number.isSafeInteger(size)||size<=0||pos+size>raw.byteLength||typeof type!=='string'||type&&!/^(audio\/|video\/webm|application\/octet-stream)/i.test(type))throw Error()
+  clips.push([id,new Blob([new Uint8Array(raw,pos,size)],{type})]);pos+=size
+ }
+ if(pos!==raw.byteLength)throw Error()
+ const fresh=list.filter(r=>!rows.some(x=>x.id===r.id))
+ let added=0
+ for(const [id,b] of clips)if(!await audioStore(id)){await audioStore(id,b);added++}
+ if(draft||JSON.stringify(read('rows',[]))!==JSON.stringify(rows))throw Error('changed')
+ const merged=[...rows,...fresh].sort((a,b)=>(b.start||0)-(a.start||0))
+ if(fresh.length){save('rows',merged);rows=merged}
+ return fresh.length+' new submissions · '+added+' recordings added · '+(list.length-fresh.length)+' existing submissions kept.'
+}
+async function moveHistory(importing){
+ const box=$('transfer'),out=$('moveStatus'),key=$('moveKey'),file=$('moveFile').files[0]
+ if(key.value.length<10){out.textContent='Enter a password of at least 10 characters.';return}
+ if(importing&&!file){out.textContent='Choose your .econ file first.';return}
+ const buttons=box.querySelectorAll('button:not(:disabled)')
+ buttons.forEach(b=>b.disabled=true)
+ out.textContent=importing?'Opening backup…':'Preparing encrypted file…'
+ try{
+  const result=importing?await restoreHistory(file,key.value):await packageHistory(rows.filter(attempted),key.value,$('withAudio').checked)
+  key.value=''
+  if(importing&&box.isConnected){page(1);$('transfer').open=true;$('moveStatus').textContent=result;msg(result)}
+  else out.textContent=result
+ }catch(e){
+  out.textContent=e.message==='large'?'Backup exceeds 128 MB. Export without recordings.':e.message==='changed'?'History changed. Reload and try again.':e.name==='QuotaExceededError'?'Not enough storage. Try a backup without recordings.':importing?'Cannot open backup. Check your password and file.':'Export failed. Try again without recordings.'
+ }finally{buttons.forEach(b=>b.disabled=false)}
+}
 function historyPage(){
  const all=rows.filter(attempted).sort((a,b)=>b.date.localeCompare(a.date)),heard=all.filter(r=>r.quiz),scores=all.map(r=>analyse(r).total).filter(v=>v!=null),shown=all.filter(r=>filter==='All'||filter===modes[r.mode])
  app.innerHTML='<div class="spread"><h1>History</h1><select aria-label="Filter submissions" onchange="filter=this.value;historyPage()">'+options(['All',...new Set(all.map(r=>modes[r.mode]))],filter)+'</select></div><section class="box"><b>'+all.length+' submissions　 ·　 '+(scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+' / 100 average':'No scores yet')+'</b>'+
 (heard.length?'<div class="line"></div><h3>Listening accuracy · '+Math.round(100*heard.reduce((a,r)=>a+correctCount(r),0)/(3*heard.length))+'%</h3><p class="muted">'+[true,false].map(a=>{let list=heard.filter(r=>!!r.clip?.audioOnly===a);return (a?'Audio only':'Video')+' · '+(list.length?Math.round(100*list.reduce((n,r)=>n+correctCount(r),0)/(list.length*3))+'% ('+list.length+')':'—')}).join('　')+'</p><p class="muted">'+heard.length+' listening sessions · Three checks per session. Unanswered items count as incorrect.</p>':'')+
- '</section><div class="list section">'+(shown.map(r=>'<div class="box entry"><div><small>'+esc(r.date)+' · '+modes[r.mode]+'</small><h3>'+esc(r.title)+'</h3><b>'+score(r)+'</b></div><button onclick="review(\''+r.id+'\')">Review →</button></div>').join('')||'<p>No submissions yet.</p>')+'</div>'
+ '</section>'+transferPanel(all.length)+'<div class="list section">'+(shown.map(r=>'<div class="box entry"><div><small>'+esc(r.date)+' · '+modes[r.mode]+'</small><h3>'+esc(r.title)+'</h3><b>'+score(r)+'</b></div><button onclick="review(\''+r.id+'\')">Review →</button></div>').join('')||'<p>No submissions yet.</p>')+'</div>'
 }
 
 
@@ -1814,7 +1900,7 @@ function exam(){clearInterval(timer);shell(-1);let q=draft;if(q.preparing)return
 ${q.voice?'<p>'+(rec?'🔴 Recording · Submit when you finish speaking':'Recording unavailable. Continue in writing.')+'</p>':''}
 <div class="line"></div><textarea id="answer" maxlength="25000" lang="en" spellcheck="false" autocomplete="off" autocorrect="off" oninput="edit()" onpaste="event.preventDefault();msg(\'Pasting is disabled during the assessment.\')" ondrop="event.preventDefault()" placeholder="${q.voice&&rec?'Optional live transcript':'Write your answer in English…'}" ${q.voice&&rec?'readonly hidden style="display:none"':''}>${esc(q.answer)}</textarea><div class="spread"><span id="count"></span><button class="primary" onclick="confirmSubmit()">${q.round===1?"Lock answer & continue →":q.update&&!q.phase?'Lock pitch & continue →':'Submit →'}</button></div><div id="confirm"></div></div></div>`;edit();timer=setInterval(tick,300);tick()}
 function confirmSubmit(){if(draft.round===1)return lockReply();if(draft.update&&!draft.phase)return moveOn();if(draft.items&&Object.keys(draft.picks||{}).length<draft.items.length)return msg('Answer each question before submitting.');if(draft.papers&&!draft.paper)return msg('Select your paper first.');$('confirm').innerHTML=(draft.quiz&&Object.keys(draft.picks||{}).length<3?'<b>Some listening checks are unanswered. They will count as incorrect.</b>':'')+'<div class="tip">Submit your final response? You cannot edit it later.　<button onclick="draft.round?lockReply():finish()">Confirm submission</button> <button onclick="this.parentNode.remove()">Keep working</button></div>'}
-function audioStore(id,blob){return new Promise((resolve,reject)=>{let a=indexedDB.open('econAudio',1);a.onupgradeneeded=()=>a.result.createObjectStore('audio');a.onerror=reject;a.onsuccess=()=>{let s=a.result.transaction('audio','readwrite').objectStore('audio'),r=blob?s.put(blob,id):s.get(id);r.onsuccess=()=>resolve(r.result);r.onerror=reject}})}
+function audioStore(id,blob){return new Promise((resolve,reject)=>{let a=indexedDB.open('econAudio',1);a.onupgradeneeded=()=>a.result.createObjectStore('audio');a.onerror=reject;a.onsuccess=()=>{let s=a.result.transaction('audio','readwrite').objectStore('audio'),r=blob?s.put(blob,id):s.get(id);s.transaction.oncomplete=()=>{a.result.close();resolve(r.result)};s.transaction.onabort=()=>{a.result.close();reject(s.transaction.error)}}})}
 async function finish(){if(!draft)return;stopCall();clearInterval(timer);let r=draft;if(r.update){r.reflection=r.phase?r.answer:'';r.pitch=r.phase?r.pitch:r.answer;r.answer=[r.pitch,r.reflection].filter(Boolean).join(String.fromCharCode(10,10))}draft=null;save('draft',null);r.seconds=Math.min(r.min*60,Math.round((Date.now()-r.start)/1000));rows.unshift(r);save('rows',rows);window.speechSynthesis?.cancel();sr?.stop();sr=null;app.innerHTML='Saving response…'
 if(rec){let old=rec;rec=null;if(old.state!=='inactive')await new Promise(resolve=>{old.onstop=resolve;old.stop()});stream.getTracks().forEach(t=>t.stop());try{await audioStore(r.id,new Blob(chunks,{type:old.mimeType}))}catch{msg('Could not save audio on this device')}chunks=[]}
 review(r.id,r.localASR)}
