@@ -55,7 +55,7 @@ body{font-size:17px}
 .review .proof{padding:4px 0;background:transparent;border:0;margin:0}.proof summary{font-size:16px}.proof blockquote{margin:8px 0;padding-left:10px;border-left:3px solid #9273b1;overflow-wrap:anywhere;white-space:pre-wrap}.proof p{margin:5px 0;color:#694420}.rubricGrid section{min-width:0} .exhibits{font-size:17px;line-height:1.6;margin:18px 0}.exhibits article{margin:12px 0;background:#f5f8f6;border-left:3px solid #5c8b7b;padding:16px;border-radius:6px}.exhibits p{margin:10px 0 0}.matrix{overflow:auto}.exhibits table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.exhibits th,.exhibits td{text-align:right;padding:8px 5px;border-bottom:1px solid #cbdcd6}.exhibits th:first-child{text-align:left}.exhibits figure{margin:12px 0}.bar{display:grid;grid-template-columns:5em 1fr 2em;align-items:center;gap:6px;font-size:16px;margin:5px 0}.bar i{background:#407566;height:14px;display:block;border-radius:0 4px 4px 0}.bar span:nth-child(2){background:#dfeae6}.bar b{text-align:right}@media(max-width:540px){.exhibits article{padding:10px}.exhibits table{font-size:14px}.bar{font-size:14px}}
 .powerChoices{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}.powerChoices button[aria-pressed=true]{background:#205843;color:white;border-color:#205843}.powerChoices button{font-weight:600}.review #powerEdit details{background:#ffffff91;font-size:16px}.recBadge{margin:16px 0;padding:10px 16px;background:#f1edf8;color:#533e72;border-radius:12px;gap:6px;flex-wrap:wrap}.recBadge button{color:inherit}.recallBox{background:#f7f4fc}.recallBox h3{font-size:22px;line-height:1.5;margin:18px 0}.recallBox #recallText{min-height:104px;height:110px;font-size:18px}.recSample{margin-top:16px;background:#e2f4ec;padding:15px;border-radius:12px}.recSample h3{margin:7px 0 13px;color:#194a3a}.recRates{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.recRates button{padding:9px 3px}.recRates button:first-child{background:#ffebdd}.recRates button:last-child{background:#dbf0e7}.addExpr{display:grid;gap:12px;justify-items:start;margin:14px 0}.addExpr label{width:100%}.addExpr input{display:block;width:100%;border:1px solid #cdd7d3;padding:10px;font:inherit;border-radius:8px;margin-top:5px}.desk #recallList,.recSample,#recallCue{overflow-wrap:anywhere}@media(max-width:480px){.recRates{grid-template-columns:1fr 1fr}.recallBox .spread{flex-wrap:wrap}}
 .fxPair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.fxPair>div,.fxFlow{padding:14px;border-radius:12px;background:#e2f3ec;color:#194c3c}.fxPair>div+div{background:#eee8fb;color:#4d366e}.fxFlow{text-align:center;background:#f4f7fb;color:#223950}.fxFlow .fxPair{margin-bottom:0}.fx figure{margin:14px 0}.fx input[type=range]{width:100%;display:block;accent-color:#246c59}.fxBar{display:grid;grid-template-columns:3.7em 1fr 3.8em;align-items:center;gap:8px;margin:8px 0;font-variant-numeric:tabular-nums}.fxBar>div{display:flex;background:#dde5e9;border-radius:5px;overflow:hidden}.fxBar i,.fxBar em{height:19px;background:#277861}.fxBar em{background:#8562b2}.fxBar b{text-align:right}.fx output{font-weight:bold}.fx section{overflow-wrap:anywhere}.fx h3{margin-top:24px}.fx .fxPair p{margin-bottom:0}@media(max-width:550px){.fxPair{grid-template-columns:1fr}.fxBar{font-size:14px}.fx .lesson section{padding:10px}}
-.gigTranscript{overflow-wrap:anywhere}.gigTranscript p{font-size:1.06rem;line-height:1.7}.gigTranscript mark{background:#ffebbb;color:#392c14}</style>
+.gigTranscript{overflow-wrap:anywhere}.gigTranscript p{font-size:1.06rem;line-height:1.7}.gigTranscript mark{background:#ffebbb;color:#392c14}.bookBar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;background:#e9f4ef;border:1px solid #bed8cd;border-top:3px solid #205b4e;border-radius:15px;padding:22px;margin:12px 0 20px}.bookBar h2{margin:6px 0}.bookBar .muted,#bookStatus{font-size:14px;margin-top:5px}#bookStatus{width:100%}#bookStatus:empty{display:none}@media(max-width:550px){.bookBar button{width:100%}}</style>
 <nav id="nav"></nav><main id="app"></main><footer id="foot"></footer><div id="toast" hidden></div>
 <script>
 const orgs=['World Bank','IMF','UN','ADB','AIIB'],modes=["Policy brief","Oral interview","Listening","Email","Referee report","Evidence brief","Mini referee report"]
@@ -2069,9 +2069,218 @@ async function moveHistory(importing){
   out.textContent=e.message==='large'?'Backup exceeds 128 MB. Export without recordings.':e.message==='changed'?'History changed. Reload and try again.':e.name==='QuotaExceededError'?'Not enough storage. Try a backup without recordings.':importing?'Cannot open backup. Check your password and file.':'Export failed. Try again without recordings.'
  }finally{buttons.forEach(b=>b.disabled=false)}
 }
+// Derive the booklet from saved submissions. Never persist a second copy of the user's answers.
+function bookGroup(r){
+ if(r.update)return 'Team exercises'
+ if(r.items)return 'Reasoning'
+ if(r.clip)return r.clip.audioOnly?'Listening / audio':'Listening / video'
+ if(r.mode===1)return r.index===7||(r.index>=63&&r.index<=70)?'Interviews / behavioural':'Interviews / economics'
+ return modes[r.mode]||'Written exercises'
+}
+function bookRows(list){
+ const latest=new Map()
+ for(const r of list.filter(attempted).sort((a,b)=>a.date.localeCompare(b.date)||(a.start||0)-(b.start||0)))latest.set(r.index,r)
+ return [...latest.values()].sort((a,b)=>bookGroup(a).localeCompare(bookGroup(b))||a.date.localeCompare(b.date))
+}
+function bookBar(list){
+ const selected=bookRows(list)
+ return '<section class="bookBar"><div><small>ECON LAB &nbsp; / &nbsp; PRINT EDITION</small><h2>Review book</h2><div>'+selected.length+' questions · A4 · Grouped by type</div><div class="muted">Latest attempt per question. Rebuilt from this browser on download.</div></div><button class="primary" id="bookDownload" onclick="downloadBook(this)" '+(selected.length?'':'disabled')+'>Download PDF ↓</button><div role="status" id="bookStatus"></div></section>'
+}
+function copyEdit(s,r){
+ return s.split(/\n+/).map(para=>para.split(/(?<=[.!?])\s+/).filter(Boolean).map(sentence=>{
+  const marks=redline(sentence,r,[])
+  if(!marks)return sentence
+  const t=document.createElement('template')
+  t.innerHTML=marks
+  t.content.querySelectorAll('del').forEach(el=>el.remove())
+  return t.content.textContent.trim()
+ }).join(' ').replace(/\b(I|we|the|and|so|to|that|is|in|would|if)\s+\1\b/gi,'$1').replace(/\bin order to\b/gi,'to').replace(/\bdue to the fact that\b/gi,'because').replace(/\bat this point in time\b/gi,'now').replace(/\b(uh|um|you know)\b[, ]*/gi,'').replace(/\s+([,.?!])/g,'$1').replace(/\s+/g,' ').trim()).join('\n').trim()
+}
+function bookContent(r){
+ const a=answerOf(r),idx=r.index,clip=r.clip
+ const part2=r.round?r.follow:r.update?r.update+' What did you assume, what changed and why?':''
+ const original=r.round&&r.roundTexts&&!r.edited?r.roundTexts:r.update?[r.pitch,r.reflection]:r.round&&a.includes('\n\n')?[a.split('\n\n')[0],a.split('\n\n').slice(1).join(' ')]:[a]
+ let answers=original.map(t=>copyEdit(t||'',r)),label='Your answer / automatic edits',note='',terms=[],caution=''
+ const model=exemplar(r)||''
+ if(answers.join(' ').trim()===original.join(' ').trim())label='Your answer / as saved'
+ if(!answers.some(x=>x.trim())){answers=[model];label='Model answer';caution=r.voice?'Transcript pending. Download again after transcription.':''}
+ function polish(first,second){answers=second?[first,second]:[first];label='Your answer / polished'}
+ if(idx===2&&/80/.test(a)&&/50/.test(a)&&/mobil|non.?response/i.test(a)){
+  polish('We interviewed 80% of sampled households in host communities and 50% in camps. Mobile households were particularly hard to reach. If their outcomes differ from those of respondents, the national estimate could be biased. I would compare the two groups using baseline records and recontact a sample of missing households before publication.')
+  note='Unequal response rates flag a risk. Bias depends on how nonrespondents differ in outcomes. Weighting cannot correct every unobserved difference.'
+ }else if(idx===63){
+  if(reviewedDecision(r)||r.generated&&reviewedDecision({...r,transcript:r.generated})){
+   polish(...decisionScripts[1]);caution='Rehearsal draft. Verify the advice you gave and the response it prompted.'
+  }
+  note='A short post-shock series cannot establish annual seasonality. Distinguish the recommendation, the caveat and the recipient’s response. A policy note is an output.'
+  terms=['I cautioned against extrapolating from the first few months.','Treat the estimate as provisional.','Revisit the assumptions if the gap persists.']
+ }else if(idx===1){
+  if(/capital|rent/i.test(a)&&/trade polic|trade barrier|subsid/i.test(a))polish(...fxRounds[1])
+  note='A peg fixes the nominal rate against an anchor. Higher domestic inflation can still cause a real appreciation. Imported inputs can offset gains from depreciation.'
+ }else if(idx===0){
+  if(/fastest.growing/i.test(a)&&/similar/i.test(a))polish(powerRewrite)
+  note='A five-percentage-point growth gap may reflect selection. Compare pre-investment trends and look for activity displaced from nearby districts.'
+ }else if(gigBrief(r)){
+  if(gigMatch(a))polish(gigPolished)
+  note='“Upwards of” puts the number at the lower end. “Nearly” means just below. Distinguish jobs from workers. Lower commuting costs can bring new workers into the labour force.'
+ }else if(idx===7&&/debt|dead|indebt/i.test(a)&&/zero/i.test(a)){
+  polish('A colleague questioned my estimates of household debt. I went back to the survey and checked how the code treated zero balances. We were answering two different questions. Including genuine zeros gives average debt across all households. Excluding them gives average debt among borrowers. I reran the calculations and found that the choice of denominator made a substantial difference.','I would agree on the target population before running the analysis. I would show both figures side by side, label each denominator and explain which measure was appropriate for the decision at hand.')
+  note='Distinguish a true zero from a missing response. Report the share of households with debt alongside the mean conditional on borrowing.'
+  caution='Practice rewrite. Verify the outcome and the stakeholder response before using this story.'
+ }else if(gridCase(r)&&/transmission/i.test(r.pitch||'')){
+  polish(alternativeGrid.split('\n\n')[0],/health|clinic/i.test(r.reflection||'')?'I initially assumed that most clinics depended on grid power. With reliable backup at 50 sites, I would first assess service interruptions at the remaining 20. If outages threaten essential care, I would reconsider rural feeders despite the potential gains for industry.':copyEdit(r.reflection||'',r))
+  note='The relevant comparison is the additional benefit of each project. Backup changes the expected gain from feeders. A cost overrun could leave the more expensive option unfunded.'
+ }else if(idx===rotation.oral[0]){
+  note='Headline inflation covers the full basket. Core measures often exclude food and energy. Wage growth above productivity growth can raise unit labour costs and prolong inflation.'
+ }
+ if(r.bookText){answers=[r.bookText];label='Your saved revision';caution=''}
+ const cards=recallSet.filter(c=>c[1]===idx).map(c=>c[4])
+ if(!terms.length)terms=cards.length?cards.slice(0,3):[r.term,...model.split(/(?<=[.!?])\s+/).filter(t=>words(t)>=5&&words(t)<=23)].filter(Boolean).slice(0,3)
+ if(terms.length===1)terms.push('I would check whether the result holds under different assumptions.')
+ if(!terms.length)terms=['The evidence suggests that ...','I would revisit this recommendation if ...']
+ if(!note&&r.quiz&&r.key)note=r.key.split(r.quiz.at(-1).correct+'. ').at(-1)
+ if(!note)note=r.lesson||r.meaning||r.targets?.map(t=>t[0]).join('. ')||r.key||'What evidence would change your recommendation?'
+ let data=(r.sourcePack||[]).map(([title,...p])=>title+' - '+p.map(x=>typeof x==='string'?x:x.table?x.table.map(row=>row.join(' / ')).join('. '):x.unit+' '+x.bars.map(row=>row.join(' ')).join(', ')).join(' ')).join('\n')
+ if(clip)data=[clip.speaker,clockLabel(clip.from)+' - '+clockLabel(clip.to),clip.audioOnly?'UN briefing':recordings[clip.event]?.[2]].filter(Boolean).join(' / ')
+ if(r.listen&&!clip)data=r.listen
+ if(r.quiz)data+='\n'+r.quiz.map((q,i)=>(i+1)+'. '+q.question+'  '+q.correct).join('\n')
+ if(r.items){data=r.items.map(([q,opts,j],i)=>(i+1)+'. '+q+'  '+opts.join(' / ')).join('\n');answers=[r.items.map(([,,j,why],i)=>(i+1)+'. '+r.items[i][1][j]+' - '+why).join('\n')];label='Solutions'}
+ if(part2&&(r.bookText||answers.length===1)){data=part2+'\n'+data}
+ return {answers,label,note,terms,caution,data,second:answers.length>1?part2:''}
+}
+function bookEditor(r){
+ return '<details><summary>Edit the answer in your PDF</summary><p>Optional. Save a clean version for printing here. Include both rounds if applicable. A saved revision takes priority over later automatic updates. Leave blank to restore the default. Your submission and score stay unchanged.</p><textarea id="bookDraft" maxlength="10000">'+esc(r.bookText||bookContent(r).answers.filter(Boolean).join('\n\n'))+'</textarea><button onclick="saveBookEdit()">Save revision</button></details>'
+}
+function saveBookEdit(){
+ const item=rows.find(x=>x.id===viewId)
+ if(!item)return
+ const revision=$('bookDraft').value.trim()
+ const next=rows.map(x=>x===item?{...item,bookText:revision}:x)
+ try{save('rows',next);item.bookText=revision;msg('Review book updated.')}catch{msg('Could not save. Check browser storage.')}
+}
+// PDF 1.4, standard WinAnsi fonts. Keep all byte offsets and stream lengths in single-byte units.
+function buildBook(list){
+ const fonts=['Helvetica','Helvetica-Bold','Times-Bold','Times-Roman'],widths=[[278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278, 556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556, 1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556, 333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556, 556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584, 761, 556, 761, 222, 556, 333, 1000, 556, 556, 333, 1000, 667, 333, 1000, 761, 611, 761, 761, 222, 222, 333, 333, 350, 556, 1000, 333, 1000, 500, 333, 944, 761, 500, 667, 278, 333, 556, 556, 556, 556, 260, 556, 333, 737, 370, 556, 584, 333, 737, 333, 400, 584, 333, 333, 333, 556, 537, 278, 333, 333, 365, 556, 834, 834, 834, 611, 667, 667, 667, 667, 667, 667, 1000, 722, 667, 667, 667, 667, 278, 278, 278, 278, 722, 722, 778, 778, 778, 778, 778, 584, 778, 722, 722, 722, 722, 667, 667, 611, 556, 556, 556, 556, 556, 556, 889, 500, 556, 556, 556, 556, 278, 278, 278, 278, 556, 556, 556, 556, 556, 556, 556, 584, 611, 556, 556, 556, 556, 500, 556, 500], [278, 333, 474, 556, 556, 889, 722, 238, 333, 333, 389, 584, 278, 333, 278, 278, 556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 333, 333, 584, 584, 584, 611, 975, 722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 333, 278, 333, 584, 556, 333, 556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611, 611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500, 389, 280, 389, 584, 761, 556, 761, 278, 556, 500, 1000, 556, 556, 333, 1000, 667, 333, 1000, 761, 611, 761, 761, 278, 278, 500, 500, 350, 556, 1000, 333, 1000, 556, 333, 944, 761, 500, 667, 278, 333, 556, 556, 556, 556, 280, 556, 333, 737, 370, 556, 584, 333, 737, 333, 400, 584, 333, 333, 333, 611, 556, 278, 333, 333, 365, 556, 834, 834, 834, 611, 722, 722, 722, 722, 722, 722, 1000, 722, 667, 667, 667, 667, 278, 278, 278, 278, 722, 722, 778, 778, 778, 778, 778, 584, 778, 722, 722, 722, 722, 667, 667, 611, 556, 556, 556, 556, 556, 556, 889, 556, 556, 556, 556, 556, 278, 278, 278, 278, 611, 611, 611, 611, 611, 611, 611, 584, 611, 611, 611, 611, 611, 556, 611, 556], [250, 333, 555, 500, 500, 1000, 833, 278, 333, 333, 500, 570, 250, 333, 250, 278, 500, 500, 500, 500, 500, 500, 500, 500, 500, 500, 333, 333, 570, 570, 570, 500, 930, 722, 667, 722, 722, 667, 611, 778, 778, 389, 500, 778, 667, 944, 722, 778, 611, 778, 722, 556, 667, 722, 722, 1000, 722, 722, 667, 333, 278, 333, 581, 500, 333, 500, 556, 444, 556, 444, 333, 500, 556, 278, 333, 556, 278, 833, 556, 500, 556, 556, 444, 389, 333, 556, 500, 722, 500, 500, 444, 394, 220, 394, 520, 761, 500, 761, 333, 500, 500, 1000, 500, 500, 333, 1000, 556, 333, 1000, 761, 667, 761, 761, 333, 333, 500, 500, 350, 500, 1000, 333, 1000, 389, 333, 722, 761, 444, 722, 250, 333, 500, 500, 500, 500, 220, 500, 333, 747, 300, 500, 570, 333, 747, 333, 400, 570, 300, 300, 333, 556, 540, 250, 333, 300, 330, 500, 750, 750, 750, 500, 722, 722, 722, 722, 722, 722, 1000, 722, 667, 667, 667, 667, 389, 389, 389, 389, 722, 722, 778, 778, 778, 778, 778, 570, 778, 722, 722, 722, 722, 722, 611, 556, 500, 500, 500, 500, 500, 500, 722, 444, 444, 444, 444, 444, 278, 278, 278, 278, 500, 556, 500, 500, 500, 500, 500, 570, 500, 556, 556, 556, 556, 500, 556, 500], [250, 333, 408, 500, 500, 833, 778, 180, 333, 333, 500, 564, 250, 333, 250, 278, 500, 500, 500, 500, 500, 500, 500, 500, 500, 500, 278, 278, 564, 564, 564, 444, 921, 722, 667, 667, 722, 611, 556, 722, 722, 333, 389, 722, 611, 889, 722, 722, 556, 722, 667, 556, 611, 722, 722, 944, 722, 722, 611, 333, 278, 333, 469, 500, 333, 444, 500, 444, 500, 444, 333, 500, 500, 278, 278, 500, 278, 778, 500, 500, 500, 500, 333, 389, 278, 500, 500, 722, 500, 500, 444, 480, 200, 480, 541, 761, 500, 761, 333, 500, 444, 1000, 500, 500, 333, 1000, 556, 333, 889, 761, 611, 761, 761, 333, 333, 444, 444, 350, 500, 1000, 333, 980, 389, 333, 722, 761, 444, 722, 250, 333, 500, 500, 500, 500, 200, 500, 333, 760, 276, 500, 564, 333, 760, 333, 400, 564, 300, 300, 333, 500, 453, 250, 333, 300, 310, 500, 750, 750, 750, 444, 722, 722, 722, 722, 722, 722, 889, 667, 611, 611, 611, 611, 333, 333, 333, 333, 722, 722, 722, 722, 722, 722, 722, 564, 722, 722, 722, 722, 722, 722, 556, 500, 444, 444, 444, 444, 444, 444, 667, 444, 444, 444, 444, 444, 278, 278, 278, 278, 500, 500, 500, 500, 500, 500, 500, 564, 500, 500, 500, 500, 500, 500, 500, 500]]
+ const specials='€?‚ƒ„…†‡ˆ‰Š‹Œ?Ž??‘’“”•–—˜™š›œ?žŸ'
+ const win=s=>Array.from(String(s||'').replace(/→/g,' -> ').replace(/≥/g,'>=').replace(/≤/g,'<=').replace(/−/g,'-').replace(/≈/g,'~').replace(/\u202f/g,' '),c=>c.charCodeAt(0)<=255?c:specials.includes(c)?String.fromCharCode(128+specials.indexOf(c)):'?').join('')
+ const objects=['','<< /Type /Catalog /Pages 2 0 R >>','',...fonts.map(f=>'<< /Type /Font /Subtype /Type1 /BaseFont /'+f+' /Encoding /WinAnsiEncoding >>')]
+ const pages=[],ink='0.09 0.16 0.20',green='0.05 0.33 0.28',muted='0.26 0.32 0.38',purple='0.32 0.24 0.48'
+ const n=x=>Math.round(100*x)/100
+ const len=(s,f,z)=>Array.from(s).reduce((v,c)=>v+(widths[f][c.charCodeAt(0)-32]||600),0)*z/1000
+ function wrap(s,f,z,max){
+  const out=[]
+  for(const para of win(s).split(/\n+/)){
+   let line=''
+   for(let word of para.split(/\s+/).filter(Boolean)){
+    if(line&&len(line+' '+word,f,z)>max){out.push(line);line=''}
+    while(len(word,f,z)>max){let j=1;while(j<word.length&&len(word.slice(0,j+1),f,z)<=max)j++;out.push(word.slice(0,j));word=word.slice(j)}
+    line+=(line?' ':'')+word
+   }
+   if(line)out.push(line)
+  }
+  return out
+ }
+ for(const [index,r] of list.entries()){
+  const c=bookContent(r),right=552,width=509
+  let ops=[],y=0
+  const rect=(x,top,w,h,col)=>ops.push(col+' rg '+[x,842-top-h,w,h].map(n).join(' ')+' re f')
+  function text(s,x,top,f,z,col){
+   const literal=s.replace(/[()\\]/g,'\\$&').replace(/[\x00-\x1f]/g,' ')
+   ops.push('BT /F'+f+' '+n(z)+' Tf '+col+' rg '+n(x)+' '+n(842-top)+' Td ('+literal+') Tj ET')
+  }
+  function rightText(s,top,f,z,col){s=win(s);text(s,right-len(s,f,z),top,f,z,col)}
+  function layout(z,compact){
+   ops=[];y=65
+   rect(43,32,22,3,green)
+   text('ECON LAB     /     REVIEW BOOK',43,50,1,9,green)
+   rightText(bookGroup(r).toUpperCase(),50,1,9,purple)
+   function block(s,f,size,col=ink,x=43,w=width,spacing=1.29){
+    for(const line of wrap(s,f,size,w)){y+=size*spacing;text(line,x,y,f,size,col)}
+   }
+   function tag(s,col=green){y+=z*.8;block(s.toUpperCase(),1,Math.min(9.5,z*.87),col);y+=2}
+   block(r.title,2,Math.min(24,z*1.92),ink,43,width,1.06)
+   y+=4;block([r.date,r.org,words(answerOf(r))+' words submitted'].filter(Boolean).join('     /     '),0,9,muted)
+   tag('Question')
+   block(r.prompt,1,z*.94)
+   if(c.data)block(c.data,0,z*.9,muted)
+   const baseY=y
+   function answer(i){
+    const source=c.answers[i]
+    if(!source)return
+    const paragraphs=source.split(/\n+/).filter(Boolean)
+    for(const p of paragraphs){
+     const ceiling=baseY+(i===0&&c.second?compact*.60:compact)
+    if(compact&&y>ceiling){block('[Excerpt ends here. See History for the full answer.]',1,9,purple);break}
+     if(compact){
+      let lines=wrap(p,3,z,width),cap=Math.max(0,Math.floor((ceiling-y)/(z*1.29)))
+      if(lines.length>cap){block(lines.slice(0,cap).join('\n'),3,z);block('[Excerpt ends here. See History for the full answer.]',1,9,purple);break}
+     }
+     block(p,3,z);y+=z*.28
+    }
+   }
+   tag(c.label+(c.second?'    /    01':''))
+   answer(0)
+   if(c.second){tag(r.update?'02    /    Team update':'02    /    Follow-up',purple);block(c.second,1,z*.94);y+=3;answer(1)}
+   if(c.caution)block(c.caution,1,Math.max(9,z*.81),purple)
+   const bottom=y
+   function notes(){
+    let start=y
+    const left=ops.length
+    tag('Key idea');block(c.note,0,Math.max(9,z*.88),ink,43,238)
+    const end=y;y=start
+    y+=z*.8;block('EXPRESSIONS TO REUSE',1,Math.min(9.5,z*.87),purple,308,244);y+=2
+    for(const t of c.terms){block(t,0,Math.max(9,z*.88),ink,308,244);y+=3}
+    y=Math.max(end,y)
+    rect(294,start+8,.6,y-start-7,'0.75 0.80 0.79')
+    rect(43,start,width,.8,green)
+    return left
+   }
+   y+=11;const start=y,pos=notes()
+   if(y<666){ops.length=pos;y=start+Math.min(40,666-y);notes()}
+   if(y<705){
+    y+=12;tag('Recall from memory',muted)
+    for(let i=0;i<Math.min(12,Math.floor((785-y)/20));i++)rect(43,y+20*(i+1),width,.4,'0.76 0.8 0.81')
+   }
+   rect(43,799,width,.6,'0.68 0.73 0.74')
+   text('REVIEW     [   ]  1 DAY        [   ]  1 WEEK        [   ]  1 MONTH',43,815,1,8,muted)
+   rightText(String(index+1).padStart(2,'0')+'    /    '+list.length,815,1,9,green)
+   return {height:y,room:780-(y-bottom)-baseY-45}
+  }
+  let z=13,result=layout(z)
+  while(result.height>785&&z>8.5){z-=.25;result=layout(z)}
+  if(result.height>785){
+   let space=result.room
+   for(let j=0;j<8&&result.height>785;j++){result=layout(z,Math.max(24,space));space-=45}
+   if(result.height>785)throw Error('Too much text on '+r.date+'. Save a shorter PDF revision in Review.')
+  }
+  const stream=ops.join('\n')+'\n',id=objects.length
+  objects.push('<< /Length '+stream.length+' >>\nstream\n'+stream+'endstream')
+  pages.push((id+1)+' 0 R')
+  objects.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents '+id+' 0 R >>')
+ }
+ objects[2]='<< /Type /Pages /Count '+pages.length+' /Kids ['+pages.join(' ')+'] >>'
+ let pdf='%PDF-1.4\n%\xe2\xe3\xcf\xd3\n',xref='xref\n0 '+objects.length+'\n0000000000 65535 f \n'
+ for(let i=1;i<objects.length;i++){xref+=String(pdf.length).padStart(10,'0')+' 00000 n \n';pdf+=i+' 0 obj\n'+objects[i]+'\nendobj\n'}
+ pdf+=xref+'trailer\n<< /Size '+objects.length+' /Root 1 0 R >>\nstartxref\n'+pdf.length+'\n%%EOF\n'
+ const data=new Uint8Array(pdf.length)
+ for(let i=0;i<pdf.length;i++)data[i]=pdf.charCodeAt(i)
+ return new Blob([data],{type:'application/pdf'})
+}
+function downloadBook(button){
+ const status=$('bookStatus')
+ try{
+  const list=bookRows(rows)
+  if(!list.length)return
+  const url=URL.createObjectURL(buildBook(list)),a=document.createElement('a')
+  a.href=url;a.download='Econ-Lab-Review-'+date()+'.pdf'
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),120000)
+  status.textContent=list.length+' pages prepared. Check automatic edits before printing.'
+ }catch(e){status.textContent=e.message||'Could not prepare the PDF.'}
+}
+
 function historyPage(){
  const all=rows.filter(attempted).sort((a,b)=>b.date.localeCompare(a.date)),heard=all.filter(r=>r.quiz),scores=all.map(r=>analyse(r).total).filter(v=>v!=null),shown=all.filter(r=>filter==='All'||filter===modes[r.mode])
- app.innerHTML='<div class="spread"><h1>History</h1><select aria-label="Filter submissions" onchange="filter=this.value;historyPage()">'+options(['All',...new Set(all.map(r=>modes[r.mode]))],filter)+'</select></div><section class="box"><b>'+all.length+' submissions　 ·　 '+(scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+' / 100 average':'No scores yet')+'</b>'+
+ app.innerHTML='<div class="spread"><h1>History</h1><select aria-label="Filter submissions" onchange="filter=this.value;historyPage()">'+options(['All',...new Set(all.map(r=>modes[r.mode]))],filter)+'</select></div>'+bookBar(all)+'<section class="box"><b>'+all.length+' submissions　 ·　 '+(scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+' / 100 average':'No scores yet')+'</b>'+
 (heard.length?'<div class="line"></div><h3>Listening accuracy · '+Math.round(100*heard.reduce((a,r)=>a+correctCount(r),0)/(3*heard.length))+'%</h3><p class="muted">'+[true,false].map(a=>{let list=heard.filter(r=>!!r.clip?.audioOnly===a);return (a?'Audio only':'Video')+' · '+(list.length?Math.round(100*list.reduce((n,r)=>n+correctCount(r),0)/(list.length*3))+'% ('+list.length+')':'—')}).join('　')+'</p><p class="muted">'+heard.length+' listening sessions · Three checks per session. Unanswered items count as incorrect.</p>':'')+
  '</section>'+transferPanel(all.length)+'<div class="list section">'+(shown.map(r=>'<div class="box entry"><div><small>'+esc(r.date)+' · '+modes[r.mode]+'</small><h3>'+esc(r.title)+'</h3><b>'+score(r)+'</b></div><button onclick="review(\''+r.id+'\')">Review →</button></div>').join('')||'<p>No submissions yet.</p>')+'</div>'
 }
@@ -2161,7 +2370,7 @@ async function review(id,auto=false,refresh=false){
  ${r.quiz?'<details><summary>Listening · '+correctCount(r)+' / '+r.quiz.length+'</summary>'+itemReview(r)+'</details>':''}
  ${r.update?'':mockResult(r)}
  ${r.grade?'<details><summary>Additional review · '+r.grade.scores.reduce((a,b)=>a+b,0)+' / 100</summary>'+labels.map((l,j)=>l+' '+r.grade.scores[j]+'/20').join(' · ')+'<pre>'+esc(r.grade.feedback)+'</pre></details>':t&&window.LanguageModel?`<details><summary>Detailed language feedback</summary><div id="machine"><button onclick="readyReview('${id}',true)">Run on-device review</button> An extra model download may be required.</div></details>`:''}
- <details><summary>Save an expression for review</summary>${recallForm()}</details>
+ ${bookEditor(r)}<details><summary>Save an expression for review</summary>${recallForm()}</details>
  </div>`
  if(refresh){
  const tmp=document.createElement('template');tmp.innerHTML=markup
