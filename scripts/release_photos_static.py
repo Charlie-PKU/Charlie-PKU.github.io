@@ -46,7 +46,19 @@ def release(root, now=None):
     image_dir = root / 'photos/images'
     data_dir.mkdir(parents=True, exist_ok=True)
     image_dir.mkdir(parents=True, exist_ok=True)
+    # Backfill an already public edition, without overwriting vaulted history.
+    backfill = '2027-01-01'
+    if edition_date >= backfill and not any(row['date'] == backfill for row in released):
+        photo = json.loads((data_dir / (backfill + '.json')).read_text(encoding='utf-8'))
+        if photo['id'] != 'p158' or any(row['photo']['id'] == photo['id'] for row in released):
+            raise ValueError('Incorrect or repeated January 1 edition')
+        if not (image_dir / (backfill + '.jpg')).is_file():
+            raise FileNotFoundError('Missing January 1 photo')
+        released.append({'date': backfill, 'photo': photo, 'vault': 'published'})
+        released.sort(key=lambda row: row['date'])
     for row in released:
+        if row.get('vault') == 'published':
+            continue
         photo = row['photo']
         filename = row['date'] + '.jpg'
         photo['image'] = '/photos/images/' + filename
