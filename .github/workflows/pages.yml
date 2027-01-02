@@ -43,6 +43,7 @@ jobs:
         run: |
           test ! -e _site/.photo-vault
           test ! -e _site/.photo-vault-v2
+          test ! -e _site/.photo-vault-v3
           test ! -e _site/private
           test ! -e _site/scripts
       - uses: actions/upload-pages-artifact@v3
