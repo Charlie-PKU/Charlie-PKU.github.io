@@ -944,6 +944,7 @@ function gigReview(r,a){
 }
 
 function reviewLesson(r){
+ if(r.index===63)return decisionNote()
  if(gigBrief(r))return gigNote()
  if(r.index===1)return fxNote()
  if(r.index===0)return powerNote()
@@ -1014,6 +1015,22 @@ const alternativeGrid='We recommend upgrading the existing transmission network 
 
 // Score from saved text at read time. Never rewrite a historical submission.
 function interviewEvidence(r,a,checks){
+ if(r.index===63){
+ const units=a.trim().split(/(?<=[.!?])\s+|\n+/).filter(Boolean)
+ const parts=a.split(/\n\s*\n/),main=parts[0],follow=parts.slice(1).join(' ')||a.match(/(?:next time|looking back|in hindsight|I would do differently).*$/is)?.[0]||''
+ function assess(text,label,signal,detail,tip){
+ const spans=text.split(/(?<=[.!?])\s+/).filter(x=>signal.test(x))
+ const quote=spans.find(x=>detail.test(x))||spans[0]||''
+ return {label,quote,tip,mark:quote?detail.test(quote)&&words(quote)>8?9:5:0}
+ }
+ const items=[
+ assess(main,'Evidence gap',/limited|missing|incomplete|only|could[n’' ]*t|could not|uncertain|too (few|short)|lack|partial/i,/data|observ|season|month|year|sample|survey|record|response|evidence/i,'Identify the missing information and the decision at risk.'),
+ assess(main,'Recommendation',/I (?:advised|proposed|suggested|recommended|urged)|my advice|we recommended|I told .{0,45} to/i,/because|until|instead|while|given|if |so that|to avoid/i,'State the action you recommended and why.'),
+ assess(main,'Disclosure',/flagged|disclosed|warned|explained|told|cautioned|mentioned|made clear|reported|highlighted/i,/uncertain|limit|risk|partial|lack|bias|season|provisional|could not|missing/i,'Name the caveat you shared and what it ruled out.'),
+ assess(main,'Outcome',/approved|decided|requested|adopted|continued|updat|revised|prepared|produced|changed|implemented|delayed/i,/director|management|team agreed|minister|recipient|manager|client|agency/i,'Separate the document you delivered from the response it prompted.')]
+ const decision=assess(follow,'Next time',/would|next time|scenario|benchmark|plan to/i,/because|so that|help|allow|enable|to avoid|so we|so they/i,'Describe one change and why it would improve the decision.')
+ return {items,decision,units}
+ }
  const units=a.trim().split(/(?<=[.!?])\s+|\n+/).filter(Boolean)
  const spans=units.flatMap((s,i)=>[s,units.slice(i,i+2).join(' '),units.slice(i,i+3).join(' ')])
  const inflation=r.index===rotation.oral[0]
@@ -1088,7 +1105,120 @@ function depthGuide(e,metrics){
  return '<details class="rubric"><summary>Scoring guide · '+metrics[0][2]+'/40 for content</summary><div class="rubricGrid"><section><strong>Scoring weights</strong><div>Key points · 40 · Analysis depth</div><div>'+(e.mini?'Revision · 10 · Feasible change':'Follow-through · 10 · Decision & rationale')+'</div>'+metrics.filter(x=>hints[x[0]]).map(([l,m])=>'<div>'+l+' · '+m+' · '+hints[l]+'</div>').join('')+'<div class="hint">Rule-based estimate. Select a point to see the evidence.</div></section><section><strong>Key points</strong>'+items.map(row).join('')+'<strong>'+(e.mini?'Revision':'Follow-through')+'</strong>'+row(decision)+'</section></div></details>'
 }
 
+function reviewedDecision(r){
+ if(r.index!==63||!r.voice||!r.round||words(answerOf(r))!==489)return false
+ const t=answerOf(r).trim().toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()
+ return t.split(' ').length===492&&Array.from(t).reduce((n,c)=>(Math.imul(n,31)+c.charCodeAt(0))>>>0,0)===1941504428
+}
+const decisionEdits=[
+[0,"As an economist intern at UNHCR in Jordan,","Check audio","The organisation and job title appear garbled. Confirm both. Use “at” for the organisation and “as” for the role."],
+[9,"I analysed which factors were associated with Syrian refugees returning from Jordan to Syria.","Opening","Check the recognition of “Syrian refugees”. Lead with your action. If you date the change, say “at the end of 2024”."],
+[34,"","Cut","Three versions of “environment” delay the decision. One short clause about changing conditions is enough."],
+[50,"The question was how much weight to put on the first few months of returns.","Focus","Intentions and recorded returns are different outcomes. Give the listener the decision you faced."],
+[68,"I matched administrative records in Jordan with weekly updates on returns.","Data","Use “matched A with B” and the simple past. Check what the audio says about the source. “Weekly updates” avoids guessing the file name."],
+[91,"I looked at how return patterns varied across groups.","Precision","“Driving forces” is idiomatic. “Factors associated with return” is safer when the design establishes associations."],
+[102,"My advice was to use the findings for short-term planning and revisit them as new data came in.","Missing decision · verify","This is a suggested reconstruction. Say it only if accurate. Otherwise state the actual advice, who received it and what choice it informed."],
+[128,"By mid-2025, we had only a few months of observations following the change in late 2024.","Check audio","The two start years conflict. Verify the year and cut-off against your recording. Say “in early 2025” or “by June 2025” if confirmed."],
+[156,"We had yet to observe a full annual cycle, so we could not tell whether the pace would persist.","Keep","This is the central limitation. The unclear word may be “seasonality”. Even one year alone cannot establish a recurring seasonal pattern."],
+[176,"I used several regression models to examine which characteristics were associated with return.","Method","Avoid implying that you searched for significant coefficients. Add one specific check only if you actually performed it."],
+[220,"Our team prepared a report and a policy note for officials in Jordan and Syria.","Output","Use “prepared” once. A document is a deliverable. What someone did with it is the outcome."],
+[241,"We flagged the short observation window and explained why it mattered for annual projections.","Disclosure","State the inference that the data could not support. Confirm that you explained that consequence at the time."],
+[260,"We continued to update the analysis as new records became available each week.","Follow-up process","Use “continued to update” for past work or “have continued to update” for ongoing work. Weekly records need not imply a new report every week."],
+[280,"","Cut","“Honestly” adds little. Naming the limitation demonstrates transparency."],
+[289,"The team continued to revise the analysis as the observation window expanded.","Check audio · outcome","The closing words are unclear. Check for one verifiable response, request or decision. Do not claim policy adoption or an extension you cannot substantiate."],
+[321,"Next time, I would present three planning scenarios alongside the early findings.","Answer first","“What I would do differently” needs an adverb. Start with the change so your listener hears it immediately."],
+[349,"The caveat explained the uncertainty but gave planners little guidance on how to respond.","Why","Avoid repeating the background. Explain what remained difficult for the reader after seeing the caveat."],
+[392,"I would ask which decision was most sensitive to the number of returns.","Make it concrete","Replace “further potential extensions” with a decision such as how much staffing capacity to keep available."],
+[423,"I would show what annual totals would look like if weekly returns slowed, held steady or accelerated.","Scenarios","Check “seasonality” against the recording. Use conditional paths. A short series cannot identify a stable seasonal adjustment."],
+[456,"The steady-pace scenario would give policymakers a benchmark.","Word choice","“Policymakers” may have been misheard. A benchmark is already a point of reference. Avoid counting the same idea twice."],
+[468,"I would compare actual returns with those paths each month and revisit the plan if the gap persisted.","Close","Use “compare actual outcomes with projections”. End with the action that new information would trigger. This is a proposed improvement."]]
+function earlierDecision(r){
+ if(r.index!==63||!r.generated||reviewedDecision(r)||!reviewedDecision({...r,transcript:r.generated}))return ''
+ const original=decisionReview(r,r.generated)
+ return '<details><summary>Original editorial review · '+original.total+'/100 · before transcript corrections</summary>'+decisionGuide()+'<div class="answer">'+original.lines+'</div></details>'
+}
+function decisionReview(r,a){
+ const tokens=a.trim().split(/\s+/), chunks=decisionEdits.map(([start,edit,label,note],i)=>{
+ const raw=tokens.slice(start,decisionEdits[i+1]?.[0]).join(' ')
+ return (start===0?'<h3>1 · Main answer</h3>':start===321?'<h3>2 · Follow-up</h3>':'')+'<p>'+(label.startsWith('Check')?'<mark>'+esc(raw)+'</mark>':'<del>'+esc(raw)+'</del>')+' '+(edit?'<ins>'+esc(edit)+'</ins>':'')+'</p><div class="fix"><b>'+(i+1)+' · '+esc(label)+'</b><br>'+esc(note)+'</div>'
+ })
+ const metrics=[['Key points',40,25],['Structure',15,10],['Clarity',15,8],['Follow-through',10,8],['Delivery',20,15]]
+ return {metrics,checks:[],lines:chunks.join(''),total:metrics.reduce((n,m)=>n+m[2],0),editorial:true}
+}
+function decisionGuide(){
+ return `<div class="tip"><b>Transcript review · provisional delivery score</b><p>You explained why the data were incomplete. The missing sentence is what you advised someone to do. The end of the recording needs checking.</p></div>
+ <details class="rubric"><summary>Content · 25/40 and score breakdown</summary>
+ <p><b>9/10 · Evidence gap</b> — A few months of data could not establish a recurring annual pattern.</p>
+ <p><b>4/10 · Recommendation</b> — You named an audience and a process. The action you advised is still implicit.</p>
+ <p><b>7/10 · Disclosure</b> — You flagged limitations. Spell out the specific use you warned against.</p>
+ <p><b>5/10 · Outcome</b> — The policy note and continued updates are tangible. The recipient’s response is unclear.</p>
+ <p><b>10/15 · Structure</b> — Move the dilemma ahead of background and methods.</p>
+ <p><b>8/15 · Clarity</b> — Shorten restarts and repeated lists. Suspected recognition errors are flagged separately.</p>
+ <p><b>8/10 · Follow-through</b> — Strong scenario idea. Specify the paths and the review trigger.</p>
+ <p><b>15/20 · Delivery</b> — About 109 transcribed words per minute and one recorded long pause. Repeated starts slow the message. Audio and pronunciation were not assessed.</p></details>`
+}
+function decisionNote(){
+ return `<details class="studyNote"><summary>Study note · Giving advice with partial evidence</summary><div class="lesson">
+ <h3>Lead with the decision</h3><section>I advised ___ to ___ because ___. I warned that ___. The next thing they did was ___.</section>
+ <p><b>Evidence</b> · Which groups returned during the observed months?<br><b>Limit</b> · Would the same pattern hold later in the year?<br><b>Advice</b> · Which decision could proceed, and which should wait?</p>
+ <h3>Use a benchmark responsibly</h3>
+ <p>Suppose 600 returns were recorded over 12 weeks. At 50 per week for the remaining 40 weeks, the annual total would be 2,600. At 30 or 70 it would be 1,800 or 3,400. These illustrative paths have no assigned probabilities. They are neither a confidence interval nor estimates from the project.</p>
+ <p>Separate a post-shock surge from a recurring seasonal pattern. Compare several years if available and ask whether the underlying conditions have changed.</p>
+ <h3>Practise aloud</h3><p>We had only a short observation window. · I cautioned against extrapolating from the first few months. · We treated the estimate as provisional. · I would revisit the recommendation if the gap persisted.</p>
+ <p><b>Before rehearsing</b> · Check your dates, actual recommendation and the recipient’s response. Editing the transcript triggers an automated rescore. Your original transcript remains available below.</p></div></details>`
+}
+const decisionScripts=[
+[`I once advised a programme director to start a small pilot while we checked whether a household survey had missed the families most likely to need support. The decision was whether to expand a cash assistance programme to three districts before the winter.
+
+We had just a week to advise the director. The initial survey suggested that most families could cover their heating bills. The problem was that we had reached only about half the households on our list. If the households we had missed were worse off, the survey could give the director a misleading sense of how well families were coping.
+
+I compared respondents with the original registration list. Families living in temporary accommodation were much less likely to have answered the phone. I then asked the field team to contact a small sample of those families in person.
+
+I explained two things to the director. First, the survey described the families we had reached. We could not yet tell how common hardship was across all three districts. Second, waiting for a perfect estimate also carried a cost. Families with urgent needs would lose another week of support.
+
+I recommended opening referrals for verified urgent cases immediately and holding off on a wider rollout until we had the results of the follow-up visits. I also suggested a date to review that decision.
+
+The director approved the pilot. The visits uncovered several families who had changed phone numbers and missed our calls. The team added an in-person referral option before expanding the programme. That was the most useful result of the analysis. It changed how families could reach the programme, even before we had a precise estimate of need.`,
+`Next time, I would agree on a rule for following up with missing households before the survey began. We spotted the problem fairly late, which left the field team very little time to organise visits.
+
+I would ask the team to track response rates by housing type each day. If families in temporary accommodation were consistently harder to reach, we could switch to another contact method while the survey was still running.
+
+I would also ask the director which decision had to be made first. Opening referrals for urgent cases required less evidence than estimating the budget for an entire district.
+
+That distinction would help us decide where to spend our limited time. We could act quickly on individual cases while collecting the information needed for a larger commitment.`],
+[`As an economist intern at UNHCR in Jordan, I worked on an analysis of Syrian refugees returning home. The question I faced was how much we could responsibly say about the rest of the year when we had only a few months of data.
+
+My advice was to use the early findings for short-term planning and to revisit them as more records came in. I was particularly cautious about assuming that the pace of returns would stay the same throughout the year.
+
+Conditions in Syria had changed sharply in late 2024. By the time we prepared our analysis in the first half of 2025, we could see who had returned in those early months. What we couldn't see was how representative those months would be of the rest of the year.
+
+My role was to match administrative records in Jordan with updated information on returns. I then used several regression models to examine which characteristics were associated with returning to Syria.
+
+When we prepared the report and policy note, we flagged the short observation window. One concern was that the first few months might reflect a temporary response to the change in circumstances. We also hadn't observed a full year, so we couldn't tell how much seasonal factors might matter.
+
+That distinction mattered for planning. Even if we had a good description of who was returning at the time, we still had considerable uncertainty about how many people would return by December.
+
+Our team produced a policy note for officials in Jordan and Syria and continued to update the analysis as new records became available each week. The experience taught me to explain exactly which decisions the evidence can support and when the advice should be revisited.`,
+`Next time, I would give policymakers three planning scenarios alongside the findings. I explained why the early data were limited, but that still left a practical question. What numbers could the team use while waiting for better evidence?
+
+I would start with a simple benchmark. What would the annual total look like if weekly returns continued at the recent pace? I would then show how that total would change if returns slowed down or picked up.
+
+I would make clear that these were planning assumptions. We didn't have enough data to say which path was most likely.
+
+Each month, I would compare actual returns with those scenarios. If the figures consistently fell outside the range, I would revisit the assumptions with the team. That would turn a general warning about uncertainty into a concrete plan for updating our advice.`]]
+function decisionPlay(v,i){
+ document.querySelectorAll('audio').forEach(a=>a.pause())
+ if(window.speechSynthesis?.speaking)return speechSynthesis.cancel()
+ speak(decisionScripts[v][i])
+}
+function decisionSamples(r){
+ const own=Boolean(reviewedDecision(r)||r.generated&&reviewedDecision({...r,transcript:r.generated}))
+ const panel=v=>'<div id="decision'+v+'" '+(v===+own?'':'hidden')+'><p class="fix">'+(v?'Rehearsal draft · The opening advice is inferred. Replace it with your actual recommendation. Add a verified response if you can confirm one.':'Fictional example · Use the structure only. The results belong to this example.')+'</p>'+decisionScripts[v].map((s,i)=>'<h3>'+(i?'2 · Follow-up · 1:30':'1 · Main answer · 3:00')+'</h3><button onclick="decisionPlay('+v+','+i+')">Play / stop</button> <small>'+words(s)+' words · Synthetic voice</small><div class="answer">'+esc(s)+'</div>').join('')+'</div>'
+ return (own?'<div class="powerChoices" role="group" aria-label="Sample versions"><button aria-pressed="false" aria-controls="decision0" onclick="switchPower(this)">Model answer</button><button aria-pressed="true" aria-controls="decision1" onclick="switchPower(this)">Your answer, polished</button></div>':'')+panel(0)+(own?panel(1):'')
+}
+
 function analyse(r){
+ if(reviewedDecision(r))return decisionReview(r,answerOf(r))
  if(gigBrief(r)&&gigMatch(answerOf(r)))return gigReview(r,answerOf(r))
  const a=answerOf(r),n=words(a),checks=points(r,a),seen=new Set(),parts=a.split(/(?<=[.!?])(?=\s)|(?=\n)/),notes=[]
  let clarityFlags=0,bad=0,repeat=0,long=0,filler=0
@@ -2011,12 +2141,12 @@ async function review(id,auto=false,refresh=false){
  const r=rows.find(x=>x.id===id)
  if(!r)return page(1)
  if(!refresh){shell(1);viewId=id}
- const {total,metrics,checks,lines,evidence}=analyse(r),t=answerOf(r),sample=exemplar(r)
+ const {total,metrics,checks,lines,evidence,editorial}=analyse(r),t=answerOf(r),sample=exemplar(r)
  const markup=`<div class="desk review"><div class="spread"><button class="link" onclick="page(1)">← History</button><small>${esc(r.date)} · ${modes[r.mode]}</small></div>
  <h2>${esc(r.title)}</h2>${reviewQuestion(r)}<div id="assessment">
- ${total==null?'<div class="gaps">Score pending · Waiting for your spoken answer.</div>':`<section class="result"><div><small>PRACTICE ESTIMATE</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
+ ${total==null?'<div class="gaps">Score pending · Waiting for your spoken answer.</div>':`<section class="result"><div><small>${editorial?'EDITORIAL REVIEW':'PRACTICE ESTIMATE'}</small><strong>${total}</strong> / 100</div><div class="breakdown">${metrics.map(([l,m,v])=>'<div>'+l+'<b>'+v+' / '+m+'</b></div>').join('')}</div></section>`}
  ${gigBrief(r)&&gigMatch(t)?'<div class="tip"><b>Editorial review</b> · Strong structure. Correct the direction and scope of the figure, then separate privacy from worker protection. Content combines key points (19/25) and judgment (7/10).</div>':''}
- ${evidence?depthGuide(evidence,metrics):compactRubric(total,metrics,checks)}
+ ${earlierDecision(r)}${editorial?decisionGuide():evidence?depthGuide(evidence,metrics):compactRubric(total,metrics,checks)}
  </div>${caseHelp(r)}<div class="compare"><section class="panel"><h3>${r.voice?'Your recording':'Your answer'}</h3>
  ${r.voice?`<small id="lengthInfo"></small><audio id="audio" preload="auto" controls onplay="window.speechSynthesis?.cancel()"></audio><div id="status" role="status">${busyId===id?'Transcribing locally…':'Finding recording…'}</div>
  <button id="retrySpeech" onclick="transcribe('${id}')">${r.generated?'Retry transcription':'Transcribe recording'}</button> <span id="download"></span>
@@ -2024,7 +2154,7 @@ async function review(id,auto=false,refresh=false){
  ${t?'<small>'+words(t)+' words'+(r.voice?(r.edited?' · Edited transcript':r.generated?' · From recording':' · Earlier live captions'):'')+'</small>':''}
  ${t&&r.voice?'<small>Suggested edits · Check against audio</small>':''}${t&&!r.voice?'<details><summary>Original submission</summary><div class="answer">'+esc(t)+'</div></details><small>Suggested edits · <del>Cut</del> <ins>Add</ins></small>':''}<div class="answer">${lines||(!r.voice?'No written answer.':'')}</div>${r.voice?'</div>':''}</section>
  <section class="panel model"><h3>${r.mode===1?'Sample interview answer':r.papers?'Model excerpt':'Sample answer'}</h3>
- ${gigBrief(r)?gigVersions(r):r.index===1?fxSamples(r):r.index===0?powerSamples(r,sample):`
+ ${r.index===63?decisionSamples(r):gigBrief(r)?gigVersions(r):r.index===1?fxSamples(r):r.index===0?powerSamples(r,sample):`
  ${r.mode===1?'<button onclick="sampleVoice()">▶ Play / stop sample</button> <small>Synthetic voice</small>':'<small>'+words(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)+' words · '+(gridCase(r)?'Illustrative':r.reading?'Illustrative':words(sample)<100?'Model excerpt':'Illustrative')+'</small>'}
  <div class="answer">${esc(gridCase(r)&&/transmission/i.test((r.pitch||'').split('.')[0])?alternativeGrid:sample)}</div>
  ${gridCase(r)?'<details><summary>Compare the other choice</summary><div class="answer">'+esc(/transmission/i.test((r.pitch||'').split('.')[0])?sample:alternativeGrid)+'</div></details>':''}`}</section></div>
@@ -2039,6 +2169,7 @@ async function review(id,auto=false,refresh=false){
  if(document.activeElement===$('correction')){replacement.querySelector('details').open=true;replacement.querySelector('textarea').value=$('correction').value}
  $('assessment').replaceWith(tmp.content.querySelector('#assessment'))
  $('speechText').replaceWith(replacement)
+ if(r.index===63)app.querySelector('.panel.model').replaceWith(tmp.content.querySelector('.panel.model'))
  }else app.innerHTML=markup
  if(t&&!needsAudio(r)&&!r.grade&&window.LanguageModel)readyReview(id)
  if(r.voice&&!refresh)await mountRecording(r,auto)
